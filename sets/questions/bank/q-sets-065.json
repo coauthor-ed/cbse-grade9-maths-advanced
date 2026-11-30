@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-065",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "set-rules",
+  "stem": { "en": "Arjun claims $A - B = A$ for all sets A and B. Which kind of member shows that he is wrong?" },
+  "options": [
+    { "id": "a", "text": { "en": "x in A, not in B" }, "isCorrect": false, "feedback": { "en": "This x is in A and also in $A - B$. Both sides agree." } },
+    { "id": "b", "text": { "en": "x in B, not in A" }, "isCorrect": false, "feedback": { "en": "This x is in neither A nor $A - B$. Both sides agree." } },
+    { "id": "c", "text": { "en": "x in both A and B" }, "isCorrect": true },
+    { "id": "d", "text": { "en": "x in neither A nor B" }, "isCorrect": false, "feedback": { "en": "This x is in neither side. Both sides agree." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Test each row of the case table. A member in both A and B is in A, but $A - B$ removes it. So the two sides differ in that row, and the claim fails whenever A and B share a member. It holds only when A and B are disjoint." },
+  "hints": [
+    { "en": "For each kind of x, ask: is it in $A - B$? Is it in A?" }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

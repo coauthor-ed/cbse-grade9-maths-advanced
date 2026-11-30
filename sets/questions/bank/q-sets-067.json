@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-067",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "set-rules",
+  "assertion": { "en": "For any sets A and B, the sets $A - B$ and $B - A$ are disjoint." },
+  "reason": { "en": "Every member of $A - B$ is outside B, and every member of $B - A$ is inside B." },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": { "en": "The Reason does explain it: no member can be both outside B and inside B." },
+    "c": { "en": "The Reason is true: $A - B$ means $x \\notin B$, and $B - A$ means $x \\in B$." },
+    "d": { "en": "The Assertion is true. Try A = {1, 2}, B = {2, 3}: $A - B$ = {1} and $B - A$ = {3} share nothing." }
+  },
+  "explanation": { "en": "By the rules, $x \\in A - B$ means $x \\in A$ and $x \\notin B$. $x \\in B - A$ means $x \\in B$ and $x \\notin A$. No member can be both outside B and inside B, so the two sets share no member. The Reason is exactly why the Assertion holds." },
+  "hints": [
+    { "en": "Write the rule for each set. Can one member follow both rules?" }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "q-l03-n02",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Let $f(x) = 2x + 3$. Find the pre-image of 11, that is, the $x$ with $f(x) = 11$. The first line is worked for you; write the next line."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Solve $f(x) = 11$"
+      },
+      "start": "2x+3=11",
+      "goal": {
+        "latex": "x=4"
+      },
+      "prefill": 1,
+      "modelSolution": [
+        "2x=8",
+        "x=4"
+      ],
+      "mistakes": [
+        {
+          "latex": "2x=14",
+          "why": {
+            "en": "Moving +3 to the other side makes it −3: $11-3=8$."
+          }
+        },
+        {
+          "latex": "x=8",
+          "why": {
+            "en": "Here $2x=8$, so divide both sides by 2."
+          }
+        },
+        {
+          "latex": "x=5.5",
+          "why": {
+            "en": "This halves 11 first. Take away 3 first, then divide by 2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 1,
+          "strategy": {
+            "en": "The 3 is already taken away. Now $2x=8$: what do you do to find $x$?"
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Divide both sides by 2."
+          },
+          "template": "x=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Half of 8 is the number you need. Then check: $f(x)$ should come to 11."
+          }
+        }
+      ],
+      "maxSteps": 4
+    }
+  ],
+  "explanation": {
+    "en": "Set $f(x)$ equal to the image: $2x+3=11$. Take away 3 from both sides: $2x=8$. Divide by 2: $x=4$. Check: $f(4)=2 \\times 4+3=11$. So the pre-image of 11 is 4."
+  },
+  "tags": [
+    "functions",
+    "pre-image",
+    "linear-equation",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

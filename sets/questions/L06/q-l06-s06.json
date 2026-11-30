@@ -1,0 +1,74 @@
+{
+  "id": "q-l06-s06",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which set-builder form writes the same set as {3, 6, 9, 12, 15}?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{x | x is a natural number and a multiple of 3}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That rule has no last member: 18, 21, 24 and so on pass it too, and they are not in the list."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{x | x is a natural number and a multiple of 5}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That rule gives 5, 10, 15, 20, ... so only 15 is in the list, and 3, 6, 9 and 12 are lost."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{x | x is a natural number, a multiple of 3 and x ≤ 15}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: the multiples of 3 pass, and x ≤ 15 stops the set at 15."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{x | x is an odd number less than 16}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That gives 1, 3, 5, 7, 9, 11, 13 and 15, so 6 and 12 are missing and 1, 5, 7, 11 and 13 are extra."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A rule must pass every member of the list and nothing else, so the stop at 15 has to be part of the rule."
+  },
+  "hints": [
+    {
+      "en": "Divide every member by 3. What is the same each time?"
+    },
+    {
+      "en": "Check each rule on a number that is not in the list, such as 18."
+    }
+  ],
+  "tags": [
+    "sets",
+    "set-builder",
+    "roster"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

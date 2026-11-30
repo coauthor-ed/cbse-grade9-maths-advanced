@@ -1,0 +1,58 @@
+{
+  "id": "q-l01-s08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the sum of the first 4 terms of 6 − 3 + 3/2 − …"
+  },
+  "options": [
+    {
+      "id": "b",
+      "text": {
+        "en": "11.25"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "3.75"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "4.5"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "4"
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "a = 6 and r = −1/2, so the sum = 4[1 − (−1/2)⁴] = 4(1 − 1/16) = 3.75. Check: 6 − 3 + 1.5 − 0.75 = 3.75. 11.25 ignores the minus signs; 4.5 stops after 3 terms."
+  },
+  "hints": [
+    {
+      "en": "The 4th term is 3/2 × (−1/2) = −3/4."
+    }
+  ],
+  "tags": [
+    "gp",
+    "sum-of-n-terms"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

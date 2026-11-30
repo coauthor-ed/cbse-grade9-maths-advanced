@@ -1,0 +1,93 @@
+{
+  "_comment": "Ex 5.2 Q4 (a), (b): x! = 120 gives 5; (x!)^2 = 576 gives x! = 24, so 4.",
+  "id": "q-l04-c02",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "undo-factorial"
+  ],
+  "stem": {
+    "en": "Find $x$ in each. (a) $x! = 120$ (b) $(x!)^2 = 576$"
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Two values"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "\\text{(a)}",
+          "answer": "5"
+        },
+        {
+          "id": "b",
+          "label": "\\text{(b)}",
+          "answer": "4"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "a",
+          "value": "6",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "6! = 720. Divide 120 by 2, 3, 4 and so on until you reach 1."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "24",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "24 is the value of x!. Which x has x! = 24?"
+          }
+        },
+        {
+          "slot": "b",
+          "value": "288",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Undo the square first: x! = 24."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "a",
+          "strategy": {
+            "en": "Divide 120 by 2, then 3, then 4 ..."
+          }
+        },
+        {
+          "slot": "b",
+          "strategy": {
+            "en": "Undo the square: x! is never negative."
+          }
+        },
+        {
+          "slot": "b",
+          "strategy": {
+            "en": "Which x has x! = 24?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Part (a): $120 = 5 \\times 4 \\times 3 \\times 2 \\times 1$, so $x = 5$. Part (b): $x! = 24$, so $x = 4$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

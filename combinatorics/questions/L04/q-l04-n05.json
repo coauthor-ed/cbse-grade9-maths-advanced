@@ -1,0 +1,99 @@
+{
+  "_comment": "Ex 5.2 Q4 (c) with x >= 0 (D5): x! = 1 or 24, so x = 0, 1 or 4: three values. After a stake.",
+  "id": "q-l04-n05",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "undo-factorial"
+  ],
+  "stem": {
+    "en": "Solve $(x!)^2 - 25\\,x! + 24 = 0$, where $x \\ge 0$. First give the two values that $x!$ can take, then how many values of $x$ there are."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Values"
+      },
+      "slots": [
+        {
+          "id": "y1",
+          "label": "\\text{smaller value of } x!",
+          "answer": "1"
+        },
+        {
+          "id": "y2",
+          "label": "\\text{larger value of } x!",
+          "answer": "24"
+        },
+        {
+          "id": "k",
+          "label": "\\text{number of values of } x",
+          "answer": "3"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "k",
+          "value": "2",
+          "mistakeId": "zero-factorial-missed",
+          "why": {
+            "en": "0! = 1 as well, so x = 0 also solves x! = 1."
+          }
+        },
+        {
+          "slot": "y2",
+          "value": "25",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "25 is the sum of the two values. Their product is 24."
+          }
+        },
+        {
+          "slot": "k",
+          "value": "1",
+          "mistakeId": "zero-factorial-missed",
+          "why": {
+            "en": "x! = 1 has two answers, and x! = 24 has one."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "y1",
+          "strategy": {
+            "en": "Write y for x!. Then y^2 - 25y + 24 = 0."
+          }
+        },
+        {
+          "slot": "y1",
+          "strategy": {
+            "en": "Two numbers with product 24 and sum 25."
+          }
+        },
+        {
+          "slot": "k",
+          "strategy": {
+            "en": "Which values of x give x! = 1?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "With $y = x!$, $y^2 - 25y + 24 = (y - 1)(y - 24) = 0$, so $x! = 1$ or $x! = 24$. That gives $x = 0$, $x = 1$ or $x = 4$: three values."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

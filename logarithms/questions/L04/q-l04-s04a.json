@@ -1,0 +1,72 @@
+{
+  "id": "q-l04-s04a",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $\\log_2 9-\\log_2 3$ as a single logarithm."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\log_2 6$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Subtracting logs divides the numbers inside: $9\\div3$, not $9-3$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\log_2 27$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Multiplying the numbers is for adding logs. Subtracting logs divides: $\\log_2\\frac93$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\log_2 3$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $\\log_2\\frac93=\\log_2 3$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$6$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The answer stays a log: $\\log_2\\frac93=\\log_2 3$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Subtracting logs divides the numbers inside: $\\log_2 9-\\log_2 3=\\log_2\\frac93=\\log_2 3$."
+  },
+  "hints": [
+    {
+      "en": "Steps subtract when numbers divide. Which number is $9\\div3$?"
+    }
+  ],
+  "tags": [
+    "quotient-rule",
+    "logarithm",
+    "base-2"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

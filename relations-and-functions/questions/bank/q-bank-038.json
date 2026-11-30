@@ -1,0 +1,191 @@
+{
+  "id": "q-bank-038",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "standard-function-families",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The graph shows the reciprocal function $f(x) = \\frac{1}{x}$. What are its domain and range?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            -4,
+            -0.25
+          ],
+          [
+            -2.5,
+            -0.4
+          ],
+          [
+            -2,
+            -0.5
+          ],
+          [
+            -1.5,
+            -0.667
+          ],
+          [
+            -1,
+            -1
+          ],
+          [
+            -0.75,
+            -1.333
+          ],
+          [
+            -0.5,
+            -2
+          ],
+          [
+            -0.333,
+            -3
+          ],
+          [
+            -0.25,
+            -4
+          ]
+        ],
+        "color": "primary"
+      },
+      {
+        "points": [
+          [
+            0.25,
+            4
+          ],
+          [
+            0.333,
+            3
+          ],
+          [
+            0.5,
+            2
+          ],
+          [
+            0.75,
+            1.333
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1.5,
+            0.667
+          ],
+          [
+            2,
+            0.5
+          ],
+          [
+            2.5,
+            0.4
+          ],
+          [
+            4,
+            0.25
+          ]
+        ],
+        "label": "f(x) = 1/x",
+        "color": "primary"
+      }
+    ],
+    "points": [
+      {
+        "x": 1,
+        "y": 1,
+        "label": "(1, 1)"
+      },
+      {
+        "x": -1,
+        "y": -1,
+        "label": "(-1, -1)"
+      }
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "xDomain": [
+      -5,
+      5
+    ],
+    "yDomain": [
+      -5,
+      5
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "a11yCaption": "Graph of f(x) = 1/x with two symmetric branches in the first and third quadrants passing through (1, 1) and (-1, -1), approaching both axes without touching them."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\mathbb{R}$ and $\\mathbb{R} - \\{0\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At $x = 0$, $\\frac{1}{0}$ is not defined, so $0$ cannot be in the domain."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\mathbb{R} - \\{0\\}$ and $\\mathbb{R} - \\{0\\}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Every real number except $0$ can be both an input and an output of $\\frac{1}{x}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\mathbb{R} - \\{0\\}$ and $(0, \\infty)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "For negative $x$, $\\frac{1}{x}$ is negative (third quadrant), so the range includes negative numbers too."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$(0, \\infty)$ and $\\mathbb{R} - \\{0\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both negative and positive non-zero values of $x$ work, as shown by the third-quadrant branch."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "Check whether $x = 0$ has an output on the graph."
+    },
+    {
+      "en": "Look at both quadrants of the curve: can $\\frac{1}{x}$ ever equal $0$ or be negative?"
+    }
+  ],
+  "explanation": {
+    "en": "Division by $0$ is undefined, so $x \\neq 0$ gives domain $\\mathbb{R} - \\{0\\}$. Also $\\frac{1}{x}$ takes every non-zero real value but never $0$, so the range is $\\mathbb{R} - \\{0\\}$."
+  },
+  "tags": [
+    "reciprocal-function",
+    "domain",
+    "range",
+    "graphs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

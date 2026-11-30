@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-005",
+  "type": "sequence-order@1",
+  "difficulty": "easy",
+  "topicId": "powers-of-ten-and-scale",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Put these four steps in order to find $\\log_{10}(0.000001)$ by writing $0.000001$ as a power of 10."
+  },
+  "items": [
+    {
+      "id": "step-neg-exp",
+      "text": {
+        "en": "Apply the negative exponent rule: $\\frac{1}{10^6} = 10^{-6}$."
+      }
+    },
+    {
+      "id": "step-decimal-frac",
+      "text": {
+        "en": "Write the decimal as a fraction: $0.000001 = \\frac{1}{1000000}$."
+      }
+    },
+    {
+      "id": "step-log-form",
+      "text": {
+        "en": "Read the step on the times-10 ruler: $\\log_{10}(0.000001) = -6$."
+      }
+    },
+    {
+      "id": "step-denom-power",
+      "text": {
+        "en": "Express the denominator as a power of $10$: $\\frac{1}{1000000} = \\frac{1}{10^6}$."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-decimal-frac",
+    "step-denom-power",
+    "step-neg-exp",
+    "step-log-form"
+  ],
+  "explanation": {
+    "en": "First, convert the decimal $0.000001$ to the fraction $\\frac{1}{1000000}$. Next, write the denominator as $10^6$. Then, write the fraction as the negative power $10^{-6}$. Finally, the power is the log: $\\log_{10}(0.000001) = -6$."
+  },
+  "hints": [
+    {
+      "en": "Start with the fraction that equals the decimal $0.000001$."
+    },
+    {
+      "en": "The final step states the logarithm."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-10",
+    "sequence-order"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-051",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "slope-intercept-and-intercept-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the area of the right-angled triangle formed by the line $\\frac{x}{6} + \\frac{y}{9} = 1$ with the positive coordinate axes."
+  },
+  "expectedValue": 27,
+  "tolerance": 0,
+  "unit": "square units",
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 54,
+      "feedback": {
+        "en": "$54$ is $a \\times b$. Remember the $\\frac{1}{2}$ in the triangle area formula: $\\frac{1}{2} \\times 6 \\times 9 = 27$."
+      }
+    },
+    {
+      "value": 15,
+      "feedback": {
+        "en": "$15$ adds the two intercepts $6 + 9$. The area of a right-angled triangle is $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$."
+      }
+    },
+    {
+      "value": 7.5,
+      "feedback": {
+        "en": "Multiply the intercepts instead of adding them: $\\frac{1}{2} \\times 6 \\times 9 = 27$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "In intercept form $\\frac{x}{a} + \\frac{y}{b} = 1$, the intercepts are $a = 6$ and $b = 9$. The triangle's area is $\\frac{1}{2} \\times 6 \\times 9 = 27$ square units."
+  },
+  "hints": [
+    {
+      "en": "Read the x-intercept $a$ and y-intercept $b$ directly from $\\frac{x}{6} + \\frac{y}{9} = 1$."
+    },
+    {
+      "en": "Use $\\frac{1}{2} \\times a \\times b$ for the area of the right-angled triangle."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "intercept-form",
+    "triangle-area"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

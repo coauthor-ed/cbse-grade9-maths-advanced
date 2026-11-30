@@ -1,0 +1,191 @@
+{
+  "id": "q-bank-050",
+  "type": "semantic-descriptive@1",
+  "difficulty": "olympiad",
+  "topicId": "intercepts-and-general-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "evaluate",
+  "mode": "full-answer",
+  "answerMode": "math",
+  "prompt": {
+    "en": "Every straight line $Ax + By + C = 0$ (where $A$ and $B$ are not both zero) satisfies $3A + 4B - C = 0$.\n\n1. Prove algebraically that every line in this family passes through one fixed point.\n2. State the coordinates of that fixed point.\n3. Determine whether any line in this family passes through the origin $(0, 0)$, and justify your answer."
+  },
+  "rubric": [
+    {
+      "id": "algebraic-proof",
+      "label": {
+        "en": "Rewrites $3A + 4B - C = 0$ as $-3A - 4B + C = 0$ (or substitutes $C = 3A + 4B$ to factor $A(x + 3) + B(y + 4) = 0$)"
+      },
+      "level1": {
+        "en": "Rewrite $3A + 4B - C = 0$ so the constant term is $+C$, or substitute $C = 3A + 4B$ into $Ax + By + C = 0$."
+      },
+      "clue": {
+        "en": "Multiply $3A + 4B - C = 0$ by $-1$ to get $-3A - 4B + C = 0$, or write $A(x + 3) + B(y + 4) = 0$."
+      },
+      "level2Template": {
+        "en": "Rewriting the condition with $+C$ gives ___."
+      },
+      "accepted": [
+        "-3A - 4B + C = 0, which matches Ax + By + C = 0 for all A, B, C",
+        "A(-3) + B(-4) + C = 0 for every A, B, and C obeying the relation",
+        "C = 3A + 4B, so substituting into the line gives A(x + 3) + B(y + 4) = 0",
+        "Ax + By + 3A + 4B = 0, which factors as A(x + 3) + B(y + 4) = 0"
+      ]
+    },
+    {
+      "id": "fixed-point",
+      "label": {
+        "en": "Identifies the unique fixed point $(-3, -4)$"
+      },
+      "level1": {
+        "en": "Read off the values of $x$ and $y$ that make the equation hold for every $A$ and $B$."
+      },
+      "clue": {
+        "en": "Comparing $A(-3) + B(-4) + C = 0$ with $Ax + By + C = 0$ fixes $x = -3$ and $y = -4$."
+      },
+      "level2Template": {
+        "en": "Comparing coefficients shows every line passes through ___."
+      },
+      "accepted": [
+        "the unique fixed point (-3, -4)",
+        "(-3, -4), since x = -3 and y = -4 satisfy every line in the family",
+        "x = -3 and y = -4, so the fixed point is (-3, -4)"
+      ]
+    },
+    {
+      "id": "origin-condition",
+      "label": {
+        "en": "States that a line $Ax + By + C = 0$ passes through the origin $(0, 0)$ if and only if $C = 0$"
+      },
+      "level1": {
+        "en": "Substitute $x = 0$ and $y = 0$ into $Ax + By + C = 0$. What condition does that put on $C$?"
+      },
+      "clue": {
+        "en": "At $(0, 0)$, $A(0) + B(0) + C = 0$ simplifies directly to $C = 0$."
+      },
+      "level2Template": {
+        "en": "A line $Ax + By + C = 0$ passes through the origin $(0, 0)$ when ___."
+      },
+      "accepted": [
+        "C = 0, because A(0) + B(0) + C = 0 gives C = 0",
+        "the constant term C equals 0",
+        "C is 0, since substituting (0, 0) leaves C = 0"
+      ]
+    },
+    {
+      "id": "origin-existence",
+      "label": {
+        "en": "Shows yes, setting $C = 0$ gives $3A + 4B = 0$ which has non-zero solutions such as $4x - 3y = 0$"
+      },
+      "level1": {
+        "en": "When $C = 0$, does $3A + 4B = 0$ allow $A$ and $B$ not both zero?"
+      },
+      "clue": {
+        "en": "Setting $C = 0$ gives $3A + 4B = 0$, satisfied by non-zero $A = 4$ and $B = -3$ (line $4x - 3y = 0$)."
+      },
+      "level2Template": {
+        "en": "Setting $C = 0$ in $3A + 4B - C = 0$ leaves $3A + 4B = 0$, so ___."
+      },
+      "accepted": [
+        "yes, non-zero solutions like A = 4 and B = -3 give the valid line 4x - 3y = 0 through the origin",
+        "yes, A = 4, B = -3, C = 0 satisfies the rule and passes through (0, 0)",
+        "yes, any non-zero pair with 3A + 4B = 0 such as 4x - 3y = 0 passes through (0, 0)",
+        "yes, 3A + 4B = 0 has non-zero solutions for A and B, so a valid line in the family passes through (0, 0)"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Start from the relation"
+      },
+      "text": {
+        "en": "We are given $3A + 4B - C = 0$ for every line $Ax + By + C = 0$ in the family."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Algebraic proof"
+      },
+      "text": {
+        "en": "Rewriting the condition with $+C$ gives ___."
+      },
+      "rubricId": "algebraic-proof"
+    },
+    {
+      "eyebrow": {
+        "en": "Fixed point"
+      },
+      "text": {
+        "en": "Comparing coefficients shows every line passes through ___."
+      },
+      "rubricId": "fixed-point"
+    },
+    {
+      "eyebrow": {
+        "en": "Origin condition"
+      },
+      "text": {
+        "en": "A line $Ax + By + C = 0$ passes through the origin $(0, 0)$ when ___."
+      },
+      "rubricId": "origin-condition"
+    },
+    {
+      "eyebrow": {
+        "en": "Checking the family"
+      },
+      "text": {
+        "en": "Setting $C = 0$ in $3A + 4B - C = 0$ leaves $3A + 4B = 0$, so ___."
+      },
+      "rubricId": "origin-existence"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Rewriting $3A + 4B - C = 0$ as $-3A - 4B + C = 0$ shows every line satisfies $A(-3) + B(-4) + C = 0$, so all lines pass through $(-3, -4)$. Setting $C = 0$ gives $3A + 4B = 0$, which allows $A = 4, B = -3$, so the line $4x - 3y = 0$ passes through $(0, 0)$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s03.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s04.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Rewrite $3A + 4B - C = 0$ so the $C$ term has a $+1$ coefficient, just like $Ax + By + C = 0$."
+    },
+    {
+      "en": "For the origin $(0, 0)$, put $x = 0$ and $y = 0$ into $Ax + By + C = 0$ to find $C$. Then check whether $3A + 4B - C = 0$ still has non-zero solutions for $A$ and $B$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "family-of-lines",
+    "olympiad"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 300,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

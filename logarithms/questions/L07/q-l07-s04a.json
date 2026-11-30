@@ -1,0 +1,105 @@
+{
+  "id": "q-l07-s04a",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Find every value of $x$ for which $\\log_2(x^2-7)=3$. Check each root in the first line: look at the number inside the log, not at the sign of $x$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "\\log_2(x^2-7)=3",
+      "goal": {
+        "latex": "x=\\sqrt{15} \\lor x=-\\sqrt{15}"
+      },
+      "milestones": [
+        {
+          "latex": "x^2-7=8",
+          "label": {
+            "en": "Log removed"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "x^2-7=8",
+        "x^2=15",
+        "x=\\sqrt{15} \\lor x=-\\sqrt{15}"
+      ],
+      "mistakes": [
+        {
+          "latex": "x^2-7=3",
+          "why": {
+            "en": "$\\log_2 N=3$ means $N=2^3=8$. The 3 is the step on the times-2 ruler, not the number inside."
+          }
+        },
+        {
+          "latex": "x^2-7=6",
+          "why": {
+            "en": "$2^3$ is $2\\times2\\times2=8$, not $2\\times3$."
+          }
+        },
+        {
+          "latex": "x^2=1",
+          "why": {
+            "en": "Adding 7 to both sides gives $x^2=8+7=15$; the 7 was taken away instead."
+          }
+        },
+        {
+          "latex": "x=\\sqrt{15}",
+          "why": {
+            "en": "At $x=-\\sqrt{15}$ the number inside is $15-7=8$, which is positive, so $x=-\\sqrt{15}$ is a root too."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Read the equation backwards: $\\log_2 N=3$ means $N$ sits at step 3 of the times-2 ruler, so $N=2^3$."
+          },
+          "template": "x^2-7=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Add 7 to both sides."
+          },
+          "template": "x^2=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "A square has two square roots, one positive and one negative. Then put each into the number inside, $x^2-7$: if it is positive, the root stays."
+          }
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_2(x^2-7)=3$ means $x^2-7=2^3=8$, so $x^2=15$ and $x=\\sqrt{15}$ or $x=-\\sqrt{15}$. Check in the first line: at both roots the number inside is $15-7=8$, which is positive, and $\\log_2 8=3$. Both roots stand. The check is on the number inside the log, not on the sign of $x$."
+  },
+  "tags": [
+    "log-equation",
+    "argument-check",
+    "base-2"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

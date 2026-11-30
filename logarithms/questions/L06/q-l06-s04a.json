@@ -1,0 +1,89 @@
+{
+  "id": "q-l06-s04a",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Here $\\log_2 7=p$ and $\\log_2 3=q$ (base 2). Sort each log under its value written in $p$ and $q$."
+  },
+  "categories": [
+    {
+      "id": "pq",
+      "label": {
+        "en": "$p + q$"
+      }
+    },
+    {
+      "id": "twop",
+      "label": {
+        "en": "$2p$"
+      }
+    },
+    {
+      "id": "pmq",
+      "label": {
+        "en": "$p - q$"
+      }
+    },
+    {
+      "id": "twqp",
+      "label": {
+        "en": "$2q + p$"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-log2-21",
+      "text": {
+        "en": "$\\log_2 21$"
+      },
+      "correctCategoryId": "pq"
+    },
+    {
+      "id": "chip-log2-49",
+      "text": {
+        "en": "$\\log_2 49$"
+      },
+      "correctCategoryId": "twop"
+    },
+    {
+      "id": "chip-log2-7over3",
+      "text": {
+        "en": "$\\log_2 \\frac{7}{3}$"
+      },
+      "correctCategoryId": "pmq"
+    },
+    {
+      "id": "chip-log2-63",
+      "text": {
+        "en": "$\\log_2 63$"
+      },
+      "correctCategoryId": "twqp"
+    }
+  ],
+  "explanation": {
+    "en": "Split each number inside into 7s and 3s. $21=7\\times3$, so its log is $p+q$. $49=7^2$, so the power rule gives $2p$. $\\frac73$ is a division, so the steps subtract: $p-q$. $63=3^2\\times7$, so two 3s and one 7 give $2q+p$."
+  },
+  "hints": [
+    {
+      "en": "Write each number as a product of 7s and 3s before you use the rules."
+    },
+    {
+      "en": "A repeated number means the power rule: $\\log_2 49=\\log_2 7^2=2\\log_2 7=2p$."
+    }
+  ],
+  "tags": [
+    "product-rule",
+    "quotient-rule",
+    "power-rule",
+    "in-terms-of-p-and-q"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  },
+  "practice": "daily"
+}

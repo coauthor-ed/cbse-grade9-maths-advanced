@@ -1,0 +1,100 @@
+{
+  "id": "q-l02-n01",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$P(5, -3)$ is reflected in the y-axis to give $P'$. Then $P'$ is reflected in the x-axis to give $P''$. The first number is done for you: in the y-axis, x changes sign, so $P'$ has $x=-5$. Fill the other three slots."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "$P'(-5, y)$, then $P''(x, y)$"
+      },
+      "slots": [
+        {
+          "id": "P1y",
+          "label": "P':\\ y",
+          "answer": "-3",
+          "check": "equivalent"
+        },
+        {
+          "id": "P2x",
+          "label": "P'':\\ x",
+          "answer": "-5",
+          "check": "equivalent"
+        },
+        {
+          "id": "P2y",
+          "label": "P'':\\ y",
+          "answer": "3",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "P1y",
+          "value": "3",
+          "why": {
+            "en": "The y-axis mirror changes only x. y stays the same: $P'$ is $(-5, -3)$."
+          }
+        },
+        {
+          "slot": "P2x",
+          "value": "5",
+          "why": {
+            "en": "$P''$ starts from $P'(-5, -3)$, not from $P$. The x-axis mirror flips up and down, so x stays $-5$."
+          }
+        },
+        {
+          "slot": "P2y",
+          "value": "-3",
+          "why": {
+            "en": "The x-axis mirror flips up and down: y changes sign. $-3$ becomes 3."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "P1y",
+          "strategy": {
+            "en": "In the y-axis, only x changes sign. What happens to y?"
+          }
+        },
+        {
+          "slot": "P2x",
+          "strategy": {
+            "en": "Now reflect $P'$, not $P$. In the x-axis, which coordinate stays the same?"
+          }
+        },
+        {
+          "slot": "P2y",
+          "strategy": {
+            "en": "In the x-axis, change the sign of y: $P''$ is $(-5, -(-3))$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "y-axis mirror: change the sign of x. $P(5, -3)$ goes to $P'(-5, -3)$, in quadrant III. x-axis mirror: change the sign of y. $P'(-5, -3)$ goes to $P''(-5, 3)$, in quadrant II. Check: both signs of $P$ have changed, the same as one reflection in the origin."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "reflection",
+    "two-reflections",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-026",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "functions-and-rules",
+  "practice": "test",
+  "estimatedTimeSec": 120,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Determine whether each rule defines a function, and give a reason for each:\n\n(i) Domain $\\mathbb{R}$, rule \"square of $x$\", codomain positive real numbers $(0, \\infty)$.\n\n(ii) Domain $\\mathbb{Z}$, rule \"cube of $x$\", codomain $\\mathbb{Z}$."
+  },
+  "rubric": [
+    {
+      "id": "square-rule",
+      "label": {
+        "en": "Rule (i) is not a function because $0^2 = 0$ is not in $(0, \\infty)$"
+      },
+      "level1": {
+        "en": "Check whether $x = 0$ in $\\mathbb{R}$ gets an image in the codomain $(0, \\infty)$."
+      },
+      "clue": {
+        "en": "For $x = 0$, the square is $0$, which does not belong to the positive real numbers $(0, \\infty)$."
+      },
+      "level2Template": {
+        "en": "For rule (i), ___."
+      },
+      "accepted": [
+        "it is not a function because the square of 0 is 0, which is not in the codomain (0, infinity)",
+        "rule (i) is not a function since 0 has no image in positive real numbers",
+        "not a function because 0 squared is 0 and 0 is excluded from (0, infinity)",
+        "not a function because 0 is in R but 0^2 = 0 is missing from (0, infinity)"
+      ]
+    },
+    {
+      "id": "cube-rule",
+      "label": {
+        "en": "Rule (ii) is a function because the cube of every integer is a unique integer"
+      },
+      "level1": {
+        "en": "For any integer $x \\in \\mathbb{Z}$, how many values can $x^3$ take, and is $x^3$ always an integer?"
+      },
+      "clue": {
+        "en": "Cubing any integer gives exactly one integer, so every element in $\\mathbb{Z}$ has a unique image in $\\mathbb{Z}$."
+      },
+      "level2Template": {
+        "en": "For rule (ii), ___."
+      },
+      "accepted": [
+        "it is a function because the cube of every integer is a unique integer in Z",
+        "rule (ii) is a function since every integer has a unique cube in the codomain Z",
+        "it is a function because every integer x has exactly one image x^3 in Z",
+        "yes, it defines a function as cubing an integer gives one unique integer"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Checking the definition"
+      },
+      "text": {
+        "en": "A rule defines a function only when every element in the domain has exactly one image in the codomain."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Part (i): square of $x$"
+      },
+      "text": {
+        "en": "For rule (i), ___."
+      },
+      "rubricId": "square-rule"
+    },
+    {
+      "eyebrow": {
+        "en": "Part (ii): cube of $x$"
+      },
+      "text": {
+        "en": "For rule (ii), ___."
+      },
+      "rubricId": "cube-rule"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Test boundary numbers like $0$ and negative integers against the stated codomain."
+    },
+    {
+      "en": "For a rule to be a function, every domain element must have a unique image inside the given codomain."
+    }
+  ],
+  "explanation": {
+    "en": "Rule (i) is not a function because $0 \\in \\mathbb{R}$ maps to $0^2 = 0$, which is outside $(0, \\infty)$. Rule (ii) is a function because every integer $x \\in \\mathbb{Z}$ has a unique cube $x^3 \\in \\mathbb{Z}$."
+  },
+  "tags": [
+    "functions",
+    "domain",
+    "codomain",
+    "justification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

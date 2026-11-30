@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-040",
+  "type": "statement-judgment@1",
+  "chapterId": "kemh1-ch8",
+  "topicId": "differences-find-sums",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Decide whether each statement is true or false."
+  },
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "Narayana discusses Varasankalita in his work Ganita Kaumudi."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "The series $1 + 3 + 6 + 10 + \\dots$ is one of the series named under Varasankalita."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "In the series $1 + 3 + 6 + 10 + \\dots$, the differences of consecutive terms stay constant."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Bhaskara wrote Ganita Kaumudi."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Statement 1 is true: Varasankalita, the old name for sums of sums, is discussed by Narayana in Ganita Kaumudi. Statement 2 is true: $1 + 3 + 6 + 10 + \\dots$, the triangle layers, is one of the named series. Statement 3 is false: its differences of consecutive terms are $2, 3, 4, 5$, which grow by $1$ each time - it is the second differences, $1, 1, 1$, that stay constant. Statement 4 is false: Ganita Kaumudi is Narayana's work, not Bhaskara's."
+  },
+  "hints": [
+    {
+      "en": "Check each statement against the history box one at a time; for the statement about the rows, subtract next-door terms."
+    }
+  ],
+  "tags": [
+    "varasankalita",
+    "history-of-maths"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

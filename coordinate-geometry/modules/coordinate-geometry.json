@@ -1,0 +1,79 @@
+{
+  "id": "coordinate-geometry",
+  "moduleId": "coordinate-geometry",
+  "type": "module",
+  "authorId": "coordinate-geometry",
+  "title": {
+    "en": "Coordinate Geometry"
+  },
+  "curriculumAlignment": "core",
+  "chapterId": "iemh1-ch1",
+  "chapterIds": [
+    "iemh1-ch1",
+    "kemh1-ch9"
+  ],
+  "pedagogicalProfile": {
+    "themeTags": [
+      "coordinate-geometry",
+      "cartesian-plane",
+      "ordered-pairs",
+      "quadrants",
+      "reflection",
+      "slope",
+      "parallel-and-perpendicular-lines",
+      "line-equations",
+      "intercept-form",
+      "general-form"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "Where is the coin? Naming a tile with two numbers"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "Below the floor, behind the wall: negative coordinates and the four quadrants"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "Flip the runner: mirrors, signs and slides"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "Can the runner climb it? Rise, run and the slope of a line"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "Rails that never meet, walls that meet square: parallel and perpendicular lines"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-06.json",
+      "title": {
+        "en": "Aim the laser: slope, the wall hit, and y = mx + c"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-07.json",
+      "title": {
+        "en": "One shape for every beam: Ax + By + C = 0 and x/a + y/b = 1"
+      }
+    }
+  ],
+  "subject": "mathematics",
+  "grade": 9,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

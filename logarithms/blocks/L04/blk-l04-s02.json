@@ -1,0 +1,40 @@
+{
+  "id": "blk-l04-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L04/blk-l04-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "15",
+      "feedback": "15 multiplies the steps. Multiplying by 32 adds 5 more steps after the first 3."
+    },
+    {
+      "id": "b",
+      "text": "8",
+      "feedback": "3 steps, then 5 more steps."
+    },
+    {
+      "id": "c",
+      "text": "40",
+      "feedback": "40 adds the numbers 8 and 32. The log of the product is a step number."
+    },
+    {
+      "id": "d",
+      "text": "256",
+      "feedback": "256 is the product 8 x 32 itself. The log asks for its step."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L04/TableAddScene-setup.js",
+    "role": "setup",
+    "position": "below"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

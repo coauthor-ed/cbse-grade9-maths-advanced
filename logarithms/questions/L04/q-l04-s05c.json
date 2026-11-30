@@ -1,0 +1,72 @@
+{
+  "id": "q-l04-s05c",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $\\log 2+\\log 7$ as a single logarithm. (A log with no base written has base 10.)"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\log 9$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Adding logs multiplies the numbers inside: $2\\times7$, not $2+7$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\log 14$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $\\log(2\\times7)=\\log 14$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$14$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The answer stays a log: $\\log(2\\times7)=\\log 14$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\log 5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$7-2=5$ would come from subtracting. Adding logs multiplies the numbers."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "By the product rule, $\\log 2+\\log 7=\\log(2\\times7)=\\log 14$: adding logs multiplies the numbers inside."
+  },
+  "hints": [
+    {
+      "en": "Steps add when numbers multiply. What is $2\\times7$?"
+    }
+  ],
+  "tags": [
+    "product-rule",
+    "common-logarithm",
+    "base-10"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

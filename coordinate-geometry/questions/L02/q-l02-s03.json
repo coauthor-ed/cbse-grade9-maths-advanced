@@ -1,0 +1,74 @@
+{
+  "id": "q-l02-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Where does the point $(0, -3)$ lie?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "In quadrant III"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A point on an axis lies in no quadrant. Quadrant III also needs x negative, and here x is 0."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "In quadrant IV"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A point on an axis lies in no quadrant. Quadrant IV needs x positive, and here x is 0, which is neither positive nor negative."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "On the x-axis, in no quadrant"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A point on the x-axis has y = 0, like $(5, 0)$. Here x is 0, so the point is on the y-axis."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "On the y-axis, in no quadrant"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. x is 0, so the point is on the y-axis, 3 units below $O$. A point on an axis lies in no quadrant."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "x is 0, so the point has not moved across from $O$: it is on the y-axis, 3 units below $O$. One coordinate is 0, and 0 is neither positive nor negative, so the point lies in no quadrant."
+  },
+  "hints": [
+    {
+      "en": "Look at x. What does x = 0 tell you about where the point is?"
+    },
+    {
+      "en": "The quadrants are the four parts between the axes. A point on an axis is on the border, not inside a part."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "quadrants",
+    "axes"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

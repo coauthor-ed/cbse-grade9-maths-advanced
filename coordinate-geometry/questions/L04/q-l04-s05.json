@@ -1,0 +1,142 @@
+{
+  "id": "q-l04-s05",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A line with slope $\\frac{1}{2}$ passes through $A(x, 2)$, $B(3, 4)$ and $C(7, y)$. Find $x$ and $y$. Each part starts from the slope equation; write the working line by line."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "x",
+    "y"
+  ],
+  "parts": [
+    {
+      "id": "a",
+      "shape": "step-chain",
+      "label": {
+        "en": "(a) Slope from $A$ to $B$: find $x$"
+      },
+      "start": "\\frac{4-2}{3-x}=\\frac{1}{2}",
+      "goal": {
+        "latex": "x=-1"
+      },
+      "modelSolution": [
+        "\\frac{2}{3-x}=\\frac{1}{2}",
+        "4=3-x",
+        "x=3-4",
+        "x=-1"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\frac{3-x}{4-2}=\\frac{1}{2}",
+          "why": {
+            "en": "This is run over rise. The slope is rise over run: $\\frac{4-2}{3-x}$."
+          }
+        },
+        {
+          "latex": "x=7",
+          "why": {
+            "en": "$3-x=4$ gives $x=3-4=-1$. Moving $x$ across changes its sign."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Work out the top first, then multiply both sides by $2(3-x)$."
+          },
+          "template": "\\placeholder{}=3-x"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Get $x$ alone: add $x$ to both sides and take 4 away."
+          },
+          "template": "x=3-\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Work out the right side."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    },
+    {
+      "id": "b",
+      "shape": "step-chain",
+      "label": {
+        "en": "(b) Slope from $B$ to $C$: find $y$"
+      },
+      "start": "\\frac{y-4}{7-3}=\\frac{1}{2}",
+      "goal": {
+        "latex": "y=6"
+      },
+      "modelSolution": [
+        "\\frac{y-4}{4}=\\frac{1}{2}",
+        "y-4=2",
+        "y=6"
+      ],
+      "mistakes": [
+        {
+          "latex": "y=4.5",
+          "why": {
+            "en": "$\\frac{y-4}{4}=\\frac{1}{2}$ means $y-4=2$: multiply both sides by 4."
+          }
+        },
+        {
+          "latex": "y=2",
+          "why": {
+            "en": "$y-4=2$ means $y=2+4=6$. The 4 moves across as $+4$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Work out the run below first: $7-3$."
+          },
+          "template": "\\frac{y-4}{\\placeholder{}}=\\frac{1}{2}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Multiply both sides by 4."
+          },
+          "template": "y-4=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Add 4 to both sides."
+          },
+          "template": "y=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "(a) $\\frac{4-2}{3-x}=\\frac{1}{2}$ gives $4=3-x$, so $x=-1$. (b) $\\frac{y-4}{7-3}=\\frac{1}{2}$ gives $y-4=2$, so $y=6$. Check $A$ to $C$: $\\frac{6-2}{7-(-1)}=\\frac{4}{8}=\\frac{1}{2}$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "missing-coordinate",
+    "collinear"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

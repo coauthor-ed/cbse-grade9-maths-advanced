@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-041",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "intercepts-and-general-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the x-intercept of the straight line $5x - 2y - 35 = 0$."
+  },
+  "expectedValue": 7,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": -7,
+      "feedback": {
+        "en": "Check the sign: moving $-35$ to the other side makes it $+35$, so $5x = 35$ and $x = 7$."
+      }
+    },
+    {
+      "value": -17.5,
+      "feedback": {
+        "en": "$-17.5$ comes from setting $x = 0$, which gives the y-intercept. For the x-intercept, set $y = 0$."
+      }
+    },
+    {
+      "value": 35,
+      "feedback": {
+        "en": "Do not forget to divide by $5$: $5x = 35$ gives $x = 7$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Every point on the x-axis has $y = 0$. Substituting $y = 0$ into $5x - 2y - 35 = 0$ gives $5x - 35 = 0$, so $5x = 35$ and $x = 7$."
+  },
+  "hints": [
+    {
+      "en": "At the x-intercept, the line meets the x-axis, so $y = 0$."
+    },
+    {
+      "en": "Substitute $y = 0$ into $5x - 2y - 35 = 0$ and solve for $x$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "x-intercept"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

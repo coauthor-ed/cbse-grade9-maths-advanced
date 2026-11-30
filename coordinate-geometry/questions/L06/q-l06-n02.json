@@ -1,0 +1,128 @@
+{
+  "id": "q-l06-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the slope, the x-intercept and the y-intercept of the line $4x-2y+8=0$. The first line is worked: in $Ax+By+C=0$, here $A=4$, $B=-2$ and $C=8$. Continue: find each value from $A$, $B$ and $C$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Slope and intercepts"
+      },
+      "slots": [
+        {
+          "id": "m",
+          "label": "m",
+          "answer": "2",
+          "check": "equivalent"
+        },
+        {
+          "id": "xi",
+          "label": "\\text{x-intercept}",
+          "answer": "-2",
+          "check": "equivalent"
+        },
+        {
+          "id": "yi",
+          "label": "\\text{y-intercept}",
+          "answer": "4",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "m",
+          "value": "-2",
+          "why": {
+            "en": "This is $\\frac{A}{B}$. The slope has a minus sign in front: $m=-\\frac{A}{B}=-\\frac{4}{-2}=2$."
+          }
+        },
+        {
+          "slot": "m",
+          "value": "\\frac{1}{2}",
+          "why": {
+            "en": "This is $-\\frac{B}{A}$, upside down. The slope is $-\\frac{A}{B}=2$."
+          }
+        },
+        {
+          "slot": "xi",
+          "value": "4",
+          "why": {
+            "en": "4 is $-\\frac{C}{B}$, the y-intercept. The x-intercept uses $A$: $-\\frac{C}{A}=-\\frac{8}{4}=-2$."
+          }
+        },
+        {
+          "slot": "xi",
+          "value": "2",
+          "why": {
+            "en": "The minus sign is missing: $-\\frac{C}{A}=-\\frac{8}{4}=-2$."
+          }
+        },
+        {
+          "slot": "yi",
+          "value": "-2",
+          "why": {
+            "en": "$-2$ is $-\\frac{C}{A}$, the x-intercept. The y-intercept uses $B$: $-\\frac{C}{B}=-\\frac{8}{-2}=4$."
+          }
+        },
+        {
+          "slot": "yi",
+          "value": "-4",
+          "why": {
+            "en": "Watch both minus signs: $-\\frac{8}{-2}=4$."
+          }
+        },
+        {
+          "slot": "yi",
+          "value": "8",
+          "why": {
+            "en": "8 is $C$ itself. The y-intercept is $-\\frac{C}{B}$: put $x=0$, $-2y+8=0$, $y=4$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Use $m=-\\frac{A}{B}$. $B$ is negative, so keep it in brackets."
+          },
+          "slot": "m"
+        },
+        {
+          "strategy": {
+            "en": "On the x-axis $y=0$: $4x+8=0$."
+          },
+          "slot": "xi"
+        },
+        {
+          "strategy": {
+            "en": "On the y-axis $x=0$: $-2y+8=0$."
+          },
+          "slot": "yi"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "$A=4$, $B=-2$, $C=8$. Slope $m=-\\frac{A}{B}=-\\frac{4}{-2}=2$. x-intercept $-\\frac{C}{A}=-\\frac{8}{4}=-2$. y-intercept $-\\frac{C}{B}=-\\frac{8}{-2}=4$. Check: $y=2x+4$ has slope 2, cuts the y-axis at $(0, 4)$ and the x-axis at $(-2, 0)$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "intercepts",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-052",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "slope-intercept-and-intercept-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Convert $8x + 2y + 18 = 0$ into slope-intercept form $y = mx + c$. Find the value of $c$."
+  },
+  "expectedValue": -9,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 9,
+      "feedback": {
+        "en": "Moving $+18$ across the equals sign changes its sign to $-18$, so $2y = -8x - 18$ gives $c = -9$."
+      }
+    },
+    {
+      "value": -18,
+      "feedback": {
+        "en": "You also need to divide $-18$ by the coefficient $2$ of $y$: $\\frac{-18}{2} = -9$."
+      }
+    },
+    {
+      "value": -4,
+      "feedback": {
+        "en": "$-4$ is the slope $m$. The y-intercept $c$ is the constant term $\\frac{-18}{2} = -9$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Subtract $8x$ and $18$ from both sides to get $2y = -8x - 18$. Divide by $2$: $y = -4x - 9$, so $c = -9$."
+  },
+  "hints": [
+    {
+      "en": "Keep $2y$ on the left side and move $8x$ and $18$ to the right side."
+    },
+    {
+      "en": "Divide every term on the right side by $2$ to get $y = mx + c$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope-intercept-form",
+    "general-form"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

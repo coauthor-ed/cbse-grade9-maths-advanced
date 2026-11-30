@@ -1,0 +1,82 @@
+{
+  "id": "q-l05-s02",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Line $l_1$ has slope $\\frac{2}{5}$. Line $l_2$ is perpendicular to $l_1$. What is the slope of $l_2$?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "label": "l1"
+      }
+    ],
+    "xDomain": [
+      -1,
+      6
+    ],
+    "yDomain": [
+      -1,
+      4
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Line l1 drawn from the origin O through (5, 2): it rises 2 units for a run of 5."
+  },
+  "expectedValue": -2.5,
+  "tolerance": 0.01,
+  "answerForm": "fraction",
+  "wrongValues": [
+    {
+      "value": 2.5,
+      "feedback": {
+        "en": "The fraction is turned upside down, but the sign is not changed. Do both: flip $\\frac{2}{5}$ and change the sign, $-\\frac{5}{2}$."
+      }
+    },
+    {
+      "value": -0.4,
+      "feedback": {
+        "en": "The sign is changed, but the fraction is not turned upside down. Do both: $-\\frac{5}{2}$. Check: $\\frac{2}{5}\\times\\left(-\\frac{5}{2}\\right)=-1$."
+      }
+    },
+    {
+      "value": 0.4,
+      "feedback": {
+        "en": "Equal slopes make lines parallel, not perpendicular. For a right angle, $m_1m_2=-1$, so $m_2=-\\frac{5}{2}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Perpendicular lines have $m_1m_2=-1$. So $\\frac{2}{5}\\times m_2=-1$ and $m_2=-\\frac{5}{2}$: turn $\\frac{2}{5}$ upside down and change the sign."
+  },
+  "hints": [
+    {
+      "en": "The two slopes multiply to give $-1$: $\\frac{2}{5}\\times m_2=-1$."
+    },
+    {
+      "en": "Turn $\\frac{2}{5}$ upside down and change its sign."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "perpendicular"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

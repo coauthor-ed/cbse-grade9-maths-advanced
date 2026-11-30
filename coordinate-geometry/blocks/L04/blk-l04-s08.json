@@ -1,0 +1,14 @@
+{
+  "id": "blk-l04-s08",
+  "type": "mini-game@1",
+  "src": "simulations/L04/RampBuilderGame.js",
+  "objective": {
+    "en": "Draw a line through the start point with the slope each round asks for: positive, negative, zero or undefined."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

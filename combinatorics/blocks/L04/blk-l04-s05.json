@@ -1,0 +1,15 @@
+{
+  "_comment": "k x k! = (k+1)! - k!, so the sum collapses to the last factorial minus 1!. Compressible, challenge qc-l04-05.",
+  "id": "blk-l04-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s05.md",
+  "simulation": {
+    "src": "simulations/L04/CollapsingSumScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

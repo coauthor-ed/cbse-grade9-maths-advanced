@@ -1,0 +1,46 @@
+{
+  "id": "q-l04-s04b",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $\\log_{11}121$."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 11,
+      "feedback": {
+        "en": "$121=11\\times11$ uses two elevens, so the step is 2, not 11."
+      }
+    },
+    {
+      "value": 1,
+      "feedback": {
+        "en": "$\\log_{11}11=1$. 121 is one more step: $11^2=121$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$121=11\\times11=11^2$, so 121 sits at step 2 of the times-11 ruler: $\\log_{11}121=2$."
+  },
+  "hints": [
+    {
+      "en": "Which power of 11 gives 121?"
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "evaluate-log",
+    "base-11"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

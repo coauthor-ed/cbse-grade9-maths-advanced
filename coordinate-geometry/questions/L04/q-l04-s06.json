@@ -1,0 +1,113 @@
+{
+  "id": "q-l04-s06",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A line through the origin $O$ meets the segment joining $A(2, 8)$ and $B(6, 2)$. What are the possible values of its slope $m$?"
+  },
+  "graph": {
+    "points": [
+      {
+        "x": 0,
+        "y": 0,
+        "label": "O"
+      },
+      {
+        "x": 2,
+        "y": 8,
+        "label": "A"
+      },
+      {
+        "x": 6,
+        "y": 2,
+        "label": "B"
+      }
+    ],
+    "xDomain": [
+      -1,
+      7
+    ],
+    "yDomain": [
+      -1,
+      9
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "The origin O, point A at (2, 8) and point B at (6, 2) on the coordinate plane."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\frac{1}{3}\\le m\\le 4$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Slope of $OA$ is $\\frac{8}{2}=4$, slope of $OB$ is $\\frac{2}{6}=\\frac{1}{3}$, and every point between gives a slope between them."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\frac{1}{3}< m< 4$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$A$ and $B$ are on the segment too, so the line may pass through either end. Both end slopes count."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$m=\\frac{5}{4}$ only"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$\\frac{5}{4}$ is the slope through the midpoint $(4, 5)$. The line may meet the segment at any point, not only the middle."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$m=-\\frac{3}{2}$ only"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$-\\frac{3}{2}$ is the slope of the segment $AB$ itself. The line we want goes through $O$ and a point of the segment."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A line through $O(0, 0)$ and a point $(x, y)$ has slope $\\frac{y-0}{x-0}=\\frac{y}{x}$. Through $A$ this is $\\frac{8}{2}=4$; through $B$ it is $\\frac{2}{6}=\\frac{1}{3}$. As the meeting point slides from $B$ to $A$, the slope grows from $\\frac{1}{3}$ to $4$. So $\\frac{1}{3}\\le m\\le 4$, both ends included."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L04/exp-q-l04-s06.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Find the slope of $OA$ and the slope of $OB$. A line through $O$ and $(x, y)$ has slope $\\frac{y}{x}$."
+    },
+    {
+      "en": "The line can meet the segment anywhere from $B$ to $A$, ends included. Which slopes does that give?"
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "range",
+    "challenge"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

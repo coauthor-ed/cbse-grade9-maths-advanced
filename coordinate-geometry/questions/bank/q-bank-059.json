@@ -1,0 +1,189 @@
+{
+  "id": "q-bank-059",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "slope-intercept-and-intercept-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "passageTitle": {
+    "en": "Cycling Track on an Illustrative Nagpur Park Grid"
+  },
+  "passage": {
+    "en": "A straight cycling track on an illustrative Nagpur park grid passes through three marked checkpoints. On this grid, $1$ unit equals $1\\text{ km}$.\n\n| Checkpoint | East-West position $x$ (km) | North-South position $y$ (km) |\n|---|---|---|\n| Checkpoint A | $1$ | $12$ |\n| Checkpoint B | $3$ | $6$ |\n| Checkpoint C | $6$ | $-3$ |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-059-i1",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find the slope of the cycling track using Checkpoint A and Checkpoint B."
+        },
+        "expectedValue": -3,
+        "tolerance": 0,
+        "answerForm": "decimal",
+        "wrongValues": [
+          {
+            "value": 3,
+            "feedback": {
+              "en": "As $x$ increases from $1$ to $3$, $y$ drops from $12$ to $6$, so the rise is $-6$ and the slope is negative: $-3$."
+            }
+          },
+          {
+            "value": -6,
+            "feedback": {
+              "en": "$-6$ is only the rise ($6 - 12$). Divide by the run ($3 - 1 = 2$) to get $-3$."
+            }
+          },
+          {
+            "value": -0.33,
+            "tol": 0.01,
+            "feedback": {
+              "en": "This is run over rise. Slope is rise over run: $\\frac{6 - 12}{3 - 1} = -3$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "From $(1, 12)$ to $(3, 6)$, rise is $6 - 12 = -6$ and run is $3 - 1 = 2$, so slope $m = \\frac{-6}{2} = -3$."
+        },
+        "hints": [
+          {
+            "en": "Compute the rise $y_2 - y_1$ and run $x_2 - x_1$ from $(1, 12)$ to $(3, 6)$."
+          },
+          {
+            "en": "Divide the rise by the run: $\\frac{6 - 12}{3 - 1}$."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-059-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Where does the track cross the main east-west road $y = 0$? Find its x-intercept."
+        },
+        "expectedValue": 5,
+        "tolerance": 0,
+        "unit": "km",
+        "answerForm": "decimal",
+        "wrongValues": [
+          {
+            "value": 15,
+            "feedback": {
+              "en": "$15$ is the y-intercept $c$ where $x = 0$. Set $y = 0$ in $y = -3x + 15$ to get $x = 5$."
+            }
+          },
+          {
+            "value": -5,
+            "feedback": {
+              "en": "Check the sign: $0 = -3x + 15$ gives $3x = 15$, so $x = +5$."
+            }
+          },
+          {
+            "value": 4,
+            "feedback": {
+              "en": "From Checkpoint B $(3, 6)$, each $1\\text{ km}$ east drops $y$ by $3\\text{ km}$, so it takes $2\\text{ km}$ east to reach $y = 0$: $3 + 2 = 5$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "With slope $-3$ through $(3, 6)$, $6 = -3(3) + c$ gives $c = 15$. Setting $y = 0$ in $y = -3x + 15$ gives $3x = 15$, so the x-intercept is $5\\text{ km}$."
+        },
+        "hints": [
+          {
+            "en": "First find the y-intercept $c$ using $y = -3x + c$ and Checkpoint B $(3, 6)$."
+          },
+          {
+            "en": "Put $y = 0$ into your equation and solve for $x$."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 2,
+      "question": {
+        "id": "q-bank-059-i3",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Which equation represents the cycling track in slope-intercept form?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "$y = -3x + 15$"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Right. Here $m = -3$ and substituting $(3, 6)$ gives $c = 15$, so $y = -3x + 15$."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "$y = -3x + 5$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "$5$ is the x-intercept, not $c$. In $y = mx + c$, $c$ is the y-intercept $15$."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "$y = 3x + 15$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The slope is negative ($-3$), because $y$ decreases as $x$ increases."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "$y = -\\frac{1}{3}x + 15$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "$-\\frac{1}{3}$ is run over rise. The slope is rise over run, $-3$."
+            }
+          }
+        ],
+        "correctOptionId": "a",
+        "explanation": {
+          "en": "With $m = -3$ and $c = 15$ (checked at $(1, 12)$, $(3, 6)$, and $(6, -3)$), the slope-intercept equation is $y = -3x + 15$."
+        },
+        "hints": [
+          {
+            "en": "Use the slope $m$ from the first part in $y = mx + c$."
+          },
+          {
+            "en": "Check which equation is satisfied by all three checkpoints, such as $(3, 6)$."
+          }
+        ]
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The three checkpoints give slope $m = -3$, y-intercept $c = 15$, x-intercept $5\\text{ km}$, and slope-intercept equation $y = -3x + 15$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope-intercept-form",
+    "x-intercept"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 240,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

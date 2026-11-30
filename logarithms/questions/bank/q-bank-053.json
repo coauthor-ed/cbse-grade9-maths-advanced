@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-053",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "solving-logarithmic-equations",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Decide whether each statement about checking roots is true or false."
+  },
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "A candidate root $x$ is extraneous whenever $x$ is a negative number."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "A candidate root is rejected if it makes any argument in the original equation zero or negative."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "In $\\log_3(x - 1) = 2$, the root $x = 10$ must be rejected because 10 is more than 9."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "In $\\log(x + 4) = 1$, the root $x = 6$ is kept, because $6 + 4 = 10$ is positive."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Statement 1 is false: a negative $x$ is fine if the number inside stays positive. In $\\log(5 - x)$, $x = -3$ gives $5 - (-3) = 8 > 0$. Statement 2 is true: the number inside every log must be positive. Statement 3 is false: $x - 1 = 9$ is positive, so $x = 10$ is a good root; its size does not matter. Statement 4 is true: $x + 4 = 10 = 10^1$, and 10 is positive."
+  },
+  "hints": [
+    {
+      "en": "Look at the number inside the log, not at the sign or size of $x$ itself."
+    }
+  ],
+  "tags": [
+    "extraneous-roots",
+    "domain-restrictions",
+    "misconceptions"
+  ],
+  "estimatedTimeSec": 75,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

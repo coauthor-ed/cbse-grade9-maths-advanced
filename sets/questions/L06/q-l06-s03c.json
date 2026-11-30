@@ -1,0 +1,58 @@
+{
+  "id": "q-l06-s03c",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "y ∈ {a, x, y, z}"
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "4 ∈ {1, 2, 5, 7, 11}"
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "5 ∈ {x | x is a natural number, x ≥ 5}"
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "-2 ∈ N"
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "∈ asks whether the thing on the left is a member of the set on the right. y is listed, and 4 is not. 5 passes the rule, because x ≥ 5 lets 5 itself in. N starts at 1, so -2 is not a natural number."
+  },
+  "hints": [
+    {
+      "en": "For each line, read ∈ as \"is a member of\" and look for the left side in the set."
+    },
+    {
+      "en": "For a rule, put the number in and test it. Does ≥ let 5 in?"
+    }
+  ],
+  "tags": [
+    "sets",
+    "membership",
+    "statement-judgment"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

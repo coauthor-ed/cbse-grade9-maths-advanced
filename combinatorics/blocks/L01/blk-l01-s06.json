@@ -1,0 +1,15 @@
+{
+  "_comment": "Cases that share: 5 + 4 - 2 = 7 snacks. Add directly only for disjoint cases.",
+  "id": "blk-l01-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01/blk-l01-s06.md",
+  "simulation": {
+    "src": "simulations/L01/TagOverlapScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

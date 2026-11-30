@@ -1,0 +1,116 @@
+{
+  "_comment": "Hard math-workspace slots: letters of JOURNEY (7 distinct, vowels O, U, E). (a) 5! x 3! = 720, (b) 7! - 720 = 4320.",
+  "id": "q-bank-041",
+  "type": "math-workspace@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 120,
+  "tags": [
+    "permutation",
+    "kept-together",
+    "complement-method"
+  ],
+  "stem": {
+    "en": "Arrange all 7 letters of JOURNEY (vowels O, U, E). Find how many words have (a) all 3 vowels together, and (b) all 3 vowels do not occur together."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "_comment": "Two slots: part (a) vowels together (720) and part (b) complement (4320).",
+      "label": {
+        "en": "Counts for the two parts"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "\\text{(a) vowels together}",
+          "answer": "720"
+        },
+        {
+          "id": "b",
+          "label": "\\text{(b) vowels not all together}",
+          "answer": "4320"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "a",
+          "value": "120",
+          "mistakeId": "inside-group-forgot",
+          "why": {
+            "en": "That is $5!$ for the $5$ units. Multiply by $3! = 6$ for the orders of O, U and E inside the block."
+          }
+        },
+        {
+          "slot": "a",
+          "value": "144",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That is $4! \\times 3!$, which forgets to count the vowel block as a $5$th unit among the consonants."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "5040",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That is $7!$, which counts every word. Subtract the $720$ words where all $3$ vowels sit together."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "4920",
+          "mistakeId": "inside-group-forgot",
+          "why": {
+            "en": "You subtracted $120$ instead of $720$. Include the $3!$ swaps inside the vowel block before subtracting."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "a",
+          "strategy": {
+            "en": "Group O, U and E as 1 block with the 4 consonants J, R, N, Y, then arrange inside the block."
+          }
+        },
+        {
+          "slot": "b",
+          "strategy": {
+            "en": "Find all $7!$ arrangements of JOURNEY, then subtract your answer from part (a)."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "With O, U and E as $1$ block, there are $5$ units, giving $5! \\times 3! = 720$ words. Total words are $7! = 5040$, so $5040 - 720 = 4320$ words do not have all $3$ vowels together."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-041-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-041-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-041-s03.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-061",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "set-rules",
+  "stem": { "en": "Which rule describes exactly the members of $A - B$?" },
+  "options": [
+    { "id": "a", "text": { "en": "$\\{x : x \\in A \\text{ or } x \\notin B\\}$" }, "isCorrect": false, "feedback": { "en": "'Or' lets in members outside A, if they are not in B. $A - B$ must stay inside A." } },
+    { "id": "b", "text": { "en": "$\\{x : x \\notin A \\text{ and } x \\in B\\}$" }, "isCorrect": false, "feedback": { "en": "This is the rule for $B - A$." } },
+    { "id": "c", "text": { "en": "$\\{x : x \\in A \\text{ and } x \\in B\\}$" }, "isCorrect": false, "feedback": { "en": "This is the rule for $A \\cap B$." } },
+    { "id": "d", "text": { "en": "$\\{x : x \\in A \\text{ and } x \\notin B\\}$" }, "isCorrect": true }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "$A - B$ holds the members of A that are not in B. As a rule: $x \\in A$ and $x \\notin B$. Both parts must hold, so the joining word is 'and'." },
+  "hints": [
+    { "en": "Say $A - B$ in words first: in A, but not in B." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

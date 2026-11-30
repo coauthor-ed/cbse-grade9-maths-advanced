@@ -1,0 +1,103 @@
+{
+  "id": "q-bank-040",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "single-log-and-linear-combinations",
+  "bloomLevel": "apply",
+  "prompt": {
+    "en": "Show how to express $2 + \\log_5 3$ as a single logarithm $\\log_5 75$."
+  },
+  "rubric": [
+    {
+      "id": "rewrite-integer-as-log",
+      "label": {
+        "en": "Rewrite 2 in base 5 as log_5 25"
+      },
+      "level1": {
+        "en": "Write the integer $2$ as a logarithm with base $5$ using $5^2$."
+      },
+      "clue": {
+        "en": "Since 5 squared is 25, the number 2 equals log_5 25."
+      },
+      "level2Template": {
+        "en": "Rewrite the integer $2$ in base $5$ as ___."
+      },
+      "accepted": [
+        "$\\log_5 25$",
+        "$\\log_5(5^2) = \\log_5 25$",
+        "$\\log_5(5^2)$",
+        "$\\log_5(25)$",
+        "log_5 25"
+      ]
+    },
+    {
+      "id": "combine-using-product-rule",
+      "label": {
+        "en": "Apply the product rule to multiply 25 and 3 to obtain log_5 75"
+      },
+      "level1": {
+        "en": "Combine log_5 25 and log_5 3 using the product rule of logarithms."
+      },
+      "clue": {
+        "en": "Adding logarithms with the same base multiplies their arguments: 25 times 3 equals 75."
+      },
+      "level2Template": {
+        "en": "Apply the product rule: $\\log_5 25 + \\log_5 3 = \\log_5(25 \\times 3) = ___$."
+      },
+      "accepted": [
+        "$\\log_5 75$",
+        "$\\log_5(75)$",
+        "log_5 75",
+        "$\\log_5(25 \\times 3) = \\log_5 75$"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Base conversion"
+      },
+      "text": {
+        "en": "Rewrite the integer $2$ in base $5$ as ___."
+      },
+      "rubricId": "rewrite-integer-as-log"
+    },
+    {
+      "eyebrow": {
+        "en": "Product rule"
+      },
+      "text": {
+        "en": "Apply the product rule: $\\log_5 25 + \\log_5 3 = \\log_5(25 \\times 3) = ___$."
+      },
+      "rubricId": "combine-using-product-rule"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Rewrite the integer $2$ as $\\log_5(5^2) = \\log_5 25$. Then apply the product rule: $\\log_5 25 + \\log_5 3 = \\log_5(25 \\times 3) = \\log_5 75$."
+  },
+  "hints": [
+    {
+      "en": "Express $2$ as a logarithm with base $5$ by computing $5^2$."
+    },
+    {
+      "en": "Use the product rule $\\log_b M + \\log_b N = \\log_b(MN)$ to combine the logarithms."
+    }
+  ],
+  "tags": [
+    "single-log",
+    "product-rule",
+    "integer-to-log",
+    "derivation"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "q-l09-s09",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "S = {x : x is an integer and x > -3 and x < 2}. How many elements does S have?"
+  },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "unit": "elements",
+  "explanation": {
+    "en": "The integers that are greater than -3 and smaller than 2 are -2, -1, 0 and 1, so S = {-2, -1, 0, 1} and n(S) = 4."
+  },
+  "hints": [
+    {
+      "en": "Start at -2, the first integer bigger than -3, and write the integers down one by one until you reach 2."
+    }
+  ],
+  "tags": [
+    "sets",
+    "set-builder",
+    "cardinality"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

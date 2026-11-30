@@ -1,0 +1,106 @@
+{
+  "id": "q-l05-s05b",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $1+\\log 2$ as a single log $\\log x$, and find $x$. (Log alone means base 10.) Write one move on each line."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Write the working"
+      },
+      "start": "1+\\log 2=\\log x",
+      "goal": {
+        "latex": "x=20"
+      },
+      "modelSolution": [
+        "\\log 10+\\log 2=\\log x",
+        "\\log(10\\times2)=\\log x",
+        "\\log 20=\\log x",
+        "x=20"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log 1+\\log 2=\\log x",
+          "why": {
+            "en": "$\\log 1=0$, not 1. The log that equals 1 is $\\log 10$."
+          }
+        },
+        {
+          "latex": "x=2",
+          "why": {
+            "en": "Writing 1 as $\\log 1$ loses it, because $\\log 1=0$. The log that equals 1 is $\\log 10$."
+          }
+        },
+        {
+          "latex": "x=12",
+          "why": {
+            "en": "Adding logs multiplies the numbers inside: $10\\times2=20$, not $10+2$."
+          }
+        },
+        {
+          "latex": "x=3",
+          "why": {
+            "en": "The 1 and the 2 are not added. Write 1 as $\\log 10$, then multiply: $10\\times2=20$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Write the plain number 1 as a log with base 10."
+          },
+          "template": "\\log\\placeholder{}+\\log 2=\\log x"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Adding logs multiplies the numbers inside."
+          },
+          "template": "\\log(\\placeholder{})=\\log x"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Work out the product."
+          },
+          "template": "\\log\\placeholder{}=\\log x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "The same step on the same ruler is the same number."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "On the times-10 ruler 10 sits at step 1, so $1=\\log 10$. Then $\\log 10+\\log 2=\\log(10\\times2)=\\log 20$, and $x=20$."
+  },
+  "tags": [
+    "single-log",
+    "plain-number-as-log",
+    "common-logarithm"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

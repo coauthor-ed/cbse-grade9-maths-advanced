@@ -1,0 +1,39 @@
+{
+  "id": "blk-l04-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L04/blk-l04-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "P, because it ends up higher",
+      "feedback": "P ends higher, but it needs 8 units across to climb 4. Q climbs 2 in only 2 across."
+    },
+    {
+      "id": "b",
+      "text": "Q, because it climbs 2 in 2 across",
+      "feedback": "Yes. Q climbs 1 unit for every unit across. P climbs only half a unit for each unit across."
+    },
+    {
+      "id": "c",
+      "text": "Both equally, because both lines climb",
+      "feedback": "Both climb, but not at the same rate. Compare the climb with the distance across."
+    },
+    {
+      "id": "d",
+      "text": "You cannot tell without the angles",
+      "feedback": "The units up and across already decide it. Compare up with across for each line."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L04/RampClimbScene-question.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

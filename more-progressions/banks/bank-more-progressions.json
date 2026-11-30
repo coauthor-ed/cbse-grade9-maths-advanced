@@ -1,0 +1,467 @@
+{
+  "id": "bank-more-progressions",
+  "type": "question-bank@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "kemh1-ch8",
+  "title": {
+    "en": "More Progressions - Practice Question Bank"
+  },
+  "questions": [
+    {
+      "ref": "questions/bank/q-bank-001.json",
+      "type": "numeric-value@1",
+      "topicId": "gp-sum-n-terms",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-002.json",
+      "type": "numeric-value@1",
+      "topicId": "gp-sum-n-terms",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-003.json",
+      "type": "mcq-single@2",
+      "topicId": "gp-sum-n-terms",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-004.json",
+      "type": "mcq-single@2",
+      "topicId": "gp-sum-n-terms",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-005.json",
+      "type": "match-categorize@1",
+      "topicId": "gp-sum-n-terms",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-006.json",
+      "type": "numeric-value@1",
+      "topicId": "gp-sum-n-terms",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-007.json",
+      "type": "sequence-order@1",
+      "topicId": "gp-sum-n-terms",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "weekly"
+    },
+    {
+      "ref": "questions/bank/q-bank-008.json",
+      "type": "math-workspace@1",
+      "topicId": "gp-sum-n-terms",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 180,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "weekly"
+    },
+    {
+      "ref": "questions/bank/q-bank-009.json",
+      "type": "numeric-value@1",
+      "topicId": "gp-sum-n-terms",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "test"
+    },
+    {
+      "ref": "questions/bank/q-bank-010.json",
+      "type": "numeric-value@1",
+      "topicId": "sum-to-infinity",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-011.json",
+      "type": "numeric-value@1",
+      "topicId": "sum-to-infinity",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-012.json",
+      "type": "mcq-single@2",
+      "topicId": "sum-to-infinity",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-013.json",
+      "type": "mcq-single@2",
+      "topicId": "sum-to-infinity",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-014.json",
+      "type": "statement-judgment@1",
+      "topicId": "sum-to-infinity",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-015.json",
+      "type": "assertion-reason@1",
+      "topicId": "sum-to-infinity",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-016.json",
+      "type": "math-workspace@1",
+      "topicId": "sum-to-infinity",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 180,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "weekly"
+    },
+    {
+      "ref": "questions/bank/q-bank-017.json",
+      "type": "numeric-value@1",
+      "topicId": "sum-to-infinity",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "weekly"
+    },
+    {
+      "ref": "questions/bank/q-bank-018.json",
+      "type": "mcq-single@2",
+      "topicId": "sum-to-infinity",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "test"
+    },
+    {
+      "ref": "questions/bank/q-bank-019.json",
+      "type": "numeric-value@1",
+      "topicId": "sinfty-applications",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-020.json",
+      "type": "numeric-value@1",
+      "topicId": "sinfty-applications",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-021.json",
+      "type": "mcq-single@2",
+      "topicId": "sinfty-applications",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-022.json",
+      "type": "plot-function@1",
+      "topicId": "sinfty-applications",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-023.json",
+      "type": "numeric-value@1",
+      "topicId": "sinfty-applications",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-024.json",
+      "type": "comprehension-set@1",
+      "topicId": "sinfty-applications",
+      "difficulty": "medium",
+      "weight": 3,
+      "estimatedTimeSec": 300,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "weekly"
+    },
+    {
+      "ref": "questions/bank/q-bank-025.json",
+      "type": "math-workspace@1",
+      "topicId": "sinfty-applications",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 180,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "weekly"
+    },
+    {
+      "ref": "questions/bank/q-bank-026.json",
+      "type": "assertion-reason@1",
+      "topicId": "sinfty-applications",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-02.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-027.json",
+      "type": "mcq-single@2",
+      "topicId": "sinfty-applications",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 240,
+      "afterLesson": "lessons/les-03.json",
+      "practice": "test"
+    },
+    {
+      "ref": "questions/bank/q-bank-028.json",
+      "type": "numeric-value@1",
+      "topicId": "differences-find-terms",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-04.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-029.json",
+      "type": "mcq-single@2",
+      "topicId": "differences-find-terms",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-04.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-030.json",
+      "type": "numeric-value@1",
+      "topicId": "differences-find-terms",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-04.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-031.json",
+      "type": "mcq-single@2",
+      "topicId": "differences-find-terms",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-04.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-032.json",
+      "type": "math-workspace@1",
+      "topicId": "differences-find-terms",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 180,
+      "afterLesson": "lessons/les-04.json",
+      "practice": "weekly"
+    },
+    {
+      "ref": "questions/bank/q-bank-033.json",
+      "type": "assertion-reason@1",
+      "topicId": "differences-find-terms",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-04.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-034.json",
+      "type": "numeric-value@1",
+      "topicId": "differences-find-terms",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-04.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-035.json",
+      "type": "semantic-descriptive@1",
+      "topicId": "differences-find-terms",
+      "difficulty": "medium",
+      "weight": 2,
+      "estimatedTimeSec": 120,
+      "afterLesson": "lessons/les-04.json",
+      "practice": "test"
+    },
+    {
+      "ref": "questions/bank/q-bank-036.json",
+      "type": "numeric-value@1",
+      "topicId": "differences-find-terms",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 240,
+      "afterLesson": "lessons/les-04.json",
+      "practice": "test"
+    },
+    {
+      "ref": "questions/bank/q-bank-037.json",
+      "type": "numeric-value@1",
+      "topicId": "differences-find-sums",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-038.json",
+      "type": "mcq-single@2",
+      "topicId": "differences-find-sums",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-039.json",
+      "type": "numeric-value@1",
+      "topicId": "differences-find-sums",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-040.json",
+      "type": "statement-judgment@1",
+      "topicId": "differences-find-sums",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-041.json",
+      "type": "math-workspace@1",
+      "topicId": "differences-find-sums",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 180,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "weekly"
+    },
+    {
+      "ref": "questions/bank/q-bank-042.json",
+      "type": "numeric-value@1",
+      "topicId": "differences-find-sums",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 120,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "weekly"
+    },
+    {
+      "ref": "questions/bank/q-bank-043.json",
+      "type": "semantic-descriptive@1",
+      "topicId": "differences-find-sums",
+      "difficulty": "medium",
+      "weight": 2,
+      "estimatedTimeSec": 120,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "test"
+    },
+    {
+      "ref": "questions/bank/q-bank-044.json",
+      "type": "assertion-reason@1",
+      "topicId": "differences-find-sums",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "daily"
+    },
+    {
+      "ref": "questions/bank/q-bank-045.json",
+      "type": "numeric-value@1",
+      "topicId": "differences-find-sums",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 180,
+      "afterLesson": "lessons/les-05.json",
+      "practice": "test"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

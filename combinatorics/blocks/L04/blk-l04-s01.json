@@ -1,0 +1,15 @@
+{
+  "_comment": "Find n from n!/(n-2)! by next-door numbers; the existing ConsecutiveFinder scene, bridged in place. Compressible, challenge qc-l04-01.",
+  "id": "blk-l04-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s01.md",
+  "simulation": {
+    "src": "simulations/L04/ConsecutiveFinderScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

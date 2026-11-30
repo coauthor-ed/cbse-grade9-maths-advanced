@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s06b",
+  "type": "mini-game@1",
+  "src": "simulations/L04/ChainJoinGame.js",
+  "objective": {
+    "en": "Multiply by cards until your total steps equal the target's step. Win all five rounds."
+  },
+  "xp": 50,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

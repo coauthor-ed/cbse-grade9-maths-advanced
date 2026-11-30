@@ -1,0 +1,52 @@
+{
+  "_comment": "Find natural number n >= 2 if n!/(n-2)! = 72 -> n = 9.",
+  "id": "q-bank-026",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorial-equations-and-identities",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "factorial",
+    "factorial-equations"
+  ],
+  "stem": {
+    "en": "Find the natural number $n \\ge 2$ if $\\frac{n!}{(n-2)!} = 72$."
+  },
+  "expectedValue": 9,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 8,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "$8$ is $n - 1$, the smaller factor. Since $9 \\times 8 = 72$, $n = 9$."
+      }
+    },
+    {
+      "value": 36,
+      "mistakeId": "factorial-split",
+      "feedback": {
+        "en": "$\\frac{n!}{(n-2)!}$ equals $n(n - 1)$, not $2n$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Expand $n!$ down to $(n - 2)!$ and cancel $(n - 2)!$."
+    },
+    {
+      "en": "Find two consecutive natural numbers whose product is $72$."
+    }
+  ],
+  "explanation": {
+    "en": "Cancelling $(n - 2)!$ leaves $n(n - 1) = 72 = 9 \\times 8$, so $n = 9$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

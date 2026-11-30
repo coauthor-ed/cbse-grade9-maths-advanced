@@ -1,0 +1,100 @@
+{
+  "id": "q-l04-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $x$ when $\\log_2 48-\\log_2 3=x$. Join the logs first, and write one move on each line."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "\\log_2 48-\\log_2 3=x",
+      "goal": {
+        "latex": "x=4"
+      },
+      "modelSolution": [
+        "\\log_2\\frac{48}{3}=x",
+        "\\log_2 16=x",
+        "2^x=16",
+        "x=4"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log_2 45=x",
+          "why": {
+            "en": "Subtracting logs divides the numbers inside: $\\log_2\\frac{48}{3}$, not $\\log_2(48-3)$."
+          }
+        },
+        {
+          "latex": "\\log_2 144=x",
+          "why": {
+            "en": "Multiplying is for adding logs. Subtracting logs divides: $48\\div3=16$."
+          }
+        },
+        {
+          "latex": "x=16",
+          "why": {
+            "en": "16 is the quotient. Its step is 4, because $2^4=16$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Subtracting logs with the same base divides the numbers inside."
+          },
+          "template": "\\log_2\\frac{\\placeholder{}}{\\placeholder{}}=x"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Work out the quotient inside the log."
+          },
+          "template": "\\log_2 \\placeholder{}=x"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Rewrite the log in exponential form."
+          },
+          "template": "2^x=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Which power of 2 gives 16?"
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_2 48-\\log_2 3=\\log_2\\frac{48}{3}=\\log_2 16$, and $2^4=16$, so $x=4$. Check: $3\\times2^4=48$, so 48 sits 4 steps above 3 on the times-2 ruler."
+  },
+  "tags": [
+    "quotient-rule",
+    "evaluate-log",
+    "base-2"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

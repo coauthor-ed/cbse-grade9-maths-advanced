@@ -1,0 +1,148 @@
+{
+  "id": "q-bank-050",
+  "type": "math-workspace@1",
+  "_comment": "Slots item for the reflected and shifted modulus function y = 4 - |x|, testing upper range bound M, positive x-intercept c, and value at x = -6.",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graph-transformations",
+  "practice": "weekly",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "Let $y = 4 - |x|$. (1) Find $M$ if its range is $(-\\infty, M]$. (2) Find $c > 0$ where its graph crosses $(\\pm c, 0)$. (3) Evaluate $y$ when $x = -6$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "_comment": "Three numeric slots for M, c, and y(-6) with sign and modulus-evaluation mistake traps.",
+      "label": {
+        "en": "Range bound, x-intercept, and function value"
+      },
+      "slots": [
+        {
+          "id": "m",
+          "label": "M",
+          "answer": "4",
+          "check": "equivalent"
+        },
+        {
+          "id": "c",
+          "label": "c",
+          "answer": "4",
+          "check": "equivalent"
+        },
+        {
+          "id": "y",
+          "label": "y at x = -6",
+          "answer": "-2",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "m",
+          "value": "0",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "$0$ is the highest value of $-|x|$, not $4 - |x|$. Since $-|x| \\le 0$, adding $4$ gives $4 - |x| \\le 4$."
+          }
+        },
+        {
+          "slot": "m",
+          "value": "-4",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "At $x = 0$, $y = 4 - |0| = 4$, not $-4$. The highest point is $(0, 4)$."
+          }
+        },
+        {
+          "slot": "c",
+          "value": "-4",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "The question asks for $c > 0$. Since $4 - |x| = 0$ gives $|x| = 4$, the positive $x$-intercept is $c = 4$."
+          }
+        },
+        {
+          "slot": "c",
+          "value": "2",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "At $x = 2$, $4 - |2| = 2$, not $0$. Solve $4 - |x| = 0$ to get $|x| = 4$."
+          }
+        },
+        {
+          "slot": "y",
+          "value": "10",
+          "mistakeId": "distribute-minus",
+          "why": {
+            "en": "The modulus turns $-6$ into $6$ first: $4 - |-6| = 4 - 6 = -2$, not $4 - (-6) = 10$."
+          }
+        },
+        {
+          "slot": "y",
+          "value": "2",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Check the sign of $4 - 6$: it equals $-2$, not $2$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "m",
+          "strategy": {
+            "en": "Since $|x| \\ge 0$ for every real $x$, what is the greatest possible value of $4 - |x|$?"
+          }
+        },
+        {
+          "slot": "c",
+          "strategy": {
+            "en": "The graph meets the $x$-axis where $y = 0$. Solve $4 - |x| = 0$ with $c > 0$."
+          },
+          "template": "|x|=\\placeholder{}"
+        },
+        {
+          "slot": "y",
+          "strategy": {
+            "en": "Find $|-6|$ first, then subtract it from $4$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Because $|x| \\ge 0$, we have $4 - |x| \\le 4$, so the range is $(-\\infty, 4]$ and $M = 4$. Setting $4 - |x| = 0$ gives $|x| = 4$, so $c = 4$. At $x = -6$, $y = 4 - |-6| = 4 - 6 = -2$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-03.json"
+      }
+    ]
+  },
+  "tags": [
+    "transformations",
+    "modulus-function",
+    "range",
+    "intercepts"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

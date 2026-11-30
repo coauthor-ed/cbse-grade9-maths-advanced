@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-023",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "slope-of-a-line",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A ramp passes through $P(1, 5)$ and $Q(4, 17)$ on a grid. Find the slope of the line."
+  },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 0.25,
+      "feedback": {
+        "en": "This is run over rise, $\\frac{3}{12} = 0.25$. Slope is rise over run: $\\frac{12}{3} = 4$."
+      }
+    },
+    {
+      "value": -4,
+      "feedback": {
+        "en": "Subtract $P$ from $Q$ in the same order for both coordinates: $\\frac{17 - 5}{4 - 1} = \\frac{12}{3} = 4$."
+      }
+    },
+    {
+      "value": 12,
+      "feedback": {
+        "en": "$12$ is only the rise ($17 - 5$). Divide by the run ($4 - 1 = 3$) to get $4$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "From $P(1, 5)$ to $Q(4, 17)$, the rise is $17 - 5 = 12$ and the run is $4 - 1 = 3$, so $m = \\frac{12}{3} = 4$."
+  },
+  "hints": [
+    {
+      "en": "Find the rise ($y_2 - y_1$) and the run ($x_2 - x_1$) from $P$ to $Q$."
+    },
+    {
+      "en": "Divide the rise by the run: $m = \\frac{17 - 5}{4 - 1}$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "two-points"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

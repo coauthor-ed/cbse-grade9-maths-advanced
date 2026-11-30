@@ -1,0 +1,75 @@
+{
+  "id": "q-l06-s13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "The graph of y = x² is drawn. How is the graph of y = (x + 3)² placed?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Moved 3 units right"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At x = 3, (3 + 3)² = 36, not 0. The lowest point is where x + 3 = 0, at x = −3."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Moved 3 units up"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The 3 is added to x inside the bracket, not to the value after squaring. The lowest value is still 0."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Moved 3 units left"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. (x + 3)² is 0 at x = −3, so the lowest point moves from (0, 0) to (−3, 0)."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Moved 3 units down"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Nothing is taken away after squaring, and (x + 3)² is never negative."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "y = (x + 3)² is y = f(x + k) with f(x) = x² and k = 3 > 0, so the graph moves 3 units left. Check: it is 0 at x = −3."
+  },
+  "hints": [
+    {
+      "en": "Where is (x + 3)² equal to 0?"
+    },
+    {
+      "en": "A number added to x inside the bracket moves the graph the opposite way to its sign."
+    }
+  ],
+  "tags": [
+    "transformations",
+    "horizontal-shift",
+    "quadratic-function"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:10.390Z",
+    "reviewedBy": "review-bar"
+  }
+}

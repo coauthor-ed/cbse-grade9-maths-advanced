@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-015",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "axis-distances-and-translations",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A lantern sits at $K(-9, 4)$ on a grid. Find its distance from the y-axis, in units."
+  },
+  "expectedValue": 9,
+  "tolerance": 0,
+  "unit": "units",
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": -9,
+      "feedback": {
+        "en": "Distance cannot be negative. The x-coordinate is $-9$, so the distance from the y-axis is $|-9| = 9$ units."
+      }
+    },
+    {
+      "value": 4,
+      "feedback": {
+        "en": "$4$ is the distance from the x-axis. Distance from the y-axis comes from the x-coordinate, $-9$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "A point's distance from the y-axis equals $|x|$. For $K(-9, 4)$, that is $|-9| = 9$ units."
+  },
+  "hints": [
+    {
+      "en": "The x-coordinate tells how far a point lies to the left or right of the y-axis."
+    },
+    {
+      "en": "Take the positive value of the x-coordinate because distance is never negative."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "distances-from-axes"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

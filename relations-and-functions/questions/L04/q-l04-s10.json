@@ -1,0 +1,74 @@
+{
+  "id": "q-l04-s10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The vertical line x = 3 meets a graph at the points (3, 1) and (3, 4). What does this tell you?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is a function, because 3 has an image"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "3 has two images here, 1 and 4. A function gives each element only one image."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "You need more vertical lines to tell"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One vertical line that meets the graph twice is enough: the relation is not a function."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is not a function: 3 has two images"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. (3, 1) and (3, 4) are both on the graph, so 3 has two images, 1 and 4."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is a function, but 3 is not in its domain"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "3 is in the domain: (3, 1) is on the graph. And 3 has two images, 1 and 4."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Both (3, 1) and (3, 4) are points of the graph, so the element 3 has two images. A function gives each element exactly one image, so this graph is not the graph of a function. One such vertical line is enough."
+  },
+  "hints": [
+    {
+      "en": "Write the two points as ordered pairs. What is their first element?"
+    },
+    {
+      "en": "How many images does 3 have?"
+    }
+  ],
+  "tags": [
+    "graphs",
+    "vertical-line-test"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:00.870Z",
+    "reviewedBy": "review-bar"
+  }
+}

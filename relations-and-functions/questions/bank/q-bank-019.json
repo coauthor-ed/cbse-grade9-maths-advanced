@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-019",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "functions-and-rules",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Let $f(x) = 3x^2 - 2$. Find the image of $-4$ under $f$."
+  },
+  "expectedValue": 46,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": -50,
+      "feedback": {
+        "en": "Squaring $-4$ gives $+16$, not $-16$, because $(-4) \\times (-4) = 16$."
+      }
+    },
+    {
+      "value": -14,
+      "feedback": {
+        "en": "Square $-4$ before multiplying by $3$: $3 \\times (-4)^2 - 2 = 3 \\times 16 - 2$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Replace $x$ with $-4$ in the formula $3x^2 - 2$."
+    },
+    {
+      "en": "Compute $(-4)^2$ first, then multiply by $3$ and subtract $2$."
+    }
+  ],
+  "explanation": {
+    "en": "Substitute $x = -4$: $f(-4) = 3(-4)^2 - 2 = 3(16) - 2 = 48 - 2 = 46$."
+  },
+  "tags": [
+    "functions",
+    "image",
+    "evaluation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

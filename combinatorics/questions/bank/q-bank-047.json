@@ -1,0 +1,99 @@
+{
+  "_comment": "Easy daily match-categorize: sort 6 nCr chips into value buckets 1, 7 and 15.",
+  "id": "q-bank-047",
+  "type": "match-categorize@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "combination",
+    "symmetry",
+    "formula"
+  ],
+  "stem": {
+    "en": "Sort each combination expression into its exact value."
+  },
+  "categories": [
+    {
+      "id": "val-1",
+      "label": {
+        "en": "1"
+      }
+    },
+    {
+      "id": "val-7",
+      "label": {
+        "en": "7"
+      }
+    },
+    {
+      "id": "val-15",
+      "label": {
+        "en": "15"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-7c0",
+      "text": {
+        "en": "${}^{7}\\text{C}_{0}$"
+      },
+      "correctCategoryId": "val-1"
+    },
+    {
+      "id": "chip-7c7",
+      "text": {
+        "en": "${}^{7}\\text{C}_{7}$"
+      },
+      "correctCategoryId": "val-1"
+    },
+    {
+      "id": "chip-7c1",
+      "text": {
+        "en": "${}^{7}\\text{C}_{1}$"
+      },
+      "correctCategoryId": "val-7"
+    },
+    {
+      "id": "chip-7c6",
+      "text": {
+        "en": "${}^{7}\\text{C}_{6}$"
+      },
+      "correctCategoryId": "val-7"
+    },
+    {
+      "id": "chip-6c2",
+      "text": {
+        "en": "${}^{6}\\text{C}_{2}$"
+      },
+      "correctCategoryId": "val-15"
+    },
+    {
+      "id": "chip-6c4",
+      "text": {
+        "en": "${}^{6}\\text{C}_{4}$"
+      },
+      "correctCategoryId": "val-15"
+    }
+  ],
+  "hints": [
+    {
+      "en": "Recall ${}^{n}\\text{C}_{0} = {}^{n}\\text{C}_{n} = 1$ and ${}^{n}\\text{C}_{1} = {}^{n}\\text{C}_{n - 1} = n$."
+    },
+    {
+      "en": "Pair expressions using ${}^{n}\\text{C}_{r} = {}^{n}\\text{C}_{n - r}$ so you only compute one of each pair."
+    }
+  ],
+  "explanation": {
+    "en": "Using useful combination rules, ${}^{7}\\text{C}_{0} = {}^{7}\\text{C}_{7} = 1$, ${}^{7}\\text{C}_{1} = {}^{7}\\text{C}_{6} = 7$, and ${}^{6}\\text{C}_{2} = {}^{6}\\text{C}_{4} = \\frac{6 \\times 5}{2} = 15$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

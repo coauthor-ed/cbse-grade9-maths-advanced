@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-035",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "single-log-and-linear-combinations",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write the integer $3$ as a logarithm to base $2$: $\\log_2 N = 3$. Find the value of $N$."
+  },
+  "expectedValue": 8,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 6,
+      "feedback": {
+        "en": "That calculates $2 \\times 3$. The exponent means $2^3 = 2 \\times 2 \\times 2 = 8$."
+      }
+    },
+    {
+      "value": 9,
+      "feedback": {
+        "en": "The base is $2$ and the power is $3$, so calculate $2^3$, not $3^2$."
+      }
+    },
+    {
+      "value": 5,
+      "feedback": {
+        "en": "Do not add the base and exponent. Calculate $2^3 = 8$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "By definition of logarithm, $\\log_2 N = 3$ is equivalent to the exponential equation $N = 2^3$. Evaluating $2^3$ gives $N = 8$."
+  },
+  "hints": [
+    {
+      "en": "Convert the logarithmic equation $\\log_2 N = 3$ into its exponential form $2^3 = N$."
+    }
+  ],
+  "tags": [
+    "logarithm-definition",
+    "base-conversion",
+    "integer-as-log"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

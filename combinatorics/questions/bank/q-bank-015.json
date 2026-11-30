@@ -1,0 +1,49 @@
+{
+  "_comment": "Assertion-Reason key 'a': fill restricted units place first for 3-digit even numbers from {1..6} without repetition.",
+  "id": "q-bank-015",
+  "type": "assertion-reason@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "repetition-and-restricted-slots",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "restricted-first",
+    "without-repetition"
+  ],
+  "assertion": {
+    "en": "To count 3-digit even numbers from 1, 2, 3, 4, 5 and 6 without repetition, fill the units place first."
+  },
+  "reason": {
+    "en": "An even number must end in 2, 4 or 6. Filling the hundreds place first leaves the units count uncertain."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and the uncertain units count is the exact reason we fill the units place first."
+    },
+    "c": {
+      "en": "The Reason is true: filling the hundreds place first leaves either 2 or 3 even choices for the units place."
+    },
+    "d": {
+      "en": "The Assertion is true: filling the restricted units place first keeps every remaining slot count fixed."
+    }
+  },
+  "hints": [
+    {
+      "en": "Check how many even digits remain for the units place if the hundreds digit is 2 versus 1."
+    },
+    {
+      "en": "Ask whether each statement is true on its own, then check if the Reason explains the Assertion."
+    }
+  ],
+  "explanation": {
+    "en": "If the hundreds digit is odd, 3 even digits remain for the units place, while if it is even only 2 remain. Filling the restricted units place first fixes the counts as $3 \\times 5 \\times 4 = 60$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

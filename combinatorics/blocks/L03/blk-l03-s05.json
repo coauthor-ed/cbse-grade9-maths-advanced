@@ -1,0 +1,102 @@
+{
+  "_comment": "0! = 1 by stepping back: divide 4! by 4, 3! by 3, ... 1! by 1. Three asks after s1 (beats s1, a1, a2, a3, s2, s3).",
+  "id": "blk-l03-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s05.md",
+  "simulation": {
+    "src": "simulations/L03/ZeroFactorialScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "s1",
+      "ask": {
+        "en": "From 4! to 3! we divided by 4. Why 4?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "Because 4! = 4 times 3!"
+          },
+          "reply": {
+            "en": "Yes. Taking off the first factor leaves 3!."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "Because there are 4 steps"
+          },
+          "reply": {
+            "en": "The steps do not decide it. 4! is 4 times 3!, so we divide by 4."
+          }
+        }
+      ],
+      "then": "same"
+    },
+    {
+      "id": "a2",
+      "after": "s1",
+      "ask": {
+        "en": "To step back from 1! to 0!, what do we divide by?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "1"
+          },
+          "reply": {
+            "en": "Yes. 1! = 1 times 0!, so we divide by 1."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "0"
+          },
+          "reply": {
+            "en": "We divide by the first factor, and 1! = 1 times 0!. So it is 1. Dividing by 0 has no answer."
+          }
+        }
+      ],
+      "then": "same"
+    },
+    {
+      "id": "a3",
+      "after": "s1",
+      "ask": {
+        "en": "So what should 0! be?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "0"
+          },
+          "reply": {
+            "en": "1 divided by 1 is 1, not 0. Every factorial in the pattern is 1 or more."
+          },
+          "tag": "zero-factorial-missed"
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "1"
+          },
+          "reply": {
+            "en": "Yes. 1 divided by 1 is 1."
+          }
+        }
+      ],
+      "then": "same"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

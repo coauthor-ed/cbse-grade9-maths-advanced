@@ -1,0 +1,36 @@
+{
+  "id": "blk-l04-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L04/blk-l04-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "120"
+    },
+    {
+      "id": "b",
+      "text": "102"
+    },
+    {
+      "id": "c",
+      "text": "84"
+    },
+    {
+      "id": "d",
+      "text": "74"
+    }
+  ],
+  "correctOptionId": "b",
+  "simulation": {
+    "src": "simulations/L04/VolunteerTallyScene-l04.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  },
+  "deferVerdict": true
+}

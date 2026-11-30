@@ -1,0 +1,170 @@
+{
+  "_comment": "Hard math-workspace slots: 5-member quiz team from 6 girls and 4 boys with at least 3 girls. Cases: 120 + 60 + 6 = 186.",
+  "id": "q-bank-049",
+  "type": "math-workspace@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 120,
+  "tags": [
+    "combination",
+    "casework",
+    "at-least"
+  ],
+  "stem": {
+    "en": "A 5-member science quiz team is selected from 6 girls and 4 boys (no roles). At least 3 girls must be on the team. Find the count for each case and the total."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "_comment": "Four slots: three disjoint splits (3G2B, 4G1B, 5G0B) and their sum.",
+      "label": {
+        "en": "Disjoint cases and total teams"
+      },
+      "slots": [
+        {
+          "id": "g3b2",
+          "label": "\\text{3 girls, 2 boys}",
+          "answer": "120"
+        },
+        {
+          "id": "g4b1",
+          "label": "\\text{4 girls, 1 boy}",
+          "answer": "60"
+        },
+        {
+          "id": "g5b0",
+          "label": "\\text{5 girls, 0 boys}",
+          "answer": "6"
+        },
+        {
+          "id": "total",
+          "label": "\\text{total teams}",
+          "answer": "186"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "g3b2",
+          "value": "26",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "You added ${}^{6}\\text{C}_{3} + {}^{4}\\text{C}_{2} = 20 + 6$. Girls and boys are chosen together for one team, so multiply."
+          }
+        },
+        {
+          "slot": "g3b2",
+          "value": "1440",
+          "mistakeId": "order-matters-confused",
+          "why": {
+            "en": "That uses ${}^{6}\\text{P}_{3} \\times {}^{4}\\text{P}_{2}$. A team with no roles is a selection, so use combinations."
+          }
+        },
+        {
+          "slot": "g4b1",
+          "value": "19",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "Multiply ${}^{6}\\text{C}_{4} \\times {}^{4}\\text{C}_{1} = 15 \\times 4$ instead of adding $15 + 4$."
+          }
+        },
+        {
+          "slot": "g4b1",
+          "value": "1440",
+          "mistakeId": "order-matters-confused",
+          "why": {
+            "en": "That uses ${}^{6}\\text{P}_{4} \\times {}^{4}\\text{P}_{1}$, counting order among the 4 girls. Use ${}^{6}\\text{C}_{4} \\times {}^{4}\\text{C}_{1}$."
+          }
+        },
+        {
+          "slot": "g5b0",
+          "value": "0",
+          "mistakeId": "zero-factorial-missed",
+          "why": {
+            "en": "Remember that ${}^{4}\\text{C}_{0} = 1$ because $0! = 1$, so choosing $0$ boys gives $6 \\times 1 = 6$ teams."
+          }
+        },
+        {
+          "slot": "total",
+          "value": "420",
+          "mistakeId": "cases-overcount",
+          "why": {
+            "en": "Picking 3 girls first and 2 from the remaining 7 students counts teams with 4 or 5 girls multiple times."
+          }
+        },
+        {
+          "slot": "total",
+          "value": "43200",
+          "mistakeId": "multiply-for-add",
+          "why": {
+            "en": "A team matches only one split, never all three together. Add $120 + 60 + 6$ instead of multiplying."
+          }
+        },
+        {
+          "slot": "total",
+          "value": "252",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "That is ${}^{10}\\text{C}_{5}$, which includes teams with fewer than 3 girls."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "g3b2",
+          "strategy": {
+            "en": "Choose 3 of 6 girls and 2 of 4 boys, then multiply with the AND rule."
+          }
+        },
+        {
+          "slot": "g4b1",
+          "strategy": {
+            "en": "Use ${}^{6}\\text{C}_{4} \\times {}^{4}\\text{C}_{1}$ because order does not matter."
+          }
+        },
+        {
+          "slot": "g5b0",
+          "strategy": {
+            "en": "Remember ${}^{4}\\text{C}_{0} = 1$ when all 5 members are girls."
+          }
+        },
+        {
+          "slot": "total",
+          "strategy": {
+            "en": "The three cases share no team. Add the three counts."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Split into disjoint cases with 3, 4 or 5 girls: ${}^{6}\\text{C}_{3} \\times {}^{4}\\text{C}_{2} = 120$, ${}^{6}\\text{C}_{4} \\times {}^{4}\\text{C}_{1} = 60$, and ${}^{6}\\text{C}_{5} \\times {}^{4}\\text{C}_{0} = 6$. Adding gives $120 + 60 + 6 = 186$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-049-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-049-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-049-s03.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

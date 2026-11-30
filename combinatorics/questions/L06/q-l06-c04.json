@@ -1,0 +1,56 @@
+{
+  "_comment": "Ex 5.4 Q2: 12C3 - 5C3 = 210 triangles. No plan: the belt collapses on numeric-value (QUEUE, Q-135 pilot); saved in M/scratch/plan-c01-c04.json.",
+  "id": "q-l06-c04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "tags": [
+    "combination",
+    "triangles",
+    "count-then-subtract"
+  ],
+  "stem": {
+    "en": "There are 12 points in a plane. Of these, 5 lie on one straight line, and no other three are on a straight line. How many triangles can be formed with these points as corners?"
+  },
+  "expectedValue": 210,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 220,
+      "feedback": {
+        "en": "That counts every choice of 3 points, including the ones that lie flat on the line."
+      }
+    },
+    {
+      "value": 35,
+      "feedback": {
+        "en": "That uses only the points off the line. A triangle may also use one or two points of the line."
+      }
+    },
+    {
+      "value": 1260,
+      "feedback": {
+        "en": "That counts the corners in order. A triangle is the same in any order of its corners."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "First count every selection of 3 points."
+    },
+    {
+      "en": "Which selections of 3 do not make a triangle?"
+    },
+    {
+      "en": "Count the selections of 3 from the points on the line, and take them away."
+    }
+  ],
+  "explanation": {
+    "en": "There are ${}^{12}C_{3} = 220$ selections of 3 points and ${}^{5}C_{3} = 10$ of them are flat, so there are $220 - 10 = 210$ triangles."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

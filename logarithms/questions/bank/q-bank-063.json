@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-063",
+  "type": "sequence-order@1",
+  "difficulty": "olympiad",
+  "topicId": "solving-logarithmic-equations",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Here the unknown $x$ is inside one log and is the base of the other. Put these five steps in order to solve $\\log_2 x + 6\\log_x 2 = 5$."
+  },
+  "items": [
+    {
+      "id": "step-undo",
+      "text": {
+        "en": "Undo the log: $x = 2^2 = 4$ or $x = 2^3 = 8$."
+      }
+    },
+    {
+      "id": "step-quadratic",
+      "text": {
+        "en": "The equation becomes $y + \\frac{6}{y} = 5$. Multiply by $y$: $y^2 - 5y + 6 = 0$."
+      }
+    },
+    {
+      "id": "step-check",
+      "text": {
+        "en": "Check: $4$ and $8$ are positive and not $1$, so both can be a base. For $x = 8$: $3 + 6 \\times \\frac{1}{3} = 5$."
+      }
+    },
+    {
+      "id": "step-base",
+      "text": {
+        "en": "Change the base of the second log to $2$: $\\log_x 2 = \\frac{\\log_2 2}{\\log_2 x} = \\frac{1}{y}$, where $y = \\log_2 x$."
+      }
+    },
+    {
+      "id": "step-factor",
+      "text": {
+        "en": "Factorise: $(y - 2)(y - 3) = 0$, so $y = 2$ or $y = 3$."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-base",
+    "step-quadratic",
+    "step-factor",
+    "step-undo",
+    "step-check"
+  ],
+  "explanation": {
+    "en": "The two logs have different bases, so first bring them to one base. By change of base, $\\log_x 2 = \\frac{\\log_2 2}{\\log_2 x} = \\frac{1}{\\log_2 x}$. Call $y = \\log_2 x$; the equation becomes $y + \\frac{6}{y} = 5$, so $y^2 - 5y + 6 = 0$. It factorises as $(y - 2)(y - 3) = 0$, so $y = 2$ or $y = 3$. Undoing the log gives $x = 4$ or $x = 8$. Both are positive and not $1$, so both are allowed as a base, and both satisfy the equation: $2 + 3 = 5$ and $3 + 2 = 5$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-063-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The logs have different bases. Which step brings them to one base?"
+    },
+    {
+      "en": "The check always comes last, after you have values of $x$."
+    }
+  ],
+  "tags": [
+    "log-equation",
+    "unknown-base",
+    "change-of-base",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

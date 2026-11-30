@@ -1,0 +1,40 @@
+{
+  "_comment": "Example 1: 12 x 10 = 120, one boy and one girl. 22 is the add-for-multiply slip.",
+  "id": "q-l01-c01",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "multiplication-rule",
+    "two-steps"
+  ],
+  "stem": {
+    "en": "A class has 12 boys and 10 girls. The teacher wants 1 boy and 1 girl to represent the class at a function. In how many ways can they be chosen?"
+  },
+  "expectedValue": 120,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 22,
+      "feedback": {
+        "en": "That adds. Each choice needs a boy and a girl, so both steps happen."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "How many steps does one choice need?"
+    },
+    {
+      "en": "For any one boy, how many girls could go with him?"
+    }
+  ],
+  "explanation": {
+    "en": "Both steps happen, so there are $12 \\times 10 = 120$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

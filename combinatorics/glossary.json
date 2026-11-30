@@ -1,0 +1,280 @@
+{
+  "terms": [
+    {
+      "id": "tree-diagram",
+      "term": "tree diagram",
+      "match": [
+        "tree diagrams"
+      ],
+      "plain": {
+        "en": "a branching picture of every way"
+      },
+      "means": {
+        "en": "A picture that branches once for each option at each step. Every end of the tree is one way."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "multiplication-rule",
+      "term": "multiplication rule",
+      "match": [
+        "AND rule"
+      ],
+      "plain": {
+        "en": "the AND rule"
+      },
+      "means": {
+        "en": "When steps all happen and each step's number of options stays the same, multiply the numbers of options."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "addition-rule",
+      "term": "addition rule",
+      "match": [
+        "OR rule"
+      ],
+      "plain": {
+        "en": "the OR rule"
+      },
+      "means": {
+        "en": "When only one case happens and the cases share nothing, add the ways in each case."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "fundamental-principle-of-counting",
+      "term": "Fundamental Principle of Counting",
+      "plain": {
+        "en": "the two basic counting rules"
+      },
+      "means": {
+        "en": "Multiply for steps that all happen. Add for separate cases that share nothing."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "disjoint",
+      "term": "disjoint",
+      "plain": {
+        "en": "with nothing in common"
+      },
+      "means": {
+        "en": "Two groups or cases are disjoint if no item is in both of them."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "mutually-exclusive",
+      "term": "mutually exclusive",
+      "plain": {
+        "en": "unable to happen together"
+      },
+      "means": {
+        "en": "Cases are mutually exclusive if choosing one rules out the others. They are also called disjoint cases."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "with-repetition",
+      "term": "with repetition",
+      "plain": {
+        "en": "may be used again"
+      },
+      "means": {
+        "en": "An option that has been used can be used again, so each slot keeps the same number of options."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "without-repetition",
+      "term": "without repetition",
+      "plain": {
+        "en": "used only once"
+      },
+      "means": {
+        "en": "An option that has been used cannot be used again, so each new slot has one option fewer."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "restricted-place",
+      "term": "restricted place",
+      "match": [
+        "restricted places"
+      ],
+      "plain": {
+        "en": "a place with a condition"
+      },
+      "means": {
+        "en": "A place that cannot take every option, such as the first digit of a number, which cannot be 0. Fill it first."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "factorial",
+      "term": "factorial",
+      "match": [
+        "factorials"
+      ],
+      "plain": {
+        "en": "n factorial, n!"
+      },
+      "means": {
+        "en": "the product of all whole numbers from n down to 1; it counts the orders of n different things. 0! is taken as 1."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "arrangement",
+      "term": "arrangement",
+      "match": [
+        "arrangements"
+      ],
+      "means": {
+        "en": "Things put in an order; changing the order gives a different arrangement."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "permutation",
+      "term": "permutation",
+      "match": [
+        "permutations"
+      ],
+      "plain": {
+        "en": "an arrangement where order matters"
+      },
+      "means": {
+        "en": "An arrangement of things in which the order matters. The number of permutations of r things from n different things is nPr = n!/(n - r)!."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "selection",
+      "term": "selection",
+      "match": [
+        "selections"
+      ],
+      "means": {
+        "en": "Things chosen with no order; the same things in another order are the same selection."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "combination",
+      "term": "combination",
+      "match": [
+        "combinations"
+      ],
+      "plain": {
+        "en": "a selection where order does not matter"
+      },
+      "means": {
+        "en": "A group chosen from n different things in which the order does not matter. Their number is nCr = n!/(r!(n - r)!)."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "committee",
+      "term": "committee",
+      "match": [
+        "committees"
+      ],
+      "means": {
+        "en": "A group chosen to do a job together; unless posts are named, the order of its members does not matter."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "collinear",
+      "term": "collinear",
+      "means": {
+        "en": "Lying on one straight line."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "diagonal",
+      "term": "diagonal",
+      "match": [
+        "diagonals"
+      ],
+      "means": {
+        "en": "A straight line joining two corners of a polygon that are not next to each other."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "crore",
+      "term": "crore",
+      "match": [
+        "crores"
+      ],
+      "means": {
+        "en": "1,00,00,000, which is ten million."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "billion",
+      "term": "billion",
+      "match": [
+        "billions"
+      ],
+      "means": {
+        "en": "1,000,000,000, which is 100 crore."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "trillion",
+      "term": "trillion",
+      "match": [
+        "trillions"
+      ],
+      "means": {
+        "en": "1,000,000,000,000, which is 1 lakh crore."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "vikalpa",
+      "term": "vikalpa",
+      "means": {
+        "en": "A Sanskrit word for choices and arrangements, used in early Indian counting."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "pingala",
+      "term": "Pingala",
+      "means": {
+        "en": "An Indian scholar (about the 3rd to 2nd century BCE) whose Chandahshastra studied patterns of light and heavy syllables in poems."
+      },
+      "lesson": 7,
+      "group": "concept"
+    }
+  ]
+}

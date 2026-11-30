@@ -1,0 +1,70 @@
+{
+  "id": "q-l01-s08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A class of 13 has two chats. 9 students are in the cricket chat and 8 are in the quiz chat. Everyone is in at least one chat. How many are in both?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "1"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Subtracting 9 - 8 finds how much bigger one chat is, not who is in both."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "2"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Close, but 9 + 8 = 17 and the class has 13: 17 is 4 more than 13, not 2 more."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "3"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "9 + 8 = 17 is 4 more than 13, not 3 more."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "4"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "17 names for 13 students: the 4 extra names are the students counted in both chats."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Adding the two chats gives 17 names for 13 students. The extra, 17 - 13 = 4, is exactly the number counted twice."
+  },
+  "hints": [
+    {
+      "en": "Add the two chat sizes and compare with the class size."
+    }
+  ],
+  "tags": [
+    "sets",
+    "venn"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

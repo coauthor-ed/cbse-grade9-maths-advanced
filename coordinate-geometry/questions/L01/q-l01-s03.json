@@ -1,0 +1,74 @@
+{
+  "id": "q-l01-s03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "For the point $P(7, 3)$, what are its abscissa and ordinate?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "abscissa $7$, ordinate $3$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The abscissa is the x-coordinate, 7. The ordinate is the y-coordinate, 3."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "abscissa $3$, ordinate $7$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The names are swapped. The abscissa is the x-coordinate, which is written first: 7."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "abscissa $7$, ordinate $0$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The ordinate is 0 only for a point on the x-axis. Here the second number is 3, so the ordinate is 3."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "abscissa $0$, ordinate $3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The abscissa is 0 only for a point on the y-axis. Here the first number is 7, so the abscissa is 7."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The abscissa is the x-coordinate (the first number) and the ordinate is the y-coordinate (the second number). For $P(7, 3)$ the abscissa is 7 and the ordinate is 3."
+  },
+  "hints": [
+    {
+      "en": "Abscissa means the x-coordinate. Ordinate means the y-coordinate."
+    },
+    {
+      "en": "In $(7, 3)$, x is written first and y second."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "abscissa",
+    "ordinate"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

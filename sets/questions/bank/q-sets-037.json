@@ -1,0 +1,25 @@
+{
+  "id": "q-sets-037",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "three-set-counting",
+  "stem": { "en": "Each of 62 students is in at least one of three clubs. Club A has 30, B has 28 and C has 26. 12 are in A and B, 10 in B and C, and 9 in C and A. How many are in all three clubs?" },
+  "expectedValue": 9,
+  "tolerance": 0,
+  "unit": "students",
+  "wrongValues": [
+    { "value": -9, "feedback": { "en": "A count cannot be negative. Check the sign when you move 53 to the other side." } },
+    { "value": 22, "feedback": { "en": "$84 - 62$ leaves out the pairs. Use the whole three-set formula." } }
+  ],
+  "explanation": { "en": "The union is all 62 students. $62 = 30 + 28 + 26 - (12 + 10 + 9) + x = 53 + x$, where $x$ is the number in all three. So $x = 9$. Check: only A 18, only B 15, only C 16, pairs only 3, 1 and 0, centre 9. They add to 62." },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-sets-037.json" } ]
+  },
+  "hints": [
+    { "en": "Everyone is in at least one club, so $n(A \\cup B \\cup C) = 60$." },
+    { "en": "Put the numbers in the three-set formula and leave the centre as $x$." }
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

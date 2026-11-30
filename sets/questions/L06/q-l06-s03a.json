@@ -1,0 +1,73 @@
+{
+  "id": "q-l06-s03a",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which pair of sets is NOT equal?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{1, 2, 3} and {3, 2, 1}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "These have the same three elements, so the two sets are equal."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{1, 2, 2, 7, 7} and {1, 2, 7}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Writing 2 and 7 twice adds nothing, so both sets hold {1, 2, 7}."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{5, 10, 15, 20} and {5, 10, 15, 20, ...}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: the second set has 25, 30, 35 and more that the first one does not have."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{D, E, C, E, N, T} and {C, E, N, T, D}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both hold exactly the letters C, D, E, N and T, so they are the same set."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Two sets are equal when they have the same elements; order and repeats never matter, but a missing or extra element does."
+  },
+  "hints": [
+    {
+      "en": "Compare the members, not the writing: count the elements of each set."
+    },
+    {
+      "en": "The three dots mean the list carries on, so something more is a member of the second set."
+    }
+  ],
+  "tags": [
+    "sets",
+    "equality"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

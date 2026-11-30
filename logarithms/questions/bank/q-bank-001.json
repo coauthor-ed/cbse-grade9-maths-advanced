@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "powers-of-ten-and-scale",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which number $N$ has $\\log_{10} N = 4$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$40$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "40 is $10 \\times 4$. Step 4 means four factors of 10: $10 \\times 10 \\times 10 \\times 10$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$1{,}000$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$1{,}000$ is $10^3$, so it sits at step 3. One more step of $\\times 10$ reaches step 4."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$10{,}000$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Step 4 is $10^4$, which is $10{,}000$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$1{,}00{,}000$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$1{,}00{,}000$ has five zeros, so it is $10^5$ and sits at step 5."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "$\\log_{10} N = 4$ means $10^4 = N$. Four factors of 10 make $10{,}000$, so $N$ is $10{,}000$."
+  },
+  "hints": [
+    {
+      "en": "The step number is the power of 10. Work out $10^4$."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-10",
+    "times-10-ruler"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

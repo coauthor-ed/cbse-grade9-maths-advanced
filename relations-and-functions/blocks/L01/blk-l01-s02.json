@@ -1,0 +1,40 @@
+{
+  "id": "blk-l01-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L01/blk-l01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "5, since 3 + 2 = 5",
+      "feedback": "Adding counts the elements, not the pairs. Each of the 3 elements of A pairs with 1 and with 3: 6 pairs."
+    },
+    {
+      "id": "b",
+      "text": "6, since 3 × 2 = 6",
+      "feedback": "Yes. 2, 4 and 6 each pair with 1 and with 3: 3 × 2 = 6 pairs."
+    },
+    {
+      "id": "c",
+      "text": "3, one for each element of A",
+      "feedback": "Each element of A makes 2 pairs, one with 1 and one with 3: 6 pairs in all."
+    },
+    {
+      "id": "d",
+      "text": "9, since 3 × 3 = 9",
+      "feedback": "B has only 2 elements, so each element of A makes 2 pairs: 3 × 2 = 6."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L01/ProductSetupScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:46.541Z",
+    "reviewedBy": "review-bar"
+  }
+}

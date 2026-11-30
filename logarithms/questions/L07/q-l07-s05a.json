@@ -1,0 +1,71 @@
+{
+  "id": "q-l07-s05a",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Solve $\\log_x(3x+10)=2$, where $x>0$ and $x\\neq 1$."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$x=5$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $x^2=3x+10$ gives $x=5$ or $x=-2$, and only 5 can be a base."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$x=5$ or $x=-2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A base must be positive and not 1, so $x=-2$ cannot be a base. Keep only $x=5$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$x=-2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A base must be positive and not 1, so $x=-2$ cannot be a base. The other root, $x=5$, works."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$x=2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Check by putting it back: $2^2=4$, but $3(2)+10=16$. $x^2-3x-10=0$ factorises as $(x-5)(x+2)=0$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Here the unknown is the base. $\\log_x(3x+10)=2$ means $x^2=3x+10$, so $x^2-3x-10=0$, $(x-5)(x+2)=0$, and $x=5$ or $x=-2$. A base must be positive and not 1, so $-2$ is rejected. The answer is $x=5$. Check: $\\log_5 25=2$."
+  },
+  "hints": [
+    {
+      "en": "Read it backwards: $\\log_x N=2$ means $N=x^2$. Solve the quadratic, then ask which root can be a base."
+    }
+  ],
+  "tags": [
+    "log-equation",
+    "unknown-base",
+    "domain"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  },
+  "practice": "daily"
+}

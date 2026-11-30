@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-011",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "logarithmic-scales-applications",
+  "stem": {
+    "en": "Lemon juice has pH 2 and black coffee has pH 5. How many times more acidic is lemon juice than black coffee?"
+  },
+  "expectedValue": 1000,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 3,
+      "feedback": {
+        "en": "3 is the difference in pH values. Each step multiplies hydrogen ion concentration by 10, so 3 steps give $10^3 = 1000$."
+      }
+    },
+    {
+      "value": 30,
+      "feedback": {
+        "en": "Each step multiplies by 10; it does not add 10. Three steps give $10^3 = 1000$."
+      }
+    },
+    {
+      "value": 100,
+      "feedback": {
+        "en": "Find the step gap: $5 - 2 = 3$ steps. Three steps of 10 give $10^3 = 1000$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The difference is $5 - 2 = 3$ pH steps. Because smaller pH means more acidic, lemon juice has $10^3 = 1000$ times as many hydrogen ions as black coffee."
+  },
+  "hints": [
+    {
+      "en": "Find the difference between the pH values, then raise 10 to that power."
+    }
+  ],
+  "tags": [
+    "ph-scale",
+    "acidity",
+    "powers-of-10"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

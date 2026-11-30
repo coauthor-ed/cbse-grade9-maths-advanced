@@ -1,0 +1,85 @@
+{
+  "_comment": "Alternating seating: 2 patterns (GBGBGB, BGBGBG) x 3! x 3! = 72. Key at c.",
+  "id": "q-bank-061",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "estimatedTimeSec": 55,
+  "tags": [
+    "permutation",
+    "alternating",
+    "two-patterns"
+  ],
+  "stem": {
+    "en": "3 girls and 3 boys, all different, sit in a row of 6 chairs. Girls and boys must alternate. How many seatings are possible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$36$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts only the pattern that starts with a girl. A boy can start too."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$12$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That adds $3! + 3!$. The girls and the boys are seated together, so multiply."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$72$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Two patterns, each with $3! \\times 3! = 36$ seatings."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$720$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is $6!$, which ignores the rule that girls and boys alternate."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "Who can sit in the first chair? Think of the two patterns."
+    },
+    {
+      "en": "For one pattern, the girls take 3 chairs and the boys take 3 chairs."
+    }
+  ],
+  "explanation": {
+    "en": "The row is either girl-boy-girl-boy-girl-boy or boy-girl-boy-girl-boy-girl, which is 2 patterns. In each pattern the girls can sit in $3!$ ways and the boys in $3!$ ways. So the total is $2 \\times 3! \\times 3! = 2 \\times 36 = 72$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      { "blockRef": "explanations/bank/exp-q-bank-061-s01.json" },
+      { "blockRef": "explanations/bank/exp-q-bank-061-s02.json" }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

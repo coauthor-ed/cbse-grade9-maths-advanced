@@ -1,0 +1,35 @@
+{
+  "id": "q-l04-s05f",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "For any allowed base $b$ and positive numbers $M$ and $N$, $\\log_b(M+N)=\\log_b M+\\log_b N$."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "The rules are about multiplying and dividing, not adding. Try base 2 with $M=N=4$. The left side is $\\log_2(4+4)=\\log_2 8=3$. The right side is $\\log_2 4+\\log_2 4=2+2=4$, which is $\\log_2 16$, the step of $4\\times4$. Since 3 is not 4, the claim is false."
+  },
+  "hints": [
+    {
+      "en": "Try $M=N=4$ with base 2, and work out each side."
+    }
+  ],
+  "tags": [
+    "log-of-sum",
+    "logarithm",
+    "counterexample"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

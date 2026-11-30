@@ -1,0 +1,16 @@
+{
+  "id": "blk-l03-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s03.md",
+  "poeRole": "explain",
+  "poeRecapStep": 0,
+  "simulation": {
+    "src": "simulations/L03/MirrorJumpScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

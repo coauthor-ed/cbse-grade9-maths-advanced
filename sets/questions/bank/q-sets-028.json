@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-028",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "two-set-counting",
+  "stem": { "en": "In a survey of 80 students, 50 like science, 45 like maths and 25 like both. Mark each statement true or false." },
+  "statements": [
+    { "id": "st1", "text": { "en": "70 students like at least one of the two subjects." }, "isTrue": true },
+    { "id": "st2", "text": { "en": "15 students like neither subject." }, "isTrue": false },
+    { "id": "st3", "text": { "en": "45 students like exactly one subject." }, "isTrue": true },
+    { "id": "st4", "text": { "en": "25 students like science but not maths." }, "isTrue": true }
+  ],
+  "explanation": { "en": "At least one: $50 + 45 - 25 = 70$. Neither: $80 - 70 = 10$, not 15. Exactly one: $50 + 45 - 2 \\times 25 = 45$. Science only: $50 - 25 = 25$." },
+  "hints": [
+    { "en": "Find $n(S \\cup M)$ first." },
+    { "en": "Exactly one $= n(A) + n(B) - 2n(A \\cap B)$." }
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

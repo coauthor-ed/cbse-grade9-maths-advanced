@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-039",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "set-definition",
+  "stem": { "en": "Write $\\{x : x \\in N \\text{ and } x^2 < 30\\}$ in roster form." },
+  "options": [
+    { "id": "a", "text": { "en": "{0, 1, 2, 3, 4, 5}" }, "isCorrect": false, "feedback": { "en": "0 is not a natural number. N starts at 1." } },
+    { "id": "b", "text": { "en": "{1, 4, 9, 16, 25}" }, "isCorrect": false, "feedback": { "en": "These are the squares. The set holds the numbers $x$, not $x^2$." } },
+    { "id": "c", "text": { "en": "{1, 2, 3, 4, 5, 6}" }, "isCorrect": false, "feedback": { "en": "$6^2 = 36$, which is not less than 30." } },
+    { "id": "d", "text": { "en": "{1, 2, 3, 4, 5}" }, "isCorrect": true }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "Try natural numbers in turn: $1^2 = 1$, $2^2 = 4$, $3^2 = 9$, $4^2 = 16$, $5^2 = 25$ are all less than 30. $6^2 = 36$ is not. So the set is {1, 2, 3, 4, 5}." },
+  "hints": [
+    { "en": "Square 1, 2, 3, ... and stop when the square reaches 30." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

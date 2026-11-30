@@ -1,0 +1,240 @@
+{
+  "_comment": "Ex 5.2 Q4 (d), x >= 0: divide by x!, (x + 1)^2 = 49, x + 1 = 7 drops -7 (restrict), x = 6. x stays inside x + 1 until the last line. Reason chip step 3 = after x + 1 = 7. Medium, not hard: a hard item needs an explanationSlide and none exists for Q4 (d).",
+  "id": "q-l04-n06",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "factorial-fraction"
+  ],
+  "stem": {
+    "en": "Find $x$ if $\\frac{(x+2)! - (x+1)!}{x!} = 49$, where $x \\ge 0$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find x"
+      },
+      "start": "\\frac{(x+2)!-(x+1)!}{x!}=49",
+      "goal": {
+        "latex": "x=6"
+      },
+      "maxSteps": 6,
+      "modelSolution": [
+        "(x+2)(x+1)-(x+1)=49",
+        "(x+1)^2=49",
+        "x+1=7",
+        "x=6"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Divide each term by x!"
+            },
+            "result": "(x+2)(x+1)-(x+1)=49",
+            "correct": true,
+            "why": {
+              "en": "(x + 2)! / x! = (x + 2)(x + 1), and (x + 1)! / x! = x + 1."
+            }
+          },
+          {
+            "label": {
+              "en": "Write (x + 2)! down to x!"
+            },
+            "result": "\\frac{(x+2)(x+1)\\,x!-(x+1)!}{x!}=49",
+            "correct": false,
+            "why": {
+              "en": "That is true, but nothing is divided out yet."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract the factorials"
+            },
+            "result": "(x+2)-(x+1)=49",
+            "correct": false,
+            "why": {
+              "en": "The ! cannot be taken off like that. Divide each term by x! first."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Take out the common factor x + 1"
+            },
+            "result": "(x+1)^2=49",
+            "correct": true,
+            "why": {
+              "en": "(x + 1)(x + 2 - 1) = (x + 1)(x + 1)."
+            }
+          },
+          {
+            "label": {
+              "en": "Expand the brackets"
+            },
+            "result": "x^2+3x+2-x-1=49",
+            "correct": false,
+            "why": {
+              "en": "That is true, but the square is now hidden. Take out x + 1 instead."
+            }
+          },
+          {
+            "label": {
+              "en": "Divide the left side by x + 1"
+            },
+            "result": "(x+2)-1=49",
+            "correct": false,
+            "why": {
+              "en": "Only the left side was divided, so this line is not true."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Take the square root"
+            },
+            "result": "x+1=7",
+            "correct": true,
+            "why": {
+              "en": "x is at least 0, so x + 1 is positive."
+            }
+          },
+          {
+            "label": {
+              "en": "Take both square roots"
+            },
+            "result": "x+1=7 \\lor x+1=-7",
+            "correct": false,
+            "why": {
+              "en": "That is true, but x + 1 cannot be negative here. Keep only 7."
+            }
+          },
+          {
+            "label": {
+              "en": "Halve both sides"
+            },
+            "result": "x+1=24.5",
+            "correct": false,
+            "why": {
+              "en": "Halving does not undo a square. Take the square root."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Subtract 1"
+            },
+            "result": "x=6",
+            "correct": true,
+            "why": {
+              "en": "7 - 1 = 6."
+            }
+          },
+          {
+            "label": {
+              "en": "Add 1"
+            },
+            "result": "x=8",
+            "correct": false,
+            "why": {
+              "en": "To undo + 1, subtract 1."
+            }
+          }
+        ]
+      ],
+      "reasons": [
+        {
+          "step": 3,
+          "kind": "drop-root",
+          "ask": {
+            "en": "Why not x + 1 = -7?"
+          },
+          "options": [
+            {
+              "label": {
+                "en": "x is at least 0, so x + 1 is positive"
+              },
+              "right": true
+            },
+            {
+              "label": {
+                "en": "A square root is never negative"
+              },
+              "why": {
+                "en": "Both 7 and -7 square to 49. The -7 goes because x + 1 cannot be negative here."
+              }
+            },
+            {
+              "label": {
+                "en": "49 has only one square root"
+              },
+              "why": {
+                "en": "49 has two square roots, 7 and -7. Here x + 1 must be positive."
+              }
+            }
+          ],
+          "good": {
+            "en": "Yes. x = -8 has no factorial."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "latex": "x=48",
+          "mistakeId": "factorial-split",
+          "why": {
+            "en": "Divide each factorial by x! first."
+          }
+        },
+        {
+          "latex": "x=-8",
+          "mistakeId": "extraneous-root-kept",
+          "why": {
+            "en": "x is at least 0, so x + 1 = 7."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Divide each term by x!: (x + 2)! / x! = (x + 2)(x + 1)."
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Take out the common factor x + 1."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "(x + 1)^2 = 49."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Dividing by $x!$ gives $(x+2)(x+1) - (x+1) = (x+1)^2 = 49$, so $x + 1 = 7$ and $x = 6$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

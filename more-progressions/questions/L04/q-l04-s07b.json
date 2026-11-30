@@ -1,0 +1,57 @@
+{
+  "id": "q-l04-s07b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A list has b = 2, a = 3 and d = 2, with equal second differences. Which is its nth term?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "n² + 1"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "n² + 2"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "2n + 1"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "n² + n"
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The nth term = 2 + 3(n − 1) + 2 × (n − 1)(n − 2)/2 = 2 + 3n − 3 + n² − 3n + 2 = n² + 1. Check: 2, 5, 10, 17."
+  },
+  "hints": [
+    {
+      "en": "Expand (n − 1)(n − 2) = n² − 3n + 2."
+    }
+  ],
+  "tags": [
+    "method-of-differences"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

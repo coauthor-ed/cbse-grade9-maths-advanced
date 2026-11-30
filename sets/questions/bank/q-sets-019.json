@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-019",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "difference-complement",
+  "stem": { "en": "U = {1, 2, ..., 9}, A = {3, 4, 5, 6} and B = {5, 6, 7, 8}. Mark each statement true or false." },
+  "statements": [
+    { "id": "st1", "text": { "en": "$A'$ = {1, 2, 7, 8, 9}" }, "isTrue": true },
+    { "id": "st2", "text": { "en": "$(A \\cup B)'$ = {1, 2, 9}" }, "isTrue": true },
+    { "id": "st3", "text": { "en": "$A' \\cup B'$ = {1, 2, 9}" }, "isTrue": false },
+    { "id": "st4", "text": { "en": "$(A \\cap B)'$ has 7 members." }, "isTrue": true }
+  ],
+  "explanation": { "en": "$A'$ is U without A: {1, 2, 7, 8, 9}. $A \\cup B$ = {3, 4, 5, 6, 7, 8}, so $(A \\cup B)'$ = {1, 2, 9}. $B'$ = {1, 2, 3, 4, 9}, so $A' \\cup B'$ = {1, 2, 3, 4, 7, 8, 9}, not {1, 2, 9}. $A \\cap B$ = {5, 6}, so $(A \\cap B)'$ has $9 - 2 = 7$ members. De Morgan's law agrees: $(A \\cap B)' = A' \\cup B'$." },
+  "hints": [
+    { "en": "Work out $A'$ and $B'$ first." },
+    { "en": "De Morgan: the complement of a union is the intersection of the complements, and the other way round." }
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

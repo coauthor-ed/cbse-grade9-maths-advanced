@@ -1,0 +1,75 @@
+{
+  "id": "q-l02-s13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A = {1, 2, 3}, B = {2, 4, 6, 8} and R = {(a, b) : b = 2a} is a relation from A to B. What is the range of R?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{1, 2, 3}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Those are the first elements: {1, 2, 3} is the domain."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{8}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "8 = 2 × 4, but 4 is not in A, so no pair ends at 8."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{2, 4, 6}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. R = {(1, 2), (2, 4), (3, 6)}, and its second elements are 2, 4 and 6."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{2, 4, 6, 8}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is all of B, the codomain. No pair ends at 8."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Double each element of A: R = {(1, 2), (2, 4), (3, 6)}. The range is the set of second elements, {2, 4, 6}. 8 is in the codomain but is the image of no element."
+  },
+  "hints": [
+    {
+      "en": "Find 2a for each a in A. Is it in B?"
+    },
+    {
+      "en": "Write R in roster form, then read the second elements."
+    }
+  ],
+  "tags": [
+    "relations",
+    "range",
+    "roster-form"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:51.550Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "q-l03-s04",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The point $(-4, 7)$ is moved 9 units to the right and 5 units down. Write the coordinates of the new point."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "New point $(x, y)$"
+      },
+      "slots": [
+        {
+          "id": "x",
+          "label": "x",
+          "answer": "5",
+          "check": "equivalent"
+        },
+        {
+          "id": "y",
+          "label": "y",
+          "answer": "2",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "y",
+          "value": "12",
+          "why": {
+            "en": "Down subtracts from y: $7-5=2$, not $7+5$."
+          }
+        },
+        {
+          "slot": "y",
+          "value": "16",
+          "why": {
+            "en": "Right changes x, not y. Only the move down changes y: $7-5=2$."
+          }
+        },
+        {
+          "slot": "x",
+          "value": "-9",
+          "why": {
+            "en": "Down changes y, not x. Right 9 adds 9 to x: $-4+9=5$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "x",
+          "strategy": {
+            "en": "Right or left changes x. Right adds: $-4+9$."
+          }
+        },
+        {
+          "slot": "y",
+          "strategy": {
+            "en": "Up or down changes y. Down subtracts: $7-5$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Right 9 adds 9 to x: $-4+9=5$. Down 5 takes 5 from y: $7-5=2$. The new point is $(5, 2)$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "translation"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "_comment": "Ex 13: 6P4 = 6!/2! = 360, first line worked (prefill 1). N stands on the RIGHT until the last line: with no variable every line of value 360 would end the chain, and N alone on the left would end it early. Reason step 2 = after the cancel (lines written count the worked line).",
+  "id": "q-l05-n01",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation",
+    "faded-example"
+  ],
+  "stem": {
+    "en": "How many 4-letter words (with or without meaning) can be made from the letters of PENCIL, if no letter is used twice? The first line is worked for you."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [
+    "N"
+  ],
+  "plan": {
+    "beltId": "counting",
+    "need": "arrange",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "6 letters, 4 places"
+      },
+      "start": "\\frac{6!}{(6-4)!}=N",
+      "prefill": 1,
+      "goal": {
+        "latex": "N=360"
+      },
+      "maxSteps": 5,
+      "modelSolution": [
+        "\\frac{6\\times 5\\times 4\\times 3\\times 2!}{2!}=N",
+        "6\\times 5\\times 4\\times 3=N",
+        "N=360"
+      ],
+      "moves": [
+        [],
+        [
+          {
+            "label": {
+              "en": "Cancel the 2!"
+            },
+            "result": "6\\times 5\\times 4\\times 3=N",
+            "correct": true,
+            "why": {
+              "en": "2! is a factor of the top and of the bottom."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract the numbers"
+            },
+            "result": "N=4!",
+            "correct": false,
+            "why": {
+              "en": "Dividing factorials does not subtract the numbers. Cancel the 2! instead."
+            }
+          },
+          {
+            "label": {
+              "en": "Write 2! out"
+            },
+            "result": "\\frac{6\\times 5\\times 4\\times 3\\times 2\\times 1}{2\\times 1}=N",
+            "correct": false,
+            "why": {
+              "en": "That is true, but it is longer. Cancel instead."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Multiply out"
+            },
+            "result": "N=360",
+            "correct": true,
+            "why": {
+              "en": "6 x 5 = 30, 30 x 4 = 120 and 120 x 3 = 360."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply all six letters"
+            },
+            "result": "N=720",
+            "correct": false,
+            "why": {
+              "en": "Only 4 places are filled, so only 4 factors multiply."
+            }
+          }
+        ]
+      ],
+      "reasons": [
+        {
+          "step": 2,
+          "kind": "other",
+          "ask": {
+            "en": "Why are four factors left after the cancel?"
+          },
+          "options": [
+            {
+              "label": {
+                "en": "4 places are filled, one factor each"
+              },
+              "right": true
+            },
+            {
+              "label": {
+                "en": "PENCIL has 4 vowels"
+              },
+              "why": {
+                "en": "PENCIL has 2 vowels, E and I. The 4 comes from the 4 places."
+              }
+            },
+            {
+              "label": {
+                "en": "Because 2! = 2"
+              },
+              "why": {
+                "en": "The 2! cancels; it does not decide how many factors stay. The 4 places do."
+              }
+            }
+          ],
+          "good": {
+            "en": "Yes. The places take 6, 5, 4 and 3."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "latex": "N=720",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That arranges all 6 letters. A word here has only 4."
+          }
+        },
+        {
+          "latex": "720=N",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That arranges all 6 letters. A word here has only 4."
+          }
+        },
+        {
+          "latex": "N=1296",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That is 6 to the power 4, which lets letters repeat. Here no letter is used twice."
+          }
+        },
+        {
+          "latex": "1296=N",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That is 6 to the power 4, which lets letters repeat. Here no letter is used twice."
+          }
+        },
+        {
+          "latex": "N=15",
+          "mistakeId": "order-matters-confused",
+          "why": {
+            "en": "That ignores order. PENC and CEPN are different words."
+          }
+        },
+        {
+          "latex": "15=N",
+          "mistakeId": "order-matters-confused",
+          "why": {
+            "en": "That ignores order. PENC and CEPN are different words."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 1,
+          "strategy": {
+            "en": "What is on both the top and the bottom?"
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Multiply 6 by 5 first."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "PENCIL has 6 different letters, and 4 of them are arranged, so ${}^{6}P_{4} = \\frac{6!}{2!} = 6 \\times 5 \\times 4 \\times 3 = 360$ words."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

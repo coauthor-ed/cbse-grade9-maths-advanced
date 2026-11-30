@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-001",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "universal-set-venn",
+  "stem": { "en": "A class survey: 11 like only kabaddi, 6 like both kabaddi and kho-kho, 9 like only kho-kho, 4 like neither. How many students are there?" },
+  "expectedValue": 30,
+  "tolerance": 0,
+  "unit": "students",
+  "wrongValues": [
+    { "value": 26, "feedback": { "en": "The 4 students who like neither game are still in the class. They sit in the box, outside both rings." } },
+    { "value": 36, "feedback": { "en": "The 6 who like both are already one region. Count each region once." } }
+  ],
+  "explanation": { "en": "The four regions do not overlap, so add them once each: $11 + 6 + 9 + 4 = 30$ students." },
+  "hints": [
+    { "en": "Each student sits in exactly one region: only kabaddi, both, only kho-kho, or neither." },
+    { "en": "Add the four region counts." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

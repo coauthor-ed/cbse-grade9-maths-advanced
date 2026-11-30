@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-025",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "slope-of-a-line",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A straight ramp on a Pune road map drops with slope $-4$ from $C(-1, 5)$ to $D(2, y)$. Calculate $y$."
+  },
+  "expectedValue": -7,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 17,
+      "feedback": {
+        "en": "Keep the minus sign on the slope: $y - 5 = (-4)(3) = -12$, so $y = -7$."
+      }
+    },
+    {
+      "value": 1,
+      "feedback": {
+        "en": "Check the run from $-1$ to $2$: $2 - (-1) = 3$, not $2 - 1 = 1$."
+      }
+    },
+    {
+      "value": -17,
+      "feedback": {
+        "en": "Moving $-5$ to the other side changes its sign to $+5$: $y = -12 + 5 = -7$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Using $m = \\frac{y - 5}{2 - (-1)} = -4$, we get $\\frac{y - 5}{3} = -4$, so $y - 5 = -12$ and $y = -7$."
+  },
+  "hints": [
+    {
+      "en": "Write the slope equation $\\frac{y - 5}{2 - (-1)} = -4$ and simplify the run first."
+    },
+    {
+      "en": "Multiply both sides by the run $3$, then add $5$ to both sides."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "missing-coordinate"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

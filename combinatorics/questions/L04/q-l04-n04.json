@@ -1,0 +1,189 @@
+{
+  "_comment": "Ex 5.2 Q3: multiply through by 7!, 42 + 7 = 49; findError on a wrong final (step-chain, so there are lines to tap).",
+  "id": "q-l04-n04",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "factorial-fraction"
+  ],
+  "stem": {
+    "en": "Find $x$ if $\\frac{1}{5!} + \\frac{1}{6!} = \\frac{x}{7!}$."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "x"
+  ],
+  "findError": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find x"
+      },
+      "start": "\\frac{1}{5!}+\\frac{1}{6!}=\\frac{x}{7!}",
+      "goal": {
+        "latex": "x=49"
+      },
+      "maxSteps": 5,
+      "modelSolution": [
+        "\\frac{7!}{5!}+\\frac{7!}{6!}=x",
+        "42+7=x",
+        "x=49"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Multiply every term by 7!"
+            },
+            "result": "\\frac{7!}{5!}+\\frac{7!}{6!}=x",
+            "correct": true,
+            "why": {
+              "en": "Then x is free of its 7!, and each fraction can cancel."
+            }
+          },
+          {
+            "label": {
+              "en": "Add the tops and the bottoms"
+            },
+            "result": "\\frac{2}{5!+6!}=\\frac{x}{7!}",
+            "correct": false,
+            "why": {
+              "en": "Fractions do not add that way. This line is not true."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply every term by 5!"
+            },
+            "result": "1+\\frac{5!}{6!}=\\frac{5!\\,x}{7!}",
+            "correct": false,
+            "why": {
+              "en": "That is true, but x still sits under a factorial. Multiply by 7! instead."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Cancel in each term"
+            },
+            "result": "42+7=x",
+            "correct": true,
+            "why": {
+              "en": "7!/5! = 7 x 6 = 42, and 7!/6! = 7."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract the numbers under the !"
+            },
+            "result": "x=2!+1!",
+            "correct": false,
+            "why": {
+              "en": "Dividing factorials does not subtract the numbers. 7!/5! = 7 x 6."
+            }
+          },
+          {
+            "label": {
+              "en": "Write 7! out"
+            },
+            "result": "\\frac{7\\times 6\\times 5!}{5!}+\\frac{7\\times 6!}{6!}=x",
+            "correct": false,
+            "why": {
+              "en": "That is true, but nothing is cancelled yet."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Add"
+            },
+            "result": "x=49",
+            "correct": true,
+            "why": {
+              "en": "42 + 7 = 49."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply"
+            },
+            "result": "x=294",
+            "correct": false,
+            "why": {
+              "en": "The two terms are added, not multiplied."
+            }
+          },
+          {
+            "label": {
+              "en": "Write 42 as 7 x 6"
+            },
+            "result": "7\\times 6+7=x",
+            "correct": false,
+            "why": {
+              "en": "That is true, but it goes back a step. Add instead."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "x=2",
+          "mistakeId": "add-fractions-straight",
+          "why": {
+            "en": "Adding the tops and the bottoms is not how fractions add. Multiply through by 7!."
+          }
+        },
+        {
+          "latex": "x=13",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "7!/5! is 7 x 6 = 42, not 6 + 7."
+          }
+        },
+        {
+          "latex": "x=43",
+          "mistakeId": "cancel-across-plus",
+          "why": {
+            "en": "7!/6! is 7, not 1."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Multiply every term by 7!."
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "7!/5! = 7 x 6 and 7!/6! = 7."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Add them."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Multiplying through by $7!$ gives $x = \\frac{7!}{5!} + \\frac{7!}{6!} = 42 + 7 = 49$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

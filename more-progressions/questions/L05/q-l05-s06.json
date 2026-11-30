@@ -1,0 +1,29 @@
+{
+  "id": "q-l05-s06",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the sum of the first 6 terms of 3, 4, 9, 18, 31, …"
+  },
+  "expectedValue": 113,
+  "tolerance": 0,
+  "explanation": {
+    "en": "b = 3, a = 1, d = 4: the sum is 3 × 6 + 1 × 15 + 4 × 20 = 113. Check: 3 + 4 + 9 + 18 + 31 + 48 = 113."
+  },
+  "hints": [
+    {
+      "en": "C(6, 2) = 15 and C(6, 3) = 20."
+    }
+  ],
+  "tags": [
+    "method-of-differences",
+    "sums"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

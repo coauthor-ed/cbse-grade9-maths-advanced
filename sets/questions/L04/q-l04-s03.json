@@ -1,0 +1,71 @@
+{
+  "id": "q-l04-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In a school of 50, 30 students act in plays, 25 sing in the choir, and 10 do both. How many do exactly one of the two?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "15"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts only the choir members who do not act. The people who act without singing are 20, and both groups count."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "20"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts only the actors who do not sing. The choir members who do not act are 25 - 10 = 15."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "25"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the size of the choir, not the number in one group only."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "35"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes: 30 + 25 - 2 × 10 = 35, which is the actors who do not sing (20) plus the singers who do not act (15)."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The two single groups hold 20 and 15 people, so 20 + 15 = 35 do exactly one of the two, which is also 30 + 25 - 2 × 10."
+  },
+  "hints": [
+    {
+      "en": "Subtract the 10 who do both from each group first, then add what is left."
+    }
+  ],
+  "tags": [
+    "sets",
+    "counting",
+    "exactly-one"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

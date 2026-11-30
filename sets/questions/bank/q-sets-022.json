@@ -1,0 +1,25 @@
+{
+  "id": "q-sets-022",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "topicId": "difference-complement",
+  "stem": { "en": "U = {1, 2, ..., 10}. You are told only the complements: $A'$ = {2, 4, 6, 8, 10} and $B'$ = {1, 2, 3, 4, 5}. Which set is $A \\cap B$?" },
+  "options": [
+    { "id": "a", "text": { "en": "{2, 4}" }, "isCorrect": false, "feedback": { "en": "{2, 4} is $A' \\cap B'$, the numbers in neither set. Find A and B first." } },
+    { "id": "b", "text": { "en": "{1, 3, 5, 9}" }, "isCorrect": false, "feedback": { "en": "Check 1: it is in $B'$, so it is not in B. It cannot be in $A \\cap B$." } },
+    { "id": "c", "text": { "en": "{7, 9}" }, "isCorrect": true },
+    { "id": "d", "text": { "en": "{1, 3, 5, 7, 9}" }, "isCorrect": false, "feedback": { "en": "This is A. The intersection keeps only the members of A that are also in B." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "A is U without $A'$: {1, 3, 5, 7, 9}. B is U without $B'$: {6, 7, 8, 9, 10}. The numbers in both are 7 and 9. So $A \\cap B$ = {7, 9}." },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-sets-022.json" } ]
+  },
+  "hints": [
+    { "en": "A set is the rest of U after its complement is removed." },
+    { "en": "Find A and B, then find what they share." }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

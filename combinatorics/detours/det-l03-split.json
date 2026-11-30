@@ -1,0 +1,15 @@
+{
+  "id": "det-l03-split",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L03/blk-l03-d1.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

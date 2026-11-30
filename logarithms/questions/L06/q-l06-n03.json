@@ -1,0 +1,101 @@
+{
+  "id": "q-l06-n03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The first two lines are worked for you; carry on. Find $\\log_8 32$ by taking $\\log_2$ of both sides, as in the book's proof. Call it $x$."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Write the working"
+      },
+      "start": "\\log_8 32=x",
+      "goal": {
+        "latex": "x=\\frac{5}{3}"
+      },
+      "prefill": 2,
+      "modelSolution": [
+        "8^x=32",
+        "\\log_2 8^x=\\log_2 32",
+        "x\\log_2 8=\\log_2 32",
+        "3x=5",
+        "x=\\frac{5}{3}"
+      ],
+      "mistakes": [
+        {
+          "latex": "x=\\frac{3}{5}",
+          "why": {
+            "en": "The log of the old base goes in the bottom: $x=\\frac{\\log_2 32}{\\log_2 8}=\\frac53$."
+          }
+        },
+        {
+          "latex": "x=4",
+          "why": {
+            "en": "Change of base divides the steps, not the numbers: $\\frac{\\log_2 32}{\\log_2 8}=\\frac53$, not $\\frac{32}{8}$."
+          }
+        },
+        {
+          "latex": "x=2",
+          "why": {
+            "en": "Change of base divides the steps; it does not subtract them: $\\frac53$, not $5-3$."
+          }
+        },
+        {
+          "latex": "8x=32",
+          "why": {
+            "en": "$8^x$ is 8 to the power $x$, not $8\\times x$. Take $\\log_2$ of both sides and use the power rule."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Power rule: the exponent $x$ comes down in front of $\\log_2 8$."
+          },
+          "template": "x\\log_2 8=\\log_2 \\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Work out each log: 8 and 32 are powers of 2."
+          },
+          "template": "\\placeholder{}x=\\placeholder{}"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "Divide both sides by the number in front of $x$."
+          },
+          "template": "x=\\frac{\\placeholder{}}{\\placeholder{}}"
+        }
+      ],
+      "maxSteps": 8
+    }
+  ],
+  "explanation": {
+    "en": "$8^x=32$. Taking $\\log_2$ of both sides gives $x\\log_2 8=\\log_2 32$, so $3x=5$ and $x=\\frac53$. This is $\\frac{\\log_2 32}{\\log_2 8}$. Check: $8^{\\frac53}=2^5=32$."
+  },
+  "tags": [
+    "change-of-base",
+    "power-rule",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

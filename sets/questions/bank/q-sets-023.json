@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-023",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "two-set-counting",
+  "stem": { "en": "At a food stall, 28 people bought samosas, 19 bought jalebis and 7 bought both. How many people bought at least one of the two?" },
+  "expectedValue": 40,
+  "tolerance": 0,
+  "unit": "people",
+  "wrongValues": [
+    { "value": 47, "feedback": { "en": "$28 + 19$ counts the 7 who bought both twice. Take them away once." } },
+    { "value": 33, "feedback": { "en": "33 takes the 7 away twice. That is the number who bought exactly one." } }
+  ],
+  "explanation": { "en": "$n(S \\cup J) = n(S) + n(J) - n(S \\cap J) = 28 + 19 - 7 = 40$ people." },
+  "hints": [
+    { "en": "At least one of the two means the union." },
+    { "en": "$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$" }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "q-l04-n02",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The graph of a function is the segment from $(-1, 0)$ to $(4, 5)$, both ends included. Its range is an interval $[a, b]$. Find $a$ and $b$. Each slot takes one number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Range"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "a",
+          "answer": "0",
+          "check": "equivalent"
+        },
+        {
+          "id": "b",
+          "label": "b",
+          "answer": "5",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "a",
+          "value": "-1",
+          "why": {
+            "en": "That end comes from the x-coordinates: that is the domain. The range is the projection on the y-axis."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "4",
+          "why": {
+            "en": "That end comes from the x-coordinates: that is the domain. The range is the projection on the y-axis."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "The range is the projection of the graph on the y-axis. The projection on the x-axis gives the domain instead."
+          }
+        },
+        {
+          "strategy": {
+            "en": "Read the y-coordinate of each end of the segment: the smaller one is $a$, the larger one is $b$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Project the segment on the y-axis. The y-coordinates of its ends are $0$ and $5$, and both ends are included, so the range is $[0, 5]$. The interval $[-1, 4]$ is the domain, the projection on the x-axis."
+  },
+  "tags": [
+    "graphs",
+    "domain",
+    "range",
+    "projection"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

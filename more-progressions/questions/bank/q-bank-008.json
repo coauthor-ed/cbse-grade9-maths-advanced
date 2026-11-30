@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-008",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "topicId": "gp-sum-n-terms",
+  "chapterId": "kemh1-ch8",
+  "practice": "weekly",
+  "stem": {
+    "en": "Use shift-and-subtract to find the sum $S$ of $4 + 8 + 16 + 32 + 64 + 128 + 256$. The first line is written for you."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "progressions",
+  "vars": [
+    "S"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Shift and subtract"
+      },
+      "weight": 3,
+      "start": "S=4+8+16+32+64+128+256",
+      "goal": {
+        "latex": "S=508"
+      },
+      "milestones": [
+        {
+          "latex": "2S=8+16+32+64+128+256+512",
+          "label": {
+            "en": "Every term doubled"
+          },
+          "weight": 1
+        },
+        {
+          "latex": "2S-S=512-4",
+          "label": {
+            "en": "Lines subtracted"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "2S=8+16+32+64+128+256+512",
+        "2S-S=512-4",
+        "S=508"
+      ],
+      "mistakes": [
+        {
+          "latex": "2S-S=512-256",
+          "mistakeId": "ap-sum-formula",
+          "why": {
+            "en": "When you subtract the two lines, every shared term cancels. Only the new last term $512$ and the old first term $4$ survive."
+          }
+        },
+        {
+          "latex": "S=506",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "The method is right; subtracting slipped: $512 - 4 = 508$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Multiply every term of the given line by 2 to get a second line."
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Subtract the first line from the doubled line. Most terms cancel."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Only the far ends survive: the new last term minus the old first term. Finish subtracting and write the value of $S$."
+          }
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "Double the line: $2S = 8 + 16 + 32 + 64 + 128 + 256 + 512$. Subtract the first line - every shared term cancels, leaving $S = 512 - 4 = 508$. Check: $4 + 8 + 16 + 32 + 64 + 128 + 256 = 508$."
+  },
+  "hints": [],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T16:00:00.000Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

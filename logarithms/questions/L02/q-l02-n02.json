@@ -1,0 +1,71 @@
+{
+  "id": "q-l02-n02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Juice A has pH 3. Juice B has pH 5. Which statement is true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A holds 100 times as many hydrogen ions as B."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. A has the smaller pH, so it has more hydrogen ions, and 2 steps give $10^2=100$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "B holds 100 times as many hydrogen ions as A."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The direction is flipped. The smaller pH has more hydrogen ions: $10^{-3}$ is bigger than $10^{-5}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A holds 2 times as many hydrogen ions as B."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "2 is the gap in pH steps. Each step is a factor of 10, so the answer is $10^2$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A holds $\\frac{5}{3}$ times as many hydrogen ions as B."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Dividing the pH values does not compare the hydrogen ions. Count the steps and use powers of 10."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Juice A has $[H^+]=10^{-3}$ and juice B has $[H^+]=10^{-5}$. $\\frac{10^{-3}}{10^{-5}}=10^2=100$, so A holds 100 times as many hydrogen ions. The smaller pH is the more acidic juice."
+  },
+  "hints": [
+    {
+      "en": "Write each pH as a power of 10: pH 3 means $[H^+]=10^{-3}$."
+    }
+  ],
+  "tags": [
+    "pH-scale",
+    "common-logarithm"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

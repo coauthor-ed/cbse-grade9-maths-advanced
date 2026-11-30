@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-042",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch8",
+  "topicId": "differences-find-sums",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "For the series $2, 3, 8, 19, 38, 67$, the third differences stay constant at $2$. Find the sum of all 6 terms."
+  },
+  "expectedValue": 137,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 107,
+      "tol": 0,
+      "feedback": {
+        "en": "That is the sum formula without its last term. When the third differences are present, $S_n$ needs the $d_1 \\cdot \\binom{n}{4}$ term too."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Rows: differences $1, 5, 11, 19, 29$; second differences $4, 6, 8, 10$; third differences $2, 2, 2$. So $b = 2$, $a = 1$, $d = 4$, $d_1 = 2$, and $S_6 = 2 \\cdot \\binom{6}{1} + 1 \\cdot \\binom{6}{2} + 4 \\cdot \\binom{6}{3} + 2 \\cdot \\binom{6}{4} = 12 + 15 + 80 + 30 = 137$. Check by adding: $2 + 3 + 8 + 19 + 38 + 67 = 137$."
+  },
+  "hints": [
+    {
+      "en": "Build four rows. The heads give $b$, $a$, $d$ and $d_1$; the sum formula then runs to $d_1 \\cdot \\binom{n}{4}$."
+    }
+  ],
+  "tags": [
+    "third-differences",
+    "sum-formula",
+    "differences"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-042.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "les-01",
+  "lessonId": "les-01",
+  "type": "lesson",
+  "title": {
+    "en": "Ordered pairs and the cartesian product"
+  },
+  "chapterId": "relations-and-functions/ch1",
+  "topicIds": [
+    "ordered-pairs",
+    "cartesian-product-definition"
+  ],
+  "flow": {},
+  "blocks": [
+    {
+      "blockRef": "blocks/L01/blk-l01-s01.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s02.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s03.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s11.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-n01.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-n02.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s04.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s10.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s05.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s12.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-n03.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s06.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s13.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s08b.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s08.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s09.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:46.541Z",
+    "reviewedBy": "review-bar"
+  }
+}

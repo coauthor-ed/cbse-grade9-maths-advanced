@@ -1,0 +1,106 @@
+{
+  "id": "q-l06-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the y-intercept and the x-intercept of the line $y=2x-6$. The two set-up lines are worked: (1) for the y-intercept put $x=0$: $y=2(0)-6$; (2) for the x-intercept put $y=0$: $0=2x-6$. Continue: work out each value."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "The two intercepts"
+      },
+      "slots": [
+        {
+          "id": "yi",
+          "label": "\\text{y-intercept}",
+          "answer": "-6",
+          "check": "equivalent"
+        },
+        {
+          "id": "xi",
+          "label": "\\text{x-intercept}",
+          "answer": "3",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "yi",
+          "value": "3",
+          "why": {
+            "en": "3 is the x-intercept, where $y=0$. For the y-intercept put $x=0$: $y=2(0)-6=-6$."
+          }
+        },
+        {
+          "slot": "yi",
+          "value": "6",
+          "why": {
+            "en": "The minus sign of $-6$ is missing. $y=2(0)-6=-6$."
+          }
+        },
+        {
+          "slot": "yi",
+          "value": "2",
+          "why": {
+            "en": "2 is the slope, the number with $x$. The y-intercept is the number on its own, $-6$."
+          }
+        },
+        {
+          "slot": "xi",
+          "value": "-6",
+          "why": {
+            "en": "$-6$ comes from putting $x=0$: that is the y-intercept. For the x-intercept put $y=0$: $0=2x-6$, so $x=3$."
+          }
+        },
+        {
+          "slot": "xi",
+          "value": "-3",
+          "why": {
+            "en": "The sign is wrong. Moving $-6$ to the other side makes it $+6$. $0=2x-6$ gives $2x=6$, so $x=3$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "For the y-intercept the line is on the y-axis, where $x=0$. For the x-intercept it is on the x-axis, where $y=0$."
+          }
+        },
+        {
+          "strategy": {
+            "en": "Work out $2(0)-6$."
+          },
+          "slot": "yi"
+        },
+        {
+          "strategy": {
+            "en": "From $0=2x-6$, move $-6$ to the other side: $2x=6$. Then divide by 2."
+          },
+          "slot": "xi"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Put $x=0$: $y=2(0)-6=-6$, so the line cuts the y-axis at $(0, -6)$ and the y-intercept is $-6$. Put $y=0$: $0=2x-6$, $2x=6$, $x=3$, so it cuts the x-axis at $(3, 0)$ and the x-intercept is 3."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "intercepts",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-027",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "sinfty-applications",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A GP has $S_\\infty = 14$, and the sum of the squares of its terms is $\\frac{196}{3}$. Find the sum of the cubes of its terms."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$196$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the numerator of the given sum of squares. Divide the two equations to reach $r$ first, then build the cubes."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\frac{1372}{3}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That uses $1 - r^2 = \\frac{3}{4}$ under the cubes. For cubes the denominator is $1 - r^3 = 1 - \\frac{1}{8} = \\frac{7}{8}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$2744$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is $14^3$ - the cube of the sum. The sum of cubes is $\\frac{a^3}{1 - r^3}$, not the cube of $S_\\infty$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$392$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $r = \\frac{1}{2}$ and $a = 7$, so the cubes sum to $\\frac{343}{\\frac{7}{8}} = 392$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Write both facts as equations: $\\frac{a}{1-r} = 14$ and $\\frac{a^2}{1-r^2} = \\frac{196}{3}$. Square the first, then divide the second by it: $\\frac{(1-r)^2}{1-r^2} = \\frac{196}{3} \\div 196 = \\frac{1}{3}$, so $\\frac{1-r}{1+r} = \\frac{1}{3}$ and $\\frac{1+r}{1-r} = 3$. Then $1 + r = 3 - 3r$, giving $r = \\frac{1}{2}$ and $a = 14\\left(1 - \\frac{1}{2}\\right) = 7$. The cubes form a GP with first term $a^3 = 343$ and ratio $r^3 = \\frac{1}{8}$, so their sum is $\\frac{343}{1 - \\frac{1}{8}} = \\frac{343 \\times 8}{7} = 392$."
+  },
+  "hints": [
+    {
+      "en": "Square the sum equation, then divide it into the squares equation - the $a^2$ and $(1-r)^2$ partly cancel."
+    }
+  ],
+  "tags": [
+    "sum-to-infinity",
+    "sum-of-squares",
+    "sum-of-cubes",
+    "olympiad"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 240,
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-027.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

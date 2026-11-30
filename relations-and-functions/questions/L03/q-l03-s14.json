@@ -1,0 +1,74 @@
+{
+  "id": "q-l03-s14",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which one of these rules is a function?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Each student of a school, paired with the teachers who teach that student"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A student is taught by several teachers: one element has more than one image."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Each integer, paired with its reciprocal (1 divided by it)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "0 has no reciprocal, so 0 has no image."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Each real number, paired with its square roots"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A positive number has two square roots, so it has two images. A negative number has none."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Each Olympic athlete, paired with the country the athlete represents"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. An athlete represents exactly one country, so each athlete has exactly one image."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Look for one element with two images or with no image. The teachers rule gives a student several images. The reciprocal rule gives 0 no image. The square roots rule gives 4 two images and −1 none. Only the athletes rule gives each element exactly one image."
+  },
+  "hints": [
+    {
+      "en": "For each rule, look for one element with two images, or with none."
+    },
+    {
+      "en": "Try 0 in the reciprocal rule, and 4 in the square roots rule."
+    }
+  ],
+  "tags": [
+    "functions",
+    "rules-in-words"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:56.424Z",
+    "reviewedBy": "review-bar"
+  },
+  "practice": "daily"
+}

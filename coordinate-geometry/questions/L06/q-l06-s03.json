@@ -1,0 +1,54 @@
+{
+  "id": "q-l06-s03",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A line has the equation $y=\\frac{1}{2}x+3$. At what value of $x$ does it cut the x-axis?"
+  },
+  "expectedValue": -6,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 6,
+      "feedback": {
+        "en": "The sign is wrong. Moving 3 to the other side makes it $-3$. $0=\\frac{1}{2}x+3$ gives $\\frac{1}{2}x=-3$, so $x=-6$."
+      }
+    },
+    {
+      "value": 3,
+      "feedback": {
+        "en": "3 is where the line cuts the y-axis, at $(0, 3)$. For the x-axis put $y=0$."
+      }
+    },
+    {
+      "value": -1.5,
+      "feedback": {
+        "en": "$-3$ was multiplied by $\\frac{1}{2}$. To undo $\\frac{1}{2}x$, multiply by 2: $x=-6$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "On the x-axis every point has $y=0$. So $0=\\frac{1}{2}x+3$, then $\\frac{1}{2}x=-3$ and $x=-6$. The line cuts the x-axis at $(-6, 0)$: its x-intercept is $-6$."
+  },
+  "hints": [
+    {
+      "en": "On the x-axis every point has $y=0$."
+    },
+    {
+      "en": "Put $y=0$: $0=\\frac{1}{2}x+3$. Take 3 across, then undo the $\\frac{1}{2}$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope-intercept",
+    "intercepts"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

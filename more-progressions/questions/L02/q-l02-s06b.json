@@ -1,0 +1,58 @@
+{
+  "id": "q-l02-s06b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the sum to infinity of 9 − 3 + 1 − 1/3 + …"
+  },
+  "options": [
+    {
+      "id": "b",
+      "text": {
+        "en": "13.5"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "6"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "6.75"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "There is no sum, because the signs change."
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "a = 9 and r = −1/3, so S = 9/(1 + 1/3) = 9/(4/3) = 27/4 = 6.75. 13.5 uses r = +1/3 by mistake."
+  },
+  "hints": [
+    {
+      "en": "1 − r = 1 − (−1/3) = 4/3."
+    }
+  ],
+  "tags": [
+    "gp",
+    "sum-to-infinity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

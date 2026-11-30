@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-023",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "sinfty-applications",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the sum to infinity of $14 - \\frac{7}{2} + \\frac{7}{8} - \\ldots$, correct to 1 decimal place."
+  },
+  "expectedValue": 11.2,
+  "tolerance": 0.005,
+  "wrongValues": [
+    {
+      "value": 18.7,
+      "tol": 0.05,
+      "feedback": {
+        "en": "You used $1 - r$ with $r = \\frac{1}{4}$. Here $r = -\\frac{1}{4}$, so $1 - r = \\frac{5}{4}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The ratio is $r = -\\frac{1}{4}$, and $\\left|r\\right| = \\frac{1}{4} < 1$, so the sum to infinity exists. $S_\\infty = \\frac{14}{1 - \\left(-\\frac{1}{4}\\right)} = \\frac{14}{\\frac{5}{4}} = \\frac{56}{5} = 11.2$."
+  },
+  "hints": [
+    {
+      "en": "Each term is $-\\frac{1}{4}$ times the one before. Keep the sign inside $1 - r$."
+    }
+  ],
+  "tags": [
+    "sum-to-infinity",
+    "negative-ratio",
+    "alternating"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

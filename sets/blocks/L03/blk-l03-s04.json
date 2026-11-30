@@ -1,0 +1,31 @@
+{
+  "id": "blk-l03-s04",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L03/blk-l03-s04.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "They will always hold the same students."
+    },
+    {
+      "id": "b",
+      "text": "Rahul's list is longer, because he takes away only one group, the two chats joined."
+    },
+    {
+      "id": "c",
+      "text": "Priya's list is longer, because she checks two things and so finds more people."
+    },
+    {
+      "id": "d",
+      "text": "It depends on the class: on how many are in each chat."
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

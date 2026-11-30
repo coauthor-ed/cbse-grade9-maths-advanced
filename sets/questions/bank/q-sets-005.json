@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-005",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "universal-set-venn",
+  "stem": { "en": "Each of 36 students has a bat, a carrom board, or both. 24 have a bat and 19 have a board. How many have both?" },
+  "expectedValue": 7,
+  "tolerance": 0,
+  "unit": "students",
+  "wrongValues": [
+    { "value": 43, "feedback": { "en": "43 is $24 + 19$. That counts the students with both things twice, so it is more than the class." } },
+    { "value": 5, "feedback": { "en": "$24 - 19$ compares the two groups. The overlap is the extra over the class size: $24 + 19 - 36$." } }
+  ],
+  "explanation": { "en": "Adding the two groups gives $24 + 19 = 43$. The class has only 36 students, and every student is in at least one group. The students with both were counted twice, so they make the extra: $43 - 36 = 7$." },
+  "hints": [
+    { "en": "Add the two group sizes. Why is the total more than 36?" },
+    { "en": "The extra over 36 is the number counted twice." }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

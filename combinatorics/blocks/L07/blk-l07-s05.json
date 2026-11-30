@@ -1,0 +1,15 @@
+{
+  "_comment": "Guessing time at an assumed one million guesses a second: 26^8 takes about 2.4 days, 70^8 about 18 years.",
+  "id": "blk-l07-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07/blk-l07-s05.md",
+  "simulation": {
+    "src": "simulations/L07/GuessTimeScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "_comment": "Statement judgment TFFT: permutation rules nPn, nP0, repetition formula, nP1.",
+  "id": "q-bank-038",
+  "type": "statement-judgment@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "permutation",
+    "formula"
+  ],
+  "stem": {
+    "en": "Mark each statement about permutations of $n$ distinct objects as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Arranging all $n$ distinct objects in a row gives ${}^{n}\\text{P}_{n} = n!$ ways."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "For any positive integer $n$, the value of ${}^{n}\\text{P}_{0}$ is $0$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Using the formula, ${}^{n}\\text{P}_{0} = \\frac{n!}{(n - 0)!} = \\frac{n!}{n!} = 1$, not $0$."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "When repetition is allowed, arranging $r$ of $n$ distinct objects gives ${}^{n}\\text{P}_{r}$ ways."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "When repetition is allowed, the count is $n^r$. The formula ${}^{n}\\text{P}_{r}$ assumes no repetition."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "For any positive integer $n$, arranging $1$ object from $n$ distinct objects gives ${}^{n}\\text{P}_{1} = n$."
+      },
+      "isTrue": true
+    }
+  ],
+  "hints": [
+    {
+      "en": "Test ${}^{n}\\text{P}_{r} = \\frac{n!}{(n - r)!}$ with $r = 0$, $r = 1$ and $r = n$."
+    },
+    {
+      "en": "Check which formula allows objects to repeat."
+    }
+  ],
+  "explanation": {
+    "en": "${}^{n}\\text{P}_{n} = n!$ and ${}^{n}\\text{P}_{1} = n$ are both true. However, ${}^{n}\\text{P}_{0} = \\frac{n!}{n!} = 1$, and arrangements with repetition use $n^r$, not ${}^{n}\\text{P}_{r}$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

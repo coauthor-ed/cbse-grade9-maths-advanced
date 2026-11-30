@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-048",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "intercepts-and-general-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Order the four steps to find which quadrant a line $Ax + By + C = 0$ misses from the signs of $A$, $B$, and $C$."
+  },
+  "items": [
+    {
+      "id": "step-sketch",
+      "text": {
+        "en": "Join those two marked axis crossings to sketch the line and check its slope $m = -\\frac{A}{B}$."
+      }
+    },
+    {
+      "id": "step-signs",
+      "text": {
+        "en": "Read the signs of $A$, $B$, and $C$ from the equation $Ax + By + C = 0$."
+      }
+    },
+    {
+      "id": "step-quadrant",
+      "text": {
+        "en": "Name the three quadrants the sketched line enters to identify the quadrant it misses."
+      }
+    },
+    {
+      "id": "step-intercepts",
+      "text": {
+        "en": "Find the signs of the x-intercept $-\\frac{C}{A}$ and y-intercept $-\\frac{C}{B}$ to mark both axis crossings."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-signs",
+    "step-intercepts",
+    "step-sketch",
+    "step-quadrant"
+  ],
+  "explanation": {
+    "en": "Start by reading the signs of $A$, $B$, and $C$, then use them to find the signs of both intercepts $-\\frac{C}{A}$ and $-\\frac{C}{B}$. Join those two axis crossings to sketch the line (checking $m = -\\frac{A}{B}$), and finally read off the three quadrants it passes through to name the missed quadrant."
+  },
+  "hints": [
+    {
+      "en": "Before computing intercepts, you need the signs of $A$, $B$, and $C$."
+    },
+    {
+      "en": "You can sketch the line only after marking where it crosses the x-axis and y-axis."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "quadrants",
+    "method-ordering"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

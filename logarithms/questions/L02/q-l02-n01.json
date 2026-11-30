@@ -1,0 +1,86 @@
+{
+  "id": "q-l02-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A magnitude 7 quake and a magnitude 3 quake: how many times stronger is the shaking of the magnitude 7 quake? Their amplitudes are $10^7$ and $10^3$ times a fixed small shaking. The first line is worked for you; carry on."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Finish the working"
+      },
+      "start": "\\frac{10^{7}}{10^{3}}",
+      "goal": {
+        "latex": "10000"
+      },
+      "prefill": 1,
+      "modelSolution": [
+        "10^{7-3}",
+        "10^{4}",
+        "10000"
+      ],
+      "mistakes": [
+        {
+          "latex": "4",
+          "why": {
+            "en": "4 is the gap in steps. Each step multiplies the shaking by 10, so the answer is $10^4$."
+          }
+        },
+        {
+          "latex": "10^{10}",
+          "why": {
+            "en": "To divide powers of 10, subtract the powers: $10^{7-3}$. Adding them is for multiplying."
+          }
+        },
+        {
+          "latex": "\\frac{7}{3}",
+          "why": {
+            "en": "Dividing the magnitudes does not compare the shaking. Subtract them to count the steps."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Work out the power: $7-3$."
+          },
+          "template": "10^{\\placeholder{}}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Write the power of 10 as an ordinary number: count the zeros it needs."
+          }
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "$\\frac{10^7}{10^3}=10^{7-3}=10^4=10000$. The magnitude 7 quake is 4 steps higher, so its shaking is 10,000 times as big."
+  },
+  "tags": [
+    "richter-scale",
+    "common-logarithm",
+    "powers-of-10",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

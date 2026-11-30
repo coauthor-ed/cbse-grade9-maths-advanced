@@ -1,0 +1,200 @@
+{
+  "id": "q-bank-039",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "standard-function-families",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The graph shows the greatest integer function $f(x) = [x]$. What is its range?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            -3,
+            -3
+          ],
+          [
+            -2.04,
+            -3
+          ]
+        ],
+        "color": "primary"
+      },
+      {
+        "points": [
+          [
+            -2,
+            -2
+          ],
+          [
+            -1.04,
+            -2
+          ]
+        ],
+        "color": "primary"
+      },
+      {
+        "points": [
+          [
+            -1,
+            -1
+          ],
+          [
+            -0.04,
+            -1
+          ]
+        ],
+        "color": "primary"
+      },
+      {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.96,
+            0
+          ]
+        ],
+        "label": "f(x) = [x]",
+        "color": "primary"
+      },
+      {
+        "points": [
+          [
+            1,
+            1
+          ],
+          [
+            1.96,
+            1
+          ]
+        ],
+        "color": "primary"
+      },
+      {
+        "points": [
+          [
+            2,
+            2
+          ],
+          [
+            2.96,
+            2
+          ]
+        ],
+        "color": "primary"
+      }
+    ],
+    "points": [
+      {
+        "x": -3,
+        "y": -3
+      },
+      {
+        "x": -2,
+        "y": -2
+      },
+      {
+        "x": -1,
+        "y": -1
+      },
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 2,
+        "y": 2
+      }
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "xDomain": [
+      -3,
+      3
+    ],
+    "yDomain": [
+      -3,
+      3
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "a11yCaption": "Step graph of f(x) = [x] showing horizontal unit steps at integer heights from y = -3 to y = 2, with solid dots at each left endpoint."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\mathbb{R}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the domain of $[x]$. Notice the $y$-values only jump between whole integers."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$[0, \\infty)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Negative numbers also give integer outputs, such as $[-1.5] = -2$, and non-integers are never reached."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\mathbb{N}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$[x]$ also produces $0$ and negative integers, not only natural numbers."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\mathbb{Z}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Every step sits at an integer height $y$, so the range is the set of all integers $\\mathbb{Z}$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "hints": [
+    {
+      "en": "Project the flat horizontal steps onto the $y$-axis."
+    },
+    {
+      "en": "Check whether any value between two integers appears as a $y$-coordinate on the graph."
+    }
+  ],
+  "explanation": {
+    "en": "Every horizontal step lies at an integer height $y$, and there is a step for every integer. Projecting the steps onto the $y$-axis gives the set of all integers, $\\mathbb{Z}$."
+  },
+  "tags": [
+    "greatest-integer-function",
+    "range",
+    "graphs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

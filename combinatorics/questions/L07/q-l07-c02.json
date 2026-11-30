@@ -1,0 +1,114 @@
+{
+  "_comment": "Book 5.6: 8 tasks in order, 8! = 40320. 36 adds, 16777216 is 8^8, 5040 is 7!.",
+  "id": "q-l07-c02",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation",
+    "choose-method"
+  ],
+  "stem": {
+    "en": "A server receives 8 different tasks at the same time and does them one at a time. In how many different orders can it do them? Write your working as one expression, or just the number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "plan": {
+    "beltId": "counting",
+    "need": "shuffle",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of orders"
+      },
+      "answer": "40320",
+      "placeholder": "\\placeholder{}",
+      "mistakes": [
+        {
+          "value": "36",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "That adds 8 + 7 + ... + 1. The orders multiply: 8!."
+          }
+        },
+        {
+          "value": "16777216",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That is 8 to the power 8, which does one task more than once. Each task is done once."
+          }
+        },
+        {
+          "value": "5040",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "That is 7!. All 8 tasks are put in order."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Are all 8 tasks done?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "The first task has 8 choices, the next 7, and so on."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "All 8 tasks are arranged, so there are $8! = 40320$ orders."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

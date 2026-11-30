@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-016",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "topicId": "sum-to-infinity",
+  "chapterId": "kemh1-ch8",
+  "practice": "weekly",
+  "stem": {
+    "en": "Find the sum to infinity of the GP with first term $3$ and ratio $\\frac{1}{4}$. Work line by line using $S = \\frac{a}{1 - r}$."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "progressions",
+  "vars": [
+    "S"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "From the formula to the sum"
+      },
+      "weight": 2,
+      "start": "S=\\frac{3}{1-\\frac{1}{4}}",
+      "goal": {
+        "latex": "S=4"
+      },
+      "milestones": [
+        {
+          "latex": "S=\\frac{3}{\\frac{3}{4}}",
+          "label": {
+            "en": "Bottom simplified"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "S=\\frac{3}{\\frac{3}{4}}",
+        "S=3\\times\\frac{4}{3}",
+        "S=4"
+      ],
+      "mistakes": [
+        {
+          "latex": "S=\\frac{9}{4}",
+          "mistakeId": "add-fractions-straight",
+          "why": {
+            "en": "$3 \\div \\frac{3}{4}$: flip the bottom fraction first, then $3 \\times \\frac{4}{3} = 4$."
+          }
+        },
+        {
+          "latex": "S=\\frac{4}{3}",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "That is the flipped fraction only. The $3$ on top still has to multiply: $3 \\times \\frac{4}{3} = 4$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Start by subtracting in the bottom: work out $1 - \\frac{1}{4}$."
+          },
+          "template": "S=\\frac{3}{\\placeholder{}}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Dividing by a fraction means flipping it: $\\div \\frac{3}{4}$ becomes $\\times \\frac{4}{3}$."
+          },
+          "template": "S=3\\times\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Multiply and simplify the fraction."
+          }
+        }
+      ],
+      "maxSteps": 4
+    }
+  ],
+  "explanation": {
+    "en": "$1 - \\frac{1}{4} = \\frac{3}{4}$, so $S = \\frac{3}{\\frac{3}{4}} = 3 \\times \\frac{4}{3} = 4$. Check: $3 + 0.75 + 0.1875 + \\ldots$ closes in on $4$."
+  },
+  "hints": [],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

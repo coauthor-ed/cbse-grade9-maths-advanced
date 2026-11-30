@@ -1,0 +1,77 @@
+{
+  "_comment": "Three-step multiplication rule expression: 6 x 4 x 3 kits.",
+  "id": "q-bank-004",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fpc-and-or-rules",
+  "estimatedTimeSec": 40,
+  "tags": [
+    "multiplication-rule",
+    "three-steps"
+  ],
+  "stem": {
+    "en": "A stationery kit includes 1 of 6 notebooks, 1 of 4 pens and 1 of 3 erasers. Which expression gives the total kits?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$6 + 4 + 3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That adds the counts. Each kit needs a notebook, a pen and an eraser together."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$6 \\times 4 + 3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That adds the erasers at the end. Every notebook-pen pair goes with any of the 3 erasers."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$6 \\times 4 \\times 3$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. All three choices happen together, so multiply the three counts."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$6^3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That assumes 3 steps with 6 choices each. Here the pen and eraser steps have 4 and 3 choices."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "Does a kit contain all three items or just one item?"
+    },
+    {
+      "en": "When all steps happen together, multiply the number of choices at each step."
+    }
+  ],
+  "explanation": {
+    "en": "All three steps happen together to make one kit, so the multiplication rule gives $6 \\times 4 \\times 3$ total kits."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

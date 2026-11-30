@@ -1,0 +1,19 @@
+{
+  "id": "blk-l04-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s04.md",
+  "simulation": {
+    "src": "simulations/L04/OverlapCounterScene-class40.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  },
+  "mathColors": {
+    "B": "var(--sim-series-1-ink)",
+    "T": "var(--sim-series-4-ink)"
+  }
+}

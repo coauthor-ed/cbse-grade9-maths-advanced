@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-031",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "three-set-counting",
+  "stem": { "en": "$n(A) = 20$, $n(B) = 18$, $n(C) = 15$, $n(A \\cap B) = 7$, $n(B \\cap C) = 5$, $n(C \\cap A) = 6$ and $n(A \\cap B \\cap C) = 3$. Find $n(A \\cup B \\cup C)$." },
+  "expectedValue": 38,
+  "tolerance": 0,
+  "unit": "members",
+  "wrongValues": [
+    { "value": 35, "feedback": { "en": "The centre was taken away three times with the pairs. Add $n(A \\cap B \\cap C)$ back once." } },
+    { "value": 53, "feedback": { "en": "53 is just $20 + 18 + 15$. Members in two or three sets are counted more than once." } }
+  ],
+  "explanation": { "en": "$n(A \\cup B \\cup C) = 20 + 18 + 15 - (7 + 5 + 6) + 3 = 53 - 18 + 3 = 38$." },
+  "hints": [
+    { "en": "Add the three sets, take away the three pairs, then add the centre back." }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,75 @@
+{
+  "_comment": "Relation nPr = r! * nCr: nC3 = 35 gives nP3 = 3! * 35 = 210. Key at d.",
+  "id": "q-bank-054",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 40,
+  "tags": [
+    "permutation",
+    "combination",
+    "formula"
+  ],
+  "stem": {
+    "en": "If ${}^{n}\\text{C}_{3} = 35$, what is the value of ${}^{n}\\text{P}_{3}$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$105$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That multiplies by $r = 3$ instead of $r! = 3! = 6$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\frac{35}{6}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That divides by $3!$ instead of multiplying. ${}^{n}\\text{P}_{r}$ is larger than ${}^{n}\\text{C}_{r}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$35$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each group of $3$ items can be arranged in $3! = 6$ orders, so ${}^{n}\\text{P}_{3}$ is not $35$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$210$"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "hints": [
+    {
+      "en": "Use the relation ${}^{n}\\text{P}_{r} = r! \\times {}^{n}\\text{C}_{r}$."
+    },
+    {
+      "en": "Here $r = 3$, so multiply $35$ by $3! = 6$."
+    }
+  ],
+  "explanation": {
+    "en": "Every selection of $3$ items can be arranged in $3! = 6$ ways, so ${}^{n}\\text{P}_{3} = 3! \\times {}^{n}\\text{C}_{3} = 6 \\times 35 = 210$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

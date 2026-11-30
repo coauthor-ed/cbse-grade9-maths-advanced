@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L02/ScaleTranslatorGame.js",
+  "objective": {
+    "en": "Win all six rounds: for each pair of readings, set how many times bigger one amount is, then tap the reading with the bigger amount."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

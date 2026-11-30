@@ -1,0 +1,66 @@
+{
+  "id": "relations-and-functions",
+  "moduleId": "relations-and-functions",
+  "type": "module",
+  "authorId": "relations-and-functions",
+  "title": {
+    "en": "Relations and Functions"
+  },
+  "curriculumAlignment": "core",
+  "chapterId": "relations-and-functions/ch1",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "ordered-pairs",
+      "cartesian-product",
+      "relations",
+      "functions",
+      "domain-and-range",
+      "graphs-of-functions",
+      "transformations"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "Ordered pairs and the Cartesian product"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "Relations: the rule that picks the pairs"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "Functions: the rule a machine can run"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "From pairs to points: the beam test"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "Eight graphs you already live in (the function families)"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-06.json",
+      "title": {
+        "en": "Sliding the whole picture (transformations)"
+      }
+    }
+  ],
+  "subject": "mathematics",
+  "grade": 9,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

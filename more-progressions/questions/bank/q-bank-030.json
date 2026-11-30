@@ -1,0 +1,41 @@
+{
+  "id": "q-bank-030",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "differences-find-terms",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A list has $b = 5$, $a = 3$, $d = 2$ and constant second differences. Using $t_n = b + a(n-1) + d\\frac{(n-1)(n-2)}{2}$, find $t_4$."
+  },
+  "expectedValue": 20,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 26,
+      "feedback": {
+        "en": "That uses $n$ in the last slot. The table counts steps from the first term, so $t_4$ takes $(n-1)(n-2) = 3 \\times 2$ there."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "With $n = 4$: $t_4 = 5 + 3(4-1) + 2 \\times \\frac{(4-1)(4-2)}{2} = 5 + 9 + 2 \\times 3 = 20$."
+  },
+  "hints": [
+    {
+      "en": "Put $n = 4$ into every slot, then work out each part before adding."
+    }
+  ],
+  "tags": [
+    "method-of-differences",
+    "nth-term-formula",
+    "substitution"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

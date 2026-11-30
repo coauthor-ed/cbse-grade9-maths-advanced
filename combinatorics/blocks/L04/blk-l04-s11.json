@@ -1,0 +1,16 @@
+{
+  "_comment": "Example 12: each term k x k! splits into (k+1)! - k!, neighbour pairs cancel down the row, the 2025-term sum collapses to 2026! - 1!, and the square root of (x - y) = 2025 is 45.",
+  "id": "blk-l04-s11",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s11.md",
+  "simulation": {
+    "src": "simulations/L04/TelescopeScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

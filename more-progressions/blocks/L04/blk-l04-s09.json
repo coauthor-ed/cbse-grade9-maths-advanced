@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s09",
+  "type": "mini-game@1",
+  "src": "simulations/L04/NextTermGame.js",
+  "objective": {
+    "en": "Build the difference table and find the next term of each list."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

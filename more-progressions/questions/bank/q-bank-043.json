@@ -1,0 +1,108 @@
+{
+  "id": "q-bank-043",
+  "type": "semantic-descriptive@1",
+  "chapterId": "kemh1-ch8",
+  "topicId": "differences-find-sums",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "prompt": {
+    "en": "The triangular numbers are $1, 3, 6, 10, \\dots$. Build their difference rows. Then find the sum of the first 5 triangular numbers, showing your working."
+  },
+  "answerMode": "math",
+  "rubric": [
+    {
+      "id": "difference-rows",
+      "label": {
+        "en": "Difference rows built, with the second differences constant at $1$"
+      },
+      "level1": {
+        "en": "Subtract next-door terms to make row 2, then repeat once more."
+      },
+      "clue": {
+        "en": "Row 2 is $2, 3, 4, 5$ and the row below it never changes."
+      },
+      "level2Template": {
+        "en": "The first differences are $2, 3, 4, 5$, and the row below is ___."
+      },
+      "accepted": [
+        "1, 1, 1, so the second differences stay constant",
+        "the constant row 1, 1, 1",
+        "1, 1, 1 (the second differences)"
+      ]
+    },
+    {
+      "id": "sum-of-five",
+      "label": {
+        "en": "The sum of the first five triangular numbers is $35$"
+      },
+      "level1": {
+        "en": "Use the rows to carry the list one step, then add all five numbers."
+      },
+      "clue": {
+        "en": "The rows extend the list to $15$ as the fifth triangular number."
+      },
+      "level2Template": {
+        "en": "The sum of the first 5 triangular numbers is ___."
+      },
+      "accepted": [
+        "$1 + 3 + 6 + 10 + 15 = 35$",
+        "$35$, from adding $1, 3, 6, 10, 15$",
+        "$S_5 = 35$"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting up the rows"
+      },
+      "text": {
+        "en": "Difference rows come from subtracting next-door terms, one row at a time."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "The rows"
+      },
+      "text": {
+        "en": "The first differences are $2, 3, 4, 5$, and the row below is ___."
+      },
+      "rubricId": "difference-rows"
+    },
+    {
+      "eyebrow": {
+        "en": "The sum"
+      },
+      "text": {
+        "en": "With five layers to add, the sum of the first 5 triangular numbers is ___."
+      },
+      "rubricId": "sum-of-five"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "The triangular numbers $1, 3, 6, 10$ have first differences $2, 3, 4$ and second differences $1, 1$, which stay constant. So the next first difference is $5$ and the next term is $10 + 5 = 15$. The sum of the first 5 is $1 + 3 + 6 + 10 + 15 = 35$."
+  },
+  "hints": [
+    {
+      "en": "Two marks, two moves: the rows first, then one addition of five numbers."
+    }
+  ],
+  "tags": [
+    "triangular-numbers",
+    "difference-rows",
+    "sum"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

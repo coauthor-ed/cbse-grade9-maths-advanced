@@ -1,0 +1,141 @@
+{
+  "id": "q-bank-042",
+  "type": "math-workspace@1",
+  "_comment": "Slots evaluation combining greatest integer, modulus, and square root expressions.",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "standard-function-families",
+  "practice": "weekly",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Evaluate each expression, where $[x]$ is the greatest integer function and $|x|$ is the modulus function: (a) $[6.8] - [-3.2]$, (b) $\\left|\\sqrt{|-36|} \\div [-2.01]\\right|$, (c) $[0.05] - [2.05]$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "_comment": "Three numeric slots for the three combined expressions with floor and sign slips tagged.",
+      "label": {
+        "en": "Evaluate each expression to a single number"
+      },
+      "slots": [
+        {
+          "id": "s1",
+          "label": "[6.8]-[-3.2]",
+          "answer": "10",
+          "check": "equivalent"
+        },
+        {
+          "id": "s2",
+          "label": "|\\sqrt{|-36|}\\div[-2.01]|",
+          "answer": "2",
+          "check": "equivalent"
+        },
+        {
+          "id": "s3",
+          "label": "[0.05]-[2.05]",
+          "answer": "-2",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "s1",
+          "value": "9",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "$[-3.2]$ is $-4$, not $-3$, because $-3 > -3.2$."
+          }
+        },
+        {
+          "slot": "s1",
+          "value": "2",
+          "mistakeId": "distribute-minus",
+          "why": {
+            "en": "Subtracting $-4$ adds $4$: $6 - (-4) = 10$, not $6 - 4 = 2$."
+          }
+        },
+        {
+          "slot": "s2",
+          "value": "-2",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "The outer modulus bars make the final result non-negative: $|-2| = 2$."
+          }
+        },
+        {
+          "slot": "s2",
+          "value": "3",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "$[-2.01]$ is $-3$, not $-2$, so $6 \\div (-3) = -2$ and $|-2| = 2$."
+          }
+        },
+        {
+          "slot": "s3",
+          "value": "2",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Keep the order of subtraction: $0 - 2 = -2$, not $2$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "s1",
+          "strategy": {
+            "en": "Evaluate $[6.8]$ and $[-3.2]$ first, then subtract carefully."
+          },
+          "template": "\\placeholder{}-(\\placeholder{})"
+        },
+        {
+          "slot": "s2",
+          "strategy": {
+            "en": "Work from the inside out: find $|-36|$, take its square root, divide by $[-2.01]$, and then apply the outer modulus."
+          }
+        },
+        {
+          "slot": "s3",
+          "strategy": {
+            "en": "Evaluate $[0.05]$ and $[2.05]$ separately, then subtract in the given order."
+          },
+          "template": "\\placeholder{}-\\placeholder{}"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Using $[x]$ as the integer at or just left of $x$: (a) $6 - (-4) = 10$; (b) $|\\sqrt{36} \\div (-3)| = |6 \\div (-3)| = |-2| = 2$; (c) $0 - 2 = -2$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-042-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-042-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-042-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "greatest-integer-function",
+    "modulus-function",
+    "square-root-function",
+    "evaluate"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

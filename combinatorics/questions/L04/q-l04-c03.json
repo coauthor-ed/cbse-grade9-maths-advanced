@@ -1,0 +1,67 @@
+{
+  "_comment": "Ex 11 (terms checked on book p76): each term (x+2)!/((x+1)! + x!) = x + 1 for x = 1..8, sum 9 + ... + 2 = 44. 52 adds the tops, 36 is off by one, 8 counts terms. Worked slide: the existing exp-q-l04-s11b (Ex 11).",
+  "id": "q-l04-c03",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "tags": [
+    "factorial",
+    "factorial-fraction",
+    "pattern"
+  ],
+  "stem": {
+    "en": "Each term is $\\frac{n!}{(n-1)! + (n-2)!}$. Add the terms for $n = 10, 9, 8, \\dots, 3$. Find the total."
+  },
+  "expectedValue": 44,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 52,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "That adds 10 + 9 + ... + 3. Each term is one less than the number on its top."
+      }
+    },
+    {
+      "value": 36,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "There are 8 terms, from 9 down to 2."
+      }
+    },
+    {
+      "value": 8,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "That counts the terms. Add their values."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Work out the first term: $\\frac{10!}{9! + 8!}$."
+    },
+    {
+      "en": "Take $8!$ out of the bottom: $9! + 8! = 8!(9 + 1)$."
+    },
+    {
+      "en": "Each term is one less than the number on its top. Add 9 + 8 + ... + 2."
+    }
+  ],
+  "explanation": {
+    "en": "Each term $\\frac{(x+2)!}{(x+1)! + x!} = \\frac{(x+2)(x+1)\\,x!}{x!\\,(x+2)} = x + 1$, so the sum is $9 + 8 + \\dots + 2 = 44$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L04/exp-q-l04-s11b.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

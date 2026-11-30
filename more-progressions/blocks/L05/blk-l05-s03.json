@@ -1,0 +1,17 @@
+{
+  "id": "blk-l05-s03",
+  "type": "content-block@1",
+  "poeRole": "observe",
+  "poeRecapStep": 1,
+  "markdownRef": "blocks/L05/blk-l05-s03.md",
+  "simulation": {
+    "src": "simulations/L05/SumRowScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "les-05",
+  "lessonId": "les-05",
+  "type": "lesson",
+  "title": {
+    "en": "Differences Find the Sums"
+  },
+  "chapterId": "kemh1-ch8",
+  "flow": {},
+  "blocks": [
+    {
+      "blockRef": "blocks/L05/blk-l05-s01.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s02.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s03.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s04.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s04.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s05.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s10.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s06.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s06.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s07.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s07a.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s07b.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s07c.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s07d.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s08.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s09.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s11.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

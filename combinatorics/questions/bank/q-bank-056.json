@@ -1,0 +1,73 @@
+{
+  "_comment": "Statement judgment FTFT: choosing counting tools (3-dial lock, 3 equal reps, password length vs base, swap test).",
+  "id": "q-bank-056",
+  "type": "statement-judgment@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "choose-method",
+    "permutation",
+    "combination",
+    "power"
+  ],
+  "stem": {
+    "en": "Mark each statement about choosing a counting method as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "A $3$-dial number lock uses combinations because the order of its digits does not matter."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "On a number lock, $123$ and $321$ are different codes, so order matters and repeats are allowed ($10^3$)."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Picking $3$ students from $n$ for identical class duties uses ${}^{n}\\text{C}_{3}$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Adding one more character place to a password raises the base in $n^r$ instead of the exponent."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Adding one more character place multiplies by $n$ again, which raises the exponent $r$ by $1$, not the base $n$."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Swapping two chosen items checks whether order matters in a counting problem."
+      },
+      "isTrue": true
+    }
+  ],
+  "hints": [
+    {
+      "en": "Ask whether swapping two entries creates a new outcome, and whether repeats are allowed."
+    },
+    {
+      "en": "In $n^r$, $n$ is the number of choices per place and $r$ is the number of places."
+    }
+  ],
+  "explanation": {
+    "en": "Equal duties use ${}^{n}\\text{C}_{3}$, and swapping two items tests if order matters. A $3$-dial lock cares about order with repeats ($10^3$), and adding a character place increases the exponent $r$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

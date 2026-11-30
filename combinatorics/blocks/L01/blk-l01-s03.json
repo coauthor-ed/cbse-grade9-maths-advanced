@@ -1,0 +1,16 @@
+{
+  "_comment": "Verdict for the s01 predict: one main makes 4 x 2 = 8 meals, five mains make 40, so the board is true.",
+  "id": "blk-l01-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01/blk-l01-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L01/CanteenListScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

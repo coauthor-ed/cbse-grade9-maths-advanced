@@ -1,0 +1,37 @@
+{
+  "_comment": "Predict: how many 4-digit codes the no-repeat rule throws away. Correct 'about half'; 'hardly any' is the main misconception (repeats feel rare), 'a tenth' reads one digit of ten as one tenth of codes, 'three quarters' overweights the ban.",
+  "id": "blk-l02-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L02/blk-l02-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Hardly any - repeated digits are rare"
+    },
+    {
+      "id": "b",
+      "text": "About half"
+    },
+    {
+      "id": "c",
+      "text": "Exactly a tenth"
+    },
+    {
+      "id": "d",
+      "text": "About three quarters"
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L02/PasscodePadScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

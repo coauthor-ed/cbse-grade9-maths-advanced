@@ -1,0 +1,15 @@
+{
+  "_comment": "Choosing is leaving: 5C4 = 5C1 = 5, the two ends, nCr = nC(n-r). The Pascal rule is prose only.",
+  "id": "blk-l06-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-s04.md",
+  "simulation": {
+    "src": "simulations/L06/ChooseOrLeaveScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

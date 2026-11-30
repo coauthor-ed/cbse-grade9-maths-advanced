@@ -1,0 +1,50 @@
+{
+  "_comment": "Assertion-Reason key 'd': triangles from 10 points with 4 collinear = 10C3 - 4C3 = 116 (A false, R true).",
+  "id": "q-bank-048",
+  "type": "assertion-reason@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "combination",
+    "triangles",
+    "collinear"
+  ],
+  "assertion": {
+    "en": "From 10 points in a plane with 4 collinear and no other 3 collinear, 120 triangles can be formed."
+  },
+  "reason": {
+    "en": "Collinear points lie on one straight line, so 3 of them cannot form a triangle. Their ${}^{4}\\text{C}_{3}$ triples must be subtracted from ${}^{10}\\text{C}_{3}$."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Assertion again: ${}^{10}\\text{C}_{3} = 120$ still counts the triples formed from the 4 collinear points."
+    },
+    "b": {
+      "en": "The Assertion is false because the 4 collinear points give ${}^{4}\\text{C}_{3} = 4$ flat triples, leaving $116$ triangles, not $120$."
+    },
+    "c": {
+      "en": "The Assertion is false and the Reason is true: subtracting ${}^{4}\\text{C}_{3}$ gives the right triangle count, $116$."
+    }
+  },
+  "hints": [
+    {
+      "en": "Can three points that lie on the same straight line form a triangle?"
+    },
+    {
+      "en": "Test each statement separately: is the count $120$ really right, and is the subtraction rule right?"
+    }
+  ],
+  "explanation": {
+    "en": "The Assertion is false because ${}^{10}\\text{C}_{3} = 120$ includes the ${}^{4}\\text{C}_{3} = 4$ triples on the line, leaving $120 - 4 = 116$ triangles. The Reason is true because collinear triples cannot form triangles and must be subtracted."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

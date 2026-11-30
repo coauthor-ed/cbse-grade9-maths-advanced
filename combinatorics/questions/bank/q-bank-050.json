@@ -1,0 +1,66 @@
+{
+  "_comment": "Olympiad numeric: 11 points on two parallel lines (5 on one, 6 on the other) -> 11C3 - 5C3 - 6C3 = 165 - 10 - 20 = 135.",
+  "id": "q-bank-050",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "tags": [
+    "combination",
+    "triangles",
+    "collinear",
+    "count-then-subtract"
+  ],
+  "stem": {
+    "en": "Two parallel lines carry 5 distinct points on the first line and 6 distinct points on the second. No other three points are collinear. How many triangles can be formed using these 11 points as corners?"
+  },
+  "expectedValue": 135,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 165,
+      "feedback": {
+        "en": "That is ${}^{11}\\text{C}_{3}$, which includes flat triples chosen from 3 points on the same line."
+      }
+    },
+    {
+      "value": 145,
+      "feedback": {
+        "en": "You subtracted ${}^{6}\\text{C}_{3} = 20$ for the second line, forgetting to subtract ${}^{5}\\text{C}_{3} = 10$ for the first line."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "First count all ${}^{11}\\text{C}_{3}$ selections of 3 points, then find which selections lie on one straight line."
+    },
+    {
+      "en": "Alternatively, split valid triangles into 2 points from line 1 with 1 from line 2, or 1 from line 1 with 2 from line 2."
+    }
+  ],
+  "explanation": {
+    "en": "Of the ${}^{11}\\text{C}_{3} = 165$ triples, ${}^{5}\\text{C}_{3} = 10$ lie on the first line and ${}^{6}\\text{C}_{3} = 20$ lie on the second line, leaving $165 - 10 - 20 = 135$ triangles."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-050-s03.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Undo a factorial: divide by 2, 3, 4 ... until 1; 0! and 1! both equal 1. Compressible, challenge qc-l04-03.",
+  "id": "blk-l04-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s03.md",
+  "simulation": {
+    "src": "simulations/L04/UndoFactorialScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

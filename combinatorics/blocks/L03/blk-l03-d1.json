@@ -1,0 +1,46 @@
+{
+  "_comment": "Refutation of 3! + 4! = 7! (fork on q-l03-c01 option a): suppose a! + b! = (a + b)!, then 2! + 2! = 4!. Ask d1a (beats s1, d1a, s2).",
+  "id": "blk-l03-d1",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-d1.md",
+  "simulation": {
+    "src": "simulations/L03/DetourSplitScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "d1a",
+      "after": "s1",
+      "ask": {
+        "en": "Is 2! + 2! equal to 4!?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "Yes"
+          },
+          "reply": {
+            "en": "Work it out: 2! + 2! = 4, and 4! = 24."
+          },
+          "tag": "factorial-split"
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "No"
+          },
+          "reply": {
+            "en": "Right. So the rule is false."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

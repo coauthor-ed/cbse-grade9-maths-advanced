@@ -1,0 +1,56 @@
+{
+  "_comment": "Block method: 4 distinct Hindi books + 2 distinct English books together = 5! x 2! = 240.",
+  "id": "q-bank-035",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "permutation",
+    "kept-together"
+  ],
+  "stem": {
+    "en": "Four distinct Hindi books and two distinct English books sit in a row. How many arrangements keep the English books together?"
+  },
+  "expectedValue": 240,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 120,
+      "feedback": {
+        "en": "That counts $5!$ orders of the units, forgetting that the $2$ English books can swap places inside their block."
+      }
+    },
+    {
+      "value": 720,
+      "feedback": {
+        "en": "That is $6!$, which counts all arrangements even when the English books sit apart."
+      }
+    },
+    {
+      "value": 48,
+      "feedback": {
+        "en": "That is $4! \\times 2!$, which leaves out the position of the English block among the Hindi books."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Treat the 2 English books as 1 block, then count how many units sit on the shelf."
+    },
+    {
+      "en": "Arrange the 5 units in $5!$ ways, then arrange the 2 English books inside their block."
+    }
+  ],
+  "explanation": {
+    "en": "Joining the $2$ English books into $1$ block gives $4 + 1 = 5$ units, arranged in $5! = 120$ ways. The $2$ English books swap inside their block in $2! = 2$ ways, giving $120 \\times 2 = 240$ arrangements."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

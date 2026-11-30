@@ -1,0 +1,105 @@
+{
+  "id": "q-bank-046",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "intercepts-and-general-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each general-form equation by the direction of its line."
+  },
+  "categories": [
+    {
+      "id": "horizontal",
+      "label": {
+        "en": "Horizontal"
+      }
+    },
+    {
+      "id": "vertical",
+      "label": {
+        "en": "Vertical"
+      }
+    },
+    {
+      "id": "uphill",
+      "label": {
+        "en": "Uphill"
+      }
+    },
+    {
+      "id": "downhill",
+      "label": {
+        "en": "Downhill"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-horiz",
+      "text": {
+        "en": "$2y-7=0$"
+      },
+      "correctCategoryId": "horizontal"
+    },
+    {
+      "id": "chip-vert",
+      "text": {
+        "en": "$3x+11=0$"
+      },
+      "correctCategoryId": "vertical"
+    },
+    {
+      "id": "chip-up-1",
+      "text": {
+        "en": "$4x-5y+9=0$"
+      },
+      "correctCategoryId": "uphill"
+    },
+    {
+      "id": "chip-up-2",
+      "text": {
+        "en": "$2x-7y-1=0$"
+      },
+      "correctCategoryId": "uphill"
+    },
+    {
+      "id": "chip-down-1",
+      "text": {
+        "en": "$5x+2y-3=0$"
+      },
+      "correctCategoryId": "downhill"
+    },
+    {
+      "id": "chip-down-2",
+      "text": {
+        "en": "$x+6y+13=0$"
+      },
+      "correctCategoryId": "downhill"
+    }
+  ],
+  "explanation": {
+    "en": "When $A = 0$ ($2y - 7 = 0$), slope is $0$ so the line is horizontal; when $B = 0$ ($3x + 11 = 0$), slope is undefined so the line is vertical. Using $m = -\\frac{A}{B}$, $4x - 5y + 9 = 0$ and $2x - 7y - 1 = 0$ have positive slope (uphill), while $5x + 2y - 3 = 0$ and $x + 6y + 13 = 0$ have negative slope (downhill)."
+  },
+  "hints": [
+    {
+      "en": "Check which equations have only $x$ (vertical) or only $y$ (horizontal)."
+    },
+    {
+      "en": "For lines with both $x$ and $y$, find the sign of the slope $m = -\\frac{A}{B}$: positive goes uphill, negative goes downhill."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "slope"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

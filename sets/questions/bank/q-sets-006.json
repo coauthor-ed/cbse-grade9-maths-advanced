@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-006",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "universal-set-venn",
+  "stem": { "en": "A club has 40 members. 12 play only tennis, 8 play both games, 14 play only badminton. The rest play neither." },
+  "statements": [
+    { "id": "st1", "text": { "en": "20 members play tennis." }, "isTrue": true },
+    { "id": "st2", "text": { "en": "26 members play badminton." }, "isTrue": false },
+    { "id": "st3", "text": { "en": "6 members play neither game." }, "isTrue": true },
+    { "id": "st4", "text": { "en": "8 members play exactly one game." }, "isTrue": false }
+  ],
+  "explanation": { "en": "Tennis: $12 + 8 = 20$. Badminton: $14 + 8 = 22$, not 26. Neither: $40 - (12 + 8 + 14) = 6$. Exactly one game: $12 + 14 = 26$. The 8 play both games, not one." },
+  "hints": [
+    { "en": "A ring holds its 'only' region and the overlap." },
+    { "en": "The four regions together hold all 40 members." }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

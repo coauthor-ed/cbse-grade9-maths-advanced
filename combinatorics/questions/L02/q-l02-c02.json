@@ -1,0 +1,52 @@
+{
+  "_comment": "Example 5: 5 x 4 = 20 two-digit numbers from 1 to 5.",
+  "id": "q-l02-c02",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "without-repetition",
+    "slots"
+  ],
+  "stem": {
+    "en": "How many 2-digit numbers can be made from the digits 1, 2, 3, 4 and 5 without repetition?"
+  },
+  "expectedValue": 20,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 25,
+      "feedback": {
+        "en": "That allows numbers like 22. A used digit cannot come again."
+      }
+    },
+    {
+      "value": 9,
+      "feedback": {
+        "en": "That adds. Both places must be filled, so multiply."
+      }
+    },
+    {
+      "value": 10,
+      "feedback": {
+        "en": "Order matters in a number: 12 and 21 are different."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "How many options has the tens place?"
+    },
+    {
+      "en": "How many digits are left for the units place?"
+    }
+  ],
+  "explanation": {
+    "en": "The tens place has 5 options and the units place 4, so there are $5 \\times 4 = 20$ numbers."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

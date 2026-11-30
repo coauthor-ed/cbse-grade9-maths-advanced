@@ -1,0 +1,15 @@
+{
+  "_comment": "At least one of each colour, 3 from 4 red and 3 blue: 18 + 12 = 30. Multiply inside a case, add the cases.",
+  "id": "blk-l06-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-s06.md",
+  "simulation": {
+    "src": "simulations/L06/AtLeastCasesScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

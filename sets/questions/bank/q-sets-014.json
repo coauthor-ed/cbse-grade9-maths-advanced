@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-014",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "set-operations",
+  "stem": { "en": "A and B are any two sets. Mark each statement true or false." },
+  "statements": [
+    { "id": "st1", "text": { "en": "$A \\cap B$ always has at least as many members as $A$." }, "isTrue": false },
+    { "id": "st2", "text": { "en": "$A \\cup B$ always has at least as many members as $A$." }, "isTrue": true },
+    { "id": "st3", "text": { "en": "If A and B are disjoint, $A \\cap B$ has no members." }, "isTrue": true },
+    { "id": "st4", "text": { "en": "$n(A \\cup B)$ is always $n(A) + n(B)$." }, "isTrue": false }
+  ],
+  "explanation": { "en": "The intersection keeps only shared members, so it can be smaller than A: {1, 2} and {2, 3} share only 2. The union keeps all of A and adds more, so it is never smaller than A. Disjoint means no shared member. Adding $n(A)$ and $n(B)$ counts shared members twice: for {1, 2} and {2, 3}, $n(A \\cup B) = 3$, not 4." },
+  "hints": [
+    { "en": "Try A = {1, 2} and B = {2, 3} on each statement." },
+    { "en": "A statement that says 'always' is false if one example breaks it." }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "q-l05-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$f(x) = |x|$, the modulus function. Find $f(-6)$, $f(0)$ and $f(-6) + f(4)$. Each answer is one number."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Values of the modulus function"
+      },
+      "slots": [
+        {
+          "id": "fm6",
+          "label": "f(-6)",
+          "answer": "6",
+          "check": "equivalent"
+        },
+        {
+          "id": "f0",
+          "label": "f(0)",
+          "answer": "0",
+          "check": "equivalent"
+        },
+        {
+          "id": "sum",
+          "label": "f(-6)+f(4)",
+          "answer": "10",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "fm6",
+          "value": "-6",
+          "why": {
+            "en": "$|-6| = -(-6) = 6$: the modulus is never negative."
+          }
+        },
+        {
+          "slot": "sum",
+          "value": "2",
+          "why": {
+            "en": "That is $|-6 + 4|$. Take each modulus first: $6 + 4$."
+          }
+        },
+        {
+          "slot": "sum",
+          "value": "-2",
+          "why": {
+            "en": "$f(-6)$ is 6, not −6. So add $6 + 4$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "$|x| = x$ when x is 0 or more, and $|x| = -x$ when x is negative."
+          }
+        },
+        {
+          "slot": "sum",
+          "strategy": {
+            "en": "Find $f(-6)$ and $f(4)$ one at a time, then add the two values."
+          },
+          "template": "\\placeholder{}+\\placeholder{}"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "For a negative number, the modulus is $-x$: $f(-6) = -(-6) = 6$. Also $f(0) = 0$ and $f(4) = 4$, so $f(-6) + f(4) = 6 + 4 = 10$. The modulus is never negative."
+  },
+  "tags": [
+    "modulus-function",
+    "evaluate"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

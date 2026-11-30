@@ -1,0 +1,14 @@
+{
+  "id": "blk-l06-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-s04.md",
+  "simulation": {
+    "src": "simulations/L06/LaserAimScene-example.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

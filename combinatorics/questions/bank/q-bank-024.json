@@ -1,0 +1,222 @@
+{
+  "_comment": "Step-chain simplification of 11!/(8! 3!) = 165; N stays on the right until the final line.",
+  "id": "q-bank-024",
+  "type": "math-workspace@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorials-and-simplification",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 120,
+  "tags": [
+    "factorial",
+    "factorial-simplification"
+  ],
+  "stem": {
+    "en": "Simplify and evaluate $N = \\frac{11!}{8!\\,3!}$ by expanding $11!$ down to $8!$ and cancelling before multiplying."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "N"
+  ],
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "_comment": "Expand 11! down to 8!, cancel 8! and expand 3!, cancel 3 and 2 into 9 and 10, then multiply to N = 165.",
+      "label": {
+        "en": "Simplify and evaluate"
+      },
+      "start": "\\frac{11!}{8!\\,3!}=N",
+      "goal": {
+        "latex": "N=165"
+      },
+      "maxSteps": 6,
+      "milestones": [
+        {
+          "latex": "\\frac{11\\times 10\\times 9}{3\\times 2\\times 1}=N",
+          "label": {
+            "en": "Cancelled 8!"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "\\frac{11\\times 10\\times 9\\times 8!}{8!\\,3!}=N",
+        "\\frac{11\\times 10\\times 9}{3\\times 2\\times 1}=N",
+        "11\\times 5\\times 3=N",
+        "N=165"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Expand 11! down to 8!"
+            },
+            "result": "\\frac{11\\times 10\\times 9\\times 8!}{8!\\,3!}=N",
+            "correct": true,
+            "why": {
+              "en": "Stopping at 8! lets us cancel 8! cleanly."
+            }
+          },
+          {
+            "label": {
+              "en": "Expand 8! down to 1"
+            },
+            "result": "\\frac{11!}{8\\times 7\\times 6\\times 5\\times 4\\times 3\\times 2\\times 1\\times 3!}=N",
+            "correct": false,
+            "why": {
+              "en": "That is true, but it makes the denominator huge. Expand 11! down to 8! instead."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract 8 from 11"
+            },
+            "result": "\\frac{3!}{3!}=N",
+            "correct": false,
+            "why": {
+              "en": "Dividing factorials does not subtract the numbers inside them."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Cancel 8! and expand 3!"
+            },
+            "result": "\\frac{11\\times 10\\times 9}{3\\times 2\\times 1}=N",
+            "correct": true,
+            "why": {
+              "en": "8! cancels from top and bottom, and 3! = 3 x 2 x 1."
+            }
+          },
+          {
+            "label": {
+              "en": "Cancel 8! and drop 3!"
+            },
+            "result": "11\\times 10\\times 9=N",
+            "correct": false,
+            "why": {
+              "en": "3! = 6 is still in the denominator and cannot be dropped."
+            }
+          },
+          {
+            "label": {
+              "en": "Cancel 8! and divide by 3"
+            },
+            "result": "\\frac{11\\times 10\\times 9}{3}=N",
+            "correct": false,
+            "why": {
+              "en": "3! equals 3 x 2 x 1 = 6, not 3."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Cancel 2 into 10 and 3 into 9"
+            },
+            "result": "11\\times 5\\times 3=N",
+            "correct": true,
+            "why": {
+              "en": "10 / 2 = 5 and 9 / 3 = 3."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply the top first"
+            },
+            "result": "\\frac{990}{6}=N",
+            "correct": false,
+            "why": {
+              "en": "That is true, but cancelling 2 into 10 and 3 into 9 keeps the numbers small."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Multiply out"
+            },
+            "result": "N=165",
+            "correct": true,
+            "why": {
+              "en": "11 x 5 x 3 = 165."
+            }
+          },
+          {
+            "label": {
+              "en": "Add the factors"
+            },
+            "result": "N=19",
+            "correct": false,
+            "why": {
+              "en": "The remaining numbers are multiplied, not added."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "N=990",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "You cancelled $8!$ to get $11 \\times 10 \\times 9 = 990$, but forgot to divide by $3! = 6$."
+          }
+        },
+        {
+          "latex": "N=330",
+          "mistakeId": "divide-r-not-factorial",
+          "why": {
+            "en": "You divided by $3$ instead of $3! = 6$."
+          }
+        },
+        {
+          "latex": "N=1",
+          "mistakeId": "factorial-split",
+          "why": {
+            "en": "$\\frac{11!}{8!}$ is not $(11 - 8)! = 3!$. Expand $11!$ down to $8!$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Expand $11!$ down to $8!$ so the $8!$ factors match."
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Cancel $8!$ from top and bottom, and write $3! = 3 \\times 2 \\times 1$."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Divide $10$ by $2$ and $9$ by $3$ before multiplying."
+          }
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Multiply $11 \\times 5 \\times 3$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Expanding $11!$ down to $8!$ and cancelling $8!$ leaves $\\frac{11 \\times 10 \\times 9}{3 \\times 2 \\times 1} = 11 \\times 5 \\times 3 = 165$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

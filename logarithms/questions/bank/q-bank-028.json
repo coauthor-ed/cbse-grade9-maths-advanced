@@ -1,0 +1,55 @@
+{
+  "id": "q-bank-028",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "product-and-quotient-rules",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Use the quotient rule to find the value of $\\log_3 162 - \\log_3 2$."
+  },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 81,
+      "feedback": {
+        "en": "81 is the quotient $162 \\div 2$. Since $3^4 = 81$, the value of $\\log_3 81$ is 4."
+      }
+    },
+    {
+      "value": 160,
+      "feedback": {
+        "en": "Subtracting logs divides the numbers inside: $162 \\div 2 = 81$, not $162 - 2$."
+      }
+    },
+    {
+      "value": 3,
+      "feedback": {
+        "en": "Notice that $3^3 = 27$, whereas $3^4 = 81$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "By the quotient rule, $\\log_3 162 - \\log_3 2 = \\log_3(162 / 2) = \\log_3 81$. Since $3^4 = 81$, the value is 4."
+  },
+  "hints": [
+    {
+      "en": "Combine the subtraction into a single logarithm: $\\log_3(162 / 2)$."
+    },
+    {
+      "en": "Divide 162 by 2, then find which power of 3 gives that quotient."
+    }
+  ],
+  "tags": [
+    "quotient-rule",
+    "evaluate-log",
+    "base-3"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

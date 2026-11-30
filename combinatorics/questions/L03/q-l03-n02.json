@@ -1,0 +1,73 @@
+{
+  "_comment": "Ex 7 kind, nothing given, after a stake: 10!/8! = 90. Entry-check item.",
+  "id": "q-l03-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "entry"
+  ],
+  "stem": {
+    "en": "Work out $\\frac{10!}{8!}$. Write an expression or the number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Value"
+      },
+      "answer": "90",
+      "placeholder": "\\placeholder{}",
+      "mistakes": [
+        {
+          "value": "2",
+          "mistakeId": "factorial-split",
+          "why": {
+            "en": "That is (10 - 8)!. Dividing factorials does not subtract the numbers."
+          }
+        },
+        {
+          "value": "1.25",
+          "mistakeId": "factorial-split",
+          "why": {
+            "en": "That is 10 / 8. Expand 10! down to 8! instead."
+          }
+        },
+        {
+          "value": "720",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "That is 10 x 9 x 8. The 8 is part of 8!, so it cancels too."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Write 10! down to 8!."
+          }
+        },
+        {
+          "strategy": {
+            "en": "Which factor is on the top and on the bottom?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Since $10! = 10 \\times 9 \\times 8!$, the 8! cancels and $\\frac{10!}{8!} = 10 \\times 9 = 90$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

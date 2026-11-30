@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-043",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "intercepts-and-general-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the slope of the line $3x + 8y - 11 = 0$ as a fraction."
+  },
+  "expectedValue": -0.375,
+  "tolerance": 0,
+  "answerForm": "fraction",
+  "wrongValues": [
+    {
+      "value": 0.375,
+      "feedback": {
+        "en": "The minus sign is missing. For $Ax + By + C = 0$, the slope is $m = -\\frac{A}{B} = -\\frac{3}{8}$."
+      }
+    },
+    {
+      "value": -2.667,
+      "tol": 0.01,
+      "feedback": {
+        "en": "You used $-\\frac{B}{A}$ instead of $-\\frac{A}{B}$. Put the coefficient of $x$ on top: $m = -\\frac{3}{8}$."
+      }
+    },
+    {
+      "value": 2.667,
+      "tol": 0.01,
+      "feedback": {
+        "en": "Check both the fraction and the sign: the slope is $m = -\\frac{A}{B} = -\\frac{3}{8}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "In $Ax + By + C = 0$, here $A = 3$ and $B = 8$. Using $m = -\\frac{A}{B}$ gives $m = -\\frac{3}{8}$."
+  },
+  "hints": [
+    {
+      "en": "Read $A$ and $B$ from $Ax + By + C = 0$, keeping each coefficient's sign."
+    },
+    {
+      "en": "Use the general-form slope formula $m = -\\frac{A}{B}$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "slope"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

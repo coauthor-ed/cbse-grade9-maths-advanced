@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-007",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "cartesian-plane-ordered-pairs",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "understand",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Answer both parts in clear sentences:\n1. Why do $(3, 8)$ and $(8, 3)$ represent different locations on the Cartesian plane?\n2. Why does every point on the y-axis have abscissa $0$?"
+  },
+  "rubric": [
+    {
+      "id": "swapped-order",
+      "label": {
+        "en": "The first coordinate gives horizontal distance along the x-axis and the second gives vertical distance along the y-axis, so swapping unequal numbers changes the location"
+      },
+      "level1": {
+        "en": "Think about what the first number and the second number measure from the origin."
+      },
+      "clue": {
+        "en": "The first coordinate gives units right of the y-axis and the second gives units above the x-axis, so $(3, 8)$ and $(8, 3)$ place the point differently."
+      },
+      "level2Template": {
+        "en": "In an ordered pair, x gives units across and y gives units up, so ___."
+      },
+      "accepted": [
+        "swapping two unequal numbers changes the horizontal and vertical distances",
+        "the horizontal and vertical distances are interchanged",
+        "3 units right and 8 up is a different place from 8 units right and 3 up",
+        "the x-coordinate and y-coordinate swap roles so the locations differ"
+      ]
+    },
+    {
+      "id": "y-axis-abscissa",
+      "label": {
+        "en": "Every point on the y-axis is at 0 horizontal distance from the y-axis, so its x-coordinate (abscissa) is 0"
+      },
+      "level1": {
+        "en": "How far right or left of the y-axis is a point that lies directly on the y-axis?"
+      },
+      "clue": {
+        "en": "A point on the y-axis has moved 0 units horizontally from the origin, so its abscissa is 0."
+      },
+      "level2Template": {
+        "en": "Every point on the y-axis sits directly on that line, so ___."
+      },
+      "accepted": [
+        "its horizontal distance from the y-axis is 0",
+        "it has moved 0 units along the x-axis",
+        "its x-coordinate or abscissa is 0",
+        "its distance right or left of the y-axis is equal to 0"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Ordered pairs"
+      },
+      "text": {
+        "en": "A point is written as an ordered pair $(x, y)$, where the order of the two numbers fixes its position."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Why (3, 8) and (8, 3) differ"
+      },
+      "text": {
+        "en": "In an ordered pair, $x$ gives units across and $y$ gives units up, so ___."
+      },
+      "rubricId": "swapped-order"
+    },
+    {
+      "eyebrow": {
+        "en": "Abscissa on the y-axis"
+      },
+      "text": {
+        "en": "Every point on the y-axis sits directly on that line, so ___."
+      },
+      "rubricId": "y-axis-abscissa"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "The order in $(x, y)$ matters because $x$ measures across and $y$ measures up, so $(3, 8)$ and $(8, 3)$ are distinct points. A point on the y-axis sits at $0$ units across from it, so its abscissa is $0$."
+  },
+  "hints": [
+    {
+      "en": "State what each coordinate in $(x, y)$ measures from the two axes."
+    },
+    {
+      "en": "For the second part, ask how many units right or left you move to stay on the y-axis."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "ordered-pair",
+    "abscissa",
+    "y-axis"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

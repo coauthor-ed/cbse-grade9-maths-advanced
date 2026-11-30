@@ -1,0 +1,27 @@
+{
+  "id": "q-sets-057",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "topicId": "subsets-power-set",
+  "stem": { "en": "A = {1, 2, {3}}. Is each one a member of A, a subset of A, or neither?" },
+  "categories": [
+    { "id": "member", "label": { "en": "Member: $\\in A$" }, "tone": 1 },
+    { "id": "subset", "label": { "en": "Subset: $\\subseteq A$" }, "tone": 2 },
+    { "id": "neither", "label": { "en": "Neither" }, "tone": 3 }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "1" }, "correctCategoryId": "member" },
+    { "id": "chip-2", "text": { "en": "{1}" }, "correctCategoryId": "subset" },
+    { "id": "chip-3", "text": { "en": "{3}" }, "correctCategoryId": "member" },
+    { "id": "chip-4", "text": { "en": "{{3}}" }, "correctCategoryId": "subset" },
+    { "id": "chip-5", "text": { "en": "3" }, "correctCategoryId": "neither" },
+    { "id": "chip-6", "text": { "en": "{1, 3}" }, "correctCategoryId": "neither" }
+  ],
+  "explanation": { "en": "The members of A are 1, 2 and {3}. So 1 and {3} are members. {1} and {{3}} are sets whose members are all in A, so they are subsets. The number 3 is not a member of A (only {3} is). {1, 3} needs 3 to be a member, so it is not a subset either." },
+  "hints": [
+    { "en": "List the three members of A. Is the chip one of them?" },
+    { "en": "A chip is a subset if every member inside its brackets is a member of A." }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

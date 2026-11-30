@@ -1,0 +1,15 @@
+{
+  "_comment": "Factorial fractions: multiply through by the biggest factorial, cancel each term. Compressible, challenge qc-l04-02.",
+  "id": "blk-l04-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s02.md",
+  "simulation": {
+    "src": "simulations/L04/FactorialFractionsScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

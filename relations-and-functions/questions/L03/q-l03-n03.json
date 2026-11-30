@@ -1,0 +1,83 @@
+{
+  "id": "q-l03-n03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Let $f(x) = 5x - 7$. Find $x$ when $f(x) = 8$. Start from $5x - 7 = 8$ and write one step on each line."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Solve $f(x) = 8$"
+      },
+      "start": "5x-7=8",
+      "goal": {
+        "latex": "x=3"
+      },
+      "modelSolution": [
+        "5x=15",
+        "x=3"
+      ],
+      "mistakes": [
+        {
+          "latex": "5x=1",
+          "why": {
+            "en": "The −7 moves over as +7: $8+7=15$."
+          }
+        },
+        {
+          "latex": "x=15",
+          "why": {
+            "en": "Here $5x=15$, so divide both sides by 5."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Add 7 to both sides to leave the $5x$ alone."
+          }
+        },
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Write what $5x$ equals after adding 7."
+          },
+          "template": "5x=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Now divide both sides by 5."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "Set $f(x)$ equal to 8: $5x-7=8$. Add 7 to both sides: $5x=15$. Divide by 5: $x=3$. Check: $f(3)=5 \\times 3-7=8$. So the pre-image of 8 is 3."
+  },
+  "tags": [
+    "functions",
+    "pre-image",
+    "linear-equation"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

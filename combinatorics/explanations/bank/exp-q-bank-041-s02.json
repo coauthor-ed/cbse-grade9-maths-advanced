@@ -1,0 +1,12 @@
+{
+  "_comment": "Step 2 of q-bank-041 worked solution: 5! x 3! = 720 for part (a).",
+  "id": "exp-q-bank-041-s02",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-041-s02.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

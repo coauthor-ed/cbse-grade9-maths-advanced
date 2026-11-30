@@ -1,0 +1,91 @@
+{
+  "id": "q-l07-s01b",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $x$ when $\\log_7(3x)+\\log_7 2=\\log_7 24$. Write one move on each line."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "\\log_7(3x)+\\log_7 2=\\log_7 24",
+      "goal": {
+        "latex": "x=4"
+      },
+      "modelSolution": [
+        "\\log_7(6x)=\\log_7 24",
+        "6x=24",
+        "x=4"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log_7(3x+2)=\\log_7 24",
+          "why": {
+            "en": "$\\log_7 a+\\log_7 b=\\log_7(ab)$, not $\\log_7(a+b)$. Multiply $3x$ by 2."
+          }
+        },
+        {
+          "latex": "3x=24",
+          "why": {
+            "en": "The $\\log_7 2$ term is still there. Combine the two logs on the left first: $\\log_7(3x)+\\log_7 2=\\log_7(6x)$."
+          }
+        },
+        {
+          "latex": "x=18",
+          "why": {
+            "en": "$6x$ means 6 times $x$, so divide both sides by 6."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Combine the two logs on the left with the product rule."
+          },
+          "template": "\\log_7(\\placeholder{})=\\log_7 24"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "The same base on both sides, so equal logs mean equal numbers inside."
+          },
+          "template": "\\placeholder{}x=24"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Divide both sides by 6. Then check in the first line: $3x$ must be positive."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "The product rule gives $\\log_7(6x)=\\log_7 24$. Equal logs with the same base have equal numbers inside, so $6x=24$ and $x=4$. Check: $\\log_7 12+\\log_7 2=\\log_7 24$."
+  },
+  "tags": [
+    "log-equation",
+    "product-rule",
+    "base-7"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

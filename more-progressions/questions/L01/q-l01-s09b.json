@@ -1,0 +1,29 @@
+{
+  "id": "q-l01-s09b",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The sum 5 + 10 + 20 + … adds up to 635. How many terms are there?"
+  },
+  "expectedValue": 7,
+  "tolerance": 0,
+  "explanation": {
+    "en": "a = 5, r = 2: 5(2ⁿ − 1) = 635, so 2ⁿ − 1 = 127, 2ⁿ = 128 = 2⁷, and n = 7."
+  },
+  "hints": [
+    {
+      "en": "Set 5(2ⁿ − 1)/(2 − 1) equal to 635."
+    }
+  ],
+  "tags": [
+    "gp",
+    "sum-of-n-terms"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

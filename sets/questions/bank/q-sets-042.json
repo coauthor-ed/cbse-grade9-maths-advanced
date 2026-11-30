@@ -1,0 +1,26 @@
+{
+  "id": "q-sets-042",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "topicId": "set-definition",
+  "stem": { "en": "Put each number in the smallest of these sets that holds it." },
+  "categories": [
+    { "id": "natural", "label": { "en": "In N" }, "tone": 1 },
+    { "id": "integer", "label": { "en": "In Z, not in N" }, "tone": 2 },
+    { "id": "rational", "label": { "en": "In Q, not in Z" }, "tone": 3 }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "7" }, "correctCategoryId": "natural" },
+    { "id": "chip-2", "text": { "en": "$-4$" }, "correctCategoryId": "integer" },
+    { "id": "chip-3", "text": { "en": "0" }, "correctCategoryId": "integer" },
+    { "id": "chip-4", "text": { "en": "$\\frac{2}{3}$" }, "correctCategoryId": "rational" },
+    { "id": "chip-5", "text": { "en": "$-1.5$" }, "correctCategoryId": "rational" },
+    { "id": "chip-6", "text": { "en": "12" }, "correctCategoryId": "natural" }
+  ],
+  "explanation": { "en": "7 and 12 are natural numbers. $-4$ and 0 are integers but not natural numbers, since N starts at 1. $\\frac{2}{3}$ and $-1.5 = -\\frac{3}{2}$ are rational but not integers." },
+  "hints": [
+    { "en": "N starts at 1. Z adds 0 and the negative whole numbers. Q adds fractions." }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

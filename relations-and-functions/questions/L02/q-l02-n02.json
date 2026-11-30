@@ -1,0 +1,87 @@
+{
+  "id": "q-l02-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Set A has 30 elements and set B has 20 elements. Find $n(A \\times B)$ and the number of relations from A to B. The number of relations is a power of 2: write it as $2^{k}$ and give k."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Count the pairs, then the relations"
+      },
+      "slots": [
+        {
+          "id": "pairs",
+          "label": "n(A \\times B)",
+          "answer": "600",
+          "check": "equivalent"
+        },
+        {
+          "id": "k",
+          "label": "\\text{relations} = 2^{k},\\ k",
+          "answer": "600",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "pairs",
+          "value": "50",
+          "why": {
+            "en": "This adds the counts. Each element of A pairs with each element of B, so multiply: $30 \\times 20$."
+          }
+        },
+        {
+          "slot": "k",
+          "value": "50",
+          "why": {
+            "en": "The power is the number of pairs in A × B, and that is $30 \\times 20$, not $30 + 20$."
+          }
+        },
+        {
+          "slot": "k",
+          "value": "2",
+          "why": {
+            "en": "2 is the base: each pair is in or out. The power k counts the pairs."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "pairs",
+          "strategy": {
+            "en": "Each of the 30 elements of A pairs with each of the 20 elements of B."
+          }
+        },
+        {
+          "slot": "k",
+          "strategy": {
+            "en": "A relation keeps some of the pairs of A × B: each pair is either in it or not. That is 2 choices for every pair. So k is the number of pairs."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Multiply the counts: $n(A \\times B) = 30 \\times 20 = 600$. A relation from A to B is a subset of A × B, and each of the 600 pairs is either in it or not. So there are $2^{600}$ relations."
+  },
+  "tags": [
+    "relations",
+    "counting",
+    "cartesian-product"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

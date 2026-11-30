@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-015",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "topicId": "relations-domain-range",
+  "chapterId": "relations-and-functions/ch1",
+  "practice": "daily",
+  "stem": {
+    "en": "A relation $R = \\{(a, b) : |a - b| = 2\\}$ is defined on $A = \\{1, 2, 3, 4\\}$. Mark each statement true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The ordered pair $(3, 1)$ belongs to $R$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The domain of $R$ is $\\{1, 2\\}$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Because $(3, 1)$ and $(4, 2)$ are also in $R$, the domain is $\\{1, 2, 3, 4\\}$."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "The range of $R$ is $\\{1, 2, 3, 4\\}$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "The relation $R$ has $2$ ordered pairs."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Listing all pairs with $|a - b| = 2$ gives $R = \\{(1, 3), (2, 4), (3, 1), (4, 2)\\}$, which has $4$ pairs."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "A relation on $A$ goes from $A$ to $A$, giving $R = \\{(1, 3), (2, 4), (3, 1), (4, 2)\\}$. There are $4$ pairs, and both the domain and the range equal $\\{1, 2, 3, 4\\}$."
+  },
+  "hints": [
+    {
+      "en": "Check both orders: $|3 - 1|$ and $|1 - 3|$ are both $2$."
+    },
+    {
+      "en": "Write $R$ in roster form first, then read its domain, range, and pair count."
+    }
+  ],
+  "tags": [
+    "relations",
+    "domain",
+    "range"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "q-l05-s06a",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Here $\\log_2 3=a$ and $\\log_2 5=b$ (base 2). Write $\\log_2 15$ in terms of $a$ and $b$."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$a+b$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $15=3\\times5$, so $\\log_2 15=\\log_2 3+\\log_2 5=a+b$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$ab$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "When numbers multiply, their steps add; the letters are not multiplied. $15=3\\times5$ gives $a+b$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$a-b$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Subtracting steps divides the numbers: $a-b$ is $\\log_2\\frac35$. For $3\\times5$ the steps add."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$1+b$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is $\\log_2 10$, because $\\log_2 2=1$. Here the 5 is multiplied by 3, not by 2."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Split 15 into factors: $15=3\\times5$, so $\\log_2 15=\\log_2 3+\\log_2 5=a+b$."
+  },
+  "hints": [
+    {
+      "en": "Which two numbers multiply to 15? Their steps add."
+    }
+  ],
+  "tags": [
+    "in-terms-of",
+    "product-rule"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

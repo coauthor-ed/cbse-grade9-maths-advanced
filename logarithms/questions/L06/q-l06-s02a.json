@@ -1,0 +1,51 @@
+{
+  "id": "q-l06-s02a",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $\\log_7 343$."
+  },
+  "expectedValue": 3,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 49,
+      "feedback": {
+        "en": "That is $343\\div7$. Count the 7s that multiply to 343: $7\\times7\\times7$, so the step is 3."
+      }
+    },
+    {
+      "value": 7,
+      "feedback": {
+        "en": "7 is the base. The log is the step: $7^3=343$, so the answer is 3."
+      }
+    },
+    {
+      "value": 2,
+      "feedback": {
+        "en": "$7^2=49$, not 343. One more 7 is needed: $7^3=343$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$343=7\\times7\\times7=7^3$, and the power rule brings the exponent down: $\\log_7 7^3=3\\log_7 7=3\\times1=3$."
+  },
+  "hints": [
+    {
+      "en": "Write 343 as a power of 7, then let the exponent come down."
+    }
+  ],
+  "tags": [
+    "power-rule",
+    "base-7"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

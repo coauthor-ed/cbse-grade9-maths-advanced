@@ -1,0 +1,48 @@
+{
+  "id": "q-l05-n01",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On the times-10 ruler, 2 sits at step 0.301 and 3 sits at step 0.477. At which step does 6 sit? Give three decimal places."
+  },
+  "expectedValue": 0.778,
+  "tolerance": 0.001,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 0.144,
+      "feedback": {
+        "en": "That multiplies the two steps. When numbers multiply, their steps add: $0.301+0.477$."
+      },
+      "tol": 0.001
+    },
+    {
+      "value": 0.176,
+      "feedback": {
+        "en": "That subtracts the steps, which divides the numbers: it is the step of $\\frac32$. For $2\\times3$ the steps add."
+      },
+      "tol": 0.001
+    }
+  ],
+  "explanation": {
+    "en": "$6=2\\times3$, so its step is the step of 2 plus the step of 3: $\\log 6=\\log 2+\\log 3=0.301+0.477=0.778$. This is what a slide rule does when it puts one length after another."
+  },
+  "hints": [
+    {
+      "en": "$6=2\\times3$. When numbers multiply, what happens to their steps?"
+    }
+  ],
+  "tags": [
+    "product-rule",
+    "slide-rule",
+    "common-logarithm"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

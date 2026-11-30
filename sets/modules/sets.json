@@ -1,0 +1,88 @@
+{
+  "id": "sets",
+  "moduleId": "sets",
+  "type": "module",
+  "authorId": "sets",
+  "title": {
+    "en": "Sets"
+  },
+  "curriculumAlignment": "core",
+  "chapterId": "kemh1-ch1",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "sets",
+      "venn-diagrams",
+      "union-and-intersection",
+      "difference-and-complement",
+      "de-morgan-laws",
+      "counting-formulas",
+      "roster-and-set-builder",
+      "finite-and-infinite",
+      "subsets-and-power-sets"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "138 out of 120"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "Veg OR cheap, veg AND cheap"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "Everyone except"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "The puzzle, solved"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "Three rings, eight rooms"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-06.json",
+      "title": {
+        "en": "Who is in?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-07.json",
+      "title": {
+        "en": "Lists that end, never end, or never start"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-08.json",
+      "title": {
+        "en": "Groups inside groups"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-09.json",
+      "title": {
+        "en": "The rulebook"
+      }
+    }
+  ],
+  "subject": "mathematics",
+  "grade": 9,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner",
+    "reviewedAt": "2026-10-31",
+    "flags": []
+  }
+}

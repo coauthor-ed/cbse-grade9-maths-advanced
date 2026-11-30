@@ -1,0 +1,50 @@
+{
+  "id": "exp-q-l07-s07",
+  "type": "content-block@1",
+  "markdownRef": "explanations/L07/exp-q-l07-s07.md",
+  "graph": {
+    "points": [
+      {
+        "x": 3,
+        "y": 5,
+        "label": "P(3, 5)"
+      },
+      {
+        "x": -2,
+        "y": 0,
+        "label": "(−2, 0)"
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "label": "(0, 2)"
+      }
+    ],
+    "functions": [
+      {
+        "expression": "x + 2",
+        "label": "x − y = −2"
+      },
+      {
+        "expression": "5*x/3",
+        "label": "5x − 3y = 0"
+      }
+    ],
+    "xDomain": [
+      -6,
+      8
+    ],
+    "yDomain": [
+      -4,
+      8
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Two lines pass through the point P at (3, 5). The line x - y = -2 cuts the x-axis at (-2, 0) and the y-axis at (0, 2). The line 5x - 3y = 0 passes through the origin O."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

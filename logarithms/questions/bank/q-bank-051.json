@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-051",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "solving-logarithmic-equations",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Solve for $x$ in the equation $\\log_3(2x - 1) = 3$."
+  },
+  "expectedValue": 14,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 5,
+      "tol": 0,
+      "feedback": {
+        "en": "You calculated $3 \\times 3 = 9$ instead of the power $3^3 = 27$."
+      }
+    },
+    {
+      "value": 2,
+      "tol": 0,
+      "feedback": {
+        "en": "You dropped the logarithm without raising the base $3$ to the power $3$."
+      }
+    },
+    {
+      "value": 13,
+      "tol": 0,
+      "feedback": {
+        "en": "You took 1 away from 27. To undo the $- 1$, add 1: $2x = 28$, not $26$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Convert to exponential form: $2x - 1 = 3^3 = 27$. Add $1$ to both sides: $2x = 28$. Divide by $2$ to find $x = 14$. Check: $2(14) - 1 = 27 > 0$, so the solution is valid."
+  },
+  "hints": [
+    {
+      "en": "First rewrite the equation in exponential form: $2x - 1 = 3^3$."
+    }
+  ],
+  "tags": [
+    "solving-logarithmic-equations",
+    "linear-argument",
+    "domain-check"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

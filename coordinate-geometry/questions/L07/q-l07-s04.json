@@ -1,0 +1,201 @@
+{
+  "id": "q-l07-s04",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Line $l_1$ is $3x-5y+10=0$ and line $l_2$ is $5x+3y+K=0$. (a) Find both slopes and their product, to show that $l_1$ and $l_2$ are perpendicular. (b) The x-intercept of $l_1$ is equal to the y-intercept of $l_2$. Find the x-intercept of $l_1$, then $K$."
+  },
+  "graph": {
+    "functions": [
+      {
+        "expression": "3*x/5 + 2",
+        "label": "l1"
+      }
+    ],
+    "xDomain": [
+      -8,
+      8
+    ],
+    "yDomain": [
+      -4,
+      8
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Line l1 rises to the right. It cuts the y-axis at (0, 2) and the x-axis to the left of O, between -4 and -3."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "K"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "(a) Slopes"
+      },
+      "slots": [
+        {
+          "id": "m1",
+          "label": "m_1",
+          "answer": "\\frac{3}{5}",
+          "check": "equivalent"
+        },
+        {
+          "id": "m2",
+          "label": "m_2",
+          "answer": "-\\frac{5}{3}",
+          "check": "equivalent"
+        },
+        {
+          "id": "pr",
+          "label": "m_1\\times m_2",
+          "answer": "-1",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "m1",
+          "value": "-\\frac{3}{5}",
+          "why": {
+            "en": "This is $\\frac{A}{B}$. The slope is $-\\frac{A}{B}=-\\frac{3}{-5}=\\frac{3}{5}$."
+          }
+        },
+        {
+          "slot": "m1",
+          "value": "\\frac{5}{3}",
+          "why": {
+            "en": "This is upside down. The slope is $-\\frac{A}{B}=-\\frac{3}{-5}=\\frac{3}{5}$."
+          }
+        },
+        {
+          "slot": "m2",
+          "value": "\\frac{5}{3}",
+          "why": {
+            "en": "This is $\\frac{A}{B}$. The slope has a minus sign in front: $-\\frac{5}{3}$."
+          }
+        },
+        {
+          "slot": "m2",
+          "value": "-\\frac{3}{5}",
+          "why": {
+            "en": "This is $-\\frac{B}{A}$, upside down. The slope is $-\\frac{A}{B}=-\\frac{5}{3}$."
+          }
+        },
+        {
+          "slot": "pr",
+          "value": "1",
+          "why": {
+            "en": "Check the signs: $\\frac{3}{5}\\times\\left(-\\frac{5}{3}\\right)=-1$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Use $m=-\\frac{A}{B}$ for each line. In $l_1$, $B=-5$: keep it in brackets."
+          },
+          "slot": "m1"
+        },
+        {
+          "strategy": {
+            "en": "Multiply the two slopes. Perpendicular lines give $-1$."
+          },
+          "slot": "pr"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "label": {
+        "en": "(b) Find $K$"
+      },
+      "slots": [
+        {
+          "id": "xi",
+          "label": "\\text{x-intercept of }l_1",
+          "answer": "-\\frac{10}{3}",
+          "check": "equivalent"
+        },
+        {
+          "id": "K",
+          "label": "K",
+          "answer": "10",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "xi",
+          "value": "2",
+          "why": {
+            "en": "2 is where $l_1$ cuts the y-axis. For the x-intercept put $y=0$: $3x+10=0$, $x=-\\frac{10}{3}$."
+          }
+        },
+        {
+          "slot": "xi",
+          "value": "\\frac{10}{3}",
+          "why": {
+            "en": "The sign is wrong: $3x+10=0$ gives $3x=-10$, so $x=-\\frac{10}{3}$."
+          }
+        },
+        {
+          "slot": "K",
+          "value": "-10",
+          "why": {
+            "en": "Watch the signs: $-\\frac{K}{3}=-\\frac{10}{3}$ gives $K=10$."
+          }
+        },
+        {
+          "slot": "K",
+          "value": "\\frac{50}{3}",
+          "why": {
+            "en": "This uses the x-intercept of $l_2$. Use its y-intercept: put $x=0$, $3y+K=0$, $y=-\\frac{K}{3}$."
+          }
+        },
+        {
+          "slot": "K",
+          "value": "-6",
+          "why": {
+            "en": "This uses 2, where $l_1$ cuts the y-axis. Its x-intercept is $-\\frac{10}{3}$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "On the x-axis $y=0$: solve $3x+10=0$."
+          },
+          "slot": "xi"
+        },
+        {
+          "strategy": {
+            "en": "Put $x=0$ in $l_2$: its y-intercept is $-\\frac{K}{3}$. Set it equal to the x-intercept of $l_1$."
+          },
+          "slot": "K"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "$m_1=-\\frac{3}{-5}=\\frac{3}{5}$ and $m_2=-\\frac{5}{3}$. Their product is $-1$, so $l_1$ and $l_2$ are perpendicular. Put $y=0$ in $l_1$: $x=-\\frac{10}{3}$. Put $x=0$ in $l_2$: $y=-\\frac{K}{3}$. So $-\\frac{K}{3}=-\\frac{10}{3}$ and $K=10$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "intercepts",
+    "perpendicular"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

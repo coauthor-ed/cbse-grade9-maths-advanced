@@ -1,0 +1,57 @@
+{
+  "id": "q-l02-s09b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "For which numbers x is the chain x > x² > x³ > x⁴ > … true?"
+  },
+  "options": [
+    {
+      "id": "b",
+      "text": {
+        "en": "For every x between −1 and 1"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only when x > 1"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "For every x less than 1"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "Only when 0 < x < 1"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "For 0 < x < 1 each power is smaller. For x = −0.5, x² = 0.25 is bigger than x, so the chain fails. For x > 1 the powers grow."
+  },
+  "hints": [
+    {
+      "en": "Try x = −0.5."
+    }
+  ],
+  "tags": [
+    "powers"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

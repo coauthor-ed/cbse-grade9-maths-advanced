@@ -1,0 +1,95 @@
+{
+  "id": "q-l04-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A line with slope $\\frac{3}{2}$ passes through $A(x, 2)$ and $B(4, 5)$. Find $x$. The first line is the slope from $A$ to $B$, and the next two lines are worked for you; continue."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Finish the working"
+      },
+      "start": "\\frac{5-2}{4-x}=\\frac{3}{2}",
+      "goal": {
+        "latex": "x=2"
+      },
+      "prefill": 2,
+      "modelSolution": [
+        "6=3(4-x)",
+        "6=12-3x",
+        "3x=12-6",
+        "3x=6",
+        "x=2"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\frac{4-x}{5-2}=\\frac{3}{2}",
+          "why": {
+            "en": "This is run over rise. The slope is rise over run: $\\frac{5-2}{4-x}$."
+          }
+        },
+        {
+          "latex": "6=12+3x",
+          "why": {
+            "en": "$6=12+3x$ gives $x=-2$. The sign of $3x$ is wrong: $3(4-x)=12-3x$."
+          }
+        },
+        {
+          "latex": "3x=18",
+          "why": {
+            "en": "Moving 6 to the other side makes it $-6$: $3x=12-6=6$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Add $3x$ to both sides and take 6 away, so that $3x$ is alone on one side."
+          },
+          "template": "3x=\\placeholder{}-\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Work out the right side."
+          },
+          "template": "3x=\\placeholder{}"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "Divide both sides by 3."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "$\\frac{5-2}{4-x}=\\frac{3}{2}$ gives $6=3(4-x)=12-3x$, so $3x=6$ and $x=2$. Check: $\\frac{5-2}{4-2}=\\frac{3}{2}$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "missing-coordinate",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-001",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "cartesian-plane-ordered-pairs",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A school garden map marks a neem tree at point $M$. What is the ordered pair for $M$?"
+  },
+  "graph": {
+    "points": [
+      {
+        "x": 6,
+        "y": 3,
+        "label": "M"
+      }
+    ],
+    "xDomain": [
+      0,
+      8
+    ],
+    "yDomain": [
+      0,
+      8
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "A coordinate grid showing point M 6 units right along the x-axis and 3 units up along the y-axis."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$(3, 6)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This swaps the order. Count along the x-axis first: $M$ is 6 units right and 3 units up."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$(6, 3)$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $M$ is 6 units along the x-axis and 3 units up, so its ordered pair is $(6, 3)$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$(6, 0)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$(6, 0)$ sits on the x-axis. Here $M$ is also 3 units above the x-axis."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$(0, 3)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$(0, 3)$ sits on the y-axis. Here $M$ is 6 units to the right of the y-axis."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "An ordered pair writes x first and y second. Point $M$ sits 6 units right along the x-axis and 3 units up, giving $(6, 3)$."
+  },
+  "hints": [
+    {
+      "en": "Read the x-coordinate first by looking straight down from $M$ to the x-axis."
+    },
+    {
+      "en": "Read the y-coordinate second by looking straight left from $M$ to the y-axis."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "ordered-pair",
+    "graph-reading"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

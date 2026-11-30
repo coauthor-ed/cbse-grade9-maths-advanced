@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-046",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "power-rule-and-change-of-base",
+  "bloomLevel": "understand",
+  "assertion": {
+    "en": "The value of $\\log_4 8$ is equal to $\\frac{3}{2}$."
+  },
+  "reason": {
+    "en": "By the change of base formula, $\\log_4 8 = \\frac{\\log_2 8}{\\log_2 4}$."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "The Reason directly explains how evaluating in base 2 gives $\\frac{3}{2}$."
+    },
+    "c": {
+      "en": "The Reason is true: $\\log_4 8 = \\frac{\\log_2 8}{\\log_2 4}$ by change of base."
+    },
+    "d": {
+      "en": "The Assertion is true: $4^{3/2} = (\\sqrt{4})^3 = 2^3 = 8$."
+    }
+  },
+  "explanation": {
+    "en": "Using base 2, $\\log_4 8 = \\frac{\\log_2 8}{\\log_2 4}$. Since $\\log_2 8 = 3$ and $\\log_2 4 = 2$, the ratio is $\\frac{3}{2}$. Both Assertion and Reason are true, and Reason correctly explains Assertion."
+  },
+  "hints": [
+    {
+      "en": "Change the base of $\\log_4 8$ to base 2 and evaluate each logarithm."
+    }
+  ],
+  "tags": [
+    "change-of-base",
+    "assertion-reason"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

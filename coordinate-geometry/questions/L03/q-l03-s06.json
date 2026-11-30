@@ -1,0 +1,134 @@
+{
+  "id": "q-l03-s06",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$P(3, -4)$ is a point on the plane. $Q(a, b)$ is the image of $P$ in the y-axis. $R(c, d)$ is the image of $Q$ in the x-axis. Find $a$, $b$, $c$ and $d$, then the value of $\\sqrt{ac-bd}$."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "$Q(a, b)$, $R(c, d)$, then $\\sqrt{ac-bd}$"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "a",
+          "answer": "-3",
+          "check": "equivalent"
+        },
+        {
+          "id": "b",
+          "label": "b",
+          "answer": "-4",
+          "check": "equivalent"
+        },
+        {
+          "id": "c",
+          "label": "c",
+          "answer": "-3",
+          "check": "equivalent"
+        },
+        {
+          "id": "d",
+          "label": "d",
+          "answer": "4",
+          "check": "equivalent"
+        },
+        {
+          "id": "v",
+          "label": "\\sqrt{ac-bd}",
+          "answer": "5",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "a",
+          "value": "3",
+          "why": {
+            "en": "The y-axis mirror changes the sign of x: 3 becomes $-3$."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "4",
+          "why": {
+            "en": "The y-axis mirror changes only x. y stays $-4$."
+          }
+        },
+        {
+          "slot": "c",
+          "value": "3",
+          "why": {
+            "en": "$R$ is the image of $Q(-3, -4)$, not of $P$. The x-axis mirror keeps x, so $c=-3$."
+          }
+        },
+        {
+          "slot": "d",
+          "value": "-4",
+          "why": {
+            "en": "The x-axis mirror flips up and down: y changes sign. $-4$ becomes 4."
+          }
+        },
+        {
+          "slot": "v",
+          "value": "25",
+          "why": {
+            "en": "25 is $ac-bd$. The question asks for its square root."
+          }
+        },
+        {
+          "slot": "v",
+          "value": "\\sqrt{7}",
+          "why": {
+            "en": "This uses $R$ reflected from $P$, so only the last step is kept. With $Q(-3, -4)$ and $R(-3, 4)$: $ac-bd=9-(-16)=25$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "a",
+          "strategy": {
+            "en": "Write $Q$ first: in the y-axis, change the sign of x only."
+          }
+        },
+        {
+          "slot": "c",
+          "strategy": {
+            "en": "Now reflect $Q$, not $P$. In the x-axis, change the sign of y only."
+          }
+        },
+        {
+          "slot": "v",
+          "strategy": {
+            "en": "Work out $ac$ and $bd$ first. b is negative and d is positive, so $bd$ is negative, and taking it away adds."
+          },
+          "template": "\\sqrt{\\placeholder{}-(\\placeholder{})}"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "y-axis mirror: $Q(-3, -4)$, so $a=-3$, $b=-4$. x-axis mirror: $R(-3, 4)$, so $c=-3$, $d=4$. Then $ac=(-3)(-3)=9$ and $bd=(-4)(4)=-16$, so $ac-bd=9-(-16)=25$ and $\\sqrt{25}=5$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "reflection",
+    "two-reflections",
+    "expression-value"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

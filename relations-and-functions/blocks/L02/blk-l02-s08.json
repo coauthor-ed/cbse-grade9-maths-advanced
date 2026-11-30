@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-s08",
+  "type": "mini-game@1",
+  "src": "simulations/L02/DomainRangeGame.js",
+  "objective": {
+    "en": "Get all four rounds right: tap the domain and check, then tap the range and check."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:51.550Z",
+    "reviewedBy": "review-bar"
+  }
+}

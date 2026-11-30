@@ -1,0 +1,72 @@
+{
+  "id": "les-04",
+  "lessonId": "les-04",
+  "type": "lesson",
+  "title": {
+    "en": "Differences Find the Terms"
+  },
+  "chapterId": "kemh1-ch8",
+  "flow": {},
+  "blocks": [
+    {
+      "blockRef": "blocks/L04/blk-l04-s01.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s02.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s02.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s03.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s04.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s05.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s07.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s06.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s07.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s07b.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s08.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s08.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s10.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s08b.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-s10.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s11.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s09.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-n12.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

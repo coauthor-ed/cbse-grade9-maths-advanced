@@ -1,0 +1,138 @@
+{
+  "_comment": "n^4 codes for n = 6 to 9 (b = 0). The turn sets b = 1 (repeats banned), so total becomes n(n-1)(n-2)(n-3), always fewer.",
+  "id": "q-l02-n01",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "tags": [
+    "with-repetition",
+    "powers",
+    "parameterised"
+  ],
+  "stem": {
+    "en": "A game sets a code of 4 symbols, and each is picked from {{n}} symbols. A symbol may repeat. How many codes are possible? Write a product, a power or the number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "params": {
+    "n": {
+      "values": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "b": {
+      "values": [
+        0
+      ]
+    }
+  },
+  "derive": {
+    "total": "n*(n-b)*(n-2*b)*(n-3*b)"
+  },
+  "turn": {
+    "param": "b",
+    "to": 1,
+    "min": 0,
+    "max": 1,
+    "step": 1,
+    "label": {
+      "en": "Repeats banned (0 = no, 1 = yes)"
+    },
+    "ask": {
+      "en": "Predict first, then turn. If repeats are banned, what happens to the number of codes?"
+    },
+    "options": [
+      {
+        "id": "more",
+        "label": {
+          "en": "It becomes more"
+        },
+        "when": "total > was_total"
+      },
+      {
+        "id": "fewer",
+        "label": {
+          "en": "It becomes fewer"
+        },
+        "when": "total < was_total",
+        "why": {
+          "en": "Each slot after the first loses the symbols already used."
+        }
+      },
+      {
+        "id": "same",
+        "label": {
+          "en": "It stays the same"
+        },
+        "when": "total == was_total"
+      }
+    ],
+    "truth": {
+      "en": "Without repetition there are {{n}} options, then one fewer each time, so there are {{total}} codes."
+    }
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of codes"
+      },
+      "answer": "{{total}}",
+      "placeholder": "\\placeholder{}",
+      "mistakes": [
+        {
+          "value": "{{=4*n}}",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "That adds the options. All four steps happen, so multiply."
+          }
+        },
+        {
+          "value": "{{=n*(n-1)*(n-2)*(n-3)}}",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That is the count without repetition. Here a symbol may come again."
+          }
+        },
+        {
+          "value": "{{=4^n}}",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "The slots are the steps, so the power is 4. The base is the number of symbols."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "How many options has the first slot?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "Does a used symbol stay in the options?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "The same number is multiplied once for each slot."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Each of the 4 slots has {{n}} options, so there are ${{n}}^4 = {{total}}$ codes."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

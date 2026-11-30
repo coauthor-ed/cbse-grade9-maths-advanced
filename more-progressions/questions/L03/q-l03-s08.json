@@ -1,0 +1,29 @@
+{
+  "id": "q-l03-s08",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The series 1 + (x − 2)/2 + ((x − 2)/2)² + … has a sum to infinity when 0 < x < k (with x ≠ 2). Find k."
+  },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "explanation": {
+    "en": "r = (x − 2)/2 must satisfy −1 < r < 1, so −2 < x − 2 < 2 and 0 < x < 4. So k = 4."
+  },
+  "hints": [
+    {
+      "en": "Write −1 < (x − 2)/2 < 1 and multiply by 2."
+    }
+  ],
+  "tags": [
+    "sum-to-infinity",
+    "applications"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

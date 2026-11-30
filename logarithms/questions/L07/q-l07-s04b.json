@@ -1,0 +1,109 @@
+{
+  "id": "q-l07-s04b",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "The first two lines are worked for you; carry on. Find every value of $x$ for which $2\\log_4 x=\\log_4(5x-4)$, and check each root in the first line."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Finish the working"
+      },
+      "start": "2\\log_4 x=\\log_4(5x-4)",
+      "goal": {
+        "latex": "x=1 \\lor x=4"
+      },
+      "prefill": 2,
+      "milestones": [
+        {
+          "latex": "(x-1)(x-4)=0",
+          "label": {
+            "en": "Factorised"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "\\log_4 x^2=\\log_4(5x-4)",
+        "x^2=5x-4",
+        "x^2-5x+4=0",
+        "(x-1)(x-4)=0",
+        "x=1 \\lor x=4"
+      ],
+      "mistakes": [
+        {
+          "latex": "x^2-5x-4=0",
+          "why": {
+            "en": "Taking $-4$ to the left side makes it $+4$: $x^2-5x+4=0$."
+          }
+        },
+        {
+          "latex": "(x+1)(x+4)=0",
+          "why": {
+            "en": "Multiply out to check: $(x+1)(x+4)=x^2+5x+4$, but the middle term must be $-5x$. Use $-1$ and $-4$."
+          }
+        },
+        {
+          "latex": "x=4",
+          "why": {
+            "en": "At $x=1$ both sides of the first line are 0, because $\\log_4 1=0$, and 1 is positive. So $x=1$ is a root too."
+          }
+        },
+        {
+          "latex": "x=1",
+          "why": {
+            "en": "At $x=4$ the numbers inside are 4 and 16, both positive, so $x=4$ is a root too."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Take every term to the left side so that the right side is 0."
+          },
+          "template": "x^2-\\placeholder{}x+\\placeholder{}=0"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Find two numbers that multiply to 4 and add to $-5$."
+          },
+          "template": "(x-\\placeholder{})(x-\\placeholder{})=0"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "Set each bracket to 0. Then check each root in the first line: $x$ and $5x-4$ must both be positive."
+          }
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "The power rule moves the 2 up: $\\log_4 x^2=\\log_4(5x-4)$. Equal logs with the same base have equal numbers inside, so $x^2=5x-4$, $x^2-5x+4=0$, $(x-1)(x-4)=0$, and $x=1$ or $x=4$. Check in the first line: at $x=1$ both sides are $0$; at $x=4$ both sides are $\\log_4 16=2$. Both roots stand."
+  },
+  "tags": [
+    "log-equation",
+    "power-rule",
+    "faded-example",
+    "base-4"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

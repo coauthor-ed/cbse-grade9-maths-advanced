@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-017",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "difference-complement",
+  "stem": { "en": "A = {2, 3, 5, 7} and B = {1, 3, 5, 9}. Which set is $B - A$?" },
+  "options": [
+    { "id": "a", "text": { "en": "{2, 7}" }, "isCorrect": false, "feedback": { "en": "This is $A - B$. In $B - A$ you start from B." } },
+    { "id": "b", "text": { "en": "{3, 5}" }, "isCorrect": false, "feedback": { "en": "These are in both sets, $A \\cap B$. $B - A$ removes them." } },
+    { "id": "c", "text": { "en": "{1, 2, 7, 9}" }, "isCorrect": false, "feedback": { "en": "This takes members from both sets. $B - A$ keeps only members of B." } },
+    { "id": "d", "text": { "en": "{1, 9}" }, "isCorrect": true }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "$B - A$ is the members of B that are not in A. B = {1, 3, 5, 9}. 3 and 5 are in A, so remove them. $B - A$ = {1, 9}." },
+  "hints": [
+    { "en": "The set written first is the one you start from." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

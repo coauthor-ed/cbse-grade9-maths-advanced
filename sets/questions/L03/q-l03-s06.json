@@ -1,0 +1,82 @@
+{
+  "id": "q-l03-s06",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 13, 15}, A = {1, 3, 5, 8, 9} and B = {2, 3, 4, 7, 9, 13}. Which set is (A ∩ B)'?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{3, 9}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is A ∩ B itself. The complement takes everything else in U."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{6, 11, 15}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is (A ∪ B)', the other form of De Morgan's law."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{1, 2, 4, 5, 6, 7, 8, 11, 13, 15}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: 12 members in U, 2 of them in the overlap, so 10 are left."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{1, 2, 4, 5, 6, 7, 8, 11, 13}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "15 is in U and it is not in the overlap, so it belongs in the answer."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A ∩ B = {3, 9}, and everything in U apart from those two is {1, 2, 4, 5, 6, 7, 8, 11, 13, 15}."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L03/exp-q-l03-s06.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Check each member of A against B to find the overlap first."
+    },
+    {
+      "en": "Then start from U and remove the overlap, not from A and B."
+    }
+  ],
+  "tags": [
+    "sets",
+    "de-morgan",
+    "complement"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

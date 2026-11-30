@@ -1,0 +1,75 @@
+{
+  "id": "q-l05-s11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which of these numbers is NOT in the range of f(x) = x², where x is any real number?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "0"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "0 = 0², so 0 is in the range."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "16"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "16 = 4², and also (−4)². It is in the range."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "25"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "25 = 5², and also (−5)². It is in the range."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "−4"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. A square is never negative: no real number has square −4."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The range of f(x) = x² is $[0, \\infty)$: zero and every positive number. 0 = 0², 16 = 4² and 25 = 5². A square is never negative, so −4 is not in the range."
+  },
+  "hints": [
+    {
+      "en": "Can a square be negative?"
+    },
+    {
+      "en": "Check each number: is it the square of some real number?"
+    }
+  ],
+  "tags": [
+    "graphs",
+    "square-function",
+    "range"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:05.542Z",
+    "reviewedBy": "review-bar"
+  }
+}

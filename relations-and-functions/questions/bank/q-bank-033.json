@@ -1,0 +1,158 @@
+{
+  "id": "q-bank-033",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graphs-vertical-line-test",
+  "practice": "weekly",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "The graph shows $R = \\{(x, y) : xy = 12,\\ x, y \\in \\mathbb{Z}\\}$. How many points are in the graph, and is $R$ a function on its domain?"
+  },
+  "graph": {
+    "points": [
+      {
+        "x": -12,
+        "y": -1
+      },
+      {
+        "x": -6,
+        "y": -2
+      },
+      {
+        "x": -4,
+        "y": -3
+      },
+      {
+        "x": -3,
+        "y": -4
+      },
+      {
+        "x": -2,
+        "y": -6
+      },
+      {
+        "x": -1,
+        "y": -12
+      },
+      {
+        "x": 1,
+        "y": 12
+      },
+      {
+        "x": 2,
+        "y": 6
+      },
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 6,
+        "y": 2
+      },
+      {
+        "x": 12,
+        "y": 1
+      }
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "xDomain": [
+      -14,
+      14
+    ],
+    "yDomain": [
+      -14,
+      14
+    ],
+    "xStep": 2,
+    "yStep": 2,
+    "a11yCaption": "Twelve plotted integer pairs satisfying xy = 12, six in the first quadrant and six in the third quadrant."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$6$ points; yes, $R$ is a function on its domain"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You counted only positive integers. Since $x, y \\in \\mathbb{Z}$, negative divisor pairs like $(-3, -4)$ also satisfy $xy = 12$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$12$ points; yes, $R$ is a function on its domain"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. There are $6$ positive and $6$ negative pairs, and each vertical line meets at most one point."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$12$ points; no, $R$ is not a function on its domain"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each $x$ in the domain gives a unique $y = \\frac{12}{x}$, so no vertical line hits the graph twice."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$6$ points; no, $R$ is not a function on its domain"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Negative pairs are missing here, and the graph passes the vertical line test because each $x$ has only one $y$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "Remember that $\\mathbb{Z}$ includes both positive and negative integers."
+    },
+    {
+      "en": "Check whether any vertical line passes through two points of the graph."
+    }
+  ],
+  "explanation": {
+    "en": "There are $12$ integer pairs with $xy = 12$, six positive and six negative. Since each $x$ in the domain gives one value $y = \\frac{12}{x}$, every vertical line hits at most one point, so $R$ is a function."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-033-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-033-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-033-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "graphs",
+    "vertical-line-test",
+    "relations",
+    "functions"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

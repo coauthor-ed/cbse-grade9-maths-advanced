@@ -1,0 +1,15 @@
+{
+  "id": "blk-l01-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L01/ZeroStepGame.js",
+  "objective": {
+    "en": "Drag each number onto its exact step of the times-10 ruler. Win all five rounds."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

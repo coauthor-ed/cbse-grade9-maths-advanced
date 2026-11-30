@@ -1,0 +1,52 @@
+{
+  "id": "q-l04-s04d",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $\\log_5 625$."
+  },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 3,
+      "feedback": {
+        "en": "$5^3=125$. One more step of $\\times5$ reaches 625: $5^4=625$."
+      }
+    },
+    {
+      "value": 125,
+      "feedback": {
+        "en": "$625\\div5=125$. The log counts the steps of $\\times5$: $5^4=625$."
+      }
+    },
+    {
+      "value": 25,
+      "feedback": {
+        "en": "$25\\times25=625$, but the log counts fives: $625=5^4$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$625=25\\times25$ and $25=5^2$, so $625=5^4$ and $\\log_5 625=4$."
+  },
+  "hints": [
+    {
+      "en": "Write 625 as $25\\times25$, then write 25 as a power of 5."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "evaluate-log",
+    "base-5"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

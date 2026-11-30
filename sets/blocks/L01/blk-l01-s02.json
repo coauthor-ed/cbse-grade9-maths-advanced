@@ -1,0 +1,31 @@
+{
+  "id": "blk-l01-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L01/blk-l01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "0 - two different chats cannot share a student."
+    },
+    {
+      "id": "b",
+      "text": "5 - the smaller chat must sit completely inside the bigger one."
+    },
+    {
+      "id": "c",
+      "text": "1 - exactly one student is counted in both."
+    },
+    {
+      "id": "d",
+      "text": "It cannot be found without a list of every name."
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

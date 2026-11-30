@@ -1,0 +1,85 @@
+{
+  "_comment": "CANDLE: first letter a vowel (A or E), last a consonant (C,N,D,L), middle 4 letters 4! = 2 x 4 x 24 = 192. Key at b.",
+  "id": "q-bank-062",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "estimatedTimeSec": 55,
+  "tags": [
+    "permutation",
+    "restricted-place",
+    "letters"
+  ],
+  "stem": {
+    "en": "Arrange all 6 letters of CANDLE. The first letter must be a vowel and the last a consonant. How many words are possible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$96$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That uses only 1 choice for the first place. There are 2 vowels, A and E."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$192$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $2 \\times 4 \\times 4! = 192$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$32$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That treats the 4 middle letters as 4 choices. They can be arranged in $4!$ ways."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$720$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is $6!$, which ignores the rules for the first and last places."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "Fill the first and last places first. How many choices does each have?"
+    },
+    {
+      "en": "After those two places are filled, the 4 other letters can go in any order."
+    }
+  ],
+  "explanation": {
+    "en": "The first place has 2 vowel choices and the last place has 4 consonant choices. The 4 middle letters can be arranged in $4!$ ways. So the total is $2 \\times 4 \\times 4! = 192$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      { "blockRef": "explanations/bank/exp-q-bank-062-s01.json" },
+      { "blockRef": "explanations/bank/exp-q-bank-062-s02.json" }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

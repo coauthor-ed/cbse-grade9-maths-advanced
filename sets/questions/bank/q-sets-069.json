@@ -1,0 +1,25 @@
+{
+  "id": "q-sets-069",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "three-set-counting",
+  "stem": { "en": "Each of 120 students learns at least one of three languages. 70 learn Hindi, 60 learn English and 51 learn Sanskrit. What is the largest possible number who learn all three?" },
+  "options": [
+    { "id": "a", "text": { "en": "51" }, "isCorrect": false, "feedback": { "en": "If all 51 Sanskrit learners took all three, the memberships would not fit into 120 students. Count the total memberships." } },
+    { "id": "b", "text": { "en": "31" }, "isCorrect": false, "feedback": { "en": "With 31 in all three, those students use 93 of the 181 memberships. The other 89 students need at least 89 more, which makes 182." } },
+    { "id": "c", "text": { "en": "61" }, "isCorrect": false, "feedback": { "en": "61 is the number of extra memberships, $181 - 120$. Each student in all three uses up 2 extras, not 1." } },
+    { "id": "d", "text": { "en": "30" }, "isCorrect": true }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "Count memberships: $70 + 60 + 51 = 181$. A student in exactly one language gives 1, in two gives 2, in three gives 3. With $p$ in one, $q$ in two and $r$ in three: $p + q + r = 120$ and $p + 2q + 3r = 181$. Subtract: $q + 2r = 61$. So $2r \\le 61$ and $r \\le 30$. It can be 30: Hindi and English only 1, Hindi only 39, English only 29, Sanskrit only 21." },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-sets-069.json" } ]
+  },
+  "hints": [
+    { "en": "Add the three numbers. How many times is a student in all three counted in that sum?" },
+    { "en": "Compare the sum with the 120 students. The extra comes only from students in two or three languages." }
+  ],
+  "estimatedTimeSec": 240,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

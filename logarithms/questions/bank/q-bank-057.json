@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-057",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "solving-logarithmic-equations",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Solve for the valid root $x$ in the equation $\\log_2(x + 6) + \\log_2(x - 1) = 3$."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": -7,
+      "tol": 0,
+      "feedback": {
+        "en": "At $x = -7$, the argument $x - 1 = -8$ is negative, so the logarithm is undefined."
+      }
+    },
+    {
+      "value": 1.5,
+      "tol": 0.01,
+      "feedback": {
+        "en": "You added the numbers inside: $\\log_2(2x + 5) = 3$ gives $2x + 5 = 8$. Adding logs multiplies them: $(x + 6)(x - 1) = 8$."
+      }
+    },
+    {
+      "value": 7,
+      "tol": 0,
+      "feedback": {
+        "en": "The signs in the brackets are swapped. $x^2 + 5x - 14 = (x + 7)(x - 2)$, so the roots are $-7$ and $2$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Combine using the product rule: $\\log_2[(x + 6)(x - 1)] = 3$. Convert to exponential form: $(x + 6)(x - 1) = 2^3 = 8$. Expand and factorise: $x^2 + 5x - 14 = (x + 7)(x - 2) = 0$. Check domain: $x = -7$ gives negative arguments and is rejected. The only valid solution is $x = 2$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-057-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-057-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-057-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Combine the logarithms with the product rule, convert to exponential form, and test all roots in the original expressions."
+    }
+  ],
+  "tags": [
+    "solving-logarithmic-equations",
+    "product-rule",
+    "quadratic-factors",
+    "extraneous-roots"
+  ],
+  "estimatedTimeSec": 90,
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

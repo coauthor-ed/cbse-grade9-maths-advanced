@@ -1,0 +1,74 @@
+{
+  "_comment": "Restricted place first on 2-digit odd numbers from 1 to 4. Two asks (beats s1, a1, a2, s2, s3), then 2 x 3 = 6 by list.",
+  "id": "blk-l02-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-s05.md",
+  "simulation": {
+    "src": "simulations/L02/RestrictedFirstScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "s1",
+      "ask": {
+        "en": "Which place has a condition on it?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "The tens place"
+          },
+          "reply": {
+            "en": "Any of the four digits can stand in the tens place. Look at what makes a number odd."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "The units place"
+          },
+          "reply": {
+            "en": "Yes. An odd number ends in an odd digit."
+          }
+        }
+      ],
+      "then": "same"
+    },
+    {
+      "id": "a2",
+      "after": "s1",
+      "ask": {
+        "en": "So which place should we fill first?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "The one with the condition"
+          },
+          "reply": {
+            "en": "Yes. Then its count does not depend on the other place."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "Always the one on the left"
+          },
+          "reply": {
+            "en": "That is how we read a number. For counting, it left us with two different cases."
+          },
+          "tag": "restricted-last"
+        }
+      ],
+      "then": "same"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "id": "q-l02-s05",
+  "type": "math-workspace@1",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$Q(k-4, 2k+7)$ lies strictly inside quadrant II. Its distance from the y-axis is exactly twice its distance from the x-axis. Find $k$, then $k^3+10$. The first line writes the distances with bars: $|k-4|=2|2k+7|$. In quadrant II, $k-4<0$ and $2k+7>0$; continue."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "k"
+  ],
+  "assume": {
+    "k": "(-\\frac{7}{2}, 4)"
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find $k$"
+      },
+      "start": "|k-4|=2|2k+7|",
+      "goal": {
+        "latex": "k=-2"
+      },
+      "modelSolution": [
+        "4-k=2(2k+7)",
+        "4-k=4k+14",
+        "-5k=10",
+        "k=-2"
+      ],
+      "mistakes": [
+        {
+          "latex": "k-4=2(2k+7)",
+          "why": {
+            "en": "In quadrant II, $k-4$ is negative, so its size is $4-k$, not $k-4$."
+          }
+        },
+        {
+          "latex": "4-k=4k+7",
+          "why": {
+            "en": "The 2 multiplies both terms in the bracket: $2(2k+7)=4k+14$."
+          }
+        },
+        {
+          "latex": "k=2",
+          "why": {
+            "en": "Dividing by $-5$ changes the sign: $k=\\frac{10}{-5}=-2$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Remove the bars with the signs: $k-4$ is negative, so $|k-4|=4-k$; $2k+7$ is positive."
+          },
+          "template": "4-k=2(\\placeholder{})"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Open the bracket: the 2 multiplies both terms."
+          },
+          "template": "4-k=4k+\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Put the $k$ terms on one side and the numbers on the other."
+          },
+          "template": "-5k=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Divide both sides by $-5$."
+          },
+          "template": "k=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "label": {
+        "en": "$k^3+10$"
+      },
+      "slots": [
+        {
+          "id": "v",
+          "label": "k^3+10",
+          "answer": "2",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "v",
+          "value": "4",
+          "why": {
+            "en": "$(-2)^3$ means $(-2)\\times(-2)\\times(-2)=-8$, not $3\\times(-2)$."
+          }
+        },
+        {
+          "slot": "v",
+          "value": "18",
+          "why": {
+            "en": "This uses $k=2$. Dividing $-5k=10$ by $-5$ gives $k=-2$, so $(-2)^3+10=2$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "v",
+          "strategy": {
+            "en": "Cube $k$: multiply it by itself three times, keeping the sign."
+          }
+        },
+        {
+          "slot": "v",
+          "strategy": {
+            "en": "$(-2)^3=-8$. Now add 10."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "In quadrant II, $k-4<0$ and $2k+7>0$, so $k$ is between $-\\frac{7}{2}$ and 4. The distances are $4-k$ and $2k+7$, so $4-k=2(2k+7)=4k+14$, $-5k=10$, $k=-2$. Then $Q$ is $(-6, 3)$: 6 units from the y-axis, twice 3. So $k^3+10=-8+10=2$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L02/exp-q-l02-s05.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "quadrants",
+    "distances-from-axes",
+    "expression-value"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

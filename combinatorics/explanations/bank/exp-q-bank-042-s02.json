@@ -1,0 +1,12 @@
+{
+  "_comment": "Step 2 of q-bank-042 worked solution: subtract orders with Meera and Kavya adjacent (120 - 48 = 72).",
+  "id": "exp-q-bank-042-s02",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-042-s02.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

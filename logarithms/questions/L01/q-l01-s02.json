@@ -1,0 +1,93 @@
+{
+  "id": "q-l01-s02",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $\\log_{10}0.001$. Write the number as a power of 10, one move a line."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Your working"
+      },
+      "start": "\\log_{10}0.001",
+      "goal": {
+        "latex": "-3"
+      },
+      "modelSolution": [
+        "\\log_{10}\\frac{1}{1000}",
+        "\\log_{10}\\frac{1}{10^{3}}",
+        "\\log_{10}10^{-3}",
+        "-3"
+      ],
+      "mistakes": [
+        {
+          "latex": "3",
+          "why": {
+            "en": "0.001 is smaller than 1, so its step is to the left of 1. The minus sign stays: $10^{-3}$."
+          }
+        },
+        {
+          "latex": "-2",
+          "why": {
+            "en": "$0.001=\\frac{1}{1000}$, and 1000 has three zeros, so $0.001=10^{-3}$. Count the places the 1 moves: three."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Write the decimal as a fraction with 1 on top."
+          },
+          "template": "\\log_{10}\\frac{1}{\\placeholder{}}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Write the bottom number as a power of 10."
+          },
+          "template": "\\log_{10}\\frac{1}{10^{\\placeholder{}}}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "One over a power of 10 is a negative power."
+          },
+          "template": "\\log_{10}10^{\\placeholder{}}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "The log of a power of 10 is the power. Write the step."
+          }
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "$0.001=\\frac{1}{1000}=\\frac{1}{10^3}=10^{-3}$. So 0.001 sits three steps to the left of 1, and $\\log_{10}0.001=-3$."
+  },
+  "tags": [
+    "logarithm",
+    "base-10",
+    "negative-powers"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

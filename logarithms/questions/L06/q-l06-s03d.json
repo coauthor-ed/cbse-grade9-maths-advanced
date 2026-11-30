@@ -1,0 +1,55 @@
+{
+  "id": "q-l06-s03d",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "For every allowed base $b$, $\\log_b (b^3) = 3$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "$\\log_b (b^3) = 3$ holds only when $b$ is 10."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "The power rule is the reason it works: the exponent 3 comes down in front of $\\log_b b$, and $\\log_b b = 1$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "Because the base and the number inside are the same, $\\log_b (b^3)$ is not defined."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "The power rule gives $\\log_b (b^3) = 3 \\log_b b$, and $\\log_b b = 1$ for every allowed base, so the value is 3 at base 2, base 10 or any other allowed base. The number inside, $b^3$, is a positive power of a positive base, so the logarithm is perfectly defined."
+  },
+  "hints": [
+    {
+      "en": "Bring the 3 down first: $\\log_b (b^3) = 3 \\log_b b$. What is $\\log_b b$?"
+    }
+  ],
+  "tags": [
+    "power-rule",
+    "log-of-same-base"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  },
+  "practice": "daily"
+}

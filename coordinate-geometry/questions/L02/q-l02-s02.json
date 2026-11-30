@@ -1,0 +1,74 @@
+{
+  "id": "q-l02-s02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "In which quadrant does the point $(-5, 7)$ lie?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Quadrant I"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Quadrant I needs both coordinates positive. Here x is $-5$, so the point is to the left of the y-axis."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Quadrant II"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. x is negative and y is positive, $(-, +)$, so the point is in quadrant II."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Quadrant III"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Quadrant III is $(-, -)$, both negative. Here y is 7, which is positive, so the point is above the x-axis."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Quadrant IV"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This numbers the quadrants clockwise. They go anticlockwise from the top right, so $(-, +)$ is quadrant II. Quadrant IV is $(+, -)$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Read the two signs. x is $-5$, negative; y is 7, positive. The sign pair $(-, +)$ is quadrant II: left of the y-axis and above the x-axis."
+  },
+  "hints": [
+    {
+      "en": "Write the sign of each coordinate first: x is $-5$ and y is 7."
+    },
+    {
+      "en": "I is $(+, +)$, II is $(-, +)$, III is $(-, -)$ and IV is $(+, -)$, numbered anticlockwise from the top right."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "quadrants",
+    "signs"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-017",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "topicId": "relations-domain-range",
+  "chapterId": "relations-and-functions/ch1",
+  "practice": "weekly",
+  "stem": {
+    "en": "Let $R = \\{(a, b) : 2a + 3b = 24,\\ a, b \\in \\mathbb{N}\\}$, where $\\mathbb{N} = \\{1, 2, 3, \\dots\\}$. How many ordered pairs belong to $R$?"
+  },
+  "expectedValue": 3,
+  "tolerance": 0,
+  "explanation": {
+    "en": "Since $2a = 24 - 3b$ is positive and even, $b$ must be an even natural number less than $8$, giving $b \\in \\{2, 4, 6\\}$ and $3$ pairs: $(9, 2)$, $(6, 4)$, and $(3, 6)$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Since $2a$ and $24$ are both even, notice what $2a = 24 - 3b$ tells you about $b$."
+    },
+    {
+      "en": "Remember that $0$ is not in $\\mathbb{N}$, so both $a \\ge 1$ and $b \\ge 1$."
+    }
+  ],
+  "wrongValues": [
+    {
+      "value": 4,
+      "feedback": {
+        "en": "$4$ pairs includes $(0, 8)$ or $(12, 0)$, but $0$ is not in $\\mathbb{N} = \\{1, 2, 3, \\dots\\}$."
+      }
+    },
+    {
+      "value": 5,
+      "feedback": {
+        "en": "$5$ pairs includes both $(12, 0)$ and $(0, 8)$, but $0$ is not in $\\mathbb{N} = \\{1, 2, 3, \\dots\\}$."
+      }
+    }
+  ],
+  "tags": [
+    "relations",
+    "set-builder-form",
+    "counting"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

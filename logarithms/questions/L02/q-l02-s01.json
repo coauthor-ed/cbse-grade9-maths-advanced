@@ -1,0 +1,58 @@
+{
+  "id": "q-l02-s01",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On the Richter scale, one earthquake measures 2 and another measures 5. How many times stronger, in amplitude, is the magnitude 5 earthquake?"
+  },
+  "expectedValue": 1000,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 3,
+      "feedback": {
+        "en": "3 is the gap in steps. Each step multiplies the shaking by 10, so the answer is $10^3$."
+      }
+    },
+    {
+      "value": 100,
+      "feedback": {
+        "en": "The gap from 2 to 5 is 3 steps, not 2: $5-2=3$."
+      }
+    },
+    {
+      "value": 30,
+      "feedback": {
+        "en": "Each step multiplies by 10; it does not add 10. Three steps give $10\\times10\\times10$."
+      }
+    },
+    {
+      "value": 2.5,
+      "feedback": {
+        "en": "Dividing the magnitudes does not compare the shaking. Subtract them to count the steps."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The gap is $5-2=3$ steps, and each step multiplies the shaking by 10. So the magnitude 5 earthquake is $10^3=1000$ times stronger in amplitude."
+  },
+  "hints": [
+    {
+      "en": "Subtract the magnitudes to count the steps, then raise 10 to that power."
+    }
+  ],
+  "tags": [
+    "richter-scale",
+    "common-logarithm",
+    "powers-of-10"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "blk-l06-s02",
+  "type": "content-block@1",
+  "poeRole": "explain",
+  "markdownRef": "blocks/L06/blk-l06-s02.md",
+  "simulation": {
+    "src": "simulations/L06/PowerStepsScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "_comment": "Expansion rule: (n+2)!/n! = (n+2)(n+1). Key at a.",
+  "id": "q-bank-068",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorial-equations-and-identities",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 40,
+  "tags": [
+    "factorial",
+    "expansion-rule",
+    "identity"
+  ],
+  "stem": {
+    "en": "Which expression is equal to $\\frac{(n+2)!}{n!}$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$(n+2)(n+1)$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $(n+2)! = (n+2)(n+1)\\,n!$, so $n!$ cancels."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$2!$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That subtracts the numbers $n+2$ and $n$. A factorial ratio keeps the factors in between."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$n + 2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That keeps only one extra factor. Both $n+2$ and $n+1$ are left."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$(n+2)(n+1)\\,n$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The factor $n$ is part of $n!$, so it cancels too."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [
+    {
+      "en": "Expand $(n+2)!$ down to $n!$ and stop there."
+    }
+  ],
+  "explanation": {
+    "en": "By the expansion rule, $(n+2)! = (n+2) \\times (n+1) \\times n!$. Cancelling $n!$ leaves $(n+2)(n+1)$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

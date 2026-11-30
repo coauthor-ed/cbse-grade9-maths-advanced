@@ -1,0 +1,58 @@
+{
+  "id": "q-l02-s03",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A magnitude 9 earthquake is compared with a magnitude 4 earthquake on the Richter scale. How many times stronger, in amplitude, is the magnitude 9 earthquake?"
+  },
+  "expectedValue": 100000,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 5,
+      "feedback": {
+        "en": "5 is the gap in steps. Each step multiplies the shaking by 10, so the answer is $10^5$."
+      }
+    },
+    {
+      "value": 50,
+      "feedback": {
+        "en": "Each step multiplies by 10; it does not add 10. Five steps give $10^5$."
+      }
+    },
+    {
+      "value": 10000,
+      "feedback": {
+        "en": "Count the gap again: $9-4=5$ steps, so the answer is $10^5$, a 1 followed by five zeros."
+      }
+    },
+    {
+      "value": 2.25,
+      "feedback": {
+        "en": "Dividing the magnitudes does not compare the shaking. Subtract them to count the steps."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The gap is $9-4=5$ steps, so the factor is $10^5=100000$. The magnitude 9 earthquake is 1,00,000 (one lakh) times stronger in amplitude."
+  },
+  "hints": [
+    {
+      "en": "Subtract the magnitudes, then write 10 to that power as an ordinary number."
+    }
+  ],
+  "tags": [
+    "richter-scale",
+    "common-logarithm",
+    "powers-of-10"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

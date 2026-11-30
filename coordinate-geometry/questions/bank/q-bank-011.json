@@ -1,0 +1,105 @@
+{
+  "id": "q-bank-011",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "quadrants-and-reflections",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each point into the quadrant where it lies."
+  },
+  "categories": [
+    {
+      "id": "q1",
+      "label": {
+        "en": "Quadrant I"
+      }
+    },
+    {
+      "id": "q2",
+      "label": {
+        "en": "Quadrant II"
+      }
+    },
+    {
+      "id": "q3",
+      "label": {
+        "en": "Quadrant III"
+      }
+    },
+    {
+      "id": "q4",
+      "label": {
+        "en": "Quadrant IV"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-7-4",
+      "text": {
+        "en": "$(7, 4)$"
+      },
+      "correctCategoryId": "q1"
+    },
+    {
+      "id": "chip-neg8-3",
+      "text": {
+        "en": "$(-8, 3)$"
+      },
+      "correctCategoryId": "q2"
+    },
+    {
+      "id": "chip-neg2-neg7",
+      "text": {
+        "en": "$(-2, -7)$"
+      },
+      "correctCategoryId": "q3"
+    },
+    {
+      "id": "chip-9-neg2",
+      "text": {
+        "en": "$(9, -2)$"
+      },
+      "correctCategoryId": "q4"
+    },
+    {
+      "id": "chip-1-9",
+      "text": {
+        "en": "$(1, 9)$"
+      },
+      "correctCategoryId": "q1"
+    },
+    {
+      "id": "chip-neg3-6",
+      "text": {
+        "en": "$(-3, 6)$"
+      },
+      "correctCategoryId": "q2"
+    }
+  ],
+  "explanation": {
+    "en": "Quadrants go anticlockwise from top right: I is $(+, +)$, II is $(-, +)$, III is $(-, -)$, and IV is $(+, -)$."
+  },
+  "hints": [
+    {
+      "en": "Look at the signs of x and y: I is $(+, +)$, II is $(-, +)$, III is $(-, -)$, IV is $(+, -)$."
+    },
+    {
+      "en": "Negative x puts a point on the left (II or III); negative y puts it below the x-axis (III or IV)."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "quadrants",
+    "signs"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

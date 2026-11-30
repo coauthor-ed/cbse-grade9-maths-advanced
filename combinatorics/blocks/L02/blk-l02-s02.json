@@ -1,0 +1,15 @@
+{
+  "_comment": "With repetition: a copy stays behind, 10^4 = 10,000 codes, then n^r.",
+  "id": "blk-l02-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-s02.md",
+  "simulation": {
+    "src": "simulations/L02/RepeatSlotsScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

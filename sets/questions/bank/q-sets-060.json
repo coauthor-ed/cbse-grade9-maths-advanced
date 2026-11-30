@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-060",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "subsets-power-set",
+  "stem": { "en": "Rohan's playlist P has 5 songs. Which set is NOT a proper subset of P?" },
+  "options": [
+    { "id": "a", "text": { "en": "The empty set" }, "isCorrect": false, "feedback": { "en": "$\\emptyset$ is a subset of every set, and it is not equal to P. So it is a proper subset." } },
+    { "id": "b", "text": { "en": "4 of the songs in P" }, "isCorrect": false, "feedback": { "en": "All 4 songs are in P, and one song of P is missing. This is a proper subset." } },
+    { "id": "c", "text": { "en": "P itself" }, "isCorrect": true },
+    { "id": "d", "text": { "en": "1 song from P" }, "isCorrect": false, "feedback": { "en": "That song is in P, and the set is smaller than P. This is a proper subset." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "A proper subset is a subset that is not the whole set. P is a subset of itself, but it is not a proper subset. The other three are subsets smaller than P, so they are proper subsets." },
+  "hints": [
+    { "en": "A proper subset must leave out at least one member." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

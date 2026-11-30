@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-002",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "ordered-pairs-cartesian-product",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "A Surat shop has 5 kurta colours and 6 dupatta borders. How many colour-border pairs can it offer?"
+  },
+  "expectedValue": 30,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 11,
+      "feedback": {
+        "en": "You added $5 + 6$. Each kurta colour pairs with all $6$ borders, so multiply: $5 \\times 6$."
+      }
+    },
+    {
+      "value": 6,
+      "feedback": {
+        "en": "That counts only the borders. Each of the $5$ colours makes $6$ pairs, giving $5 \\times 6 = 30$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Each of the $5$ kurta colours can be paired with every one of the $6$ dupatta borders."
+    },
+    {
+      "en": "Use $n(A \\times B) = n(A) \\times n(B)$."
+    }
+  ],
+  "explanation": {
+    "en": "Let $A$ be the set of $5$ kurta colours and $B$ the set of $6$ dupatta borders. The number of pairs is $n(A \\times B) = 5 \\times 6 = 30$."
+  },
+  "tags": [
+    "cartesian-product",
+    "counting"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

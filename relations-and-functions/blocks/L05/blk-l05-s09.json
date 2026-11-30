@@ -1,0 +1,15 @@
+{
+  "id": "blk-l05-s09",
+  "type": "mini-game@1",
+  "src": "simulations/L05/GraphRangeGame.js",
+  "objective": {
+    "en": "Get all four rounds right: tap the range of each graph."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:05.542Z",
+    "reviewedBy": "review-bar"
+  }
+}

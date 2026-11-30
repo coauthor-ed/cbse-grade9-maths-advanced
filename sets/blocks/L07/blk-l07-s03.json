@@ -1,0 +1,31 @@
+{
+  "id": "blk-l07-s03",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L07/blk-l07-s03.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Infinite, because the decimal expansion never ends"
+    },
+    {
+      "id": "b",
+      "text": "Finite, because there are only ten digits"
+    },
+    {
+      "id": "c",
+      "text": "Not a set, because nobody can write down all of the digits"
+    },
+    {
+      "id": "d",
+      "text": "Empty, because √2 has no exact decimal form"
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

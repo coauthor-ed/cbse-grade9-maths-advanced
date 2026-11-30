@@ -1,0 +1,76 @@
+{
+  "id": "les-08",
+  "lessonId": "les-08",
+  "type": "lesson",
+  "title": {
+    "en": "Groups inside groups"
+  },
+  "chapterId": "kemh1-ch1",
+  "episode": "Say it exactly",
+  "blocks": [
+    {
+      "blockRef": "blocks/L08/blk-l08-s01.json"
+    },
+    {
+      "blockRef": "questions/L08/q-l08-s01.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s02.json"
+    },
+    {
+      "blockRef": "questions/L08/q-l08-s02.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s02b.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s03.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s04.json"
+    },
+    {
+      "blockRef": "questions/L08/q-l08-s04.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s05.json"
+    },
+    {
+      "blockRef": "questions/L08/q-l08-s05.json"
+    },
+    {
+      "blockRef": "questions/L08/q-l08-s07.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s06.json"
+    },
+    {
+      "blockRef": "questions/L08/q-l08-s06.json"
+    },
+    {
+      "blockRef": "questions/L08/q-l08-s06b.json"
+    },
+    {
+      "blockRef": "questions/L08/q-l08-s08.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s06c.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s07.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-a01.json"
+    },
+    {
+      "blockRef": "blocks/L08/blk-l08-s08.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

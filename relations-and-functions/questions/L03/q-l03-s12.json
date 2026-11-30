@@ -1,0 +1,74 @@
+{
+  "id": "q-l03-s12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$A = \\{1, 2, 3\\}$ and $B = \\{a, b, c, d\\}$. Which of these relations from A to B is a function?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\{(1, a), (1, b), (2, c), (3, d)\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "1 has two images, a and b."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\{(1, a), (2, c)\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "3 has no image: it is not a first element of any pair."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\{(1, a), (2, a), (3, a)\\}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Each of 1, 2 and 3 has one image. Sharing the image a is allowed."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "None of these"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One of them gives each element of A exactly one image. Read the first elements of each."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Read the first elements of each relation. In the first, 1 comes twice. In the second, 3 never comes. In the third, 1, 2 and 3 each come once, so it is a function, even though all three share the image a."
+  },
+  "hints": [
+    {
+      "en": "List the first elements of each relation."
+    },
+    {
+      "en": "A function uses every element of A once as a first element: 1, 2 and 3, each once."
+    }
+  ],
+  "tags": [
+    "functions",
+    "roster-test"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:56.424Z",
+    "reviewedBy": "review-bar"
+  },
+  "practice": "daily"
+}

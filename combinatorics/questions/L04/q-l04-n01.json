@@ -1,0 +1,164 @@
+{
+  "_comment": "Ex 9: n!/(n-2)! = 42, first line worked (prefill 1). The engine judges the factorial line (n(n-1) = 42 implies; n = 7 drops -6 as a restrict step). 21 x 2 is a true move. Reason chip step 2 = after the next-door line.",
+  "id": "q-l04-n01",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "find-n",
+    "faded-example"
+  ],
+  "stem": {
+    "en": "Find $n$ if $\\frac{n!}{(n-2)!} = 42$. The first line is worked for you."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "n"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find n"
+      },
+      "start": "\\frac{n!}{(n-2)!}=42",
+      "prefill": 1,
+      "goal": {
+        "latex": "n=7"
+      },
+      "maxSteps": 5,
+      "modelSolution": [
+        "n(n-1)=42",
+        "n(n-1)=7\\times 6",
+        "n=7"
+      ],
+      "moves": [
+        [],
+        [
+          {
+            "label": {
+              "en": "Write 42 as two next-door numbers"
+            },
+            "result": "n(n-1)=7\\times 6",
+            "correct": true,
+            "why": {
+              "en": "n and n - 1 differ by 1, and 7 x 6 = 42."
+            }
+          },
+          {
+            "label": {
+              "en": "Write 42 as 21 x 2"
+            },
+            "result": "n(n-1)=21\\times 2",
+            "correct": false,
+            "why": {
+              "en": "That is true, but 21 and 2 are not next-door numbers."
+            }
+          },
+          {
+            "label": {
+              "en": "Divide 42 by 2"
+            },
+            "result": "n(n-1)=21",
+            "correct": false,
+            "why": {
+              "en": "The left side was not halved, so this line is not true."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Match the bigger numbers"
+            },
+            "result": "n=7",
+            "correct": true,
+            "why": {
+              "en": "n is the bigger of the two."
+            }
+          },
+          {
+            "label": {
+              "en": "Match the smaller numbers"
+            },
+            "result": "n=6",
+            "correct": false,
+            "why": {
+              "en": "n - 1 is the smaller one, so n - 1 = 6 and n = 7."
+            }
+          }
+        ]
+      ],
+      "reasons": [
+        {
+          "step": 2,
+          "kind": "other",
+          "ask": {
+            "en": "Why is there only one answer?"
+          },
+          "options": [
+            {
+              "label": {
+                "en": "n must be a whole number of at least 2"
+              },
+              "right": true
+            },
+            {
+              "label": {
+                "en": "n(n - 1) = 42 has one root"
+              },
+              "why": {
+                "en": "It also has n = -6, but a factorial needs a whole number."
+              }
+            }
+          ],
+          "good": {
+            "en": "Yes. n = -6 has no factorial."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "latex": "n=6",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "n - 1 is the smaller number, so n = 7."
+          }
+        },
+        {
+          "latex": "n=21",
+          "mistakeId": "factorial-split",
+          "why": {
+            "en": "n!/(n-2)! is n(n-1), not n/2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Two whole numbers next to each other multiply to 42."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Which of them is n?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The $(n-2)!$ cancels, so $n(n-1) = 42 = 7 \\times 6$ and $n = 7$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

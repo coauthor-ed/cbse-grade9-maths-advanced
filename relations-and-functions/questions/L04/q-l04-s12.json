@@ -1,0 +1,75 @@
+{
+  "id": "q-l04-s12",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "f(x) = 5 for every real number x. What are the domain and the range of f?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Domain {5}, range all real numbers"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Domain and range are swapped. Every real number has an image, and every image is 5."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Domain and range: all real numbers"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Every image is 5, so the range has only one element."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Domain and range: both {5}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Every real number x has an image, so the domain is all real numbers."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Domain all real numbers, range {5}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Every x has an image, and every image is 5."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "f gives an image to every real number, so the domain is all real numbers. Every image is 5: the graph is the horizontal line y = 5, and its projection on the y-axis is the single point (0, 5). So the range is {5}."
+  },
+  "hints": [
+    {
+      "en": "Which numbers x have an image?"
+    },
+    {
+      "en": "What images does f give?"
+    }
+  ],
+  "tags": [
+    "graphs",
+    "constant-function",
+    "range"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:00.870Z",
+    "reviewedBy": "review-bar"
+  }
+}

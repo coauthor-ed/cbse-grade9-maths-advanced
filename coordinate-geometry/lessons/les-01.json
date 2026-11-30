@@ -1,0 +1,63 @@
+{
+  "id": "les-01",
+  "lessonId": "les-01",
+  "type": "lesson",
+  "title": {
+    "en": "The coordinate plane: two numbers for a point"
+  },
+  "chapterId": "iemh1-ch1",
+  "topicIds": [
+    "coordinate-system-definition",
+    "two-dimensional-space"
+  ],
+  "blocks": [
+    {
+      "blockRef": "blocks/L01/blk-l01-s01.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s02.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s03.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s01.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s05.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s06.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s03.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s07.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s02.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-n01.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s04.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s09.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s08.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-s05.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

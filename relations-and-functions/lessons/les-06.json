@@ -1,0 +1,63 @@
+{
+  "id": "les-06",
+  "lessonId": "les-06",
+  "type": "lesson",
+  "title": {
+    "en": "Moving a graph"
+  },
+  "chapterId": "relations-and-functions/ch1",
+  "flow": {},
+  "blocks": [
+    {
+      "blockRef": "blocks/L06/blk-l06-s01.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s02.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s03.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s11.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s04.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s12.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s05.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n01.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s06.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n02.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s13.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s14.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s08b.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s08.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s09.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:10.390Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-010",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "quadrants-and-reflections",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Point $T$ is shown in quadrant III. What are the coordinates of its reflection across the origin?"
+  },
+  "graph": {
+    "points": [
+      {
+        "x": -4,
+        "y": -5,
+        "label": "T"
+      }
+    ],
+    "xDomain": [
+      -6,
+      6
+    ],
+    "yDomain": [
+      -6,
+      6
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "A coordinate plane showing point T at (-4, -5) in quadrant III."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$(-4, 5)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This flips only y, which is a reflection across the x-axis. Across the origin, both x and y change sign."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$(4, -5)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This flips only x, which is a reflection across the y-axis. Across the origin, both x and y change sign."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$(5, 4)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both signs flip, but x and y do not swap places. $(-4, -5)$ reflects to $(4, 5)$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$(4, 5)$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $T$ is at $(-4, -5)$, and reflecting across the origin flips both signs to $(4, 5)$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Point $T$ sits at $(-4, -5)$. Reflecting across the origin changes the signs of both x and y, giving $(4, 5)$."
+  },
+  "hints": [
+    {
+      "en": "Read the coordinates of $T$ from the graph first by counting units left and units down."
+    },
+    {
+      "en": "Reflecting across the origin changes the sign of both x and y."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "reflection",
+    "origin"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

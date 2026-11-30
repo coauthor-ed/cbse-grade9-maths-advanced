@@ -1,0 +1,128 @@
+{
+  "id": "q-bank-032",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "slope-of-a-line",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A beam of light starts at $P(5, 1)$ and hits a wall stretching from $A(2, 7)$ to $B(8, 10)$ in quadrant I. Find the complete set of possible slopes $m$ for this beam."
+  },
+  "graph": {
+    "points": [
+      {
+        "x": 5,
+        "y": 1,
+        "label": "P"
+      },
+      {
+        "x": 2,
+        "y": 7,
+        "label": "A"
+      },
+      {
+        "x": 8,
+        "y": 10,
+        "label": "B"
+      }
+    ],
+    "xDomain": [
+      0,
+      10
+    ],
+    "yDomain": [
+      0,
+      12
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Points P(5, 1), A(2, 7), and B(8, 10) in quadrant I."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$-2 \\le m \\le 3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This takes the values between $-2$ and $3$, missing that the line swings past the vertical $x = 5$ between $PA$ and $PB$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$m < -2$ or $m > 3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Endpoints $A$ and $B$ belong to the segment, so the boundary slopes $-2$ and $3$ are both included."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$m = \\frac{1}{2}$ only"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$\\frac{1}{2}$ is the slope of segment $AB$ itself, whereas our line passes through $P(5, 1)$ and any point on $AB$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$m \\le -2$ or $m \\ge 3$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. From $PA$ ($m = -2$) to the vertical $x = 5$ gives $m \\le -2$, and from $x = 5$ to $PB$ ($m = 3$) gives $m \\ge 3$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Slope $PA$ is $\\frac{7 - 1}{2 - 5} = -2$ and slope $PB$ is $\\frac{10 - 1}{8 - 5} = 3$. Because $x_P = 5$ lies between $2$ and $8$, moving the crossing point along $AB$ passes through the vertical line $x = 5$, giving $m \\le -2$ or $m \\ge 3$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-032-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-032-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-032-s03.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-032-s04.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "First compute the slope of $PA$ and the slope of $PB$."
+    },
+    {
+      "en": "Notice that $x = 5$ lies between $x = 2$ and $x = 8$. What happens to $\\frac{y - 1}{x - 5}$ as $x$ gets close to $5$ from each side?"
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "range",
+    "olympiad"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 240,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

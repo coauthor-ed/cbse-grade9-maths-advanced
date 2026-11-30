@@ -1,0 +1,102 @@
+{
+  "_comment": "Ex 17 + its Think: thousands digit 7, 8 or 9. (a) 3 x 5P3 = 180; (b) 3 x 6^3 = 648. Stake first, no plan (two needs in one item).",
+  "id": "q-l05-c03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation",
+    "restricted-place"
+  ],
+  "stem": {
+    "en": "4-digit numbers greater than 7000 are made from the digits 2, 3, 5, 7, 8 and 9. (a) How many are there if no digit is repeated? (b) How many if digits may be repeated?"
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Two counts"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "\\text{(a) no repeats}",
+          "answer": "180"
+        },
+        {
+          "id": "b",
+          "label": "\\text{(b) repeats allowed}",
+          "answer": "648"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "a",
+          "value": "360",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "That counts every order of 4 of the 6 digits, and some start with 2, 3 or 5. Fill the thousands place first."
+          }
+        },
+        {
+          "slot": "a",
+          "value": "60",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "That is for one thousands digit. There are 3: 7, 8 and 9."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "1296",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "Some of those start with 2, 3 or 5. The thousands place still has only 3 choices."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "180",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That bans repeats. Here the other three places keep all 6 digits."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "a",
+          "strategy": {
+            "en": "Which digits can go in the thousands place?"
+          }
+        },
+        {
+          "slot": "a",
+          "strategy": {
+            "en": "Fill the thousands place first, then arrange 3 of the 5 digits left."
+          }
+        },
+        {
+          "slot": "b",
+          "strategy": {
+            "en": "With repeats, how many choices does each of the last three places have?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "(a) The thousands digit is 7, 8 or 9, and the other three places take ${}^{5}P_{3} = 60$ orders, so there are $3 \\times 60 = 180$. (b) With repeats, each of the last three places has 6 choices: $3 \\times 6^3 = 648$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

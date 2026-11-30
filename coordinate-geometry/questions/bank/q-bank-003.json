@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-003",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "cartesian-plane-ordered-pairs",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On a Pune school fair grid, a book stall is 8 units right of the y-axis and 5 units above the x-axis. Find its ordinate."
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 8,
+      "feedback": {
+        "en": "$8$ is the abscissa (distance right of the y-axis). The ordinate is the height above the x-axis, which is $5$."
+      }
+    },
+    {
+      "value": 13,
+      "feedback": {
+        "en": "Do not add the two distances. The ordinate is only the vertical distance above the x-axis, which is $5$."
+      }
+    },
+    {
+      "value": 3,
+      "feedback": {
+        "en": "Do not subtract the two numbers. The ordinate is the vertical height above the x-axis, which is $5$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The ordinate is the y-coordinate, which measures how far above the x-axis a point lies. Here the book stall is $5$ units up, so its ordinate is $5$."
+  },
+  "hints": [
+    {
+      "en": "Ordinate is another name for the y-coordinate."
+    },
+    {
+      "en": "Distance above the x-axis gives the y-coordinate."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "ordinate",
+    "cartesian-plane"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

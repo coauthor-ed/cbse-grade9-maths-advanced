@@ -1,0 +1,100 @@
+{
+  "id": "q-l06-n01",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $\\log_5(25\\sqrt5)$: call it $x$, so $\\log_5(25\\sqrt5)=x$. Write one move on each line."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Write the working"
+      },
+      "start": "\\log_5(25\\sqrt{5})=x",
+      "goal": {
+        "latex": "x=\\frac{5}{2}"
+      },
+      "modelSolution": [
+        "\\log_5(5^2\\times5^{\\frac{1}{2}})=x",
+        "\\log_5 5^{\\frac{5}{2}}=x",
+        "\\frac{5}{2}\\log_5 5=x",
+        "x=\\frac{5}{2}"
+      ],
+      "mistakes": [
+        {
+          "latex": "x=3",
+          "why": {
+            "en": "$\\sqrt5$ is $5^{\\frac12}$, half a step, not a whole step: $2+\\frac12=\\frac52$."
+          }
+        },
+        {
+          "latex": "x=1",
+          "why": {
+            "en": "When powers of 5 multiply, their exponents add: $2+\\frac12=\\frac52$, not $2\\times\\frac12$."
+          }
+        },
+        {
+          "latex": "x=\\frac{25}{2}",
+          "why": {
+            "en": "$\\log_5 5=1$, because the base sits at step 1: $\\frac52\\times1=\\frac52$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Write 25 and $\\sqrt5$ as powers of 5."
+          },
+          "template": "\\log_5(5^{\\placeholder{}}\\times5^{\\placeholder{}})=x"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Multiplying powers of the same base adds the exponents."
+          },
+          "template": "\\log_5 5^{\\placeholder{}}=x"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Power rule: bring the exponent down in front of the log."
+          },
+          "template": "\\placeholder{}\\log_5 5=x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "5 is the base, so $\\log_5 5=1$."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "$25\\sqrt5=5^2\\times5^{\\frac12}=5^{\\frac52}$, so $\\log_5(25\\sqrt5)=\\frac52\\log_5 5=\\frac52$."
+  },
+  "tags": [
+    "power-rule",
+    "fractional-power",
+    "base-5"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

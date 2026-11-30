@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-045",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "power-rule-and-change-of-base",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Decide whether each statement is true or false."
+  },
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "The expressions $\\log_a(M^k)$ and $(\\log_a M)^k$ are identical for all positive $M$."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "The power rule states that $\\log_a(M^k) = k\\log_a M$ for any base $a > 0, a \\neq 1$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "$\\log_{27} 9 = \\frac{\\log_3 9}{\\log_3 27} = \\frac{2}{3}$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "$\\log_2(8^2) = 9$."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Statement 1 is false: in $\\log_a(M^k)$ only $M$ is raised to the power, while $(\\log_a M)^k$ raises the whole log to the power $k$. Statement 2 is true: it is the power rule. Statement 3 is true: change to base 3, then $\\log_3 9 = 2$ and $\\log_3 27 = 3$. Statement 4 is false: $\\log_2(8^2) = 2\\log_2 8 = 2 \\times 3 = 6$, not $3^2$."
+  },
+  "hints": [
+    {
+      "en": "Notice where the exponent sits: on the number inside, or on the whole log."
+    },
+    {
+      "en": "Change of base: $\\log_a M = \\frac{\\log_b M}{\\log_b a}$."
+    }
+  ],
+  "tags": [
+    "power-rule",
+    "change-of-base",
+    "notation-distinction"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "_comment": "Expansion rule recognition for 9! = 9 x 8 x 7!; key at b.",
+  "id": "q-bank-021",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorials-and-simplification",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 30,
+  "tags": [
+    "factorial",
+    "expansion-rule"
+  ],
+  "stem": {
+    "en": "Which expression is equal to $9!$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$9 \\times 8 \\times 7$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That stops at $7$ without a factorial sign, so $6!$ is missing."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$9 \\times 8 \\times 7!$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$9! \\times 8!$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The factorial sign belongs only on the last number, not on $9$ as well."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$9 \\times 8! \\times 7!$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Placing a factorial sign on both $8$ and $7$ repeats $7!$ and extra factors."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "You can stop expanding a factorial at any step by putting the $!$ sign on the last number."
+    }
+  ],
+  "explanation": {
+    "en": "By the expansion rule, $9! = 9 \\times 8 \\times 7!$, because $7!$ stands for all remaining factors from $7$ down to $1$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

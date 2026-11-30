@@ -1,0 +1,19 @@
+{
+  "id": "blk-l07-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07/blk-l07-s05.md",
+  "mathColors": {
+    "A": "var(--sim-series-1-ink)",
+    "B": "var(--sim-series-4-ink)"
+  },
+  "simulation": {
+    "src": "simulations/L07/ListPrinterScene-empty.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

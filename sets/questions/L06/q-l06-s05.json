@@ -1,0 +1,73 @@
+{
+  "id": "q-l06-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Which set-builder rule picks out exactly the set {1, 3, 5, 7, 9, 11}?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{x | x is an odd natural number less than 11}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That rule stops at 9, so it loses 11."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{x | x is a prime number less than 12}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The primes below 12 are 2, 3, 5, 7 and 11, so 1 and 9 are missing and 2 is extra."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{x | x is a natural number less than 13}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That rule also holds the even numbers 2, 4, 6, 8, 10 and 12."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{x | x is an odd natural number less than 13}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: the odd natural numbers below 13 are 1, 3, 5, 7, 9 and 11, and no others."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The bar is read as \"such that\": the rule must hold for every member of the set and for no number outside it. Being odd and less than 13 gives exactly these six numbers."
+  },
+  "hints": [
+    {
+      "en": "Test each rule on one number that is in the set and on one that is not. It must fail every number outside."
+    },
+    {
+      "en": "11 has to stay in, and 1 and 9 have to stay in too, so look at what the six numbers share."
+    }
+  ],
+  "tags": [
+    "sets",
+    "set-builder"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

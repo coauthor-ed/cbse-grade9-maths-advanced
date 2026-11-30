@@ -1,0 +1,12 @@
+{
+  "_comment": "Worked solution for the hard question q-l07-s07b (36^4 - 26^4 = 1,222,640); reached only through that question's explanationSlide, never part of the lesson flow.",
+  "id": "exp-q-l07-s07b",
+  "type": "content-block@1",
+  "markdownRef": "explanations/L07/exp-q-l07-s07b.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

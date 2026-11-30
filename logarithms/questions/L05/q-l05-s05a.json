@@ -1,0 +1,98 @@
+{
+  "id": "q-l05-s05a",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $3-\\log_2 5$ as a single log $\\log_2 x$ (base 2), and find $x$. Write one move on each line."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Write the working"
+      },
+      "start": "3-\\log_2 5=\\log_2 x",
+      "goal": {
+        "latex": "x=\\frac{8}{5}"
+      },
+      "modelSolution": [
+        "\\log_2 8-\\log_2 5=\\log_2 x",
+        "\\log_2\\frac{8}{5}=\\log_2 x",
+        "x=\\frac{8}{5}"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log_2 3-\\log_2 5=\\log_2 x",
+          "why": {
+            "en": "The plain 3 is three steps of the times-2 ruler: $3=\\log_2 8$, because $2^3=8$."
+          }
+        },
+        {
+          "latex": "x=\\frac{3}{5}",
+          "why": {
+            "en": "The plain 3 is $\\log_2 8$, not $\\log_2 3$, so the top number is 8."
+          }
+        },
+        {
+          "latex": "x=\\frac{5}{8}",
+          "why": {
+            "en": "The number from the plain 3 is on top: $\\log_2 8-\\log_2 5=\\log_2\\frac85$."
+          }
+        },
+        {
+          "latex": "x=3",
+          "why": {
+            "en": "Subtracting logs divides the numbers: $\\frac85$, not $8-5$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Write the plain number 3 as a log with base 2. Which number sits at step 3?"
+          },
+          "template": "\\log_2\\placeholder{}-\\log_2 5=\\log_2 x"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Subtracting logs divides the numbers inside."
+          },
+          "template": "\\log_2\\frac{\\placeholder{}}{\\placeholder{}}=\\log_2 x"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "The same step on the same ruler is the same number."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "$3=\\log_2 8$, because $2^3=8$. So $3-\\log_2 5=\\log_2 8-\\log_2 5=\\log_2\\frac85$, and $x=\\frac85$."
+  },
+  "tags": [
+    "single-log",
+    "plain-number-as-log",
+    "base-2"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

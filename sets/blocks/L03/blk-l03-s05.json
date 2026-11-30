@@ -1,0 +1,20 @@
+{
+  "id": "blk-l03-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s05.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L03/DeMorganScene-union.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  },
+  "mathColors": {
+    "A": "var(--sim-series-1-ink)",
+    "B": "var(--sim-series-4-ink)"
+  }
+}

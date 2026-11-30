@@ -1,0 +1,103 @@
+{
+  "_comment": "Tree of 2 shirts and 3 trousers. Three asks (beats s1, s2, a1, a2, a3, s3) lead to the multiplication rule; s3 recalls the s01 predict.",
+  "id": "blk-l01-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01/blk-l01-s02.md",
+  "simulation": {
+    "src": "simulations/L01/TreeBuilderScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "s2",
+      "ask": {
+        "en": "How many ends does the tree have?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "5"
+          },
+          "reply": {
+            "en": "Count along the ends again. Each of the 2 shirts has 3 ends of its own."
+          },
+          "tag": "add-for-multiply"
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "6"
+          },
+          "reply": {
+            "en": "Yes. Each end is one outfit, so there are 6 outfits."
+          }
+        }
+      ],
+      "then": "same"
+    },
+    {
+      "id": "a2",
+      "after": "s2",
+      "ask": {
+        "en": "Why are there more ends than 2 + 3?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "There are more trousers than shirts"
+          },
+          "reply": {
+            "en": "That is true, but it is not the reason. With 4 shirts and 3 trousers the ends would still be more than 4 + 3."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "Each shirt goes with every one of the trousers"
+          },
+          "reply": {
+            "en": "Yes. The three trousers are counted again for each shirt."
+          }
+        }
+      ],
+      "then": "same"
+    },
+    {
+      "id": "a3",
+      "after": "s2",
+      "ask": {
+        "en": "So what do we do with the two counts?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "Multiply them"
+          },
+          "reply": {
+            "en": "Yes. Two groups of three ends is 2 times 3."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "Add them"
+          },
+          "reply": {
+            "en": "Adding counts single things to wear. An outfit needs one of each."
+          },
+          "tag": "add-for-multiply"
+        }
+      ],
+      "then": "same"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Refutation of 1320, part 2: six orders, one committee. Back to the question.",
+  "id": "blk-l06-d2",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-d2.md",
+  "simulation": {
+    "src": "simulations/L06/DetourPileScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

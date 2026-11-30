@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-049",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graph-transformations",
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each equation by how its graph shifts from $y = x^2$ or $y = |x|$."
+  },
+  "categories": [
+    {
+      "id": "cat-up",
+      "label": {
+        "en": "Shifted up"
+      }
+    },
+    {
+      "id": "cat-left",
+      "label": {
+        "en": "Shifted left"
+      }
+    },
+    {
+      "id": "cat-right",
+      "label": {
+        "en": "Shifted right"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "$y = x^2 + 4$"
+      },
+      "correctCategoryId": "cat-up"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "$y = |x| + 3$"
+      },
+      "correctCategoryId": "cat-up"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "$y = (x + 4)^2$"
+      },
+      "correctCategoryId": "cat-left"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "$y = |x + 5|$"
+      },
+      "correctCategoryId": "cat-left"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "$y = (x - 5)^2$"
+      },
+      "correctCategoryId": "cat-right"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "$y = |x - 2|$"
+      },
+      "correctCategoryId": "cat-right"
+    }
+  ],
+  "hints": [
+    {
+      "en": "A positive number added outside $x^2$ or $|x|$ shifts the graph up."
+    },
+    {
+      "en": "Inside the bracket or modulus, $+k$ ($k > 0$) shifts left and $-k$ shifts right."
+    }
+  ],
+  "explanation": {
+    "en": "Adding $+c$ outside ($x^2 + 4$, $|x| + 3$) shifts the graph up. Inside, $x + k$ ($k > 0$) shifts left, while $x - k$ shifts right."
+  },
+  "tags": [
+    "transformations",
+    "vertical-shift",
+    "horizontal-shift"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

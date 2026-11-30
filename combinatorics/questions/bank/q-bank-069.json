@@ -1,0 +1,75 @@
+{
+  "_comment": "nP2 = n(n-1) = 30 gives n = 6. Key at c.",
+  "id": "q-bank-069",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 45,
+  "tags": [
+    "permutation",
+    "formula",
+    "find-n"
+  ],
+  "stem": {
+    "en": "If ${}^{n}\\text{P}_{2} = 30$, what is $n$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "${}^{5}\\text{P}_{2} = 5 \\times 4 = 20$, not $30$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$15$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That divides $30$ by $2$, as for ${}^{n}\\text{C}_{2}$. Here the order matters, so there is no division."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$6$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. ${}^{6}\\text{P}_{2} = 6 \\times 5 = 30$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$7$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "${}^{7}\\text{P}_{2} = 7 \\times 6 = 42$, not $30$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "Write ${}^{n}\\text{P}_{2}$ as a product of two numbers, $n$ and the number just below it."
+    }
+  ],
+  "explanation": {
+    "en": "${}^{n}\\text{P}_{2} = \\frac{n!}{(n-2)!} = n(n-1)$. We need $n(n-1) = 30$. Two neighbouring numbers with product $30$ are $6$ and $5$, so $n = 6$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

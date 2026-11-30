@@ -1,0 +1,12 @@
+{
+  "id": "exp-q-bank-018",
+  "type": "content-block@1",
+  "markdown": {
+    "en": "**Step 1 - the first area.** An equilateral triangle of side $s$ has area $\\frac{\\sqrt{3}}{4}s^2$. For $s = 12$: $\\frac{\\sqrt{3}}{4} \\times 144 = 36\\sqrt{3}\\ \\text{cm}^2$.\n\n**Step 2 - the ratio of areas.** Joining the midpoints halves every side. Area goes like $s^2$, so each new area is $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$ of the one before - not $\\frac{1}{2}$. The areas form a GP: $36\\sqrt{3}, 9\\sqrt{3}, \\frac{9}{4}\\sqrt{3}, \\ldots$ with $r = \\frac{1}{4}$.\n\n**Step 3 - the endless sum.** $S = \\frac{a}{1 - r} = \\frac{36\\sqrt{3}}{1 - \\frac{1}{4}} = \\frac{36\\sqrt{3}}{\\frac{3}{4}} = 48\\sqrt{3}\\ \\text{cm}^2$.\n\n**Check.** $48\\sqrt{3} \\approx 83.1$ and $36\\sqrt{3} \\approx 62.4$; the leftover generations $9\\sqrt{3} + 2.25\\sqrt{3} + \\ldots$ close the gap to $48\\sqrt{3}$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

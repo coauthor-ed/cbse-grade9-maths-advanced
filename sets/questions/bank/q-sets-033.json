@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-033",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "three-set-counting",
+  "stem": { "en": "Clubs A, B, C. In A and B: 10. B and C: 8. A and C: 6. All three: 4. How many students are in exactly two clubs?" },
+  "options": [
+    { "id": "a", "text": { "en": "24" }, "isCorrect": false, "feedback": { "en": "$10 + 8 + 6$ counts the 4 in all three clubs three times. They are not in exactly two." } },
+    { "id": "b", "text": { "en": "20" }, "isCorrect": false, "feedback": { "en": "The 4 sit inside each of the three pairs, so take them away from each pair." } },
+    { "id": "c", "text": { "en": "16" }, "isCorrect": false, "feedback": { "en": "The 4 are inside all three pair counts. Take them away three times, not twice." } },
+    { "id": "d", "text": { "en": "12" }, "isCorrect": true }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "Each pair count includes the 4 in the centre. A and B only: $10 - 4 = 6$. B and C only: $8 - 4 = 4$. A and C only: $6 - 4 = 2$. Exactly two: $6 + 4 + 2 = 12$." },
+  "hints": [
+    { "en": "Start from the centre: each pair count includes it." }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

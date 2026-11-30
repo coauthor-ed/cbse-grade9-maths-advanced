@@ -1,0 +1,71 @@
+{
+  "_comment": "Olympiad numeric: 4-digit even > 4000 from {0,2,3,4,5,7} without repetition = 24 + 72 = 96.",
+  "id": "q-bank-017",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "repetition-and-restricted-slots",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "tags": [
+    "restricted-first",
+    "without-repetition",
+    "casework"
+  ],
+  "stem": {
+    "en": "Use the digits 0, 2, 3, 4, 5 and 7 without repetition. How many 4-digit even numbers strictly greater than 4000 can be formed?"
+  },
+  "expectedValue": 96,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 108,
+      "feedback": {
+        "en": "That assumes 3 choices for the units place in every case. Starting with 4 uses one even digit, leaving only 2."
+      }
+    },
+    {
+      "value": 180,
+      "feedback": {
+        "en": "That counts all 4-digit numbers greater than 4000, including odd numbers."
+      }
+    },
+    {
+      "value": 72,
+      "feedback": {
+        "en": "That counts only numbers starting with 5 or 7, leaving out numbers starting with 4."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Which digits from the list can go in the thousands place so the number is greater than 4000?"
+    },
+    {
+      "en": "Split into two cases: thousands digit 4 (even) versus thousands digit 5 or 7 (odd), then count the remaining even units digits."
+    }
+  ],
+  "explanation": {
+    "en": "If the thousands digit is 4, only 0 or 2 remain for the units digit, giving $1 \\times 4 \\times 3 \\times 2 = 24$ numbers. If it is 5 or 7, all three even digits remain, giving $2 \\times 4 \\times 3 \\times 3 = 72$ numbers, or $24 + 72 = 96$ in total."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017-s03.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

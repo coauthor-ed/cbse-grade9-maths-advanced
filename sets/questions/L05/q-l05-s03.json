@@ -1,0 +1,34 @@
+{
+  "id": "q-l05-s03",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "An organisation gave certificates for origami, instrumental music and fine arts to 56 students. Every student got at least one, 4 students got all three and 6 students got exactly two. How many students got exactly one certificate?"
+  },
+  "expectedValue": 46,
+  "tolerance": 0,
+  "unit": "students",
+  "explanation": {
+    "en": "The 56 students split into three groups: 4 in the middle, 6 in the pair regions and 56 - 4 - 6 = 46 in the single regions."
+  },
+  "hints": [
+    {
+      "en": "Fill from the middle out: 56 students in total, 4 in the middle and 6 across the three pair regions."
+    },
+    {
+      "en": "Exactly one certificate means one set and no other, so it is what is left of the 56."
+    }
+  ],
+  "tags": [
+    "sets",
+    "three-sets",
+    "exactly-one"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

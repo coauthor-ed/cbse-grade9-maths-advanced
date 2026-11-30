@@ -1,0 +1,112 @@
+{
+  "id": "q-l06-n04",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $\\log_{25}125$ by taking $\\log_5$ of both sides. Call it $x$, and write one move on each line."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Write the working"
+      },
+      "start": "\\log_{25}125=x",
+      "goal": {
+        "latex": "x=\\frac{3}{2}"
+      },
+      "modelSolution": [
+        "25^x=125",
+        "\\log_5 25^x=\\log_5 125",
+        "x\\log_5 25=\\log_5 125",
+        "2x=3",
+        "x=\\frac{3}{2}"
+      ],
+      "mistakes": [
+        {
+          "latex": "x=\\frac{2}{3}",
+          "why": {
+            "en": "The log of the old base goes in the bottom: $x=\\frac{\\log_5 125}{\\log_5 25}=\\frac32$."
+          }
+        },
+        {
+          "latex": "x=5",
+          "why": {
+            "en": "Change of base divides the steps, not the numbers: $\\frac{\\log_5 125}{\\log_5 25}=\\frac32$, not $\\frac{125}{25}$."
+          }
+        },
+        {
+          "latex": "x=1",
+          "why": {
+            "en": "Change of base divides the steps; it does not subtract them: $\\frac32$, not $3-2$."
+          }
+        },
+        {
+          "latex": "25x=125",
+          "why": {
+            "en": "$25^x$ is 25 to the power $x$, not $25\\times x$. Take $\\log_5$ of both sides and use the power rule."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Rewrite the log in exponential form."
+          },
+          "template": "25^x=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Take $\\log_5$ of both sides."
+          },
+          "template": "\\log_5 25^x=\\log_5\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Power rule: the exponent $x$ comes down."
+          }
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Work out each log: 25 and 125 are powers of 5."
+          },
+          "template": "\\placeholder{}x=\\placeholder{}"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "Divide both sides by the number in front of $x$."
+          },
+          "template": "x=\\frac{\\placeholder{}}{\\placeholder{}}"
+        }
+      ],
+      "maxSteps": 8
+    }
+  ],
+  "explanation": {
+    "en": "$25^x=125$. Taking $\\log_5$ of both sides gives $x\\log_5 25=\\log_5 125$, so $2x=3$ and $x=\\frac32$. Check: $25^{\\frac32}=5^3=125$."
+  },
+  "tags": [
+    "change-of-base",
+    "power-rule"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

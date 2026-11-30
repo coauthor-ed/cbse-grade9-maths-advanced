@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-014",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "logarithmic-scales-applications",
+  "stem": {
+    "en": "A quiet room is at 40 dB. A pressure cooker whistle is 1000 times as intense. What is the level of the whistle?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "43 dB"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "1000 is 3 steps, but each step is 10 dB, not 1 dB. Three steps add 30 dB."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "30 dB"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "30 dB is how much louder the whistle is. Add it to the room's 40 dB."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "1040 dB"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "1000 is how many times as intense, not a number of decibels. Each $\\times 10$ adds 10 dB."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "70 dB"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $1000 = 10^3$ is 3 steps of 10 dB, so the level is $40 + 30 = 70$ dB."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "$1000 = 10^3$, so the whistle is 3 steps of $\\times 10$ above the room. Each step is 10 dB, so it is 30 dB louder: $40 + 30 = 70$ dB."
+  },
+  "hints": [
+    {
+      "en": "Write 1000 as a power of 10. Each factor of 10 adds 10 dB."
+    }
+  ],
+  "tags": [
+    "decibel",
+    "sound-intensity",
+    "powers-of-10"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

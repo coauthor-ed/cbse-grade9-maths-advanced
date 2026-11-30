@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-024",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "slope-of-a-line",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the slope of the line passing through $R(-1, 2)$ and $S(7, 8)$. Give your answer as a fraction."
+  },
+  "expectedValue": 0.75,
+  "tolerance": 0,
+  "answerForm": "fraction",
+  "wrongValues": [
+    {
+      "value": 1.3333,
+      "tol": 0.01,
+      "feedback": {
+        "en": "This is run over rise, $\\frac{8}{6} = \\frac{4}{3}$. Slope is rise over run: $\\frac{6}{8} = \\frac{3}{4}$."
+      }
+    },
+    {
+      "value": 1,
+      "feedback": {
+        "en": "Check the run carefully: $7 - (-1) = 7 + 1 = 8$, not $7 - 1 = 6$."
+      }
+    },
+    {
+      "value": -0.75,
+      "feedback": {
+        "en": "Subtract $R$ from $S$ in the same order top and bottom: $\\frac{8 - 2}{7 - (-1)} = \\frac{6}{8} = \\frac{3}{4}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The rise is $8 - 2 = 6$ and the run is $7 - (-1) = 8$, so $m = \\frac{6}{8} = \\frac{3}{4}$."
+  },
+  "hints": [
+    {
+      "en": "Use $m = \\frac{y_2 - y_1}{x_2 - x_1}$, keeping brackets around $-1$ when subtracting."
+    },
+    {
+      "en": "Simplify $\\frac{6}{8}$ by dividing numerator and denominator by $2$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "two-points",
+    "fraction"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

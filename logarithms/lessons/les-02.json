@@ -1,0 +1,63 @@
+{
+  "id": "les-02",
+  "lessonId": "les-02",
+  "type": "lesson",
+  "title": {
+    "en": "Real scales: earthquakes, sound, acids"
+  },
+  "chapterId": "logarithms/ch1",
+  "blocks": [
+    {
+      "blockRef": "blocks/L02/blk-l02-s01.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s02.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s03.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-n01.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s01.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s03.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s02.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s04.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-n03.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s05.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s04.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-n02.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s06.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s07.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s08.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

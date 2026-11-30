@@ -1,0 +1,52 @@
+{
+  "_comment": "Evaluate 9!/6! = 9 x 8 x 7 = 504 by expansion and cancellation.",
+  "id": "q-bank-019",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorials-and-simplification",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "factorial",
+    "factorial-simplification"
+  ],
+  "stem": {
+    "en": "Evaluate $\\frac{9!}{6!}$."
+  },
+  "expectedValue": 504,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 6,
+      "mistakeId": "factorial-split",
+      "feedback": {
+        "en": "That is $(9 - 6)! = 3!$. Expand $9!$ down to $6!$ and cancel $6!$."
+      }
+    },
+    {
+      "value": 3024,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "That is $9 \\times 8 \\times 7 \\times 6$. The $6$ is inside $6!$, so it cancels too."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Expand $9!$ down to $6!$ using the expansion rule."
+    },
+    {
+      "en": "Cancel $6!$ from the top and bottom, then multiply the remaining three numbers."
+    }
+  ],
+  "explanation": {
+    "en": "Expanding $9!$ down to $6!$ gives $\\frac{9 \\times 8 \\times 7 \\times 6!}{6!} = 9 \\times 8 \\times 7 = 504$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

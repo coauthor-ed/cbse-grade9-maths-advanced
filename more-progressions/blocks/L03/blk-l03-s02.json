@@ -1,0 +1,36 @@
+{
+  "id": "blk-l03-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L03/blk-l03-s02.md",
+  "options": [
+    {
+      "id": "b",
+      "text": "180 m"
+    },
+    {
+      "id": "c",
+      "text": "240 m"
+    },
+    {
+      "id": "d",
+      "text": "There is no limit, because it bounces forever."
+    },
+    {
+      "id": "a",
+      "text": "300 m"
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L03/BallBounceScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

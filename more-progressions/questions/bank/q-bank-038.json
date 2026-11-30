@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-038",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch8",
+  "topicId": "differences-find-sums",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The square numbers $1, 4, 9, \\dots$ have difference rows $3, 5, 7$ and $2, 2, 2$. Which formula gives the sum $S_n$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$C(n, 1) + 3 \\cdot C(n, 2) + 2 \\cdot C(n, 3)$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$3 \\cdot C(n, 1) + 3 \\cdot C(n, 2) + 2 \\cdot C(n, 3)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That reads the rows one step down: the $3$ that starts the differences row is $a$, not $b$. $b$ is the first square, $1$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$C(n, 1) + 2 \\cdot C(n, 2) + 3 \\cdot C(n, 3)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The row heads are swapped here: $a = 3$ starts the differences row and $d = 2$ starts the second row, not the other way round."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$C(n, 1) + 3 \\cdot C(n, 2)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The constant second differences ($2$ here) bring the $d \\cdot C(n, 3)$ term. Check $n = 3$: this formula gives $3 + 9 = 12$, but $1 + 4 + 9 = 14$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The rows give $b = 1$, $a = 3$, $d = 2$, so $S_n = C(n, 1) + 3 \\cdot C(n, 2) + 2 \\cdot C(n, 3)$. Check $n = 3$: $3 + 9 + 2 = 14 = 1 + 4 + 9$."
+  },
+  "hints": [
+    {
+      "en": "Read $b$, $a$, $d$ off the three rows: the series, its differences, its second differences. Then use $S_n = b \\cdot C(n, 1) + a \\cdot C(n, 2) + d \\cdot C(n, 3)$."
+    }
+  ],
+  "tags": [
+    "square-numbers",
+    "sum-formula",
+    "differences"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

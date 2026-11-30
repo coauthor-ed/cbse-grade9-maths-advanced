@@ -1,0 +1,94 @@
+{
+  "id": "les-06",
+  "lessonId": "les-06",
+  "type": "lesson",
+  "title": {
+    "en": "Picking the team"
+  },
+  "chapterId": "kemh1-ch6",
+  "topicIds": [
+    "permutations-and-combinations"
+  ],
+  "blocks": [
+    {
+      "blockRef": "questions/L06/q-l06-p01.json",
+      "fork": {
+        "on": "mistake",
+        "paths": {
+          "order-matters-confused": "detours/det-l06-order.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s01.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s02.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s03.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n01.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n02.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s04.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-c01.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s05.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-c02.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-c03.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-c04.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-b01.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s06.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n03.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-c05.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n04.json",
+      "fork": {
+        "on": "mistake",
+        "paths": {
+          "cases-overcount": "detours/det-l06-spare.json",
+          "default": null
+        },
+        "rejoin": "retry"
+      }
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s07.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s08.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

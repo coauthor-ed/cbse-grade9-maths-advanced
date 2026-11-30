@@ -1,0 +1,73 @@
+{
+  "id": "q-l03-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which statement about logarithms is true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A logarithm to base 1 is not defined."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Every step of a times-1 ruler multiplies by 1, so the ruler never leaves 1."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The base of a logarithm can be any real number, positive or negative."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A base must be positive and not 1. A negative base fails at powers like $(-2)^{\\frac12}$, which is not a real number."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The logarithm of a negative number is defined when the base is positive."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "No power of a positive base is negative, so a negative number has no place on the ruler."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\log_b a$ has a value for every real number $a$, including 0."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Steps left of 1 get closer to 0 but never reach it. So 0 and negative numbers have no place on the ruler: the argument must be positive."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A base of 1 never leaves 1 ($1^x=1$ for every $x$), so $\\log_1 5$ has no value. A negative base fails at powers like $(-2)^{\\frac12}$. No power of an allowed base is 0 or negative. So a log needs $b>0$, $b\\neq1$ and an argument $a>0$."
+  },
+  "hints": [
+    {
+      "en": "Test each claim on base 1, a negative base, and the arguments 0 and $-4$."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-1",
+    "argument",
+    "domain"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

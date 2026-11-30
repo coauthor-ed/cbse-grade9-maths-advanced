@@ -1,0 +1,15 @@
+{
+  "id": "blk-l09-s05",
+  "type": "mini-game@1",
+  "src": "simulations/L09/SameSetGameScene.js",
+  "objective": {
+    "en": "Decide five claims by filling the four-row case table for both sides, and mark every row where they disagree."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

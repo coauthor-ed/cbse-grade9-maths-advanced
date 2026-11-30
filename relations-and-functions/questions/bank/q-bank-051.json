@@ -1,0 +1,116 @@
+{
+  "id": "q-bank-051",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graph-transformations",
+  "practice": "test",
+  "estimatedTimeSec": 120,
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Compare the graphs of $g(x) = (x - 4)^2$ and $h(x) = x^2 - 4$ with $f(x) = x^2$. Describe the direction and distance of each shift, and state whether $g$ and $h$ have the same range as $f$."
+  },
+  "rubric": [
+    {
+      "id": "shift-descriptions",
+      "label": {
+        "en": "States that $g(x) = (x - 4)^2$ shifts $f$ $4$ units right and $h(x) = x^2 - 4$ shifts $f$ $4$ units down"
+      },
+      "level1": {
+        "en": "Notice where the $-4$ appears in each formula: inside the square for $g$, and outside the square for $h$."
+      },
+      "clue": {
+        "en": "Replacing $x$ with $x - 4$ shifts the graph $4$ units right, whereas subtracting $4$ from $x^2$ shifts it $4$ units down."
+      },
+      "level2Template": {
+        "en": "Compared with $f(x) = x^2$, ___."
+      },
+      "accepted": [
+        "the graph of g shifts 4 units right and the graph of h shifts 4 units down",
+        "g(x) = (x - 4)^2 shifts f by 4 units to the right while h(x) = x^2 - 4 shifts f by 4 units downward",
+        "g moves 4 units right from f and h moves 4 units below the x-axis",
+        "g is shifted 4 units right and h is shifted 4 units down"
+      ]
+    },
+    {
+      "id": "range-comparison",
+      "label": {
+        "en": "States that $g$ keeps the same range $[0, \\infty)$ as $f$, while $h$ has the shifted range $[-4, \\infty)$"
+      },
+      "level1": {
+        "en": "Check whether moving sideways or moving down changes the lowest $y$-value of the graph."
+      },
+      "clue": {
+        "en": "A horizontal shift keeps the lowest $y$-value at $0$, while a downward shift of $4$ units lowers it to $-4$."
+      },
+      "level2Template": {
+        "en": "Comparing their ranges, ___."
+      },
+      "accepted": [
+        "g has the same range [0, infinity) as f, whereas h has a different range [-4, infinity)",
+        "only g keeps the range [0, infinity) of f, while h has range [-4, infinity)",
+        "g has the same range as f ([0, infinity)), but h does not because its range is [-4, infinity)",
+        "the range of g stays [0, infinity) like f, while the range of h drops to [-4, infinity)"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Comparing the formulas"
+      },
+      "text": {
+        "en": "Both $g$ and $h$ keep the same U-shape as $f(x) = x^2$, but they shift it along different axes."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Shift directions and distances"
+      },
+      "text": {
+        "en": "Compared with $f(x) = x^2$, ___."
+      },
+      "rubricId": "shift-descriptions"
+    },
+    {
+      "eyebrow": {
+        "en": "Effect on range"
+      },
+      "text": {
+        "en": "Comparing their ranges, ___."
+      },
+      "rubricId": "range-comparison"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Identify whether $-4$ acts on $x$ before squaring or on $x^2$ after squaring."
+    },
+    {
+      "en": "Find the lowest $y$-value of each graph to compare its range with $[0, \\infty)$."
+    }
+  ],
+  "explanation": {
+    "en": "The graph of $g(x) = (x - 4)^2$ shifts $f(x) = x^2$ by $4$ units right, keeping the range $[0, \\infty)$. The graph of $h(x) = x^2 - 4$ shifts $f$ by $4$ units down, changing the range to $[-4, \\infty)$."
+  },
+  "tags": [
+    "transformations",
+    "horizontal-shift",
+    "vertical-shift",
+    "range",
+    "quadratic-function"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

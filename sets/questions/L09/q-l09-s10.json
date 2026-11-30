@@ -1,0 +1,74 @@
+{
+  "id": "q-l09-s10",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "{x | x is a natural number greater than 4 and less than 10} ∩ {x | x is a factor of 12} = ?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{5, 6, 7, 8, 9}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the first set alone. The ∩ keeps only what is also a factor of 12."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{1, 2, 3, 4, 6, 12}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the second set alone. The ∩ keeps only what is also between 4 and 10."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{6}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: the first set is {5, 6, 7, 8, 9}, the factors of 12 are {1, 2, 3, 4, 6, 12}, and only 6 is in both."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{6, 12}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "12 is a factor of 12, but it is not less than 10, so it is not in the first set."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Write each set as a list: {5, 6, 7, 8, 9} and {1, 2, 3, 4, 6, 12}. Only 6 is in both, so the intersection is {6}."
+  },
+  "hints": [
+    {
+      "en": "Write each rule as a list of members first."
+    },
+    {
+      "en": "Keep only the numbers that are on both lists."
+    }
+  ],
+  "tags": [
+    "sets",
+    "set-builder",
+    "intersection"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Zero cannot lead: 3-digit numbers ending in 5 are 9 x 10 x 1 = 90.",
+  "id": "blk-l02-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-s06.md",
+  "simulation": {
+    "src": "simulations/L02/LeadingZeroScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

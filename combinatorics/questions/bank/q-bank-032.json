@@ -1,0 +1,67 @@
+{
+  "_comment": "Olympiad numeric: ((n+2)!-(n+1)!)/n! + ((n+1)!-n!)/(n-1)! = 145 gives (n+1)^2 + n^2 = 145 -> n = 8.",
+  "id": "q-bank-032",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorial-equations-and-identities",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "tags": [
+    "factorial",
+    "factorial-fraction",
+    "factorial-equations"
+  ],
+  "stem": {
+    "en": "Find the positive integer $n \\ge 1$ satisfying $\\frac{(n+2)! - (n+1)!}{n!} + \\frac{(n+1)! - n!}{(n-1)!} = 145$."
+  },
+  "expectedValue": 8,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 9,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "$9$ is $n + 1$, the larger base in $(n + 1)^2 + n^2 = 145$. Since $9^2 + 8^2 = 145$, $n = 8$."
+      }
+    },
+    {
+      "value": 72,
+      "mistakeId": "factorial-split",
+      "feedback": {
+        "en": "Do not cancel $!$ signs across subtraction. Expand each numerator down to its denominator's factorial first."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Simplify each fraction separately by cancelling $n!$ in the first and $(n - 1)!$ in the second."
+    },
+    {
+      "en": "Rewrite the simplified equation as a sum of two consecutive squares equal to $145$."
+    }
+  ],
+  "explanation": {
+    "en": "The first fraction simplifies to $(n + 1)^2$ and the second to $n^2$, giving $(n + 1)^2 + n^2 = 145$. Since $9^2 + 8^2 = 145$ and $n \\ge 1$, we get $n = 8$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-032-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-032-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-032-s03.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

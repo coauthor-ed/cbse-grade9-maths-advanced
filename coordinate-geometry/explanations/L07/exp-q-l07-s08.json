@@ -1,0 +1,40 @@
+{
+  "id": "exp-q-l07-s08",
+  "type": "content-block@1",
+  "markdownRef": "explanations/L07/exp-q-l07-s08.md",
+  "graph": {
+    "points": [
+      {
+        "x": 3,
+        "y": 10,
+        "label": "P(3, 10)"
+      }
+    ],
+    "functions": [
+      {
+        "expression": "2*x + 4",
+        "label": "2x − y + 4 = 0"
+      },
+      {
+        "expression": "5*x/4 + 25/4",
+        "label": "5x − 4y + 25 = 0"
+      }
+    ],
+    "xDomain": [
+      -8,
+      6
+    ],
+    "yDomain": [
+      -2,
+      16
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Two lines pass through the point P at (3, 10). The steeper line 2x − y + 4 = 0 cuts the x-axis at -2 and the y-axis at 4. The less steep line 5x − 4y + 25 = 0 cuts the x-axis at -5 and the y-axis at 6.25."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

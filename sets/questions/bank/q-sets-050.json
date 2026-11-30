@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-050",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "finite-infinite-empty",
+  "stem": { "en": "Mark each statement true or false." },
+  "statements": [
+    { "id": "st1", "text": { "en": "{0} is the empty set." }, "isTrue": false },
+    { "id": "st2", "text": { "en": "$n(\\emptyset) = 0$" }, "isTrue": true },
+    { "id": "st3", "text": { "en": "$n(\\{0\\}) = 1$" }, "isTrue": true },
+    { "id": "st4", "text": { "en": "$\\{x : x \\in N, x + 4 = 2\\}$ has one member." }, "isTrue": false },
+    { "id": "st5", "text": { "en": "The grains of sand on Juhu beach form a finite set." }, "isTrue": true }
+  ],
+  "explanation": { "en": "{0} has one member, 0, so it is not empty and $n(\\{0\\}) = 1$. The empty set has no members, so $n(\\emptyset) = 0$. $x + 4 = 2$ gives $x = -2$, which is not in N, so that set is empty. The grains of sand are a huge number, but counting them would end, so the set is finite." },
+  "hints": [
+    { "en": "An empty set has no members. A set holding 0 has one member." },
+    { "en": "Finite means counting would end, even if it takes very long." }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

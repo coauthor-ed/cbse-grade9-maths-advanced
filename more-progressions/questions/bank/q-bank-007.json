@@ -1,0 +1,60 @@
+{
+  "id": "q-bank-007",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "gp-sum-n-terms",
+  "chapterId": "kemh1-ch8",
+  "practice": "weekly",
+  "stem": {
+    "en": "These steps find $3 + 12 + 48$ by the shift-and-subtract method. Put them in order."
+  },
+  "items": [
+    {
+      "id": "step-write",
+      "text": {
+        "en": "Write $S = 3 + 12 + 48$."
+      }
+    },
+    {
+      "id": "step-multiply",
+      "text": {
+        "en": "Multiply both sides by the ratio $4$: $4S = 12 + 48 + 192$."
+      }
+    },
+    {
+      "id": "step-subtract",
+      "text": {
+        "en": "Subtract the first line: $4S - S = 192 - 3$."
+      }
+    },
+    {
+      "id": "step-divide",
+      "text": {
+        "en": "Divide by $4 - 1$: $S = \\frac{189}{3} = 63$."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-write",
+    "step-multiply",
+    "step-subtract",
+    "step-divide"
+  ],
+  "explanation": {
+    "en": "Write the sum once, multiply the whole line by the ratio $4$, then subtract the first line: every shared term cancels and $3S = 192 - 3 = 189$, so $S = 63$. Check: $3 + 12 + 48 = 63$."
+  },
+  "hints": [
+    {
+      "en": "Write what you are looking for first; only then can you multiply the whole line by the ratio."
+    },
+    {
+      "en": "After subtracting, most terms cancel. What survives is the new last term and the old first term."
+    }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

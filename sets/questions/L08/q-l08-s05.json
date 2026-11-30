@@ -1,0 +1,34 @@
+{
+  "id": "q-l08-s05",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A set A has exactly 6 members. How many proper subsets does it have?"
+  },
+  "expectedValue": 63,
+  "tolerance": 0,
+  "unit": "proper subsets",
+  "explanation": {
+    "en": "A set with 6 members has 2^6 = 64 subsets in all. Exactly one of them is A itself, so the proper subsets number 64 - 1 = 63."
+  },
+  "hints": [
+    {
+      "en": "Each of the 6 members is either in a subset or out of it, on its own. Write that choice out for one member, then for all six."
+    },
+    {
+      "en": "Count every subset first, then take out the one that is not proper."
+    }
+  ],
+  "tags": [
+    "sets",
+    "power-set",
+    "proper-subset"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

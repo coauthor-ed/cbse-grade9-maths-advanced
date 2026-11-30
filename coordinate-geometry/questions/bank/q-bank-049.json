@@ -1,0 +1,299 @@
+{
+  "id": "q-bank-049",
+  "type": "math-workspace@1",
+  "_comment": "Hard two-part item: step-chain solves the axis-triangle area equation for both values of k; slots finds both slopes m = -k/5.",
+  "difficulty": "hard",
+  "topicId": "intercepts-and-general-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "The line $kx + 5y - 30 = 0$ ($k \\neq 0$) forms a right-angled triangle of area $15$ square units with the coordinate axes. Its x-intercept is $\\frac{30}{k}$ and its y-intercept is $6$, giving the area equation below. Solve for all values of $k$, then find the corresponding slopes."
+  },
+  "marks": 5,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "k"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "_comment": "Solve 1/2 * |30/k| * 6 = 15 for both positive and negative values of k.",
+      "label": {
+        "en": "Find all values of $k$"
+      },
+      "start": "\\frac{1}{2}|\\frac{30}{k}|\\cdot 6=15",
+      "goal": {
+        "latex": "k=6 \\lor k=-6"
+      },
+      "milestones": [
+        {
+          "latex": "|k|=6",
+          "label": {
+            "en": "Isolated $|k|$"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "\\frac{90}{|k|}=15",
+        "|k|=6",
+        "k=6 \\lor k=-6"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Multiply $\\frac{1}{2} \\cdot 30 \\cdot 6$ in the numerator"
+            },
+            "result": "\\frac{90}{|k|}=15",
+            "correct": true,
+            "why": {
+              "en": "$\\frac{1}{2} \\times 30 \\times 6 = 90$, and $k$ can be positive or negative so $|k|$ stays."
+            }
+          },
+          {
+            "label": {
+              "en": "Drop the absolute-value bars around $k$"
+            },
+            "result": "\\frac{90}{k}=15",
+            "correct": false,
+            "why": {
+              "en": "Dropping the bars assumes $k > 0$ and loses the negative value of $k$ that forms an equal triangle on the left."
+            }
+          },
+          {
+            "label": {
+              "en": "Forget to multiply by $6$"
+            },
+            "result": "\\frac{15}{|k|}=15",
+            "correct": false,
+            "why": {
+              "en": "Both base $|\\frac{30}{k}|$ and height $6$ enter the triangle area $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Multiply by $|k|$ and divide by $15$"
+            },
+            "result": "|k|=6",
+            "correct": true,
+            "why": {
+              "en": "$90 = 15|k|$ gives $|k| = \\frac{90}{15} = 6$."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract $15$ instead of dividing"
+            },
+            "result": "|k|=75",
+            "correct": false,
+            "why": {
+              "en": "From $90 = 15|k|$, divide both sides by $15$, do not subtract $15$."
+            }
+          },
+          {
+            "label": {
+              "en": "Invert the fraction to $\\frac{15}{90}$"
+            },
+            "result": "|k|=\\frac{1}{6}",
+            "correct": false,
+            "why": {
+              "en": "$\\frac{90}{|k|} = 15$ means $|k| = \\frac{90}{15} = 6$, not $\\frac{15}{90}$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Write both signs for $|k| = 6$"
+            },
+            "result": "k=6 \\lor k=-6",
+            "correct": true,
+            "why": {
+              "en": "Both $6$ and $-6$ have absolute value $6$, so $k = 6$ or $k = -6$."
+            }
+          },
+          {
+            "label": {
+              "en": "Keep only the positive value"
+            },
+            "result": "k=6",
+            "correct": false,
+            "why": {
+              "en": "$k = -6$ also gives a right triangle of area $15$ in Quadrant II."
+            }
+          },
+          {
+            "label": {
+              "en": "Keep only the negative value"
+            },
+            "result": "k=-6",
+            "correct": false,
+            "why": {
+              "en": "$k = 6$ also gives a right triangle of area $15$ in Quadrant I."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "\\frac{180}{|k|}=15",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Remember the $\\frac{1}{2}$ in triangle area: $\\frac{1}{2} \\times 30 \\times 6 = 90$, not $180$."
+          }
+        },
+        {
+          "latex": "k=6",
+          "mistakeId": "drop-root",
+          "why": {
+            "en": "$k = -6$ also gives $|k| = 6$ and a triangle of area $15$. Keep both values."
+          }
+        },
+        {
+          "latex": "k=-6",
+          "mistakeId": "drop-root",
+          "why": {
+            "en": "$k = 6$ also gives $|k| = 6$ and a triangle of area $15$. Keep both values."
+          }
+        },
+        {
+          "latex": "|k|=15",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Divide $90$ by $15$ carefully: $\\frac{90}{15} = 6$, not $15$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Simplify $\\frac{1}{2} \\cdot 30 \\cdot 6$ in the numerator while keeping $|k|$ in the denominator."
+          },
+          "template": "\\frac{\\placeholder{}}{|k|}=15"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Multiply both sides by $|k|$, then divide by $15$."
+          },
+          "template": "|k|=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "An absolute value equals $6$ for both a positive and a negative value of $k$."
+          },
+          "template": "k=\\placeholder{}\\lor k=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "_comment": "Compute m = -k/5 for k = 6 and k = -6.",
+      "label": {
+        "en": "Corresponding slopes ($m = -\\frac{k}{5}$)"
+      },
+      "slots": [
+        {
+          "id": "m_pos",
+          "label": "m\\text{ for }k>0",
+          "answer": "-\\frac{6}{5}",
+          "check": "equivalent"
+        },
+        {
+          "id": "m_neg",
+          "label": "m\\text{ for }k<0",
+          "answer": "\\frac{6}{5}",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "m_pos",
+          "value": "\\frac{6}{5}",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "In $Ax + By + C = 0$, slope is $-\\frac{A}{B} = -\\frac{k}{5}$. For $k = 6$, $m = -\\frac{6}{5}$."
+          }
+        },
+        {
+          "slot": "m_pos",
+          "value": "-\\frac{5}{6}",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "The slope is $-\\frac{A}{B} = -\\frac{k}{5}$, not $-\\frac{B}{A}$."
+          }
+        },
+        {
+          "slot": "m_neg",
+          "value": "-\\frac{6}{5}",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "When $k = -6$, $m = -\\frac{-6}{5} = \\frac{6}{5}$."
+          }
+        },
+        {
+          "slot": "m_neg",
+          "value": "\\frac{5}{6}",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Put $A = k$ in the numerator and $B = 5$ in the denominator: $m = -\\frac{-6}{5} = \\frac{6}{5}$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "m_pos",
+          "strategy": {
+            "en": "Substitute the positive value of $k$ from Part 1 into $m = -\\frac{A}{B} = -\\frac{k}{5}$."
+          }
+        },
+        {
+          "slot": "m_neg",
+          "strategy": {
+            "en": "Substitute the negative value of $k$ from Part 1 into $m = -\\frac{k}{5}$, watching the double minus sign."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The triangle area is $\\frac{1}{2}\\left|\\frac{30}{k}\\right|\\cdot 6 = \\frac{90}{|k|} = 15$, so $|k| = 6$ and $k = 6$ or $k = -6$. Using $m = -\\frac{k}{5}$ gives slopes $-\\frac{6}{5}$ and $\\frac{6}{5}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-049-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-049-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-049-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "intercepts",
+    "triangle-area"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 240,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

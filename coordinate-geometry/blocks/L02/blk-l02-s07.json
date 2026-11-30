@@ -1,0 +1,14 @@
+{
+  "id": "blk-l02-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L02/TrapHideGame.js",
+  "objective": {
+    "en": "Place the point from its clues: its distance from each axis gives the sizes, and its quadrant gives the signs."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

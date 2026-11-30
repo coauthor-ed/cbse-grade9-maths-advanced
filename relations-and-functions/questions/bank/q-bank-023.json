@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-023",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "functions-and-rules",
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "assertion": {
+    "en": "The relation $R = \\{(-2, 4), (2, 4)\\}$ from $A = \\{-2, 2\\}$ to $B = \\{4, 5\\}$ is not a function."
+  },
+  "reason": {
+    "en": "Every element of $A$ has exactly one image in $B$, and different elements of $A$ may share the same image."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is false: $-2$ and $2$ each have exactly one image, so $R$ is a function."
+    },
+    "b": {
+      "en": "The Assertion is false: sharing the image $4$ and leaving $5$ unused do not prevent $R$ from being a function."
+    },
+    "c": {
+      "en": "It is the other way round: the Assertion is false and the Reason is true."
+    }
+  },
+  "hints": [
+    {
+      "en": "Check separately whether each element of $A = \\{-2, 2\\}$ has a single image in $B$."
+    },
+    {
+      "en": "Ask whether sharing an image or leaving an element of $B$ unused breaks the function definition."
+    }
+  ],
+  "explanation": {
+    "en": "In $R = \\{(-2, 4), (2, 4)\\}$, both $-2$ and $2$ have unique image $4$, and $5 \\in B$ needs no pre-image. Thus $R$ is a function, making the Assertion false while the Reason is true."
+  },
+  "tags": [
+    "functions",
+    "many-to-one",
+    "codomain"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

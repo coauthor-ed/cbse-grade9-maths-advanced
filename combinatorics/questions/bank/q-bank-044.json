@@ -1,0 +1,50 @@
+{
+  "_comment": "Easy daily numeric: two-group AND combination 5C2 x 4C2 = 10 x 6 = 60.",
+  "id": "q-bank-044",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "combination",
+    "multiplication-rule"
+  ],
+  "stem": {
+    "en": "From 5 tabla and 4 sitar players, how many unordered groups of 2 tabla and 2 sitar players can be chosen?"
+  },
+  "expectedValue": 60,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 16,
+      "feedback": {
+        "en": "You added ${}^{5}\\text{C}_{2} + {}^{4}\\text{C}_{2} = 10 + 6$. Both instrument groups are chosen together, so multiply."
+      }
+    },
+    {
+      "value": 240,
+      "feedback": {
+        "en": "That uses permutations (${}^{5}\\text{P}_{2} \\times {}^{4}\\text{P}_{2}$). Order inside an unordered group does not matter."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Count the ways to choose 2 tabla players and 2 sitar players separately."
+    },
+    {
+      "en": "Both instrument groups are in the same group, so multiply the two counts."
+    }
+  ],
+  "explanation": {
+    "en": "Choose $2$ of $5$ tabla players in ${}^{5}\\text{C}_{2} = 10$ ways and $2$ of $4$ sitar players in ${}^{4}\\text{C}_{2} = 6$ ways. Multiply them: $10 \\times 6 = 60$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-027",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "slope-of-a-line",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Lines $L_1$ and $L_2$ pass through $O$ at $25^\\circ$ and $70^\\circ$ to the positive x-axis. Which line is steeper, and why?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$L_1$, smaller acute angle"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A smaller angle with the positive x-axis keeps the line flatter, so it rises less per unit across."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$L_2$, larger acute angle"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Between $0^\\circ$ and $90^\\circ$, a larger angle of inclination means the line rises faster and is steeper."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Equal, both pass through $O$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Passing through the origin does not fix steepness; the angle of inclination does."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Cannot tell without points"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Between $0^\\circ$ and $90^\\circ$, comparing the angles of inclination directly tells which line is steeper."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "For acute angles of inclination between $0^\\circ$ and $90^\\circ$, a larger angle produces a greater vertical rise for the same horizontal run. Since $70^\\circ > 25^\\circ$, $L_2$ is steeper."
+  },
+  "hints": [
+    {
+      "en": "Move $1$ unit right from $O$ along the x-axis. Which line climbs higher there?"
+    },
+    {
+      "en": "Compare the two acute angles of inclination: $25^\\circ$ and $70^\\circ$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "angle-of-inclination"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

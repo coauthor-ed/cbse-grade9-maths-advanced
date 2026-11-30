@@ -1,0 +1,72 @@
+{
+  "_comment": "Problem first, Ex 5.4 Q1, no plan. expression (not numeric) because fork on value cannot fire on numeric-value yet (QUEUE). 1320 = order-matters-confused forks to det-l06-order. The explanation must not hold the key: it shows before the retry.",
+  "id": "q-l06-p01",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "combination",
+    "committee",
+    "predict"
+  ],
+  "stem": {
+    "en": "The club has 12 members. It now chooses a committee of 3 to represent the school, and no member gets a post such as president or secretary. How many different committees are possible?"
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of committees"
+      },
+      "answer": "220",
+      "mistakes": [
+        {
+          "value": "1320",
+          "mistakeId": "order-matters-confused",
+          "why": {
+            "en": "That count is right for three different posts. This committee has no posts, so ask whether ABC and BAC are two committees."
+          }
+        },
+        {
+          "value": "440",
+          "mistakeId": "divide-r-not-factorial",
+          "why": {
+            "en": "You divided by 3. But think of one committee A, B, C: in how many orders can its names be written?"
+          }
+        },
+        {
+          "value": "33",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "You added. All three members are chosen, so the choices multiply. Then ask whether their order matters."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Start with a count you know: in how many ways can three different posts be filled?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "Now remove the posts. How many of those ways name the committee A, B, C?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Count three different posts first. Without posts, one committee A, B, C appears in that count once for each order of its names, so divide by the number of those orders."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

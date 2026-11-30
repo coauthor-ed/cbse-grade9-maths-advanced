@@ -1,0 +1,29 @@
+{
+  "id": "q-l03-s09b",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The sum to infinity of a GP is 5 times its first term. Find r as a decimal."
+  },
+  "expectedValue": 0.8,
+  "tolerance": 0.001,
+  "explanation": {
+    "en": "a/(1 − r) = 5a, so 1 − r = 1/5 and r = 0.8."
+  },
+  "hints": [
+    {
+      "en": "Cancel a from both sides first."
+    }
+  ],
+  "tags": [
+    "sum-to-infinity",
+    "applications"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

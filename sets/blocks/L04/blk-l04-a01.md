@@ -1,0 +1,1 @@
+Sort each survey phrase into the count it describes.

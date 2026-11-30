@@ -1,0 +1,75 @@
+{
+  "_comment": "One club from 4 + 3 + 2. Two asks (beats s1, a1, a2, s3) lead to the addition rule and the Fundamental Principle of Counting.",
+  "id": "blk-l01-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L01/blk-l01-s05.md",
+  "simulation": {
+    "src": "simulations/L01/ClubRingsScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "s1",
+      "ask": {
+        "en": "To join one club, how many of the three groups do you choose from?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "All three"
+          },
+          "reply": {
+            "en": "That would make you join three clubs. You may join only one."
+          },
+          "tag": "multiply-for-add"
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "Only one"
+          },
+          "reply": {
+            "en": "Yes. It is sports, or music, or debate."
+          }
+        }
+      ],
+      "then": "same"
+    },
+    {
+      "id": "a2",
+      "after": "s1",
+      "ask": {
+        "en": "So how do the three counts combine?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "Add them"
+          },
+          "reply": {
+            "en": "Yes. Every club is one way, and each club is counted once."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "Multiply them"
+          },
+          "reply": {
+            "en": "Multiplying counts choices of three clubs, one from each group. You may join only one."
+          },
+          "tag": "multiply-for-add"
+        }
+      ],
+      "then": "same"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

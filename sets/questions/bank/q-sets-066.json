@@ -1,0 +1,46 @@
+{
+  "id": "q-sets-066",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "set-rules",
+  "prompt": { "en": "Meena says that $A \\cap (B \\cup C)$ and $(A \\cap B) \\cup C$ are always the same set. Is she right? If not, describe a member that shows it, and say which side it is on." },
+  "rubric": [
+    {
+      "id": "verdict",
+      "label": { "en": "Says the two sets are not always equal" },
+      "level1": { "en": "Decide first: always equal, or not always?" },
+      "clue": { "en": "Look at the right side: the whole of C is joined on, even the part outside A." },
+      "level2Template": { "en": "Testing the kinds of member shows that ___." },
+      "accepted": [ "Meena is wrong, the sets are not always equal", "the two sets are not always the same", "they are not equal for all sets" ]
+    },
+    {
+      "id": "member",
+      "label": { "en": "Names a member in C but not in A" },
+      "level1": { "en": "Which kind of member could be in C but not in A?" },
+      "clue": { "en": "Try $x$ in C only: not in A, not in B." },
+      "level2Template": { "en": "A member that breaks the claim is ___." },
+      "accepted": [ "a member in C but not in A", "take x in C that is not in A", "x is in C only, not in A and not in B" ]
+    },
+    {
+      "id": "sides",
+      "label": { "en": "Shows that member is in the right side but not the left side" },
+      "level1": { "en": "Check your member against each side." },
+      "clue": { "en": "The left side needs $x \\in A$. The right side has all of C." },
+      "level2Template": { "en": "Checking both sides for that member, ___." },
+      "accepted": [ "it is in (A n B) u C but not in A n (B u C)", "on the right side but not on the left side because it is not in A", "it is in the right side only, since the left side needs x in A" ]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Decide" }, "text": { "en": "Testing the kinds of member shows that ___." }, "rubricId": "verdict" },
+    { "eyebrow": { "en": "Find a breaking member" }, "text": { "en": "A member that breaks the claim is ___." }, "rubricId": "member" },
+    { "eyebrow": { "en": "Check both sides" }, "text": { "en": "Checking both sides for that member, ___." }, "rubricId": "sides" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "explanation": { "en": "Meena is wrong. Take A = {1}, B = {2}, C = {3}. Then $A \\cap (B \\cup C) = \\emptyset$, but $(A \\cap B) \\cup C$ = {3}. In general, any member in C but not in A is on the right side and not on the left side. The correct law is $A \\cap (B \\cup C) = (A \\cap B) \\cup (A \\cap C)$." },
+  "hints": [
+    { "en": "Test the kinds of member, as in the case table, but with three sets." },
+    { "en": "Which side needs every member to be in A?" }
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

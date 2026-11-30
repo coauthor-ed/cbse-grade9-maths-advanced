@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-026",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "two-set-counting",
+  "stem": { "en": "In a survey of 200 people, 120 like tea and 150 like coffee. What is the smallest possible number who like both?" },
+  "options": [
+    { "id": "a", "text": { "en": "30" }, "isCorrect": false, "feedback": { "en": "$150 - 120$ compares the two groups. The overlap depends on the 200 people in the survey." } },
+    { "id": "b", "text": { "en": "70" }, "isCorrect": true },
+    { "id": "c", "text": { "en": "120" }, "isCorrect": false, "feedback": { "en": "120 is the largest possible overlap, when every tea lover also likes coffee." } },
+    { "id": "d", "text": { "en": "270" }, "isCorrect": false, "feedback": { "en": "$120 + 150$ is the sum. The overlap cannot be bigger than either group." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "$n(T \\cup C) = 120 + 150 - n(T \\cap C)$. The union cannot be more than 200. So $270 - n(T \\cap C) \\le 200$, which gives $n(T \\cap C) \\ge 70$. The overlap is smallest, 70, when nobody likes neither." },
+  "hints": [
+    { "en": "The union can be at most the number of people surveyed." },
+    { "en": "Write $n(T \\cup C) = 120 + 150 - n(T \\cap C)$ and make the union as big as it can be." }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

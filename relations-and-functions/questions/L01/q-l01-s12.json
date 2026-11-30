@@ -1,0 +1,47 @@
+{
+  "id": "q-l01-s12",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "n(A × B) = 20 and n(A) = 4. What is n(B)?"
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "explanation": {
+    "en": "Since n(A × B) = n(A) × n(B), we have 20 = 4 × n(B). Dividing by 4 gives n(B) = 5."
+  },
+  "hints": [
+    {
+      "en": "n(A × B) = n(A) × n(B). Put in the numbers you know."
+    },
+    {
+      "en": "4 × n(B) = 20. Which number times 4 is 20?"
+    }
+  ],
+  "tags": [
+    "cartesian-product",
+    "counting"
+  ],
+  "wrongValues": [
+    {
+      "value": 16,
+      "feedback": {
+        "en": "16 is 20 − 4. The counts multiply, not add: 4 × n(B) = 20."
+      }
+    },
+    {
+      "value": 80,
+      "feedback": {
+        "en": "80 is 20 × 4. Since 4 × n(B) = 20, divide: n(B) = 20 ÷ 4."
+      }
+    }
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:46.541Z",
+    "reviewedBy": "review-bar"
+  }
+}

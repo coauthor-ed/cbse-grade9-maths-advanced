@@ -1,0 +1,158 @@
+{
+  "_comment": "Example 2: N/4 = 3 x 2 counts one colour, work it out (6), then times 4. The first model line must NOT have N alone: the engine takes any N = line of equal value as the goal.",
+  "id": "q-l01-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "multiplication-rule",
+    "faded-example",
+    "entry"
+  ],
+  "stem": {
+    "en": "To order a laptop you choose 1 of 3 processors, 1 of 2 screen sizes and 1 of 4 colours. How many different laptops $N$ are possible? The first line counts the laptops of one colour."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "N"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Each colour has the same number of laptops"
+      },
+      "start": "\\frac{N}{4}=3\\times 2",
+      "goal": {
+        "latex": "N=24"
+      },
+      "maxSteps": 4,
+      "modelSolution": [
+        "\\frac{N}{4}=6",
+        "N=24"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Multiply the 3 and the 2"
+            },
+            "result": "\\frac{N}{4}=6",
+            "correct": true,
+            "why": {
+              "en": "Each of the 3 processors goes with both screen sizes, so one colour has 6 laptops."
+            }
+          },
+          {
+            "label": {
+              "en": "Add the 3 and the 2"
+            },
+            "result": "\\frac{N}{4}=5",
+            "correct": false,
+            "why": {
+              "en": "Adding counts single parts. A laptop needs a processor and a screen."
+            }
+          },
+          {
+            "label": {
+              "en": "Swap the 3 and the 2"
+            },
+            "result": "\\frac{N}{4}=2\\times 3",
+            "correct": false,
+            "why": {
+              "en": "That is true, but one colour is still not counted."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Multiply both sides by 4"
+            },
+            "result": "N=24",
+            "correct": true,
+            "why": {
+              "en": "Each of the 4 colours has 6 laptops."
+            }
+          },
+          {
+            "label": {
+              "en": "Add 4 to the right side"
+            },
+            "result": "N=6+4",
+            "correct": false,
+            "why": {
+              "en": "A colour is chosen for every laptop, so this step multiplies."
+            }
+          },
+          {
+            "label": {
+              "en": "Double both sides"
+            },
+            "result": "\\frac{N}{2}=12",
+            "correct": false,
+            "why": {
+              "en": "That is true, but it still does not count all the laptops."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "\\frac{N}{4}=5",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "You added. One colour of laptop needs a processor and a screen, so multiply."
+          }
+        },
+        {
+          "latex": "N=10",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "The colour step also happens for every laptop, so multiply by 4."
+          }
+        },
+        {
+          "latex": "N=9",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "You added the options. A laptop needs a processor, a screen and a colour, so multiply."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "One colour has 3 processors, each with 2 screen sizes. Do you add or multiply?"
+          },
+          "template": "\\frac{N}{4}=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "One colour has 6 laptops. What do 4 colours have?"
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Undo the division by 4 on both sides."
+          },
+          "template": "N=6\\times \\placeholder{}"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "All three steps happen, so there are $3 \\times 2 \\times 4 = 24$ laptops."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

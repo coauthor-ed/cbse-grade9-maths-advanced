@@ -1,0 +1,14 @@
+{
+  "id": "blk-l06-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L06/LaserTargetGame.js",
+  "objective": {
+    "en": "Set m and c so that the line y = mx + c passes through every point the round shows."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

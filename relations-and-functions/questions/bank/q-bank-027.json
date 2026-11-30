@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-027",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "functions-and-rules",
+  "practice": "test",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Let $A = \\{1, 2, 3, 4\\}$ and $B = \\{2, 3, 5\\}$. Find how many functions $f: A \\to B$ have $5$ in their range."
+  },
+  "expectedValue": 65,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 81,
+      "feedback": {
+        "en": "$81 = 3^4$ counts all functions from $A$ to $B$, including the $2^4 = 16$ functions that never map to $5$."
+      }
+    },
+    {
+      "value": 16,
+      "feedback": {
+        "en": "$16 = 2^4$ counts functions whose range does not contain $5$. Subtract $16$ from $3^4 = 81$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Count all functions from $A$ to $B$ first, then count how many never use $5$ as an image."
+    },
+    {
+      "en": "Each of the $4$ elements in $A$ has $3$ choices in $B$, or only $2$ choices if $5$ is avoided."
+    }
+  ],
+  "explanation": {
+    "en": "There are $3^4 = 81$ functions from $A$ to $B$ in total. Of these, $2^4 = 16$ map every element of $A$ into $\\{2, 3\\}$ and omit $5$, leaving $81 - 16 = 65$ functions with $5$ in their range."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-027-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-027-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-027-03.json"
+      }
+    ]
+  },
+  "tags": [
+    "functions",
+    "counting",
+    "range"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

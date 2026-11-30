@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-032",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "three-set-counting",
+  "stem": { "en": "12 students are in both dance and drama. 5 of these are also in music. How many are in dance and drama, but not music?" },
+  "expectedValue": 7,
+  "tolerance": 0,
+  "unit": "students",
+  "wrongValues": [
+    { "value": 17, "feedback": { "en": "The 5 are already among the 12. Take them away." } },
+    { "value": 12, "feedback": { "en": "12 includes the 5 who are in all three groups." } }
+  ],
+  "explanation": { "en": "The 12 in dance and drama fill two regions: the centre (all three) and dance-and-drama only. The centre holds 5, so the other region holds $12 - 5 = 7$." },
+  "hints": [
+    { "en": "In a three-ring picture, the overlap of two rings is cut in two by the third ring." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

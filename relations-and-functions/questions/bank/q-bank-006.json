@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-006",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "ordered-pairs-cartesian-product",
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Decide whether each statement about Cartesian products of sets is true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "For any two distinct non-empty sets $A$ and $B$, $A \\times B = B \\times A$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Order matters in ordered pairs, so $A \\times B \\neq B \\times A$ whenever $A$ and $B$ are distinct non-empty sets."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "If $A = \\phi$ or $B = \\phi$, then $A \\times B = \\phi$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "For any three sets $A$, $B$ and $C$, $A \\times (B \\cap C) = (A \\times B) \\cap (A \\times C)$."
+      },
+      "isTrue": true
+    }
+  ],
+  "hints": [
+    {
+      "en": "Check whether swapping the order of elements in $(a, b)$ gives the same pair when $a \\neq b$."
+    },
+    {
+      "en": "Recall the empty-set rule and the distributive law over intersection for Cartesian products."
+    }
+  ],
+  "explanation": {
+    "en": "Cartesian product is not commutative for distinct non-empty sets because $(a, b) \\neq (b, a)$ when $a \\neq b$. However, pairing with $\\phi$ yields $\\phi$, and Cartesian product distributes over $\\cap$."
+  },
+  "tags": [
+    "cartesian-product",
+    "properties"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

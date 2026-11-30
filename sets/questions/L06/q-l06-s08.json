@@ -1,0 +1,73 @@
+{
+  "id": "q-l06-s08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "Which set cannot be written in roster form, even with three dots?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The natural numbers that are multiples of 5"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This one can: {5, 10, 15, 20, ...}. The dots carry a clear pattern."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The letters of the word SWEET"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This one can: {S, W, E, T}. The list even stops."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The real numbers between 2 and 5"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: this set has no first member and no last, and between any two of its members there is always another, so no list can even begin."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The fractions 1/2, 2/3, 3/4, 4/5, and so on"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This one can: {1/2, 2/3, 3/4, 4/5, ...}. Each member has a clear next member."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Three dots need a next member to point to. Between any two real numbers there is another one, so the real numbers between 2 and 5 have no next member. Set-builder form still works: {x | x is real and 2 < x < 5}."
+  },
+  "hints": [
+    {
+      "en": "For each set, ask: what comes right after the first member?"
+    },
+    {
+      "en": "Pick two real numbers close together. Is there a number between them?"
+    }
+  ],
+  "tags": [
+    "sets",
+    "roster"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

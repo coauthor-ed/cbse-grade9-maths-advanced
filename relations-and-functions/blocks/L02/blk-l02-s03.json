@@ -1,0 +1,16 @@
+{
+  "id": "blk-l02-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-s03.md",
+  "poeRole": "observe",
+  "simulation": {
+    "src": "simulations/L02/ArrowMapScene-domain.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:51.550Z",
+    "reviewedBy": "review-bar"
+  }
+}

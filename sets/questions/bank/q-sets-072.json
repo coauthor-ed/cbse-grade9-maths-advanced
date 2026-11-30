@@ -1,0 +1,59 @@
+{
+  "id": "q-sets-072",
+  "type": "semantic-descriptive@1",
+  "difficulty": "olympiad",
+  "topicId": "set-rules",
+  "prompt": { "en": "Is $A - (B - C) = (A - B) \\cup (A \\cap C)$ true for all sets A, B and C? Decide, and argue by cases on where a member $x$ lies." },
+  "rubric": [
+    {
+      "id": "verdict",
+      "label": { "en": "Says the two sets are always equal" },
+      "level1": { "en": "Decide first: always equal, or not?" },
+      "clue": { "en": "Check every case. If no case breaks it, the law holds." },
+      "level2Template": { "en": "Checking every case shows that ___." },
+      "accepted": [ "the two sets are always equal", "the two sides are equal for all sets", "the law is true for all sets", "always equal for every A, B and C" ]
+    },
+    {
+      "id": "outside-a",
+      "label": { "en": "Shows a member not in A is on neither side" },
+      "level1": { "en": "Start with $x \\notin A$." },
+      "clue": { "en": "Both sides only keep members of A: $A - (\\dots)$, $A - B$ and $A \\cap C$." },
+      "level2Template": { "en": "Case 1, $x \\notin A$: ___." },
+      "accepted": [ "a member not in A is on neither side", "if x is not in A it is on neither side", "x not in A is in neither set", "both sides only keep members of A" ]
+    },
+    {
+      "id": "in-a-not-b",
+      "label": { "en": "Shows a member in A but not in B is on both sides" },
+      "level1": { "en": "Now take $x \\in A$ and $x \\notin B$." },
+      "clue": { "en": "$x \\notin B$ means $x \\notin B - C$. And $x \\in A - B$." },
+      "level2Template": { "en": "Case 2, $x \\in A$ and $x \\notin B$: ___." },
+      "accepted": [ "a member in A but not in B is on both sides", "if x is in A and not in B it is on both sides", "x in A not in B is in A - B and not in B - C" ]
+    },
+    {
+      "id": "in-a-and-b",
+      "label": { "en": "Shows a member in A and B is on each side exactly when it is in C" },
+      "level1": { "en": "Last case: $x \\in A$ and $x \\in B$. Does C matter?" },
+      "clue": { "en": "Left: $x \\notin B - C$ exactly when $x \\in C$. Right: $x \\notin A - B$, so it needs $x \\in A \\cap C$, that is $x \\in C$." },
+      "level2Template": { "en": "Case 3, $x \\in A$ and $x \\in B$: ___." },
+      "accepted": [ "a member in A and B is on each side exactly when it is in C", "if x is in A and in B it is on both sides only when x is in C", "x in A and B is on the left exactly when x is in C and on the right exactly when x is in C" ]
+    }
+  ],
+  "level3": [
+    { "eyebrow": { "en": "Decide" }, "text": { "en": "Checking every case shows that ___." }, "rubricId": "verdict" },
+    { "eyebrow": { "en": "Case 1: not in A" }, "text": { "en": "For $x \\notin A$: ___." }, "rubricId": "outside-a" },
+    { "eyebrow": { "en": "Case 2: in A, not in B" }, "text": { "en": "For $x \\in A$, $x \\notin B$: ___." }, "rubricId": "in-a-not-b" },
+    { "eyebrow": { "en": "Case 3: in A and in B" }, "text": { "en": "For $x \\in A$, $x \\in B$: ___." }, "rubricId": "in-a-and-b" }
+  ],
+  "thresholds": { "high": 0.6, "low": 0.4, "blank": 0.78 },
+  "explanation": { "en": "Always equal. Case 1, $x \\notin A$: both sides keep only members of A, so $x$ is on neither side. Case 2, $x \\in A$, $x \\notin B$: then $x \\notin B - C$, so $x$ is on the left; and $x \\in A - B$, so it is on the right. Case 3, $x \\in A$, $x \\in B$: on the left exactly when $x \\notin B - C$, that is when $x \\in C$; on the right exactly when $x \\in A \\cap C$, that is when $x \\in C$. Every case agrees, so the sets are equal." },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-sets-072.json" } ]
+  },
+  "hints": [
+    { "en": "Write each side as a rule with $\\in$ and $\\notin$." },
+    { "en": "Split into three cases: not in A; in A but not B; in A and in B." }
+  ],
+  "estimatedTimeSec": 300,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

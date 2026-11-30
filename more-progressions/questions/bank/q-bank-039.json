@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-039",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch8",
+  "topicId": "differences-find-sums",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "For the series $2, 7, 16, 29, 46, \\dots$, find the sum of the first 6 terms."
+  },
+  "expectedValue": 167,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 100,
+      "tol": 0,
+      "feedback": {
+        "en": "That adds only the five terms shown. Build the rows: the second differences are $4$ throughout, so the next first difference is $21$ and the sixth term is $67$."
+      }
+    },
+    {
+      "value": 171,
+      "tol": 0,
+      "feedback": {
+        "en": "The next first difference is $17 + 4 = 21$, not $25$. The constant second difference is added once, not twice."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "First differences: $5, 9, 13, 17$. Second differences: $4, 4, 4$. So the next first difference is $17 + 4 = 21$, and the sixth term is $46 + 21 = 67$. Sum: $2 + 7 + 16 + 29 + 46 + 67 = 167$."
+  },
+  "hints": [
+    {
+      "en": "Take differences twice: the second row is constant. Use it to find the sixth term, then add all six."
+    }
+  ],
+  "tags": [
+    "differences",
+    "sum-of-terms",
+    "series"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

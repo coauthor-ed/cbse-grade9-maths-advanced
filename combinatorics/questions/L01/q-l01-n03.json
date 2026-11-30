@@ -1,0 +1,79 @@
+{
+  "_comment": "Steps inside cases with nothing given: 3 x 5 + 6 = 21, after a stake.",
+  "id": "q-l01-n03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "multiplication-rule",
+    "addition-rule",
+    "steps-and-cases"
+  ],
+  "stem": {
+    "en": "At a school fair you may buy just one treat. It is either a combo, made of one of 3 rolls and one of 5 juices, or one of 6 ice creams. In how many ways can you choose your treat? Write one expression or the number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of ways"
+      },
+      "answer": "21",
+      "placeholder": "\\placeholder{}",
+      "mistakes": [
+        {
+          "value": "90",
+          "mistakeId": "multiply-for-add",
+          "why": {
+            "en": "You never buy a combo and an ice cream together. These are two cases, so add them."
+          }
+        },
+        {
+          "value": "14",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "A combo needs a roll and a juice, so multiply inside that case."
+          }
+        },
+        {
+          "value": "33",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "The roll is part of the combo. Count the combos first, then add the ice creams."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "What are the two kinds of treat?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "Inside a combo both steps happen."
+          }
+        },
+        {
+          "strategy": {
+            "en": "One treat follows only one of the two cases. Which rule joins cases?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "There are $3 \\times 5 = 15$ combos and 6 ice creams, with nothing in common, so there are $15 + 6 = 21$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

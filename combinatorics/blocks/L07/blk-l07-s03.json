@@ -1,0 +1,36 @@
+{
+  "_comment": "Predict: 12 digits or 8 small letters, repeats allowed. 10^12 = one trillion beats 26^8 = about 209 billion; key a. Deferred to s04.",
+  "id": "blk-l07-s03",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L07/blk-l07-s03.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "The 12 digits"
+    },
+    {
+      "id": "b",
+      "text": "The 8 letters"
+    },
+    {
+      "id": "c",
+      "text": "Both the same"
+    },
+    {
+      "id": "d",
+      "text": "We cannot tell without listing them"
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L07/PinLettersPredictScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

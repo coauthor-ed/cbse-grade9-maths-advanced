@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L04/OverlapLimitsGameScene.js",
+  "objective": {
+    "en": "Drag the rings to the smallest overlap the numbers allow, then to the largest. Both ends of all three rounds must be right."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

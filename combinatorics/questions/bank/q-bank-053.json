@@ -1,0 +1,75 @@
+{
+  "_comment": "Password comparison: 10^6 = 10,00,000 beats 26^4 = 4,56,976. Key at b.",
+  "id": "q-bank-053",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "easy",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "power",
+    "password-safety",
+    "compare-counts"
+  ],
+  "stem": {
+    "en": "With repeats allowed, which gives more possible codes: a $6$-digit PIN ($10^6$) or a $4$-lowercase-letter code ($26^4$)?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "4-letter code ($26^4$)"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$26^4 = 456976$, which is less than half of $10^6 = 1000000$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "6-digit PIN ($10^6$)"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both give equal codes"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$10^6 = 1000000$ while $26^4 = 456976$, so they are not equal."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither exceeds $10^5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both $1000000$ and $456976$ are larger than $10^5 = 100000$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "Compute $26^4 = 26 \\times 26 \\times 26 \\times 26$ and compare it with $10^6$."
+    },
+    {
+      "en": "Notice $26^2 = 676$, which is smaller than $10^3 = 1000$."
+    }
+  ],
+  "explanation": {
+    "en": "A $6$-digit PIN gives $10^6 = 1000000$ codes, whereas $4$ lowercase letters give $26^4 = 676 \\times 676 = 456976$ codes. Thus the $6$-digit PIN yields more codes."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

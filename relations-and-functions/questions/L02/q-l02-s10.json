@@ -1,0 +1,74 @@
+{
+  "id": "q-l02-s10",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A = {0, 2, 3, 5}, B = {1, 3, 8}, and R = {(2, 8), (3, 3)} is a relation from A to B. What is the domain of R?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{0, 2, 3, 5}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "0 and 5 are in A, but they are the first element of no pair: they are not in the domain."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{3, 8}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "3 and 8 are the second elements: {3, 8} is the range."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{1, 3, 8}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is all of B, the codomain."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{2, 3}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The first elements of (2, 8) and (3, 3) are 2 and 3."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The domain is the set of first elements of the pairs in R: 2 from (2, 8) and 3 from (3, 3). So the domain is {2, 3}. The book prints the domain of this arrow diagram as {0, 2, 3, 5}; that is a slip, because 0 and 5 send no arrow."
+  },
+  "hints": [
+    {
+      "en": "Look only at the pairs of R, not at all of A."
+    },
+    {
+      "en": "Write down the first element of each pair."
+    }
+  ],
+  "tags": [
+    "relations",
+    "domain"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:51.550Z",
+    "reviewedBy": "review-bar"
+  }
+}

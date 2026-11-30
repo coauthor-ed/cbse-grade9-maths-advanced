@@ -1,0 +1,90 @@
+{
+  "id": "q-bank-060",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "logarithm-definition-and-domain",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "For how many whole numbers $b$ from $1$ to $5000$ is $\\log_b 4096$ a whole number?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You left out $b = 4096$ itself. $\\log_{4096} 4096 = 1$, which is a whole number."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$6$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $4096 = 2^{12}$, so $b = 2^d$ where $d$ divides $12$: $b = 2, 4, 8, 16, 64, 4096$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$7$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You counted $b = 1$ too. Base $1$ is not allowed: every power of $1$ is $1$, so no power of $1$ gives $4096$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$12$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You counted every power of $2$ up to $4096$. Some of them do not work: $\\log_{32} 4096 = \\frac{12}{5}$, because $32 = 2^5$ and $5$ does not divide $12$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "$4096 = 2^{12}$. If $\\log_b 4096 = k$, a whole number, then $b^k = 2^{12}$. So $b$ is a power of $2$, say $b = 2^d$, and $d \\times k = 12$. So $d$ must divide $12$: $d = 1, 2, 3, 4, 6, 12$. That gives $b = 2, 4, 8, 16, 64, 4096$, all at most $5000$. Base $1$ is not allowed, and a base above $4096$ gives a log between $0$ and $1$. So there are $6$ values of $b$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-060-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-060-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-060-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Write $4096$ as a power of $2$."
+    },
+    {
+      "en": "If $b^k = 4096$ with $k$ a whole number, $b$ must be a power of $2$, say $2^d$. What must be true of $d$?"
+    }
+  ],
+  "tags": [
+    "definition",
+    "base-conditions",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

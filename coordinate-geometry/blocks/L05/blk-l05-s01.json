@@ -1,0 +1,39 @@
+{
+  "id": "blk-l05-s01",
+  "type": "poe-predict@1",
+  "options": [
+    {
+      "id": "a",
+      "text": "They meet far away to the right",
+      "feedback": "Far to the right, both lines have still climbed the same amount. The 3-unit gap never closes."
+    },
+    {
+      "id": "b",
+      "text": "They never meet, on either side",
+      "feedback": "Yes. Both rise 1 unit for every 2 across, so the gap between them stays the same everywhere."
+    },
+    {
+      "id": "c",
+      "text": "They meet where they cut the y-axis",
+      "feedback": "They cut the y-axis at two different points, (0, 1) and (0, 4), 3 units apart."
+    },
+    {
+      "id": "d",
+      "text": "They meet far away to the left",
+      "feedback": "Going left, both fall by the same amount. The gap is 3 units on that side too."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  },
+  "simulation": {
+    "src": "simulations/L05/RailCrashScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "promptRef": "blocks/L05/blk-l05-s01.md"
+}

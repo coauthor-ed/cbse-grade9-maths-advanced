@@ -1,0 +1,60 @@
+{
+  "_comment": "Three fractions over 5!: x = 5!/3! + 5!/4! + 5!/5! = 20 + 5 + 1 = 26.",
+  "id": "q-bank-027",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorial-equations-and-identities",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "factorial",
+    "factorial-fraction",
+    "common-denominator"
+  ],
+  "stem": {
+    "en": "Isha wants to write $\\frac{1}{3!} + \\frac{1}{4!} + \\frac{1}{5!}$ as one fraction with denominator $5!$. The top of that fraction is $x$. Find $x$."
+  },
+  "expectedValue": 26,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 3,
+      "mistakeId": "add-fractions-straight",
+      "feedback": {
+        "en": "Adding only the tops ($1 + 1 + 1$) does not work because the bottoms differ. Change every fraction to denominator $5!$ first."
+      }
+    },
+    {
+      "value": 25,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "$\\frac{1}{5!}$ already has denominator $5!$, so its top is $1$, not $0$. So $x = 20 + 5 + 1 = 26$."
+      }
+    },
+    {
+      "value": 11,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "$\\frac{5!}{3!}$ is $5 \\times 4 = 20$, not $5 + 4 + 2$. So $x = 20 + 5 + 1 = 26$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Multiply every term by $5!$ to find each top."
+    },
+    {
+      "en": "Simplify $\\frac{5!}{3!}$, $\\frac{5!}{4!}$ and $\\frac{5!}{5!}$ before adding."
+    }
+  ],
+  "explanation": {
+    "en": "Each top is found by $\\frac{5!}{k!}$: $\\frac{5!}{3!} = 5 \\times 4 = 20$, $\\frac{5!}{4!} = 5$ and $\\frac{5!}{5!} = 1$. So $x = 20 + 5 + 1 = 26$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

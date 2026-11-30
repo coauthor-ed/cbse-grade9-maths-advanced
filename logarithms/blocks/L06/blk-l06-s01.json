@@ -1,0 +1,36 @@
+{
+  "id": "blk-l06-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L06/blk-l06-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "7"
+    },
+    {
+      "id": "b",
+      "text": "12"
+    },
+    {
+      "id": "c",
+      "text": "81"
+    },
+    {
+      "id": "d",
+      "text": "4096"
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L06/PowerStepsScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

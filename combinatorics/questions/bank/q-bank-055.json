@@ -1,0 +1,75 @@
+{
+  "_comment": "Rewritten P-136 (was trivia recall). The 63 non-empty mixes of 6 tastes; exactly 2 or 3 tastes: 6C2 + 6C3 = 15 + 20 = 35. Key at b.",
+  "id": "q-bank-055",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 50,
+  "tags": [
+    "combination",
+    "addition-rule",
+    "vikalpa"
+  ],
+  "stem": {
+    "en": "A cook can mix any of 6 basic tastes. A mix uses 1 or more tastes. How many mixes use exactly 2 tastes or exactly 3 tastes?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$20$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts only the mixes of exactly 3 tastes. Mixes of exactly 2 tastes count too."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$35$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. ${}^{6}\\text{C}_{2} + {}^{6}\\text{C}_{3} = 15 + 20 = 35$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$300$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That multiplies $15 \\times 20$. A mix has 2 tastes or 3 tastes, never both, so add."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$30$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is ${}^{6}\\text{P}_{2}$. A mix has no order of tastes, so use a combination."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "Mixes of 2 tastes and mixes of 3 tastes are separate cases. Does the order of the tastes matter?"
+    }
+  ],
+  "explanation": {
+    "en": "A mix of tastes has no order, so use combinations. Exactly 2 tastes: ${}^{6}\\text{C}_{2} = 15$. Exactly 3 tastes: ${}^{6}\\text{C}_{3} = 20$. The cases are disjoint, so add: $15 + 20 = 35$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

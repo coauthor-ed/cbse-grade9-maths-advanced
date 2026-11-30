@@ -1,0 +1,46 @@
+{
+  "id": "q-l04-s04e",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Find $\\log_8 8$."
+  },
+  "expectedValue": 1,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 0,
+      "feedback": {
+        "en": "$\\log_8 1=0$. The base itself sits at step 1, because $8^1=8$."
+      }
+    },
+    {
+      "value": 8,
+      "feedback": {
+        "en": "The log is a step, not the number. 8 is one step of $\\times8$ from 1: $8^1=8$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The base sits at step 1 on its own ruler, because $8^1=8$. So $\\log_8 8=1$."
+  },
+  "hints": [
+    {
+      "en": "How many steps of $\\times8$ take 1 to 8?"
+    }
+  ],
+  "tags": [
+    "log-of-base",
+    "logarithm",
+    "base-8"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-007",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "universal-set-venn",
+  "stem": { "en": "A: girls of Class 9B who play kho-kho. B: boys of Class 9B who play kho-kho. Which universal set holds both?" },
+  "options": [
+    { "id": "a", "text": { "en": "All the girls of Class 9B" }, "isCorrect": false, "feedback": { "en": "The boys in B would be left outside the box." } },
+    { "id": "b", "text": { "en": "All the students of Class 9B" }, "isCorrect": true },
+    { "id": "c", "text": { "en": "Girls of 9B who play kho-kho" }, "isCorrect": false, "feedback": { "en": "That is A itself. The boys in B are not in it." } },
+    { "id": "d", "text": { "en": "The boys of Class 9B" }, "isCorrect": false, "feedback": { "en": "The girls in A would be left outside the box." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "The universal set must hold every member of A and every member of B. A has girls and B has boys, all from Class 9B. So the students of Class 9B is a universal set for both." },
+  "hints": [
+    { "en": "U is the box. Both rings must fit inside it." },
+    { "en": "Who is in A? Who is in B? Find a group that has all of them." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

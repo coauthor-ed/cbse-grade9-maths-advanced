@@ -1,0 +1,104 @@
+{
+  "id": "q-bank-048",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "power-rule-and-change-of-base",
+  "bloomLevel": "apply",
+  "answerMode": "math",
+  "prompt": {
+    "en": "Explain how the change of base formula allows you to find $\\log_2 16$ using base-10 common logarithms."
+  },
+  "rubric": [
+    {
+      "id": "change-of-base-ratio",
+      "label": {
+        "en": "Writes log_2 16 as the ratio of base-10 logarithms"
+      },
+      "level1": {
+        "en": "State $\\log_2 16$ as a fraction of two base-10 logarithms."
+      },
+      "clue": {
+        "en": "By the change of base formula, $\\log_2 16 = \\frac{\\log 16}{\\log 2}$."
+      },
+      "level2Template": {
+        "en": "By the change of base formula with base 10, $\\log_2 16$ is written as ___."
+      },
+      "accepted": [
+        "\\frac{\\log 16}{\\log 2}",
+        "\\log 16 / \\log 2",
+        "\\frac{\\log_{10} 16}{\\log_{10} 2}",
+        "\\log_{10} 16 / \\log_{10} 2",
+        "\\log 16 divided by \\log 2"
+      ],
+      "expectedMath": "\\log_2 16 = \\frac{\\log 16}{\\log 2}"
+    },
+    {
+      "id": "simplify-ratio",
+      "label": {
+        "en": "Rewrites log 16 as 4 log 2 and cancels to get 4"
+      },
+      "level1": {
+        "en": "Use $16 = 2^4$ to simplify $\\log 16$ and divide."
+      },
+      "clue": {
+        "en": "Since $\\log 16 = \\log(2^4) = 4\\log 2$, dividing by $\\log 2$ gives $4$."
+      },
+      "level2Template": {
+        "en": "Writing $\\log 16 = 4\\log 2$, the ratio $\\frac{4\\log 2}{\\log 2}$ simplifies to ___."
+      },
+      "accepted": [
+        "4",
+        "four",
+        "the value 4"
+      ],
+      "expectedMath": "\\frac{4\\log 2}{\\log 2} = 4"
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Step 1"
+      },
+      "text": {
+        "en": "Applying the change of base formula with base 10 gives $\\log_2 16 = ___$."
+      },
+      "rubricId": "change-of-base-ratio"
+    },
+    {
+      "eyebrow": {
+        "en": "Step 2"
+      },
+      "text": {
+        "en": "Since $16 = 2^4$, $\\log 16 = 4\\log 2$, so dividing by $\\log 2$ gives $___$."
+      },
+      "rubricId": "simplify-ratio"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "By the change of base formula, $\\log_2 16 = \\frac{\\log 16}{\\log 2}$. Because $16 = 2^4$, we have $\\log 16 = 4\\log 2$. Dividing by $\\log 2$ leaves $4$."
+  },
+  "hints": [
+    {
+      "en": "Write $\\log_2 16$ as $\\frac{\\log 16}{\\log 2}$ using base 10."
+    },
+    {
+      "en": "Express $16$ as $2^4$ and simplify $4\\log 2$ divided by $\\log 2$."
+    }
+  ],
+  "tags": [
+    "change-of-base",
+    "common-logarithm",
+    "evaluation"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

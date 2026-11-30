@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-036",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "single-log-and-linear-combinations",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Express $1 + \\log_{10} 4$ as a single logarithm $\\log_{10} K$. Find the integer value of $K$."
+  },
+  "expectedValue": 40,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 14,
+      "feedback": {
+        "en": "When logarithms add, their arguments multiply: $10 \\times 4 = 40$, not $10 + 4$."
+      }
+    },
+    {
+      "value": 5,
+      "feedback": {
+        "en": "You cannot add $1$ directly to $4$. First write $1$ as $\\log_{10} 10$."
+      }
+    },
+    {
+      "value": 4,
+      "feedback": {
+        "en": "Remember that $1 = \\log_{10} 10$. Combine $\\log_{10} 10$ and $\\log_{10} 4$ by multiplying."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Since $\\log_{10} 10 = 1$, rewrite the expression as $\\log_{10} 10 + \\log_{10} 4$. By the product rule, this equals $\\log_{10}(10 \\times 4) = \\log_{10} 40$. Thus $K = 40$."
+  },
+  "hints": [
+    {
+      "en": "Rewrite $1$ as $\\log_{10} 10$ and apply the product rule of logarithms."
+    }
+  ],
+  "tags": [
+    "common-log",
+    "single-log",
+    "product-rule"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

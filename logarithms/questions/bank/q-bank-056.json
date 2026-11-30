@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-056",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "solving-logarithmic-equations",
+  "bloomLevel": "evaluate",
+  "stem": {
+    "en": "The equation $\\log_5(x - 3) + \\log_5(x + 1) = 1$ gives candidate roots $x = 4$ and $x = -2$. Which statement is true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Only $x = -2$ is valid."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At $x = -2$, the argument $x - 3 = -5$ is negative, so $\\log_5(-5)$ is undefined."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both $x = 4$ and $x = -2$ work."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A root is valid only when every argument is positive. Here $x = -2$ makes $x - 3 = -5 < 0$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Only $x = 4$ is valid."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. At $x = 4$, both arguments are positive. At $x = -2$, $x - 3 = -5 < 0$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither candidate is valid."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At $x = 4$, $x - 3 = 1 > 0$ and $x + 1 = 5 > 0$, so $x = 4$ is a valid solution."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Substitute each candidate into the original arguments. For $x = 4$, $x - 3 = 1 > 0$ and $x + 1 = 5 > 0$, so both logarithms are defined. For $x = -2$, $x - 3 = -5 < 0$, which is undefined. Hence, only $x = 4$ is a valid solution."
+  },
+  "hints": [
+    {
+      "en": "Substitute each candidate value into $x - 3$ and $x + 1$ to check whether the arguments are positive."
+    }
+  ],
+  "tags": [
+    "extraneous-roots",
+    "domain-check",
+    "quadratic-solutions"
+  ],
+  "estimatedTimeSec": 75,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

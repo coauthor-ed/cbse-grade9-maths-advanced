@@ -1,0 +1,66 @@
+{
+  "id": "les-05",
+  "lessonId": "les-05",
+  "type": "lesson",
+  "title": {
+    "en": "The slide rule, and steps as letters"
+  },
+  "chapterId": "logarithms/ch1",
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L05/blk-l05-s01.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s02.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s03.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-n01.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s04.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s04a.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s04b.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s06a.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s06b.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s05.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-n02.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s05a.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-s05b.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s06a.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s06b.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s07.json"
+    }
+  ]
+}

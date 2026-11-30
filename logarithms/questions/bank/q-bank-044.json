@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-044",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "power-rule-and-change-of-base",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Evaluate the numerical value of $\\log_7(49^3)$."
+  },
+  "expectedValue": 6,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 3,
+      "feedback": {
+        "en": "That is only the outer exponent. Since $49 = 7^2$, we have $\\log_7 49 = 2$, so $3 \\times 2 = 6$."
+      }
+    },
+    {
+      "value": 2,
+      "feedback": {
+        "en": "That is $\\log_7 49$. The outer exponent 3 multiplies this value: $3 \\times 2 = 6$."
+      }
+    },
+    {
+      "value": 147,
+      "feedback": {
+        "en": "That multiplies 49 by 3. Use the power rule: $\\log_7(49^3) = 3\\log_7 49 = 3 \\times 2 = 6$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Write $49$ as $7^2$. Then $49^3 = (7^2)^3 = 7^6$, so $\\log_7(7^6) = 6$. Alternatively, $3\\log_7 49 = 3 \\times 2 = 6$."
+  },
+  "hints": [
+    {
+      "en": "Apply the power rule to write $3\\log_7 49$, then evaluate $\\log_7 49$."
+    }
+  ],
+  "tags": [
+    "power-rule",
+    "evaluation"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "_comment": "4-digit odd codes from digits 1-5 with repetition: 5 x 5 x 5 x 3 = 375. Key at b.",
+  "id": "q-bank-066",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "repetition-and-restricted-slots",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 45,
+  "tags": [
+    "restricted-place",
+    "with-repetition",
+    "odd-number"
+  ],
+  "stem": {
+    "en": "A 4-digit code uses the digits 1 to 5. A digit may repeat. The code must be odd. How many codes are possible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$625$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is $5^4$. It ignores the rule that the code must be odd."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$375$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The units place has 3 choices (1, 3, 5) and the other 3 places have 5 each."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$72$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That does not allow repeats. Here a digit may be used again."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$125$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts only the first 3 places. The units place also has choices."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "Which place decides whether a number is odd? Fill that place first."
+    }
+  ],
+  "explanation": {
+    "en": "The units place must be 1, 3 or 5, so it has 3 choices. Each of the other 3 places has 5 choices, since digits may repeat. So the total is $5 \\times 5 \\times 5 \\times 3 = 375$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

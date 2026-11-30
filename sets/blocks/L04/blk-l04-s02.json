@@ -1,0 +1,21 @@
+{
+  "id": "blk-l04-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s02.md",
+  "poeRole": "explain",
+  "poeRecapStep": 2,
+  "simulation": {
+    "src": "simulations/L04/OverlapCounterScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  },
+  "mathColors": {
+    "L": "var(--sim-series-1-ink)",
+    "M": "var(--sim-series-4-ink)"
+  }
+}

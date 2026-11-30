@@ -1,0 +1,50 @@
+{
+  "_comment": "Assertion-Reason key 'b': HCF(5!, 8!) = 5! and k*k! = (k+1)! - k! are both true, R does not explain A.",
+  "id": "q-bank-030",
+  "type": "assertion-reason@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorial-equations-and-identities",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "factorial",
+    "hcf-lcm",
+    "telescoping"
+  ],
+  "assertion": {
+    "en": "The HCF of $5!$ and $8!$ is $5!$."
+  },
+  "reason": {
+    "en": "For every natural number $k$, $k \\times k! = (k + 1)! - k!$."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but $k \\times k! = (k + 1)! - k!$ does not explain why $5!$ divides $8!$."
+    },
+    "c": {
+      "en": "The Reason is true: $(k + 1)! - k! = (k + 1)k! - k! = k \\times k!$."
+    },
+    "d": {
+      "en": "The Assertion is true because $8! = 8 \\times 7 \\times 6 \\times 5!$, so $5!$ divides $8!$."
+    }
+  },
+  "hints": [
+    {
+      "en": "Check whether $5!$ divides $8!$, and check whether $(k + 1)! - k!$ equals $k \\times k!$."
+    },
+    {
+      "en": "Ask whether the identity in the Reason explains why $5!$ is the HCF of $5!$ and $8!$."
+    }
+  ],
+  "explanation": {
+    "en": "Both statements are true: $8! = 8 \\times 7 \\times 6 \\times 5!$ makes $5!$ the HCF, and factoring $k!$ gives $(k + 1)! - k! = k \\times k!$. However, the identity does not explain the HCF."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

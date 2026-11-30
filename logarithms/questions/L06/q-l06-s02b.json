@@ -1,0 +1,88 @@
+{
+  "id": "q-l06-s02b",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The first two lines are worked for you; carry on. Find $\\log_3(27\\sqrt3)$: call it $x$, so $\\log_3(27\\sqrt3)=x$."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Write the working"
+      },
+      "start": "\\log_3(27\\sqrt{3})=x",
+      "goal": {
+        "latex": "x=\\frac{7}{2}"
+      },
+      "prefill": 2,
+      "modelSolution": [
+        "\\log_3(3^3\\times3^{\\frac{1}{2}})=x",
+        "\\log_3 3^{\\frac{7}{2}}=x",
+        "\\frac{7}{2}\\log_3 3=x",
+        "x=\\frac{7}{2}"
+      ],
+      "mistakes": [
+        {
+          "latex": "x=\\frac{21}{2}",
+          "why": {
+            "en": "$\\log_3 3=1$, because 3 sits at step 1 of the times-3 ruler: $\\frac72\\times1=\\frac72$."
+          }
+        },
+        {
+          "latex": "x=4",
+          "why": {
+            "en": "$\\sqrt3$ is $3^{\\frac12}$, half a step, not a whole step: $3+\\frac12=\\frac72$."
+          }
+        },
+        {
+          "latex": "x=\\frac{3}{2}",
+          "why": {
+            "en": "When powers of 3 multiply, their exponents add: $3+\\frac12=\\frac72$, not $3\\times\\frac12$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Power rule: bring the exponent $\\frac72$ down in front of the log."
+          },
+          "template": "\\placeholder{}\\log_3 3=x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "3 is the base, so $\\log_3 3=1$."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "$27\\sqrt3=3^3\\times3^{\\frac12}=3^{\\frac72}$, so $\\log_3(27\\sqrt3)=\\frac72\\log_3 3=\\frac72$."
+  },
+  "tags": [
+    "power-rule",
+    "fractional-power",
+    "base-3",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

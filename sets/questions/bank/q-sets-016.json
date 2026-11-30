@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-016",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "difference-complement",
+  "stem": { "en": "U is the numbers 1 to 12. A is the multiples of 4 in U. How many members does $A'$ have?" },
+  "expectedValue": 9,
+  "tolerance": 0,
+  "unit": "members",
+  "wrongValues": [
+    { "value": 3, "feedback": { "en": "3 is the number of members of A. The complement is everything else in U." } },
+    { "value": 15, "feedback": { "en": "$A'$ is part of U, so it cannot have more than 12 members. Take A away from U." } }
+  ],
+  "explanation": { "en": "A = {4, 8, 12}, so it has 3 members. $A'$ is every member of U that is not in A. U has 12 members, so $A'$ has $12 - 3 = 9$ members." },
+  "hints": [
+    { "en": "List A first." },
+    { "en": "The complement is what is left of U after A is removed." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

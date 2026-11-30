@@ -1,0 +1,107 @@
+{
+  "id": "q-l06-s02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A line cuts the y-axis at $(0, -5)$. It rises 3 units for every 2 units across. The start is worked: the rise is 3 and the run is 2, so $m=\\frac{\\text{rise}}{\\text{run}}$; and on the y-axis $x=0$, so $(0, -5)$ gives $c$. Continue: write $m$, $c$ and the equation $y=mx+c$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Slope, intercept and equation"
+      },
+      "slots": [
+        {
+          "id": "m",
+          "label": "m",
+          "answer": "\\frac{3}{2}",
+          "check": "equivalent"
+        },
+        {
+          "id": "c",
+          "label": "c",
+          "answer": "-5",
+          "check": "equivalent"
+        },
+        {
+          "id": "line",
+          "label": "\\text{the line}",
+          "answer": "y=\\frac{3}{2}x-5",
+          "check": "upToScalar"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "m",
+          "value": "\\frac{2}{3}",
+          "why": {
+            "en": "This is run over rise. The slope is rise over run: $\\frac{3}{2}$."
+          }
+        },
+        {
+          "slot": "m",
+          "value": "-5",
+          "why": {
+            "en": "$-5$ is where the line cuts the y-axis. The slope comes from the rise and the run: $\\frac{3}{2}$."
+          }
+        },
+        {
+          "slot": "c",
+          "value": "5",
+          "why": {
+            "en": "The minus sign is missing. The line cuts the y-axis below O, at $(0, -5)$, so $c=-5$."
+          }
+        },
+        {
+          "slot": "c",
+          "value": "\\frac{3}{2}",
+          "why": {
+            "en": "$\\frac{3}{2}$ is the slope. $c$ is the y-value where the line cuts the y-axis: $-5$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "m",
+          "strategy": {
+            "en": "Slope is rise over run. Which number is the rise?"
+          }
+        },
+        {
+          "slot": "c",
+          "strategy": {
+            "en": "The line cuts the y-axis at $(0, c)$. Read $c$ from $(0, -5)$."
+          }
+        },
+        {
+          "slot": "line",
+          "strategy": {
+            "en": "Put your $m$ and $c$ into $y=mx+c$. Keep the minus sign: $y=\\frac{3}{2}x+5$ cuts the y-axis above O, not below."
+          },
+          "template": "y=\\placeholder{}x+\\placeholder{}"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "$m=\\frac{\\text{rise}}{\\text{run}}=\\frac{3}{2}$. The line cuts the y-axis at $(0, -5)$, so $c=-5$. So $y=\\frac{3}{2}x-5$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope-intercept",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

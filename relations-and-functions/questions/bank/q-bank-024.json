@@ -1,0 +1,67 @@
+{
+  "id": "q-bank-024",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "functions-and-rules",
+  "practice": "weekly",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Order the four steps to check whether a given relation $R$ from set $A$ to set $B$ is a function. Each step uses the result of the step before it."
+  },
+  "items": [
+    {
+      "id": "step-3",
+      "text": {
+        "en": "If no element of $A$ is missing, group the pairs by first element and check that each group has only one second element."
+      }
+    },
+    {
+      "id": "step-1",
+      "text": {
+        "en": "List the first element of every ordered pair in $R$."
+      }
+    },
+    {
+      "id": "step-4",
+      "text": {
+        "en": "Decide: $R$ is a function only if both checks passed."
+      }
+    },
+    {
+      "id": "step-2",
+      "text": {
+        "en": "Compare that list with set $A$. If any element of $A$ is missing, stop: $R$ is not a function."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-1",
+    "step-2",
+    "step-3",
+    "step-4"
+  ],
+  "hints": [
+    {
+      "en": "Start by listing the first elements of $R$. The next check uses that list."
+    },
+    {
+      "en": "Check that every element of $A$ has an image before you check that each image is unique."
+    }
+  ],
+  "explanation": {
+    "en": "First list the first elements of $R$. Next compare the list with $A$ and stop if an element of $A$ is missing. Then check that each first element has only one image, and finally decide whether $R$ is a function."
+  },
+  "tags": [
+    "functions",
+    "definition",
+    "procedure"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

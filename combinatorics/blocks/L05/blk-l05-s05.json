@@ -1,0 +1,83 @@
+{
+  "_comment": "Kept together: A and B join into one block, 3 units give 3!, times 2! inside: 12. Asks after s1 and s2 (beats s1, a1, s2, a2, s3).",
+  "id": "blk-l05-s05",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s05.md",
+  "simulation": {
+    "src": "simulations/L05/KeepTogetherScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "s1",
+      "ask": {
+        "en": "Why are there 3 units, not 4?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "A and B now move as one block"
+          },
+          "reply": {
+            "en": "Yes. The block, C and D make 3 units."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "One friend left the row"
+          },
+          "reply": {
+            "en": "Nobody left. A and B are still there, joined into one block."
+          }
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": "s2",
+      "ask": {
+        "en": "Why multiply by 2!?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "A and B can swap inside the block"
+          },
+          "reply": {
+            "en": "Yes. Every row of units comes two ways: AB or BA."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "There are 2 blocks"
+          },
+          "reply": {
+            "en": "There is one block. The 2! counts the orders inside it."
+          }
+        },
+        {
+          "id": "z",
+          "text": {
+            "en": "No need: the answer is 6"
+          },
+          "reply": {
+            "en": "Then B A C D would never be counted. The block has 2! orders inside."
+          },
+          "tag": "inside-group-forgot"
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

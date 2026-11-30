@@ -1,0 +1,54 @@
+{
+  "id": "q-l02-s04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A point $P$ is 7 units from the x-axis and 5 units from the y-axis. It lies in quadrant III. What is the sum of its coordinates, $x+y$?"
+  },
+  "expectedValue": -12,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 12,
+      "feedback": {
+        "en": "Both coordinates are kept positive. In quadrant III both signs are negative: $P(-5, -7)$, and $-5+(-7)=-12$."
+      }
+    },
+    {
+      "value": -2,
+      "feedback": {
+        "en": "This is $(5, -7)$, a point in quadrant IV. In quadrant III x is negative too: $P(-5, -7)$."
+      }
+    },
+    {
+      "value": 2,
+      "feedback": {
+        "en": "This is $(-5, 7)$, a point in quadrant II. In quadrant III y is negative too: $P(-5, -7)$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Distance from the x-axis is $|y|$, so $|y|=7$. Distance from the y-axis is $|x|$, so $|x|=5$. Quadrant III is $(-, -)$, so $P$ is $(-5, -7)$ and $x+y=-5+(-7)=-12$."
+  },
+  "hints": [
+    {
+      "en": "The distances give the sizes: distance from the x-axis is $|y|$, distance from the y-axis is $|x|$."
+    },
+    {
+      "en": "The quadrant gives the signs. Which signs does quadrant III have? Then add the two coordinates."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "quadrants",
+    "distances-from-axes"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

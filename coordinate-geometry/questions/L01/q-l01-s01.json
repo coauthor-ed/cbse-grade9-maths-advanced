@@ -1,0 +1,74 @@
+{
+  "id": "q-l01-s01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A point is 5 units to the right of $O$ and 2 units up. It is written down as $(2, 5)$. Which point does $(2, 5)$ really name?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "5 units right of $O$, then 2 units up"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the point that was meant, but the pair was written the other way round. In $(2, 5)$ the first number, 2, is the units across."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "2 units right of $O$, then 5 units up"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. x comes first: 2 units across, then 5 units up. The point that was meant is $(5, 2)$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "3 units right of $O$, then 6 units up"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This counts the grid lines, starting with the line through $O$. Count units, the gaps between lines: 2 across, 5 up."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Either point, as the order does not matter"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The order does matter. $(2, 5)$ and $(5, 2)$ are two different points: x always comes first."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In $(x, y)$ the first number counts units across from $O$ and the second counts units up. So $(2, 5)$ is 2 across and 5 up. The point 5 across and 2 up is $(5, 2)$, a different point."
+  },
+  "hints": [
+    {
+      "en": "In $(x, y)$, which number counts across from $O$: the first or the second?"
+    },
+    {
+      "en": "Read $(2, 5)$ in order: the first number across, then the second number up."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "ordered-pair",
+    "coordinates"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

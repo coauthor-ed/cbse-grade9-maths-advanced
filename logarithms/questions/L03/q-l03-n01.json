@@ -1,0 +1,88 @@
+{
+  "id": "q-l03-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The first two lines are worked for you; carry on. Find $\\log_8 4$: call it $x$, so $\\log_8 4=x$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Finish the working"
+      },
+      "start": "\\log_8 4=x",
+      "goal": {
+        "latex": "x=\\frac{2}{3}"
+      },
+      "prefill": 2,
+      "modelSolution": [
+        "8^x=4",
+        "2^{3x}=2^2",
+        "3x=2",
+        "x=\\frac{2}{3}"
+      ],
+      "mistakes": [
+        {
+          "latex": "3x=4",
+          "why": {
+            "en": "Compare the powers, not the numbers: $2^{3x}=2^2$ gives $3x=2$."
+          }
+        },
+        {
+          "latex": "x=\\frac{3}{2}",
+          "why": {
+            "en": "This is $\\log_4 8$, with the base and the argument swapped. From $3x=2$, $x=\\frac23$."
+          }
+        },
+        {
+          "latex": "x=\\frac{1}{2}",
+          "why": {
+            "en": "4 is half of 8, but the log is a power: $8^{\\frac12}$ is the square root of 8, not 4."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Both sides are powers of 2, so the powers must be equal."
+          },
+          "template": "3x=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Divide both sides by 3."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_8 4=x$ means $8^x=4$. Both are powers of 2: $2^{3x}=2^2$, so $3x=2$ and $x=\\frac23$. Check: $8^{\\frac23}=(2^3)^{\\frac23}=2^2=4$."
+  },
+  "tags": [
+    "logarithm",
+    "evaluate-log",
+    "faded-example",
+    "base-8"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

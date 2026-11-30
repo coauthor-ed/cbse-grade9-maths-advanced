@@ -1,0 +1,105 @@
+{
+  "id": "q-bank-028",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "slope-of-a-line",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each line by whether its slope is positive, negative, zero, or undefined."
+  },
+  "categories": [
+    {
+      "id": "positive",
+      "label": {
+        "en": "Positive slope"
+      }
+    },
+    {
+      "id": "negative",
+      "label": {
+        "en": "Negative slope"
+      }
+    },
+    {
+      "id": "zero",
+      "label": {
+        "en": "Zero slope"
+      }
+    },
+    {
+      "id": "undefined",
+      "label": {
+        "en": "Undefined slope"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-pos-1",
+      "text": {
+        "en": "$(1, 2), (3, 6)$"
+      },
+      "correctCategoryId": "positive"
+    },
+    {
+      "id": "chip-pos-2",
+      "text": {
+        "en": "$(-1, 0), (2, 4)$"
+      },
+      "correctCategoryId": "positive"
+    },
+    {
+      "id": "chip-neg-1",
+      "text": {
+        "en": "$(1, 7), (3, 3)$"
+      },
+      "correctCategoryId": "negative"
+    },
+    {
+      "id": "chip-neg-2",
+      "text": {
+        "en": "$(2, 6), (5, -3)$"
+      },
+      "correctCategoryId": "negative"
+    },
+    {
+      "id": "chip-zero",
+      "text": {
+        "en": "$y = -4$"
+      },
+      "correctCategoryId": "zero"
+    },
+    {
+      "id": "chip-undef",
+      "text": {
+        "en": "$x = -2$"
+      },
+      "correctCategoryId": "undefined"
+    }
+  ],
+  "explanation": {
+    "en": "Lines going up left to right have positive slope, and lines going down left to right have negative slope. Horizontal lines ($y = -4$) have zero slope, while vertical lines ($x = -2$) have undefined slope."
+  },
+  "hints": [
+    {
+      "en": "Check whether $y$ goes up or down as $x$ increases for each pair of points."
+    },
+    {
+      "en": "Recall which constant equation gives a horizontal line (zero rise) and which gives a vertical line (zero run)."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "properties-of-slope"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

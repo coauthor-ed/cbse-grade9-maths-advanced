@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-004",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "ordered-pairs-cartesian-product",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Let $A = \\{3, 5, 8\\}$ and $B = \\{2, 6\\}$. Which ordered pair belongs to $B \\times A$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$(5, 6)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The first element $5$ is from $A$, not $B$. That pair belongs to $A \\times B$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$(6, 5)$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. In $B \\times A$, the first element $6$ is in $B$ and the second element $5$ is in $A$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$(3, 2)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Here $3$ comes from $A$ and $2$ comes from $B$, so $(3, 2)$ is in $A \\times B$, not $B \\times A$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$(2, 6)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both $2$ and $6$ come from $B$. The second element of a pair in $B \\times A$ must come from $A$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "In $B \\times A$, the first element comes from $B$ and the second comes from $A$."
+    },
+    {
+      "en": "Check each pair to see if its first number is in $\\{2, 6\\}$ and its second is in $\\{3, 5, 8\\}$."
+    }
+  ],
+  "explanation": {
+    "en": "Every ordered pair in $B \\times A$ has its first element in $B = \\{2, 6\\}$ and its second element in $A = \\{3, 5, 8\\}$. Only $(6, 5)$ meets both conditions."
+  },
+  "tags": [
+    "cartesian-product",
+    "ordered-pairs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

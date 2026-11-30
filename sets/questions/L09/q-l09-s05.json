@@ -1,0 +1,55 @@
+{
+  "id": "q-l09-s05",
+  "type": "assertion-reason@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "assertion": {
+    "en": "A - B and A ∩ B' are always the same set, whatever A and B are."
+  },
+  "reason": {
+    "en": "Both expressions are the set of members x with x ∈ A and x ∉ B."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true here, so look again at whether the Reason is what makes the Assertion true."
+    },
+    "c": {
+      "en": "The Reason is true, not false - both expressions really do mean \"in A and not in B\"."
+    },
+    "d": {
+      "en": "The Assertion is true, not false - the two expressions do pick the same members for every A and B."
+    }
+  },
+  "explanation": {
+    "en": "The Reason is exactly the rule for both sides, and it is what makes the Assertion true: each one holds the members of A that B does not have."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L09/exp-q-l09-s05.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Ask separately whether each statement is true on its own, and then whether the second one explains the first."
+    },
+    {
+      "en": "Write each side as one sentence about a member x, and compare the two sentences word by word."
+    }
+  ],
+  "tags": [
+    "sets",
+    "difference",
+    "complement",
+    "de-morgan"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

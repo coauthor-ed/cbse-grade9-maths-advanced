@@ -1,0 +1,71 @@
+{
+  "id": "q-l04-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In a class of 30, 18 students play cricket, 12 play football, and 5 play neither game. How many play both games?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "0"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "18 + 12 = 30 and only 5 play neither, so the two games must share some players."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "13"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That takes the 5 who play neither off the cricket group. The 5 come off the whole class: 30 - 5 = 25."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "5"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes: 30 - 5 = 25 play at least one game, and 18 + 12 - 25 = 5 play both."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "25"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "25 is how many play at least one game. The overlap is what the two counts have above that: 18 + 12 - 25 = 5."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The two sets together hold 30 - 5 = 25, so the shared players are 18 + 12 - 25 = 5."
+  },
+  "hints": [
+    {
+      "en": "Find how many play at least one game first, then compare with 18 + 12."
+    }
+  ],
+  "tags": [
+    "sets",
+    "counting",
+    "overlap"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

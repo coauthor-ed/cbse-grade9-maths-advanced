@@ -1,0 +1,15 @@
+{
+  "id": "blk-l05-s06b",
+  "type": "mini-game@1",
+  "src": "simulations/L05/BuildStepGame.js",
+  "objective": {
+    "en": "Build a number whose step on the times-10 ruler matches each round: multiply and divide the cards 2, 3 and 10, where log 2 = a and log 3 = b."
+  },
+  "xp": 50,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

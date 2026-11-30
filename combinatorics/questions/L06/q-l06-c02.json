@@ -1,0 +1,46 @@
+{
+  "_comment": "Ex 22: 8C2 = 28 lines. No plan: the belt collapses on numeric-value (QUEUE, Q-135 pilot); saved in M/scratch/plan-c01-c04.json.",
+  "id": "q-l06-c02",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "combination",
+    "points-and-lines"
+  ],
+  "stem": {
+    "en": "There are 8 points in a plane and no three of them lie on one straight line. How many straight lines can be drawn through pairs of these points?"
+  },
+  "expectedValue": 28,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 56,
+      "feedback": {
+        "en": "That counts each line twice. The line from A to B is also the line from B to A."
+      }
+    },
+    {
+      "value": 8,
+      "feedback": {
+        "en": "Each point has many lines through it. Count the pairs of points."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "How many points fix one straight line?"
+    },
+    {
+      "en": "Select that many points from the 8. Does their order change the line?"
+    }
+  ],
+  "explanation": {
+    "en": "Each pair of points gives one line, so there are ${}^{8}C_{2} = \\frac{8 \\times 7}{2} = 28$ lines."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

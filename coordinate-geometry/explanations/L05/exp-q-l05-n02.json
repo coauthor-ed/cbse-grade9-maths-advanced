@@ -1,0 +1,68 @@
+{
+  "id": "exp-q-l05-n02",
+  "type": "content-block@1",
+  "markdownRef": "explanations/L05/exp-q-l05-n02.md",
+  "graph": {
+    "points": [
+      {
+        "x": 2,
+        "y": 3,
+        "label": "P"
+      },
+      {
+        "x": 5,
+        "y": 7,
+        "label": "Q"
+      },
+      {
+        "x": 13,
+        "y": 1,
+        "label": "R"
+      }
+    ],
+    "functions": [
+      {
+        "points": [
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            7
+          ]
+        ],
+        "label": "PQ, slope 4/3"
+      },
+      {
+        "points": [
+          [
+            5,
+            7
+          ],
+          [
+            13,
+            1
+          ]
+        ],
+        "label": "QR, slope −3/4"
+      }
+    ],
+    "xDomain": [
+      0,
+      14
+    ],
+    "yDomain": [
+      -1,
+      9
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Sides PQ and QR of the rectangle: PQ from P(2, 3) to Q(5, 7) rises 4 for a run of 3; QR from Q(5, 7) to R(13, 1) falls 6 for a run of 8. They meet at a right angle at Q."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "_comment": "Build three courses of at least 2 dishes with product 36. The twist is met only by 3, 3, 4 in some order (10 dishes).",
+  "id": "q-l01-b01",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "create",
+  "tags": [
+    "multiplication-rule",
+    "build"
+  ],
+  "stem": {
+    "en": "Plan a menu with three courses. A meal has one dish from each course. Choose how many dishes each course has."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "construct",
+      "label": {
+        "en": "Build your menu"
+      },
+      "fields": [
+        {
+          "id": "a",
+          "label": "starters",
+          "int": true,
+          "range": [
+            2,
+            9
+          ]
+        },
+        {
+          "id": "b",
+          "label": "mains",
+          "int": true,
+          "range": [
+            2,
+            9
+          ]
+        },
+        {
+          "id": "c",
+          "label": "sweets",
+          "int": true,
+          "range": [
+            2,
+            9
+          ]
+        }
+      ],
+      "show": "{{a}}\\times{{b}}\\times{{c}}",
+      "predicates": [
+        {
+          "id": "each",
+          "label": {
+            "en": "Every course has at least 2 dishes"
+          },
+          "when": "a >= 2 && b >= 2 && c >= 2"
+        },
+        {
+          "id": "total",
+          "label": {
+            "en": "Exactly 36 different meals"
+          },
+          "when": "a*b*c == 36"
+        }
+      ],
+      "twist": {
+        "label": {
+          "en": "Keep 36 meals, but cook as few dishes in all as you can. If your menu already does, give the same numbers to different courses."
+        },
+        "change": "any",
+        "predicates": [
+          {
+            "id": "each",
+            "label": {
+              "en": "Every course has at least 2 dishes"
+            },
+            "when": "a >= 2 && b >= 2 && c >= 2"
+          },
+          {
+            "id": "total",
+            "label": {
+              "en": "Exactly 36 different meals"
+            },
+            "when": "a*b*c == 36"
+          },
+          {
+            "id": "fewest",
+            "label": {
+              "en": "No other such menu needs fewer dishes"
+            },
+            "when": "a+b+c == 10"
+          }
+        ]
+      },
+      "hints": [
+        {
+          "strategy": {
+            "en": "Which three numbers, each at least 2, multiply to 36?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "For the twist, try numbers that are close to one another."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Any three counts of at least 2 with a product of 36 work. The fewest dishes are 10, from 3, 3 and 4, because numbers close together have the smallest sum."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

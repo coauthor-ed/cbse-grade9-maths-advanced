@@ -1,0 +1,348 @@
+{
+  "id": "q-bank-058",
+  "type": "math-workspace@1",
+  "_comment": "Hard two-part item: step-chain solves intercept-form quadratic for a; slots writes both intercept-form lines.",
+  "difficulty": "hard",
+  "topicId": "slope-intercept-and-intercept-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A line passes through $(2, 6)$ and makes positive intercepts $a$ and $b$ on the axes with $a + b = 15$. Putting $b = 15 - a$ into $\\frac{2}{a} + \\frac{6}{b} = 1$ gives the starting equation. Solve for $a$, then write the left-hand side of each possible intercept-form equation (the right-hand side is $1$)."
+  },
+  "marks": 5,
+  "mode": "practice",
+  "confidence": true,
+  "topic": "coordinate",
+  "vars": [
+    "a"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "_comment": "Clear denominators by a(15-a) and solve the quadratic for both positive roots a = 5 and a = 6.",
+      "label": {
+        "en": "Solve for $a$"
+      },
+      "start": "\\frac{2}{a}+\\frac{6}{15-a}=1",
+      "goal": {
+        "latex": "a=5\\lor a=6"
+      },
+      "milestones": [
+        {
+          "latex": "a^2-11a+30=0",
+          "label": {
+            "en": "Quadratic equation in a"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "2(15-a)+6a=a(15-a)",
+        "30-2a+6a=15a-a^2",
+        "a^2-11a+30=0",
+        "(a-5)(a-6)=0",
+        "a=5\\lor a=6"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Multiply every term by $a(15 - a)$"
+            },
+            "result": "2(15-a)+6a=a(15-a)",
+            "correct": true,
+            "why": {
+              "en": "Multiplying by $a(15 - a)$ clears both fractions and multiplies $1$ on the right by $a(15 - a)$."
+            }
+          },
+          {
+            "label": {
+              "en": "Clear fractions without multiplying the right side by $a$"
+            },
+            "result": "2(15-a)+6a=15-a",
+            "correct": false,
+            "why": {
+              "en": "Multiply every term by the full common denominator $a(15 - a)$, so the right side becomes $a(15 - a)$."
+            }
+          },
+          {
+            "label": {
+              "en": "Add numerators and denominators directly"
+            },
+            "result": "\\frac{8}{15}=1",
+            "correct": false,
+            "why": {
+              "en": "Fractions with different denominators cannot be added straight across; multiply through by $a(15 - a)$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Expand the brackets on both sides"
+            },
+            "result": "30-2a+6a=15a-a^2",
+            "correct": true,
+            "why": {
+              "en": "$2(15 - a) = 30 - 2a$ and $a(15 - a) = 15a - a^2$."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply only the first term inside $2(15 - a)$"
+            },
+            "result": "30-a+6a=15a-a^2",
+            "correct": false,
+            "why": {
+              "en": "Distribute $2$ to both terms inside the bracket: $2(15 - a) = 30 - 2a$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Collect all terms on the left side"
+            },
+            "result": "a^2-11a+30=0",
+            "correct": true,
+            "why": {
+              "en": "On the left, $-2a + 6a = 4a$; moving $15a - a^2$ across gives $a^2 + 4a - 15a + 30 = a^2 - 11a + 30 = 0$."
+            }
+          },
+          {
+            "label": {
+              "en": "Keep $+15a$ positive when moving it across"
+            },
+            "result": "a^2+19a+30=0",
+            "correct": false,
+            "why": {
+              "en": "Moving $+15a$ to the left side changes it to $-15a$, giving $4a - 15a = -11a$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Factorise $a^2 - 11a + 30 = 0$"
+            },
+            "result": "(a-5)(a-6)=0",
+            "correct": true,
+            "why": {
+              "en": "$-5$ and $-6$ multiply to $+30$ and add to $-11$."
+            }
+          },
+          {
+            "label": {
+              "en": "Factorise with plus signs"
+            },
+            "result": "(a+5)(a+6)=0",
+            "correct": false,
+            "why": {
+              "en": "$(a + 5)(a + 6)$ expands to $a^2 + 11a + 30$, which has $+11a$ instead of $-11a$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Set each factor to zero"
+            },
+            "result": "a=5\\lor a=6",
+            "correct": true,
+            "why": {
+              "en": "Both $a = 5$ and $a = 6$ give positive values for $b = 15 - a$."
+            }
+          },
+          {
+            "label": {
+              "en": "Keep only the smaller root"
+            },
+            "result": "a=5",
+            "correct": false,
+            "why": {
+              "en": "Both $a = 5$ and $a = 6$ make $a$ and $b$ positive, so keep both roots."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "2(15-a)+6a=15-a",
+          "mistakeId": "cross-multiply-slip",
+          "why": {
+            "en": "Multiply the right-hand side $1$ by the full denominator $a(15 - a)$, not only $(15 - a)$."
+          }
+        },
+        {
+          "latex": "30-a+6a=15a-a^2",
+          "mistakeId": "distribute-partial",
+          "why": {
+            "en": "Multiply both terms in $2(15 - a)$ by $2$: $2 \\times 15 - 2 \\times a = 30 - 2a$."
+          }
+        },
+        {
+          "latex": "a^2+19a+30=0",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "Moving $15a$ to the left side makes it $-15a$, so $4a - 15a = -11a$."
+          }
+        },
+        {
+          "latex": "(a+5)(a+6)=0",
+          "mistakeId": "factor-sign",
+          "why": {
+            "en": "Because the middle term is $-11a$ and the product is $+30$, both factors need minus signs: $(a - 5)(a - 6) = 0$."
+          }
+        },
+        {
+          "latex": "a=5",
+          "mistakeId": "drop-root",
+          "why": {
+            "en": "Do not drop $a = 6$: both $a = 5$ ($b = 10$) and $a = 6$ ($b = 9$) give valid lines."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Multiply every term on both sides by $a(15 - a)$ to clear the denominators."
+          },
+          "template": "2(15-a)+\\placeholder{}=a(\\placeholder{})"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Expand $2(15 - a)$ and $a(15 - a)$ carefully."
+          },
+          "template": "30-2a+6a=\\placeholder{}-a^2"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Move every term to the left side so the $a^2$ term is positive and the right side is $0$."
+          },
+          "template": "a^2-\\placeholder{}a+\\placeholder{}=0"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Find two numbers whose product is $30$ and sum is $-11$."
+          },
+          "template": "(a-\\placeholder{})(a-\\placeholder{})=0"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "Set each factor to $0$ and write both roots joined by or."
+          },
+          "template": "a=\\placeholder{}\\lor a=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 8
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "_comment": "Find b = 15 - a for each root and write both lines in intercept form x/a + y/b = 1.",
+      "label": {
+        "en": "Left-hand sides of the intercept-form equations $\\frac{x}{a}+\\frac{y}{b}=1$"
+      },
+      "slots": [
+        {
+          "id": "line1",
+          "label": "\\text{line with smaller }a",
+          "answer": "\\frac{x}{5}+\\frac{y}{10}",
+          "check": "upToScalar"
+        },
+        {
+          "id": "line2",
+          "label": "\\text{line with larger }a",
+          "answer": "\\frac{x}{6}+\\frac{y}{9}",
+          "check": "upToScalar"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "line1",
+          "value": "\\frac{x}{10}+\\frac{y}{5}",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "The x-intercept is $a = 5$ and the y-intercept is $b = 10$, so $5$ goes under $x$ and $10$ under $y$."
+          }
+        },
+        {
+          "slot": "line1",
+          "value": "\\frac{x}{5}+\\frac{y}{15}",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Find $b = 15 - a = 15 - 5 = 10$, not $15$."
+          }
+        },
+        {
+          "slot": "line2",
+          "value": "\\frac{x}{9}+\\frac{y}{6}",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "The x-intercept is $a = 6$ and the y-intercept is $b = 9$, so $6$ goes under $x$ and $9$ under $y$."
+          }
+        },
+        {
+          "slot": "line2",
+          "value": "\\frac{x}{6}+\\frac{y}{10}",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Find $b = 15 - a = 15 - 6 = 9$, not $10$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "line1",
+          "strategy": {
+            "en": "Take the smaller value of $a$ from the first part, find $b = 15 - a$, then substitute $a$ and $b$ into $\\frac{x}{a} + \\frac{y}{b} = 1$."
+          },
+          "template": "\\frac{x}{\\placeholder{}}+\\frac{y}{\\placeholder{}}=1"
+        },
+        {
+          "slot": "line2",
+          "strategy": {
+            "en": "Take the larger value of $a$ from the first part, find $b = 15 - a$, then substitute $a$ and $b$ into $\\frac{x}{a} + \\frac{y}{b} = 1$."
+          },
+          "template": "\\frac{x}{\\placeholder{}}+\\frac{y}{\\placeholder{}}=1"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Clearing fractions in $\\frac{2}{a} + \\frac{6}{15 - a} = 1$ gives $a^2 - 11a + 30 = 0$, so $a = 5$ ($b = 10$) or $a = 6$ ($b = 9$). The two lines are $\\frac{x}{5} + \\frac{y}{10} = 1$ and $\\frac{x}{6} + \\frac{y}{9} = 1$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-058-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-058-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-058-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "intercept-form",
+    "quadratic"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 210,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "q-l02-s08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A = {2, 5, 9} and B = {1, 4, 7}. What is A ∪ B?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{1, 2, 4, 5, 7}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This leaves out 9, which is in A. The union keeps every member of both sets."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{1, 4, 7}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is just B. The union also keeps everything in A."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{1, 2, 4, 5, 7, 9}"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{2, 5, 9}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is just A. The union also keeps everything in B."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A ∪ B is everything in A or in B or in both. A holds 2, 5, 9 and B holds 1, 4, 7, and these two groups share nothing, so all six numbers appear once each."
+  },
+  "hints": [
+    {
+      "en": "List A's members, then add B's members that are not already on the list."
+    }
+  ],
+  "tags": [
+    "sets",
+    "union"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

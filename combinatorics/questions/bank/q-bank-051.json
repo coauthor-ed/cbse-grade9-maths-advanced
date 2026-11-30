@@ -1,0 +1,57 @@
+{
+  "_comment": "Task scheduling: choose 3 of 7 distinct tasks to run in parallel (order does not matter), 7C3 = 35.",
+  "id": "q-bank-051",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "combination",
+    "choose-method",
+    "task-scheduling"
+  ],
+  "stem": {
+    "en": "A server picks $3$ of $7$ distinct tasks to run together in parallel. How many different groups of $3$ tasks are possible?"
+  },
+  "expectedValue": 35,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 210,
+      "feedback": {
+        "en": "That is ${}^{7}\\text{P}_{3} = 7 \\times 6 \\times 5$, which counts order even though the $3$ tasks run together."
+      }
+    },
+    {
+      "value": 343,
+      "feedback": {
+        "en": "That is $7^3$, which allows picking the same task more than once and counts order."
+      }
+    },
+    {
+      "value": 70,
+      "feedback": {
+        "en": "That divides $7 \\times 6 \\times 5$ by $3$ instead of $3! = 6$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "All $3$ chosen tasks run together, so ask whether the order of picking them changes the group."
+    },
+    {
+      "en": "Use ${}^{7}\\text{C}_{3} = \\frac{7 \\times 6 \\times 5}{3!}$."
+    }
+  ],
+  "explanation": {
+    "en": "Since the $3$ tasks run together in parallel, order does not matter. The number of groups is ${}^{7}\\text{C}_{3} = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

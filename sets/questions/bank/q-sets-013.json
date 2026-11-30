@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-013",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "set-operations",
+  "stem": { "en": "A library app shows books that are in Hindi OR new this month. Which book will it NOT show?" },
+  "options": [
+    { "id": "a", "text": { "en": "A new Hindi book" }, "isCorrect": false, "feedback": { "en": "In maths, 'or' includes both. A book that is Hindi and new is shown." } },
+    { "id": "b", "text": { "en": "An old Hindi book" }, "isCorrect": false, "feedback": { "en": "It is in Hindi, so it passes the filter." } },
+    { "id": "c", "text": { "en": "A new English book" }, "isCorrect": false, "feedback": { "en": "It is new this month, so it passes the filter." } },
+    { "id": "d", "text": { "en": "An old English book" }, "isCorrect": true }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "The app shows the union: books in Hindi, books new this month, and books that are both. An old English book is in neither set, so it is the only one not shown." },
+  "hints": [
+    { "en": "Maths 'or' means one, the other, or both." },
+    { "en": "Find the book that is in neither set." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "q-bank-034",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "differences-find-terms",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The list $2, 9, 16, \\ldots$ is an AP: its differences never change. Find its 20th term."
+  },
+  "expectedValue": 135,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 142,
+      "feedback": {
+        "en": "That is $2 + 20 \\times 7$. From the 1st to the 20th term there are $19$ steps, so use $n - 1$: $2 + 19 \\times 7$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The difference is $d = 9 - 2 = 7$. In the difference table the third row is all zeros, so only $b$ and $a$ survive: $t_n = b + a(n-1) = 2 + 7(n-1)$. Then $t_{20} = 2 + 19 \\times 7 = 135$."
+  },
+  "hints": [
+    {
+      "en": "An AP is the simple case of the difference method: $d = 0$, so only the first two rows matter."
+    }
+  ],
+  "tags": [
+    "ap",
+    "nth-term",
+    "difference-table"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

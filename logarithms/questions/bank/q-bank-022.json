@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-022",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "logarithm-definition-and-domain",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which logarithmic expression is undefined?"
+  },
+  "options": [
+    {
+      "id": "opt-a",
+      "text": {
+        "en": "$\\log_2 16$"
+      },
+      "feedback": {
+        "en": "This is defined: $2^4 = 16$, so $\\log_2 16 = 4$."
+      }
+    },
+    {
+      "id": "opt-b",
+      "text": {
+        "en": "$\\log_{10} 100$"
+      },
+      "feedback": {
+        "en": "This is defined: $10^2 = 100$, so $\\log_{10} 100 = 2$."
+      }
+    },
+    {
+      "id": "opt-c",
+      "text": {
+        "en": "$\\log_5(-25)$"
+      },
+      "feedback": {
+        "en": "Correct! The argument of a logarithm must be strictly positive, so $\\log_5(-25)$ is undefined."
+      }
+    },
+    {
+      "id": "opt-d",
+      "text": {
+        "en": "$\\log_7 1$"
+      },
+      "feedback": {
+        "en": "This is defined: $7^0 = 1$, so $\\log_7 1 = 0$."
+      }
+    }
+  ],
+  "correctOptionId": "opt-c",
+  "explanation": {
+    "en": "For $\\log_b a$ to be defined, the argument $a$ must be strictly positive ($a > 0$). In $\\log_5(-25)$, the argument is negative, so no power of $5$ can produce $-25$."
+  },
+  "hints": [
+    {
+      "en": "Check the argument inside each logarithm against the condition $a > 0$."
+    }
+  ],
+  "tags": [
+    "logarithms",
+    "domain",
+    "undefined"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

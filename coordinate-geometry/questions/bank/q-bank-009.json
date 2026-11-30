@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-009",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "quadrants-and-reflections",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Point $E(-7, 6)$ is reflected across the x-axis to give $E'$. What is the vertical distance, in units, between $E$ and $E'$?"
+  },
+  "expectedValue": 12,
+  "tolerance": 0,
+  "unit": "units",
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 6,
+      "feedback": {
+        "en": "$6$ is only the distance from $E$ down to the x-axis. Add $6$ more units below the x-axis to reach $E'(-7, -6)$, giving $12$."
+      }
+    },
+    {
+      "value": 14,
+      "feedback": {
+        "en": "$14$ doubles the x-coordinate $7$. Reflecting across the x-axis changes y from $6$ to $-6$, so the vertical gap is $12$."
+      }
+    },
+    {
+      "value": 0,
+      "feedback": {
+        "en": "$6 + (-6) = 0$ adds the two coordinates instead of finding the gap between them: $6 - (-6) = 12$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Reflecting $E(-7, 6)$ across the x-axis gives $E'(-7, -6)$. From $6$ units above the x-axis to $6$ units below it is $6 - (-6) = 12$ units."
+  },
+  "hints": [
+    {
+      "en": "Find $E'$ first by changing the sign of the y-coordinate of $E$."
+    },
+    {
+      "en": "$E$ is $6$ units above the x-axis, and $E'$ is $6$ units below it."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "reflection",
+    "x-axis"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

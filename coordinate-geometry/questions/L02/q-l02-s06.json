@@ -1,0 +1,149 @@
+{
+  "id": "q-l02-s06",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$P(a, b)$ lies in quadrant IV. Its distance from the y-axis is 3 units more than its distance from the x-axis, and $ab=-28$. Find $a^2+b$. In quadrant IV, $a>0$ and $b<0$, so the distances are $a$ and $-b$, and $a=-b+3$. The first line puts this into $ab=-28$; solve for $b$, then find $a$ and the value."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "b"
+  ],
+  "assume": {
+    "b": "<0"
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find $b$ ($b<0$ in quadrant IV)"
+      },
+      "start": "b(3-b)=-28",
+      "goal": {
+        "latex": "b=-4"
+      },
+      "modelSolution": [
+        "3b-b^2=-28",
+        "b^2-3b-28=0",
+        "(b-7)(b+4)=0",
+        "b=-4"
+      ],
+      "mistakes": [
+        {
+          "latex": "b=7",
+          "why": {
+            "en": "$b=7$ solves the equation, but in quadrant IV y is negative. Keep $b=-4$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Open the bracket on the left."
+          },
+          "template": "3b-\\placeholder{}=-28"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Move every term to one side so the right side is 0."
+          },
+          "template": "b^2-3b\\placeholder{}=0"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Factorise: find two numbers that multiply to $-28$ and add to $-3$."
+          },
+          "template": "(b-\\placeholder{})(b+\\placeholder{})=0"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Two roots. Only the negative one fits quadrant IV."
+          },
+          "template": "b=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "label": {
+        "en": "$a$, then $a^2+b$"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "a",
+          "answer": "7",
+          "check": "equivalent"
+        },
+        {
+          "id": "v",
+          "label": "a^2+b",
+          "answer": "45",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "a",
+          "value": "-4",
+          "why": {
+            "en": "This comes from $b=7$, which is not in quadrant IV. With $b=-4$: $a=-b+3=4+3=7$."
+          }
+        },
+        {
+          "slot": "v",
+          "value": "23",
+          "why": {
+            "en": "This uses $b=7$ and $a=-4$. In quadrant IV, $b=-4$ and $a=7$: $49+(-4)=45$."
+          }
+        },
+        {
+          "slot": "v",
+          "value": "53",
+          "why": {
+            "en": "The sign of $b$ is lost: $a^2+b=49+(-4)=45$, not $49+4$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "a",
+          "strategy": {
+            "en": "Use $a=-b+3$ with your $b$. Check that $ab=-28$."
+          }
+        },
+        {
+          "slot": "v",
+          "strategy": {
+            "en": "Keep $b$ in brackets: $7^2+(-4)$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "In quadrant IV the distances are $a$ and $-b$, so $a=-b+3$. Then $b(3-b)=-28$ gives $b^2-3b-28=0$, $(b-7)(b+4)=0$, and $b=-4$ (quadrant IV needs $b<0$). So $a=7$, $P(7, -4)$, and $a^2+b=49-4=45$. Check: $7\\times(-4)=-28$, and 7 is 3 more than 4."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "quadrants",
+    "distances-from-axes",
+    "expression-value"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

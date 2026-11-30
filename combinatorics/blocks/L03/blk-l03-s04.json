@@ -1,0 +1,15 @@
+{
+  "_comment": "Worked: expand the bigger factorial down to the smaller one and cancel, 8!/5! = 8 x 7 x 6.",
+  "id": "blk-l03-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s04.md",
+  "simulation": {
+    "src": "simulations/L03/ExpandCancelScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

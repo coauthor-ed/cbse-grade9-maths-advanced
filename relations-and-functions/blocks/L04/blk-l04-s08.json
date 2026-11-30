@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s08",
+  "type": "mini-game@1",
+  "src": "simulations/L04/VerticalLineGame.js",
+  "objective": {
+    "en": "Get all four rounds right: use the vertical line to decide if each graph is a function."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:00.870Z",
+    "reviewedBy": "review-bar"
+  }
+}

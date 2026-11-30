@@ -1,0 +1,28 @@
+{
+  "id": "q-l04-s08",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Use the formula to find the 20th term of the AP 5, 9, 13, …"
+  },
+  "expectedValue": 81,
+  "tolerance": 0,
+  "explanation": {
+    "en": "b = 5, a = 4, d = 0, so the 20th term = 5 + 4 × 19 = 81."
+  },
+  "hints": [
+    {
+      "en": "Here d = 0."
+    }
+  ],
+  "tags": [
+    "method-of-differences"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

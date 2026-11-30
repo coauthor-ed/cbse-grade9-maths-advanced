@@ -1,0 +1,39 @@
+{
+  "id": "blk-l01-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L01/blk-l01-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Yes, the same two numbers give the same point",
+      "feedback": "Both pairs use 2 and 5, but in a different order. The first number says how far across, the second how far up."
+    },
+    {
+      "id": "b",
+      "text": "No, the order of the numbers changes the point",
+      "feedback": "Yes. (2, 5) is 2 across and 5 up. (5, 2) is 5 across and 2 up. They are different points."
+    },
+    {
+      "id": "c",
+      "text": "Only when the units across and up are equal",
+      "feedback": "The units are always equal on both axes here. Even so, 2 across is not 5 across."
+    },
+    {
+      "id": "d",
+      "text": "You cannot tell until both points are plotted",
+      "feedback": "The order already decides it. Count across for the first number and up for the second."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L01/CoinSwapScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

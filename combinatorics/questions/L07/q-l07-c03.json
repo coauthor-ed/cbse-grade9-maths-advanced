@@ -1,0 +1,92 @@
+{
+  "_comment": "26^4 = 456,976 beats 10^5 = 100,000. Key placed at a (not the longest option).",
+  "id": "q-l07-c03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "tags": [
+    "power",
+    "compare-counts"
+  ],
+  "stem": {
+    "en": "A 4-digit PIN has $10^4 = 10000$ possible codes. Which change gives more codes: 26 letters in 4 places ($26^4$), or digits in 5 places ($10^5$)?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Use 26 letters, still 4 places"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $26^4 = 4,56,976$, more than four times $10^5$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Add one more digit, making 5 places"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That gives $10^5 = 1,00,000$ codes. The other change gives $26^4 = 4,56,976$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both give the same number"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$10^5 = 1,00,000$ and $26^4 = 4,56,976$. They are far apart."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Neither: both give fewer than 10000"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both raise the count: a fifth place multiplies it by 10, and 26 kinds raise every factor."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "correctReasonId": "r1",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "$26^4 = 4,56,976$ is more than $10^5 = 1,00,000$"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "A longer code always has more"
+      },
+      "feedback": {
+        "en": "Length helps, but kinds help too: here $26^4$ beats $10^5$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Letters are harder to type"
+      },
+      "feedback": {
+        "en": "How hard a code is to type does not change how many codes there are."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Adding a place gives $10^5 = 1,00,000$ codes, but 26 kinds in 4 places give $26^4 = 4,56,976$, so the letters give more."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

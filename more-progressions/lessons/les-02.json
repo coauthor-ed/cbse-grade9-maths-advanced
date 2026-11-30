@@ -1,0 +1,75 @@
+{
+  "id": "les-02",
+  "lessonId": "les-02",
+  "type": "lesson",
+  "title": {
+    "en": "Sum to Infinity"
+  },
+  "chapterId": "kemh1-ch8",
+  "blocks": [
+    {
+      "blockRef": "blocks/L02/blk-l02-s02.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s01.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s03.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s04.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s09b.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s05.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s05.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s05b.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s06.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s09.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s07.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s06.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s08.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s08.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s06b.json"
+    },
+    {
+      "blockRef": "questions/L02/q-l02-s09c.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s10b.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s11.json"
+    },
+    {
+      "blockRef": "blocks/L02/blk-l02-s12.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

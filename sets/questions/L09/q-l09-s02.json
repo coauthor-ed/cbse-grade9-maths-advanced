@@ -1,0 +1,74 @@
+{
+  "id": "q-l09-s02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "U = {1, 2, 3, 4, 5, 6, 7, 8}, A = {1, 2, 3} and B = {3, 4, 5}. De Morgan's rule says (A ∪ B)' and A' ∩ B' are the same set. Which set is it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{1, 2, 3, 4, 5}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is A ∪ B, the set before you take its complement."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{4, 5, 6, 7, 8}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is A' on its own. The answer has to leave out B as well."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{3, 4, 5}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is B. You need the numbers in neither A nor B."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{6, 7, 8}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: only 6, 7 and 8 are in U and in neither A nor B, and each route picks exactly them."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A ∪ B = {1, 2, 3, 4, 5}, so its complement is {6, 7, 8}; A' ∩ B' = {4, 5, 6, 7, 8} ∩ {1, 2, 6, 7, 8} = {6, 7, 8} as well."
+  },
+  "hints": [
+    {
+      "en": "Build the left side first: list the members of U that are in neither A nor B."
+    },
+    {
+      "en": "For the right side, cross out A's members from U, cross out B's members from what is left, and keep what survives in both."
+    }
+  ],
+  "tags": [
+    "sets",
+    "de-morgan",
+    "complement"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

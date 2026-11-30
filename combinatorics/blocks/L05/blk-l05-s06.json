@@ -1,0 +1,15 @@
+{
+  "_comment": "The lesson's game: three rounds of kept-together rows (units, then the block's inside orders). No prose file.",
+  "id": "blk-l05-s06",
+  "type": "mini-game@1",
+  "src": "simulations/L05/JoinCountGameScene.js",
+  "objective": {
+    "en": "Three rounds. Join the friends who must stand together, then set how many units there are and how many people are in the block."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

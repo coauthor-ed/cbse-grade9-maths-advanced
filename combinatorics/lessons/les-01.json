@@ -1,0 +1,60 @@
+{
+  "id": "les-01",
+  "lessonId": "les-01",
+  "type": "lesson",
+  "title": {
+    "en": "Is the canteen board lying?"
+  },
+  "chapterId": "kemh1-ch6",
+  "blocks": [
+    {
+      "blockRef": "blocks/L01/blk-l01-s01.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s03.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s02.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-c01.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-n02.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-c02.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-c03.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s05.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s06.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s07.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-n03.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-c04.json"
+    },
+    {
+      "blockRef": "questions/L01/q-l01-b01.json"
+    },
+    {
+      "blockRef": "blocks/L01/blk-l01-s08.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

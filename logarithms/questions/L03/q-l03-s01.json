@@ -1,0 +1,46 @@
+{
+  "id": "q-l03-s01",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A knockout starts with 128 teams, and one round is played each day. The number of match days is $\\log_2 128$. Find it."
+  },
+  "expectedValue": 7,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 64,
+      "feedback": {
+        "en": "64 is the number of teams left after the first day. The log counts the halvings from 128 down to 1."
+      }
+    },
+    {
+      "value": 6,
+      "feedback": {
+        "en": "$\\log_2 64=6$. 128 is one more step of $\\times2$: $2^7=128$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Each day halves the number of teams: 128, 64, 32, 16, 8, 4, 2, 1 is seven halvings. So $2^7=128$ and $\\log_2 128=7$: 128 sits at step 7 of the times-2 ruler."
+  },
+  "hints": [
+    {
+      "en": "Count the steps of $\\times2$ that take 1 up to 128."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-2",
+    "knockout"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

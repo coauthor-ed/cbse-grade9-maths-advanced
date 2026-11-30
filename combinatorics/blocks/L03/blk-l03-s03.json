@@ -1,0 +1,16 @@
+{
+  "_comment": "Explain slide for s02's deferred verdict: the factorial strip 10 x 9 x ... x 1 = 3,628,800.",
+  "id": "blk-l03-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s03.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L03/FactorialStripScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

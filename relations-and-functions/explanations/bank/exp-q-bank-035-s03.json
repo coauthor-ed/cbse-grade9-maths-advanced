@@ -1,0 +1,76 @@
+{
+  "id": "exp-q-bank-035-s03",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-035-s03.md",
+  "graph": {
+    "points": [
+      {
+        "x": -5,
+        "y": 0
+      },
+      {
+        "x": -4,
+        "y": 3
+      },
+      {
+        "x": -4,
+        "y": -3
+      },
+      {
+        "x": -3,
+        "y": 4
+      },
+      {
+        "x": -3,
+        "y": -4
+      },
+      {
+        "x": 0,
+        "y": 5
+      },
+      {
+        "x": 0,
+        "y": -5
+      },
+      {
+        "x": 3,
+        "y": 4
+      },
+      {
+        "x": 3,
+        "y": -4
+      },
+      {
+        "x": 4,
+        "y": 3
+      },
+      {
+        "x": 4,
+        "y": -3
+      },
+      {
+        "x": 5,
+        "y": 0
+      }
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "xDomain": [
+      -6,
+      6
+    ],
+    "yDomain": [
+      -6,
+      6
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "a11yCaption": "Twelve integer points on x squared plus y squared equals 25, showing pairs at x = -4, -3, 0, 3, 4 and single points at (-5, 0) and (5, 0)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

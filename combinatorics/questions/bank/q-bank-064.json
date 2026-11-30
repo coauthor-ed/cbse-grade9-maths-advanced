@@ -1,0 +1,85 @@
+{
+  "_comment": "Committee of 4 from 6 men + 5 women; Arun and Bala never together: 11C4 - 9C2 = 330 - 36 = 294. Key at a.",
+  "id": "q-bank-064",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "estimatedTimeSec": 55,
+  "tags": [
+    "combination",
+    "two-people-not-together",
+    "committee"
+  ],
+  "stem": {
+    "en": "A committee of 4 is chosen from 11 people. Two of them, Arun and Bala, refuse to serve together. How many committees are possible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$294$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $330 - 36 = 294$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$330$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is ${}^{11}\\text{C}_{4}$, all committees. It still has the committees with both of them."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$258$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That removes the 36 committees twice. They are one set of committees, not two."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$36$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts only the committees with both of them. Those are the ones to remove."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [
+    {
+      "en": "Count all committees first. Then count those that have both Arun and Bala."
+    },
+    {
+      "en": "If Arun and Bala are both in, how many more members are chosen, and from how many people?"
+    }
+  ],
+  "explanation": {
+    "en": "All committees: ${}^{11}\\text{C}_{4} = 330$. With both Arun and Bala, 2 more members come from the other 9 people: ${}^{9}\\text{C}_{2} = 36$. So the allowed committees are $330 - 36 = 294$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      { "blockRef": "explanations/bank/exp-q-bank-064-s01.json" },
+      { "blockRef": "explanations/bank/exp-q-bank-064-s02.json" }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

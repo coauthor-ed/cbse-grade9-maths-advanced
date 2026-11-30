@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-025",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "logarithm-definition-and-domain",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the value of $\\log_2(\\log_3 81)$. Work out the inside log first."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 4,
+      "feedback": {
+        "en": "4 is $\\log_3 81$, the inside log. Now find $\\log_2 4$."
+      }
+    },
+    {
+      "value": 16,
+      "feedback": {
+        "en": "16 is $2^4$. The outside log asks for the power: $2^x = 4$."
+      }
+    },
+    {
+      "value": 27,
+      "feedback": {
+        "en": "27 is $81 \\div 3$. A log asks for a power: $3^x = 81$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Inside first: $\\log_3 81 = 4$, because $3^4 = 81$. Then the outside log is $\\log_2 4 = 2$, because $2^2 = 4$. So $\\log_2(\\log_3 81) = 2$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-025-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-025-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-025-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Call the inside log $y$: $\\log_3 81 = y$ means $3^y = 81$."
+    },
+    {
+      "en": "Then find the power of 2 that gives $y$."
+    }
+  ],
+  "tags": [
+    "logarithms",
+    "log-inside-log",
+    "evaluation"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

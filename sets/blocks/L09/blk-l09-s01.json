@@ -1,0 +1,31 @@
+{
+  "id": "blk-l09-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L09/blk-l09-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Only when A and B overlap, because otherwise there is nothing for the difference to remove."
+    },
+    {
+      "id": "b",
+      "text": "Yes, for every A and B."
+    },
+    {
+      "id": "c",
+      "text": "Never. One expression subtracts and the other intersects, so they cannot give the same set."
+    },
+    {
+      "id": "d",
+      "text": "Only when B is inside A, because then B' holds nothing at all."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

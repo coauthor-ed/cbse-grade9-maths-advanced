@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-053",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "slope-intercept-and-intercept-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A straight ramp drops with slope $-\\frac{2}{5}$ and crosses the y-axis at $(0, 6)$. Identify its equation in slope-intercept form."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$y = 6x - \\frac{2}{5}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This swaps the slope and the y-intercept. Put $m = -\\frac{2}{5}$ before $x$ and $c = 6$ as the constant."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$y = -\\frac{2}{5}x + 6$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Putting $m = -\\frac{2}{5}$ and $c = 6$ into $y = mx + c$ gives $y = -\\frac{2}{5}x + 6$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$y = -\\frac{2}{5}x - 6$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The line cuts the y-axis above the origin at $(0, 6)$, so $c$ is $+6$, not $-6$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$y = \\frac{2}{5}x + 6$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The minus sign on the slope is missing. Keep $m = -\\frac{2}{5}$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In $y = mx + c$, the slope is $m = -\\frac{2}{5}$ and $(0, 6)$ gives $c = 6$. Therefore, the equation is $y = -\\frac{2}{5}x + 6$."
+  },
+  "hints": [
+    {
+      "en": "In slope-intercept form $y = mx + c$, $m$ is the slope and $c$ is the y-coordinate at $x = 0$."
+    },
+    {
+      "en": "Substitute $m = -\\frac{2}{5}$ and $c = 6$ directly into $y = mx + c$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope-intercept-form",
+    "y-intercept"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

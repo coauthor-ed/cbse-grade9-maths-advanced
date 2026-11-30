@@ -1,0 +1,39 @@
+{
+  "id": "blk-l02-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L02/blk-l02-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "3 units",
+      "feedback": "3 is how far P is from the y-axis. The x-axis is the line across, and P is 5 units above it."
+    },
+    {
+      "id": "b",
+      "text": "5 units",
+      "feedback": "Yes. P is 5 units above the x-axis: the size of its y-coordinate."
+    },
+    {
+      "id": "c",
+      "text": "−3 units",
+      "feedback": "A distance is never negative. The minus sign only says that P is to the left of O."
+    },
+    {
+      "id": "d",
+      "text": "8 units",
+      "feedback": "8 adds both numbers. The distance from one axis uses only one of them."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  },
+  "simulation": {
+    "src": "simulations/L02/DistanceScene-question.js",
+    "position": "right",
+    "role": "setup"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "_comment": "Why 100 beats 90: only the first place refuses 0, and the fixed 7 has filled it.",
+  "id": "q-l02-c05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "tags": [
+    "restricted-first",
+    "zero-cannot-lead"
+  ],
+  "stem": {
+    "en": "Among 3-digit numbers, 90 have 7 in the units place but 100 have 7 in the hundreds place. Why are there more of the second kind?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "7 is worth more in the hundreds place"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Its value is larger, but we are counting numbers and not adding their values."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "More 3-digit numbers are large than small"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each hundred from 100 to 999 holds the same count of numbers."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Both free places can then hold 0"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Only the first place refuses 0, and 7 has filled it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A digit cannot repeat after the first place"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Repeats are allowed in both counts: 777 is in each of them."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "When 7 is in the hundreds place, both free places have 10 options. When it is in the units place, the hundreds place is free and cannot be 0, so it has only 9."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

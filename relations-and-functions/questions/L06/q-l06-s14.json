@@ -1,0 +1,48 @@
+{
+  "id": "q-l06-s14",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "The graph of y = (x + 2)² meets the x-axis at exactly one point. What is the x-value of that point?"
+  },
+  "expectedValue": -2,
+  "tolerance": 0,
+  "explanation": {
+    "en": "The graph meets the x-axis where y = 0. (x + 2)² = 0 only when x + 2 = 0, so x = −2. The lowest point (0, 0) of y = x² moved 2 units left to (−2, 0)."
+  },
+  "hints": [
+    {
+      "en": "y = x² meets the x-axis at x = 0. Which way does +2 inside the bracket move the graph?"
+    },
+    {
+      "en": "Which x makes x + 2 equal to 0?"
+    }
+  ],
+  "tags": [
+    "transformations",
+    "horizontal-shift",
+    "quadratic-function"
+  ],
+  "wrongValues": [
+    {
+      "value": 2,
+      "feedback": {
+        "en": "At x = 2, (2 + 2)² = 16, not 0. The plus sign inside moves the graph left: x = −2."
+      }
+    },
+    {
+      "value": 0,
+      "feedback": {
+        "en": "At x = 0, (0 + 2)² = 4, not 0. That is where y = x² meets the x-axis; this graph moved 2 units left."
+      }
+    }
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:10.390Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "_comment": "The lesson's mini-game: four number-building rounds, learner picks slot order and chips; product checked on Done. Round 4 needs an OR split with two slot rows.",
+  "id": "blk-l02-s11",
+  "type": "mini-game@1",
+  "src": "simulations/L02/SlotFillerGameScene.js",
+  "objective": {
+    "en": "Fill every slot so the product matches the true count for all four rounds, choosing which slot to fill first yourself."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "_comment": "Close: top three of 8 runners, 8 x 7 x 6 = 336 is 8! with 5! cancelled; L05 names it.",
+  "id": "blk-l03-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L03/blk-l03-s07.md",
+  "simulation": {
+    "src": "simulations/L03/TopThreeCloseScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

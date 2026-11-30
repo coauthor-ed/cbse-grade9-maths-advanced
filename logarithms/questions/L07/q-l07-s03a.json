@@ -1,0 +1,129 @@
+{
+  "id": "q-l07-s03a",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $x$ when $\\log_2(x-3)+\\log_2(x+1)=5$. Check every root in the first line before you keep it."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "\\log_2(x-3)+\\log_2(x+1)=5",
+      "goal": {
+        "latex": "x=7"
+      },
+      "milestones": [
+        {
+          "latex": "x=7 \\lor x=-5",
+          "label": {
+            "en": "Both roots found"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "\\log_2((x-3)(x+1))=5",
+        "(x-3)(x+1)=32",
+        "x^2-2x-35=0",
+        "(x-7)(x+5)=0",
+        "x=7 \\lor x=-5",
+        "x=7"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log_2(2x-2)=5",
+          "why": {
+            "en": "$\\log_2 a+\\log_2 b=\\log_2(ab)$, not $\\log_2(a+b)$. Multiply $(x-3)$ by $(x+1)$."
+          }
+        },
+        {
+          "latex": "(x-3)(x+1)=10",
+          "why": {
+            "en": "$\\log_2 N=5$ means $N=2^5=32$, not $2\\times5$."
+          }
+        },
+        {
+          "latex": "(x+7)(x-5)=0",
+          "why": {
+            "en": "The signs in the brackets are swapped. The two numbers must multiply to $-35$ and add to $-2$: they are $-7$ and $+5$."
+          }
+        },
+        {
+          "latex": "x=-5",
+          "why": {
+            "en": "At $x=-5$ the first line has $\\log_2(-8)$, which is not defined. Keep the root that works."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Two logs with the same base are added. Combine them into one log with the product rule."
+          },
+          "template": "\\log_2(\\placeholder{})=5"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Read it backwards: $\\log_2 N=5$ means $N=2^5$."
+          },
+          "template": "(x-3)(x+1)=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Multiply out the brackets, then take the number to the left side so that the right side is 0."
+          },
+          "template": "x^2-\\placeholder{}x-\\placeholder{}=0"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Find two numbers that multiply to $-35$ and add to $-2$."
+          },
+          "template": "(x-\\placeholder{})(x+\\placeholder{})=0"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "A product is 0 when one of its brackets is 0. Set each bracket to 0."
+          },
+          "template": "x=\\placeholder{} \\lor x=\\placeholder{}"
+        },
+        {
+          "step": 5,
+          "strategy": {
+            "en": "Check each root in the first line. The numbers inside, $x-3$ and $x+1$, must both be positive."
+          }
+        }
+      ],
+      "maxSteps": 9
+    }
+  ],
+  "explanation": {
+    "en": "The product rule gives $\\log_2((x-3)(x+1))=5$, so $(x-3)(x+1)=2^5=32$. Then $x^2-2x-35=0$, $(x-7)(x+5)=0$, and $x=7$ or $x=-5$. At $x=-5$ the first line has $\\log_2(-8)$, which is not defined, so $-5$ is an extraneous root. The answer is $x=7$. Check: $\\log_2 4+\\log_2 8=2+3=5$."
+  },
+  "tags": [
+    "log-equation",
+    "extraneous-root",
+    "base-2"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

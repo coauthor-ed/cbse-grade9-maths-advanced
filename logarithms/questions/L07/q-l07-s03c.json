@@ -1,0 +1,45 @@
+{
+  "id": "q-l07-s03c",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Solve $\\log(x-2)+\\log(x+1)=1$ (log alone means base 10). Check each root in the first line, then enter the root that works."
+  },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": -3,
+      "feedback": {
+        "en": "At $x=-3$ the first line has $\\log(-5)$, which is not defined, so $-3$ is an extraneous root. Enter the other root."
+      }
+    },
+    {
+      "value": 5.5,
+      "feedback": {
+        "en": "$\\log a+\\log b=\\log(ab)$, not $\\log(a+b)$. Multiply: $(x-2)(x+1)=10$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The product rule gives $\\log((x-2)(x+1))=1$, so $(x-2)(x+1)=10^1=10$. Then $x^2-x-12=0$, $(x-4)(x+3)=0$, and $x=4$ or $x=-3$. At $x=-3$ the number inside $x-2$ is $-5$, so the first line is not defined there. The root that works is $x=4$. Check: $\\log 2+\\log 5=\\log 10=1$."
+  },
+  "hints": [
+    {
+      "en": "Combine the two logs with the product rule; $\\log N=1$ means $N=10^1$. Solve, then check each root in the first line."
+    }
+  ],
+  "tags": [
+    "log-equation",
+    "common-logarithm",
+    "extraneous-root"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

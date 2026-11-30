@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-033",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "product-and-quotient-rules",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Evaluate the expression $\\log_2 24 + \\log_2 8 - \\log_2 3$ without using a calculator."
+  },
+  "expectedValue": 6,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 64,
+      "feedback": {
+        "en": "64 is the argument inside the log. Since $2^6 = 64$, the value of $\\log_2 64$ is 6."
+      }
+    },
+    {
+      "value": 29,
+      "feedback": {
+        "en": "Logs turn addition into multiplication and subtraction into division: $(24 \\times 8) \\div 3 = 64$, not $24 + 8 - 3 = 29$."
+      }
+    },
+    {
+      "value": 3,
+      "feedback": {
+        "en": "Notice that $\\log_2(24 / 3) = 3$, but do not forget to add $\\log_2 8 = 3$ to get 6."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Combine the terms using logarithm rules: $\\log_2 24 + \\log_2 8 - \\log_2 3 = \\log_2((24 \\times 8) / 3) = \\log_2 64$. Since $2^6 = 64$, the value is 6."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-033.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Use the product rule to combine the additions and the quotient rule for the subtraction."
+    },
+    {
+      "en": "Combine all three terms into a single logarithm: $\\log_2\\left(\\frac{24 \\times 8}{3}\\right)$."
+    }
+  ],
+  "tags": [
+    "product-rule",
+    "quotient-rule",
+    "combined-logarithms",
+    "evaluate-log",
+    "base-2"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

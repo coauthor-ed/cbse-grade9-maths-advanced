@@ -1,0 +1,137 @@
+{
+  "id": "q-l07-s07",
+  "type": "math-workspace@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A line passes through $(3, 5)$. It cuts the x-axis at $(a, 0)$ and the y-axis at $(0, b)$, with $a+b=0$ and $a$ not 0. Write it in intercept form. As $b=-a$, the intercept form is $\\frac{x}{a}+\\frac{y}{-a}=1$. Put in $(3, 5)$: that is the first line below. Solve it for $a$, then write $b$ and the line."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "a"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find $a$"
+      },
+      "start": "\\frac{3}{a}+\\frac{5}{-a}=1",
+      "goal": {
+        "latex": "a=-2"
+      },
+      "modelSolution": [
+        "3-5=a",
+        "a=-2"
+      ],
+      "mistakes": [
+        {
+          "latex": "3+5=a",
+          "why": {
+            "en": "The minus sign of $\\frac{5}{-a}$ is missing. With $b=-a$, multiplying by $a$ gives $3-5=a$."
+          }
+        },
+        {
+          "latex": "5-3=a",
+          "why": {
+            "en": "$x$ and $y$ were swapped. The point is $x=3$, $y=5$, so the line is $3-5=a$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Multiply every term by $a$. Keep the minus sign that comes from $-a$."
+          },
+          "template": "\\placeholder{}-\\placeholder{}=a"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Work out the left side."
+          },
+          "template": "a=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 4
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "label": {
+        "en": "$b$ and the line"
+      },
+      "slots": [
+        {
+          "id": "b",
+          "label": "b",
+          "answer": "2",
+          "check": "equivalent"
+        },
+        {
+          "id": "line",
+          "label": "\\text{the line}",
+          "answer": "\\frac{x}{-2}+\\frac{y}{2}=1",
+          "check": "upToScalar"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "b",
+          "value": "-2",
+          "why": {
+            "en": "$b=-a$, and $a=-2$, so $b=-(-2)=2$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "b",
+          "strategy": {
+            "en": "Use $b=-a$ with your $a$."
+          }
+        },
+        {
+          "slot": "line",
+          "strategy": {
+            "en": "Intercept form: $\\frac{x}{a}+\\frac{y}{b}=1$, with 1 on the right, not 0. Check $(3, 5)$ on it."
+          },
+          "template": "\\frac{x}{\\placeholder{}}+\\frac{y}{\\placeholder{}}=1"
+        },
+        {
+          "slot": "line",
+          "strategy": {
+            "en": "The line through O and $(3, 5)$ also has intercepts adding to 0 (both are 0). It has no intercept form, because $\\frac{x}{0}$ means nothing. That is why $a$ is not 0 here."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "With $b=-a$: $\\frac{3}{a}+\\frac{5}{-a}=1$. Multiply by $a$: $3-5=a$, so $a=-2$ and $b=2$. The line is $\\frac{x}{-2}+\\frac{y}{2}=1$, which is $x-y=-2$. Check: $3-5=-2$. The line $5x-3y=0$ through O also has intercepts adding to 0, but it has no intercept form."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L07/exp-q-l07-s07.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "intercept-form",
+    "intercepts",
+    "challenge"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

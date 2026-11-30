@@ -1,0 +1,171 @@
+{
+  "_comment": "Ex 5.2 Q2: n!/(n-3)! = 60, nothing given; three next-door numbers 5 x 4 x 3, n = 5 (the cubic has no other real root).",
+  "id": "q-l04-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "find-n"
+  ],
+  "stem": {
+    "en": "Find $n$ if $\\frac{n!}{(n-3)!} = 60$."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "n"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find n"
+      },
+      "start": "\\frac{n!}{(n-3)!}=60",
+      "goal": {
+        "latex": "n=5"
+      },
+      "maxSteps": 5,
+      "modelSolution": [
+        "n(n-1)(n-2)=60",
+        "n(n-1)(n-2)=5\\times 4\\times 3",
+        "n=5"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Cancel the (n - 3)!"
+            },
+            "result": "n(n-1)(n-2)=60",
+            "correct": true,
+            "why": {
+              "en": "n! = n(n - 1)(n - 2)(n - 3)!, so three factors are left."
+            }
+          },
+          {
+            "label": {
+              "en": "Write the top down to (n - 3)!"
+            },
+            "result": "\\frac{n(n-1)(n-2)(n-3)!}{(n-3)!}=60",
+            "correct": false,
+            "why": {
+              "en": "That is true, but the (n - 3)! is still there. Cancel it."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract the numbers"
+            },
+            "result": "60=3!",
+            "correct": false,
+            "why": {
+              "en": "Dividing factorials does not subtract the numbers. Expand the top instead."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Write 60 as three next-door numbers"
+            },
+            "result": "n(n-1)(n-2)=5\\times 4\\times 3",
+            "correct": true,
+            "why": {
+              "en": "n, n - 1 and n - 2 are next-door numbers, and 5 x 4 x 3 = 60."
+            }
+          },
+          {
+            "label": {
+              "en": "Write 60 as 10 x 6 x 1"
+            },
+            "result": "n(n-1)(n-2)=10\\times 6\\times 1",
+            "correct": false,
+            "why": {
+              "en": "That is true, but 10, 6 and 1 are not next-door numbers."
+            }
+          },
+          {
+            "label": {
+              "en": "Divide 60 by 3"
+            },
+            "result": "n(n-1)(n-2)=20",
+            "correct": false,
+            "why": {
+              "en": "The left side was not divided by 3, so this line is not true."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Match the biggest numbers"
+            },
+            "result": "n=5",
+            "correct": true,
+            "why": {
+              "en": "n is the biggest of the three."
+            }
+          },
+          {
+            "label": {
+              "en": "Match the smallest numbers"
+            },
+            "result": "n=3",
+            "correct": false,
+            "why": {
+              "en": "n - 2 is the smallest one, so n - 2 = 3 and n = 5."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "n=3",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "n is the biggest of the three."
+          }
+        },
+        {
+          "latex": "n=4",
+          "mistakeId": "factorial-split",
+          "why": {
+            "en": "n!/(n-3)! keeps three factors: n, n - 1 and n - 2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Cancel (n - 3)!. How many factors are left?"
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Three next-door numbers multiply to 60."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "n is the biggest of them."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The $(n-3)!$ cancels, so $n(n-1)(n-2) = 60 = 5 \\times 4 \\times 3$ and $n = 5$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

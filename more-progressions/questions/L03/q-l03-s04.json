@@ -1,0 +1,30 @@
+{
+  "id": "q-l03-s04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A square has side 8 cm. Join the midpoints of its sides to get a smaller square, and keep doing this forever. Find the total area of all the squares, in cm²."
+  },
+  "expectedValue": 128,
+  "tolerance": 0.001,
+  "unit": "cm²",
+  "explanation": {
+    "en": "The areas are 64, 32, 16, … (r = 1/2), so S = 64/(1 − 1/2) = 128 cm²."
+  },
+  "hints": [
+    {
+      "en": "The square through the midpoints has half the area."
+    }
+  ],
+  "tags": [
+    "sum-to-infinity",
+    "applications"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

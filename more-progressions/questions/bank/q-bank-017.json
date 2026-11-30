@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-017",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "sum-to-infinity",
+  "chapterId": "kemh1-ch8",
+  "practice": "weekly",
+  "stem": {
+    "en": "A GP has first term $3$ and ratio $\\frac{1}{2}$. Find the sum to infinity of the GP formed by the squares of its terms."
+  },
+  "expectedValue": 12,
+  "tolerance": 0,
+  "explanation": {
+    "en": "The GP is $3, \\frac{3}{2}, \\frac{3}{4}, \\ldots$; its squares are $9, \\frac{9}{4}, \\frac{9}{16}, \\ldots$, again a GP, with first term $9$ and ratio $\\frac{1}{4}$. $S = \\frac{9}{1 - \\frac{1}{4}} = \\frac{9}{\\frac{3}{4}} = 12$. Check: $9 + 2.25 + 0.5625 + \\ldots$ closes in on $12$."
+  },
+  "wrongValues": [
+    {
+      "value": 18,
+      "feedback": {
+        "en": "The squares' ratio is $r^2 = \\frac{1}{4}$, not $r = \\frac{1}{2}$. Dividing $9$ by $\\frac{1}{2}$ gives $18$, which is too big."
+      }
+    },
+    {
+      "value": 6,
+      "feedback": {
+        "en": "That is the sum of the original GP, $3 + \\frac{3}{2} + \\ldots$. The question asks for the squares."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Write the first three squares and find their new ratio."
+    }
+  ],
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-017.json"
+      }
+    ]
+  },
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

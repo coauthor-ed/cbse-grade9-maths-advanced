@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-005",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "gp-sum-n-terms",
+  "chapterId": "kemh1-ch8",
+  "practice": "daily",
+  "stem": {
+    "en": "Sort these series by the formula that sums their first $n$ terms."
+  },
+  "categories": [
+    {
+      "id": "ratio-one",
+      "label": {
+        "en": "Ratio $r = 1$"
+      }
+    },
+    {
+      "id": "ratio-other",
+      "label": {
+        "en": "Ratio $r \\neq 1$"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-threes",
+      "text": {
+        "en": "$3 + 3 + 3 + 3$"
+      },
+      "correctCategoryId": "ratio-one"
+    },
+    {
+      "id": "chip-sevens",
+      "text": {
+        "en": "$7 + 7 + 7$"
+      },
+      "correctCategoryId": "ratio-one"
+    },
+    {
+      "id": "chip-tens",
+      "text": {
+        "en": "$10 + 10 + 10$"
+      },
+      "correctCategoryId": "ratio-one"
+    },
+    {
+      "id": "chip-fifteens",
+      "text": {
+        "en": "$5 + 15 + 45$"
+      },
+      "correctCategoryId": "ratio-other"
+    },
+    {
+      "id": "chip-halves",
+      "text": {
+        "en": "$16 + 8 + 4$"
+      },
+      "correctCategoryId": "ratio-other"
+    },
+    {
+      "id": "chip-alternating",
+      "text": {
+        "en": "$6 - 12 + 24$"
+      },
+      "correctCategoryId": "ratio-other"
+    }
+  ],
+  "explanation": {
+    "en": "When every term is the same, $r = 1$ and the sum is just $n$ copies of $a$: $S_n = na$. The formula $\\frac{a(1 - r^n)}{1 - r}$ would divide by zero there. Whenever the terms change by a fixed multiple other than $1$ - growing, shrinking, or alternating in sign - use $S_n = \\frac{a(1 - r^n)}{1 - r}$."
+  },
+  "hints": [
+    {
+      "en": "Ask first: does every term stay the same, or does each term change by a fixed multiple?"
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

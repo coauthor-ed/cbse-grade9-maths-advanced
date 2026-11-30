@@ -1,0 +1,46 @@
+{
+  "id": "q-l03-s05",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On this piano's tuning each C key is double the frequency of the one before, and the place of a key on the times-2 ruler is $\\log_2$ of its frequency. Find the step of the 1024 Hz key."
+  },
+  "expectedValue": 10,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 512,
+      "feedback": {
+        "en": "512 is half of 1024. The step counts the doublings from 1 up to 1024."
+      }
+    },
+    {
+      "value": 32,
+      "feedback": {
+        "en": "$32\\times32=1024$, but the step counts doublings: $2^{10}=1024$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Doubling from 1: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024 is ten doublings. So $2^{10}=1024$ and $\\log_2 1024=10$."
+  },
+  "hints": [
+    {
+      "en": "Start from $2^8=256$ and keep doubling until you reach 1024."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-2",
+    "octaves"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

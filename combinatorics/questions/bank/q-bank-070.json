@@ -1,0 +1,75 @@
+{
+  "_comment": "Squad of 14, choose 11: 14C11 = 14C3 = 364. Key at d.",
+  "id": "q-bank-070",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 45,
+  "tags": [
+    "combination",
+    "nCr-equals-nC(n-r)",
+    "squad"
+  ],
+  "stem": {
+    "en": "A cricket squad has 14 players. Eleven are chosen to play. In how many ways can the 11 be chosen?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$2184$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is ${}^{14}\\text{P}_{3}$. Choosing a team has no order, so divide by $3!$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$165$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is ${}^{11}\\text{C}_{3}$. The squad has 14 players, not 11."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the number of players left out. It is not the number of ways to choose them."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$364$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Choosing 11 to play is the same as choosing 3 to leave out: ${}^{14}\\text{C}_{3} = 364$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "hints": [
+    {
+      "en": "Choosing the 11 who play is the same as choosing the players who sit out. How many sit out?"
+    }
+  ],
+  "explanation": {
+    "en": "${}^{14}\\text{C}_{11} = {}^{14}\\text{C}_{3}$, because choosing 11 players also decides the 3 left out. ${}^{14}\\text{C}_{3} = \\frac{14 \\times 13 \\times 12}{3 \\times 2 \\times 1} = 364$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

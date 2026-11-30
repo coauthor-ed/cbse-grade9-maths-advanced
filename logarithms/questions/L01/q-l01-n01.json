@@ -1,0 +1,81 @@
+{
+  "id": "q-l01-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The first two lines are worked for you; carry on. Find $\\log_{10}0.00001$ by writing the number as a power of 10."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Finish the working"
+      },
+      "start": "\\log_{10}0.00001",
+      "goal": {
+        "latex": "-5"
+      },
+      "prefill": 2,
+      "modelSolution": [
+        "\\log_{10}\\frac{1}{100000}",
+        "\\log_{10}\\frac{1}{10^{5}}",
+        "\\log_{10}10^{-5}",
+        "-5"
+      ],
+      "mistakes": [
+        {
+          "latex": "5",
+          "why": {
+            "en": "0.00001 is smaller than 1, so its step is to the left of 1. The minus sign stays: $10^{-5}$."
+          }
+        },
+        {
+          "latex": "-4",
+          "why": {
+            "en": "0.00001 has four zeros after the point, but the 1 is in the fifth place: $\\frac{1}{100000}=10^{-5}$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "One over a power of 10 is a negative power."
+          },
+          "template": "\\log_{10}10^{\\placeholder{}}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "The log of a power of 10 is the power. Write the step."
+          }
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "$0.00001=\\frac{1}{100000}=\\frac{1}{10^5}=10^{-5}$. So 0.00001 sits five steps to the left of 1, and $\\log_{10}0.00001=-5$."
+  },
+  "tags": [
+    "logarithm",
+    "base-10",
+    "negative-powers",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

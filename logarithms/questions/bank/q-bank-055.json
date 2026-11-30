@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-055",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "solving-logarithmic-equations",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Arrange the steps in order to solve $\\log_3(x + 2) + \\log_3(x - 4) = 3$ and check for extraneous roots."
+  },
+  "items": [
+    {
+      "id": "step-product",
+      "text": {
+        "en": "Combine the logarithms into $\\log_3[(x + 2)(x - 4)] = 3$ using the product rule."
+      }
+    },
+    {
+      "id": "step-exponential",
+      "text": {
+        "en": "Rewrite in exponential form: $(x + 2)(x - 4) = 3^3 = 27$."
+      }
+    },
+    {
+      "id": "step-quadratic",
+      "text": {
+        "en": "Expand to $x^2 - 2x - 35 = 0$ and factorise to obtain candidate roots $x = 7$ and $x = -5$."
+      }
+    },
+    {
+      "id": "step-check",
+      "text": {
+        "en": "Substitute into the original logarithms: reject $x = -5$ as extraneous and keep $x = 7$."
+      }
+    }
+  ],
+  "correctOrder": [
+    "step-product",
+    "step-exponential",
+    "step-quadratic",
+    "step-check"
+  ],
+  "explanation": {
+    "en": "First, use the product rule to combine the sum of logarithms into a single logarithm. Second, convert the equation into exponential form with base $3$. Third, expand and factorise the quadratic equation to find candidate roots. Finally, check both roots in the original expressions to reject the extraneous root."
+  },
+  "hints": [
+    {
+      "en": "Start by combining the two logarithms on the left into a single logarithm using the product rule."
+    }
+  ],
+  "tags": [
+    "sequence-order",
+    "product-rule",
+    "quadratic-equation",
+    "domain-verification"
+  ],
+  "estimatedTimeSec": 90,
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

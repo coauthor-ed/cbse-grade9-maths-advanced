@@ -1,0 +1,92 @@
+{
+  "_comment": "Categorise 6 short choices (<= 16 chars) into Multiply (AND) vs Add (OR).",
+  "id": "q-bank-006",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fpc-and-or-rules",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "multiplication-rule",
+    "addition-rule"
+  ],
+  "stem": {
+    "en": "Sort each choice into Multiply (AND) when all steps happen, or Add (OR) when only one disjoint option happens."
+  },
+  "categories": [
+    {
+      "id": "and",
+      "label": {
+        "en": "Multiply (AND)"
+      }
+    },
+    {
+      "id": "or",
+      "label": {
+        "en": "Add (OR)"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-pen-pad",
+      "text": {
+        "en": "1 pen and 1 pad"
+      },
+      "correctCategoryId": "and"
+    },
+    {
+      "id": "chip-bus-metro",
+      "text": {
+        "en": "Bus, then metro"
+      },
+      "correctCategoryId": "and"
+    },
+    {
+      "id": "chip-shirt-tie",
+      "text": {
+        "en": "1 shirt & 1 tie"
+      },
+      "correctCategoryId": "and"
+    },
+    {
+      "id": "chip-bus-auto",
+      "text": {
+        "en": "1 bus or 1 auto"
+      },
+      "correctCategoryId": "or"
+    },
+    {
+      "id": "chip-tea-lassi",
+      "text": {
+        "en": "1 tea or 1 lassi"
+      },
+      "correctCategoryId": "or"
+    },
+    {
+      "id": "chip-song-poem",
+      "text": {
+        "en": "1 song or 1 poem"
+      },
+      "correctCategoryId": "or"
+    }
+  ],
+  "hints": [
+    {
+      "en": "Ask whether you complete both parts together or pick only one option."
+    },
+    {
+      "en": "Multiply when both steps happen; add when choosing one rules out the rest."
+    }
+  ],
+  "explanation": {
+    "en": "Choosing two items or two legs of a trip uses the multiplication (AND) rule. Picking one item from disjoint groups uses the addition (OR) rule."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

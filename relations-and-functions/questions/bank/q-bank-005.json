@@ -1,0 +1,92 @@
+{
+  "id": "q-bank-005",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "ordered-pairs-cartesian-product",
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Let $A = \\{1, 2\\}$ and $B = \\{4, 5\\}$. Sort each ordered pair into $A \\times B$ or $B \\times A$."
+  },
+  "categories": [
+    {
+      "id": "cat-ab",
+      "label": {
+        "en": "In $A \\times B$"
+      }
+    },
+    {
+      "id": "cat-ba",
+      "label": {
+        "en": "In $B \\times A$"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "$(1, 4)$"
+      },
+      "correctCategoryId": "cat-ab"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "$(4, 1)$"
+      },
+      "correctCategoryId": "cat-ba"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "$(2, 5)$"
+      },
+      "correctCategoryId": "cat-ab"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "$(5, 2)$"
+      },
+      "correctCategoryId": "cat-ba"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "$(1, 5)$"
+      },
+      "correctCategoryId": "cat-ab"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "$(5, 1)$"
+      },
+      "correctCategoryId": "cat-ba"
+    }
+  ],
+  "hints": [
+    {
+      "en": "Look at the first element of each pair: pairs in $A \\times B$ start with $1$ or $2$."
+    },
+    {
+      "en": "Pairs in $B \\times A$ start with an element of $B$, which is $4$ or $5$."
+    }
+  ],
+  "explanation": {
+    "en": "Pairs in $A \\times B$ have first element from $A = \\{1, 2\\}$ and second from $B = \\{4, 5\\}$. Pairs in $B \\times A$ reverse the order, starting with $4$ or $5$."
+  },
+  "tags": [
+    "cartesian-product",
+    "ordered-pairs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

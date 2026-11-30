@@ -1,0 +1,110 @@
+{
+  "id": "q-bank-008",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "powers-of-ten-and-scale",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "On the times-10 ruler, 1 sits at step 0. Explain why one step to the left means dividing by 10, and why it gives a negative log."
+  },
+  "rubric": [
+    {
+      "id": "divide-by-ten",
+      "label": {
+        "en": "One step to the left means dividing by 10"
+      },
+      "level1": {
+        "en": "Think about what happens to powers of 10 when you move backwards by one step."
+      },
+      "clue": {
+        "en": "Each step to the right multiplies by 10, so the move back to the left must divide by 10."
+      },
+      "level2Template": {
+        "en": "Moving one step to the left reverses multiplication by 10, which means ___."
+      },
+      "accepted": [
+        "dividing by 10",
+        "dividing the value by 10",
+        "division by 10",
+        "division by ten",
+        "multiplying by 1/10",
+        "reducing the power of 10 by 1"
+      ]
+    },
+    {
+      "id": "negative-logarithm",
+      "label": {
+        "en": "Values less than 1 have negative exponents, giving negative logarithms"
+      },
+      "level1": {
+        "en": "What kind of exponent do you get when you divide 1 by 10 repeatedly?"
+      },
+      "clue": {
+        "en": "Dividing 1 by 10 gives 10 to the power minus 1, so positions to the left of 1 have negative exponents and negative logarithms."
+      },
+      "level2Template": {
+        "en": "Since 1 is at step 0, dividing by 10 gives fractions with ___."
+      },
+      "accepted": [
+        "negative exponents",
+        "negative powers",
+        "negative logarithms",
+        "negative powers of 10",
+        "a negative exponent",
+        "negative values for the logarithm"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Scale direction"
+      },
+      "text": {
+        "en": "The times-10 ruler moves by powers of 10 in both directions from 1."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Leftward step"
+      },
+      "text": {
+        "en": "Moving one step to the left reverses multiplication by 10, which means ___."
+      },
+      "rubricId": "divide-by-ten"
+    },
+    {
+      "eyebrow": {
+        "en": "Sign of logarithm"
+      },
+      "text": {
+        "en": "Since 1 is at step 0, dividing by 10 gives fractions with ___."
+      },
+      "rubricId": "negative-logarithm"
+    }
+  ],
+  "explanation": {
+    "en": "Each step right multiplies by 10, so each step left divides by 10. Since step 0 is $10^0 = 1$, one step left is $10^{-1} = 0.1$, which has a negative exponent and thus a negative logarithm."
+  },
+  "hints": [
+    {
+      "en": "Each step to the right multiplies by 10. What does a step the other way do?"
+    },
+    {
+      "en": "Write the value one step left of 1 as a power of 10 and look at its exponent."
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "practice": "test",
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

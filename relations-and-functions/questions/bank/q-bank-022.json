@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-022",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "functions-and-rules",
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Let $A = \\{1, 2\\}$ and $B = \\{3, 4\\}$. Sort each relation from $A$ to $B$ into Function or Not a function."
+  },
+  "categories": [
+    {
+      "id": "cat-fn",
+      "label": {
+        "en": "Function"
+      }
+    },
+    {
+      "id": "cat-not-fn",
+      "label": {
+        "en": "Not a function"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "$\\{(1,3),(2,4)\\}$"
+      },
+      "correctCategoryId": "cat-fn"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "$\\{(1,3),(2,3)\\}$"
+      },
+      "correctCategoryId": "cat-fn"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "$\\{(1,3)\\}$"
+      },
+      "correctCategoryId": "cat-not-fn"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "$\\{(1,3),(1,4)\\}$"
+      },
+      "correctCategoryId": "cat-not-fn"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "$\\phi$"
+      },
+      "correctCategoryId": "cat-not-fn"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "$A \\times B$"
+      },
+      "correctCategoryId": "cat-not-fn"
+    }
+  ],
+  "hints": [
+    {
+      "en": "Check whether both $1$ and $2$ appear as first elements, and neither appears twice."
+    },
+    {
+      "en": "Two elements of $A$ are allowed to share the same image in $B$."
+    }
+  ],
+  "explanation": {
+    "en": "Both $\\{(1,3),(2,4)\\}$ and $\\{(1,3),(2,3)\\}$ give $1$ and $2$ exactly one image each. The empty relation $\\phi$ and $\\{(1,3)\\}$ leave elements of $A$ without images, while $\\{(1,3),(1,4)\\}$ and $A \\times B$ give an element two images."
+  },
+  "tags": [
+    "functions",
+    "roster-form",
+    "classification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

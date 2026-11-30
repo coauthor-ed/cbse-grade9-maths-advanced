@@ -1,0 +1,47 @@
+{
+  "id": "q-l02-s12",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A = {p, q, r, s} and B = {1, 2}. How many relations are there from A to B?"
+  },
+  "expectedValue": 256,
+  "tolerance": 0,
+  "explanation": {
+    "en": "A × B has 4 × 2 = 8 pairs. A relation is any subset of A × B, and a set of 8 elements has $2^8 = 256$ subsets. So there are 256 relations."
+  },
+  "hints": [
+    {
+      "en": "First find n(A × B)."
+    },
+    {
+      "en": "Each pair is in or out: multiply 2 by itself once for each pair."
+    }
+  ],
+  "tags": [
+    "relations",
+    "counting"
+  ],
+  "wrongValues": [
+    {
+      "value": 8,
+      "feedback": {
+        "en": "8 is the number of pairs in A × B. Each pair is in a relation or not, so there are $2^8$ relations."
+      }
+    },
+    {
+      "value": 16,
+      "feedback": {
+        "en": "16 is 2 × 8. Each of the 8 pairs gives 2 choices, and the choices multiply: $2^8$."
+      }
+    }
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:51.550Z",
+    "reviewedBy": "review-bar"
+  }
+}

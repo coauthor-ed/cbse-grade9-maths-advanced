@@ -1,0 +1,15 @@
+{
+  "id": "blk-l07-s06b",
+  "type": "mini-game@1",
+  "src": "simulations/L07/LogLockGame.js",
+  "objective": {
+    "en": "Open all five boxes: solve each equation, then enter exactly the roots that pass the check in the first line."
+  },
+  "xp": 50,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

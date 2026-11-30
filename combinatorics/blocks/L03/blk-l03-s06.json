@@ -1,0 +1,15 @@
+{
+  "_comment": "The lesson's game: three rounds, the fewest friends whose photo line-ups last the time given. No prose file.",
+  "id": "blk-l03-s06",
+  "type": "mini-game@1",
+  "src": "simulations/L03/SmallestRowGameScene.js",
+  "objective": {
+    "en": "Three rounds. A row of n friends can stand in n! different orders, and each photo uses a new order. Find the fewest friends whose orders last the whole time given."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

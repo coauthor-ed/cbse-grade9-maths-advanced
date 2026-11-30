@@ -1,0 +1,101 @@
+{
+  "id": "q-l03-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $\\log_9 27$. Call it $x$, so $\\log_9 27=x$, and write one move on each line."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "\\log_9 27=x",
+      "goal": {
+        "latex": "x=\\frac{3}{2}"
+      },
+      "modelSolution": [
+        "9^x=27",
+        "3^{2x}=3^3",
+        "2x=3",
+        "x=\\frac{3}{2}"
+      ],
+      "mistakes": [
+        {
+          "latex": "27^x=9",
+          "why": {
+            "en": "The base stays the base: $\\log_9 27=x$ means $9^x=27$."
+          }
+        },
+        {
+          "latex": "x=3",
+          "why": {
+            "en": "$9^3=729$, not 27. Write 9 and 27 as powers of 3: $3^{2x}=3^3$."
+          }
+        },
+        {
+          "latex": "x=\\frac{2}{3}",
+          "why": {
+            "en": "This is $\\log_{27}9$. From $2x=3$, $x=\\frac32$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Rewrite the log in exponential form: the base 9 is raised to the power $x$."
+          },
+          "template": "9^x=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "9 and 27 are both powers of 3. Write each side as a power of 3."
+          },
+          "template": "3^{\\placeholder{}}=3^{\\placeholder{}}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Same base, so the powers are equal."
+          },
+          "template": "2x=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Divide both sides by 2."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_9 27=x$ means $9^x=27$. Since $9=3^2$ and $27=3^3$: $3^{2x}=3^3$, so $2x=3$ and $x=\\frac32$. Check: $9^{\\frac32}=(3^2)^{\\frac32}=3^3=27$."
+  },
+  "tags": [
+    "logarithm",
+    "evaluate-log",
+    "fractional-powers",
+    "base-9"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

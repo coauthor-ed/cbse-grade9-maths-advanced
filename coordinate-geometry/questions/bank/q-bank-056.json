@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-056",
+  "type": "plot-function@1",
+  "difficulty": "easy",
+  "topicId": "slope-intercept-and-intercept-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Plot the two points where the line $\\frac{x}{5} + \\frac{y}{4} = 1$ crosses the x-axis and the y-axis."
+  },
+  "targetFunction": "4 - 0.8*x",
+  "xLabel": "x",
+  "yLabel": "y",
+  "xDomain": [
+    -1,
+    7
+  ],
+  "yDomain": [
+    -1,
+    6
+  ],
+  "minPoints": 2,
+  "maxPoints": 2,
+  "tolerance": 0.1,
+  "snapStep": 1,
+  "connectPoints": false,
+  "explanation": {
+    "en": "In $\\frac{x}{5} + \\frac{y}{4} = 1$, the x-intercept is $a = 5$ at $(5, 0)$ and the y-intercept is $b = 4$ at $(0, 4)$."
+  },
+  "hints": [
+    {
+      "en": "In $\\frac{x}{a} + \\frac{y}{b} = 1$, the line crosses the x-axis at $(a, 0)$ and the y-axis at $(0, b)$."
+    },
+    {
+      "en": "Here $a = 5$ and $b = 4$, so plot one point on each axis."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "intercept-form",
+    "plotting-points"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

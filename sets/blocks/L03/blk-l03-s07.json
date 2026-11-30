@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L03/RegionPainterGameScene.js",
+  "objective": {
+    "en": "Build the expression that lights exactly the target region, in five rounds."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

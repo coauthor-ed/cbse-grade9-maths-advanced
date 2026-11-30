@@ -1,0 +1,30 @@
+{
+  "id": "q-l02-s10",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "C = {3, 5, 6} and D = {3, 4, 5, 6, 9}. How many members are in C ∪ D?"
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "unit": "numbers",
+  "explanation": {
+    "en": "Write C's members first, then add only the members of D that are not already there: 4 and 9. So C ∪ D = {3, 4, 5, 6, 9}, which has 5 members."
+  },
+  "hints": [
+    {
+      "en": "3, 5 and 6 are in both sets, so they are written only once."
+    }
+  ],
+  "tags": [
+    "sets",
+    "union"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

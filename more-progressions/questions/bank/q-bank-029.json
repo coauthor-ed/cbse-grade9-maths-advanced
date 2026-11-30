@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-029",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "differences-find-terms",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "For which list do the first differences form an AP?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$1, 4, 9, 16$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The differences are $3, 5, 7$ - they grow by $2$ each time, an AP."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$2, 6, 18, 54$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Its differences are $4, 12, 36$. Each one is $3$ times the one before, so they are not an AP."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$1, 8, 27, 64$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Its differences are $7, 19, 37$. The gaps grow unevenly, so they are not an AP."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$5, 6, 8, 12$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Its differences are $1, 2, 4$. They double each time, so they are not an AP."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Take each list's differences. $1, 4, 9, 16$ gives $3, 5, 7$, and those grow by a constant $2$ - an AP, ready for the difference method. The others give $4, 12, 36$ (multiply by 3 each time), $7, 19, 37$ (uneven), and $1, 2, 4$ (doubling) - none of these has a constant growth."
+  },
+  "hints": [
+    {
+      "en": "Write each list's differences first, then check whether those differences grow by the same amount."
+    }
+  ],
+  "tags": [
+    "method-of-differences",
+    "first-differences",
+    "ap"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

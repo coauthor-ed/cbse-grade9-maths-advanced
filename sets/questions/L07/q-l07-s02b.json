@@ -1,0 +1,83 @@
+{
+  "id": "q-l07-s02b",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Let S = {x : x ∈ Z and (x − 1)(x + 2)(x − 3) = 0}. Which statement about S is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "S is infinite, because a product is zero whenever any one of its factors is zero."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each factor is zero for just one value of x."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "S is the empty set, because no integer makes the product zero."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Putting x = 1, x = −2 and x = 3 each makes one factor zero, and the product is then zero."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "S = {−2, 1, 3}, so n(S) = 3 and S is a finite set."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Three roots, three distinct integers, so the count reaches an end."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "S = {−2, 0, 1, 3}, so n(S) = 4."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "0 is not a root here: putting x = 0 gives (−1)(2)(−3) = 6, which is not zero."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A product is zero only when one of its factors is zero, so the only members of S are 1, −2 and 3, and n(S) = 3."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L07/exp-q-l07-s02b.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Split the product into its three factors and solve each one on its own."
+    },
+    {
+      "en": "Check each value you get by putting it back into the whole product."
+    }
+  ],
+  "tags": [
+    "sets",
+    "finite",
+    "set-builder",
+    "roots"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

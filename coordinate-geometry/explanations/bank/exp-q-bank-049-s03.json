@@ -1,0 +1,55 @@
+{
+  "id": "exp-q-bank-049-s03",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-049-s03.md",
+  "graph": {
+    "functions": [
+      {
+        "expression": "-1.2*x + 6",
+        "label": "k = 6 (m = -6/5)",
+        "color": "series-1"
+      },
+      {
+        "expression": "1.2*x + 6",
+        "label": "k = -6 (m = 6/5)",
+        "color": "series-2"
+      }
+    ],
+    "points": [
+      {
+        "x": 5,
+        "y": 0,
+        "label": "(5, 0)"
+      },
+      {
+        "x": -5,
+        "y": 0,
+        "label": "(-5, 0)"
+      },
+      {
+        "x": 0,
+        "y": 6,
+        "label": "(0, 6)"
+      }
+    ],
+    "xDomain": [
+      -7,
+      7
+    ],
+    "yDomain": [
+      -2,
+      8
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Two lines meeting at (0, 6) and crossing the x-axis at (5, 0) and (-5, 0), forming symmetric right triangles of base 5 and height 6."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

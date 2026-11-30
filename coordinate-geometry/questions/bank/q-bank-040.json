@@ -1,0 +1,366 @@
+{
+  "id": "q-bank-040",
+  "type": "math-workspace@1",
+  "_comment": "Olympiad two-part item: step-chain solves for p from BC perp AB; slots finds q from CD parallel AB.",
+  "difficulty": "olympiad",
+  "topicId": "parallel-and-perpendicular-lines",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A tilted rectangular courtyard $ABCD$ has consecutive corners $A(3, 3)$, $B(6, 1)$, $C(p + 4, 2p - 4)$, and $D(q, p + q - 3)$ on a city survey map. Side $BC$ is perpendicular to $AB$, and side $CD$ is parallel to $AB$. Solve for $p$ using $BC \\perp AB$, then find $q$."
+  },
+  "marks": 5,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "p",
+    "q"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "_comment": "Solve m_AB * m_BC = -1 for p (with p != 2).",
+      "label": {
+        "en": "Solve for $p$ using $BC \\perp AB$"
+      },
+      "start": "\\frac{1-3}{6-3}\\times\\frac{(2p-4)-1}{(p+4)-6}=-1",
+      "goal": {
+        "latex": "p=4"
+      },
+      "milestones": [
+        {
+          "latex": "\\frac{2p-5}{p-2}=\\frac{3}{2}",
+          "label": {
+            "en": "Slope of BC"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "-\\frac{2}{3}\\times\\frac{2p-5}{p-2}=-1",
+        "\\frac{2p-5}{p-2}=\\frac{3}{2}",
+        "2(2p-5)=3(p-2)",
+        "4p-10=3p-6",
+        "p=4"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Simplify $m_{AB}$ and the terms in $m_{BC}$"
+            },
+            "result": "-\\frac{2}{3}\\times\\frac{2p-5}{p-2}=-1",
+            "correct": true,
+            "why": {
+              "en": "$m_{AB} = \\frac{-2}{3}$, $(2p - 4) - 1 = 2p - 5$, and $(p + 4) - 6 = p - 2$."
+            }
+          },
+          {
+            "label": {
+              "en": "Swap rise and run for $BC$"
+            },
+            "result": "-\\frac{2}{3}\\times\\frac{p-2}{2p-5}=-1",
+            "correct": false,
+            "why": {
+              "en": "Slope is rise over run: $\\frac{(2p - 4) - 1}{(p + 4) - 6} = \\frac{2p - 5}{p - 2}$."
+            }
+          },
+          {
+            "label": {
+              "en": "Combine $-4 - 1$ as $-3$"
+            },
+            "result": "-\\frac{2}{3}\\times\\frac{2p-3}{p-2}=-1",
+            "correct": false,
+            "why": {
+              "en": "Subtracting $1$ from $-4$ gives $-5$, so the rise is $2p - 5$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Isolate the slope of $BC$"
+            },
+            "result": "\\frac{2p-5}{p-2}=\\frac{3}{2}",
+            "correct": true,
+            "why": {
+              "en": "Dividing $-1$ by $-\\frac{2}{3}$ gives positive $\\frac{3}{2}$."
+            }
+          },
+          {
+            "label": {
+              "en": "Flip $-\\frac{2}{3}$ without changing the sign"
+            },
+            "result": "\\frac{2p-5}{p-2}=-\\frac{3}{2}",
+            "correct": false,
+            "why": {
+              "en": "Two perpendicular slopes multiply to $-1$, so $m_{BC}$ must be positive $\\frac{3}{2}$."
+            }
+          },
+          {
+            "label": {
+              "en": "Set $m_{BC}$ equal to $m_{AB}$"
+            },
+            "result": "\\frac{2p-5}{p-2}=-\\frac{2}{3}",
+            "correct": false,
+            "why": {
+              "en": "Equal slopes are for parallel sides. Adjacent sides $BC$ and $AB$ are perpendicular."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Clear denominators by cross-multiplying"
+            },
+            "result": "2(2p-5)=3(p-2)",
+            "correct": true,
+            "why": {
+              "en": "With $p \\neq 2$, cross-multiplying pairs $2$ with $2p - 5$ and $3$ with $p - 2$."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply each numerator by its own denominator"
+            },
+            "result": "3(2p-5)=2(p-2)",
+            "correct": false,
+            "why": {
+              "en": "Cross-multiplying multiplies $2p - 5$ by $2$ and $p - 2$ by $3$."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply only $p$ by $3$ on the right"
+            },
+            "result": "2(2p-5)=3p-2",
+            "correct": false,
+            "why": {
+              "en": "The factor $3$ multiplies the whole denominator $(p - 2)$, giving $3(p - 2)$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Expand both brackets"
+            },
+            "result": "4p-10=3p-6",
+            "correct": true,
+            "why": {
+              "en": "$2(2p - 5) = 4p - 10$ and $3(p - 2) = 3p - 6$."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply only the first term in each bracket"
+            },
+            "result": "4p-5=3p-2",
+            "correct": false,
+            "why": {
+              "en": "Multiply both terms inside each bracket: $2 \\times (-5) = -10$ and $3 \\times (-2) = -6$."
+            }
+          },
+          {
+            "label": {
+              "en": "Change $-2$ to $+2$ when expanding"
+            },
+            "result": "4p-10=3p+6",
+            "correct": false,
+            "why": {
+              "en": "$3 \\times (-2) = -6$, not $+6$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Collect $p$ terms and constants"
+            },
+            "result": "p=4",
+            "correct": true,
+            "why": {
+              "en": "Subtract $3p$ and add $10$ on both sides: $p = 10 - 6 = 4$."
+            }
+          },
+          {
+            "label": {
+              "en": "Keep the minus sign when moving $-10$"
+            },
+            "result": "p=-16",
+            "correct": false,
+            "why": {
+              "en": "Moving $-10$ to the right side changes it to $+10$, so $p = 10 - 6 = 4$."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "-\\frac{2}{3}\\times\\frac{2p-5}{p-2}=1",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Perpendicular slopes multiply to $-1$, not $1$, so $m_{BC}$ must be positive $\\frac{3}{2}$ rather than $-\\frac{3}{2}$."
+          }
+        },
+        {
+          "latex": "-\\frac{2}{3}\\times\\frac{p-2}{2p-5}=-1",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Slope is rise over run, so $m_{BC} = \\frac{2p - 5}{p - 2}$, not $\\frac{p - 2}{2p - 5}$."
+          }
+        },
+        {
+          "latex": "4p-10=3p+6",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Multiplying $3$ by $-2$ gives $-6$, not $+6$, so $4p - 10 = 3p - 6$."
+          }
+        },
+        {
+          "latex": "4p-5=3p-2",
+          "mistakeId": "distribute-partial",
+          "why": {
+            "en": "Multiply both terms in each bracket: $2(2p - 5) = 4p - 10$ and $3(p - 2) = 3p - 6$."
+          }
+        },
+        {
+          "latex": "p=-16",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "Moving $-10$ to the right side gives $+10$, so $p = 10 - 6 = 4$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Compute the slope of $AB$ and simplify $(2p - 4) - 1$ and $(p + 4) - 6$."
+          },
+          "template": "-\\frac{2}{3}\\times\\frac{2p-\\placeholder{}}{p-\\placeholder{}}=-1"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Divide both sides by $-\\frac{2}{3}$."
+          },
+          "template": "\\frac{2p-5}{p-2}=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Cross-multiply ($p \\neq 2$)."
+          },
+          "template": "2(\\placeholder{})=3(\\placeholder{})"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Expand the brackets on both sides."
+          },
+          "template": "4p-\\placeholder{}=3p-\\placeholder{}"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "Collect $p$ on the left and constants on the right."
+          },
+          "template": "p=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "_comment": "Substitute p = 4 into C and D, then apply CD parallel AB to enter q.",
+      "label": {
+        "en": "Find $q$ using $CD \\parallel AB$"
+      },
+      "slots": [
+        {
+          "id": "q",
+          "label": "q",
+          "answer": "5",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "q",
+          "value": "-7",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "This comes from setting $m_{CD} = +\\frac{2}{3}$ instead of $-\\frac{2}{3}$. Since $CD \\parallel AB$, $m_{CD} = -\\frac{2}{3}$, giving $q = 5$."
+          }
+        },
+        {
+          "slot": "q",
+          "value": "25",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "From $3q - 9 = -2q + 16$, moving $-2q$ across the equals sign changes it to $+2q$, so $5q = 25$ and $q = 5$."
+          }
+        },
+        {
+          "slot": "q",
+          "value": "-5",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "From $3q - 9 = -2q + 16$, adding $9$ to $16$ gives $+25$, so $q = 5$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "q",
+          "strategy": {
+            "en": "Put the value of $p$ from Part 1 into the coordinates of $C$ and $D$, so that only $q$ is left unknown."
+          }
+        },
+        {
+          "slot": "q",
+          "strategy": {
+            "en": "Parallel sides have equal slopes: set the slope of $CD$ equal to the slope of $AB$ and solve for $q$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Since $BC \\perp AB$ and $m_{AB} = -\\frac{2}{3}$, we get $m_{BC} = \\frac{2p - 5}{p - 2} = \\frac{3}{2}$, so $p = 4$ and $C(8, 4)$, $D(q, q + 1)$. Since $CD \\parallel AB$, $\\frac{q - 3}{q - 8} = -\\frac{2}{3}$, giving $5q = 25$ and $q = 5$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-040-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-040-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-040-s03.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-040-s04.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "parallel",
+    "perpendicular",
+    "olympiad"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 240,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

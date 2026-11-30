@@ -1,0 +1,139 @@
+{
+  "id": "q-l06-s04",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A line passes through $A(0, -6)$ and $B(4, 10)$. Find its slope $m$, its $c$ and its equation $y=mx+c$."
+  },
+  "graph": {
+    "points": [
+      {
+        "x": 0,
+        "y": -6,
+        "label": "A"
+      },
+      {
+        "x": 4,
+        "y": 10,
+        "label": "B"
+      }
+    ],
+    "xDomain": [
+      -2,
+      6
+    ],
+    "yDomain": [
+      -8,
+      12
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Point A at (0, -6) on the y-axis and point B at (4, 10). B is 4 units to the right of A and 16 units above it."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Slope, intercept and equation"
+      },
+      "slots": [
+        {
+          "id": "m",
+          "label": "m",
+          "answer": "4",
+          "check": "equivalent"
+        },
+        {
+          "id": "c",
+          "label": "c",
+          "answer": "-6",
+          "check": "equivalent"
+        },
+        {
+          "id": "line",
+          "label": "\\text{the line}",
+          "answer": "y=4x-6",
+          "check": "upToScalar"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "m",
+          "value": "\\frac{1}{4}",
+          "why": {
+            "en": "This is run over rise. The slope is rise over run: $\\frac{16}{4}=4$."
+          }
+        },
+        {
+          "slot": "m",
+          "value": "-4",
+          "why": {
+            "en": "The $y$'s and the $x$'s were taken in different orders. Take $B$ first in both: $\\frac{10-(-6)}{4-0}=4$."
+          }
+        },
+        {
+          "slot": "m",
+          "value": "1",
+          "why": {
+            "en": "$10-(-6)$ is $10+6=16$, not 4. So $m=\\frac{16}{4}=4$."
+          }
+        },
+        {
+          "slot": "c",
+          "value": "6",
+          "why": {
+            "en": "The minus sign is missing. $A(0, -6)$ is on the y-axis below O, so $c=-6$."
+          }
+        },
+        {
+          "slot": "c",
+          "value": "-36",
+          "why": {
+            "en": "$x$ and $y$ were swapped when $B$ was put in. Use $x=4$, $y=10$: $10=4(4)+c$, so $c=-6$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "m",
+          "strategy": {
+            "en": "Rise over run from $A$ to $B$: $\\frac{10-(-6)}{4-0}$."
+          },
+          "template": "\\frac{\\placeholder{}}{\\placeholder{}}"
+        },
+        {
+          "slot": "c",
+          "strategy": {
+            "en": "One point is on the y-axis, where $x=0$. Its y-value is $c$."
+          }
+        },
+        {
+          "slot": "line",
+          "strategy": {
+            "en": "Put $m$ and $c$ into $y=mx+c$, then check $B$: at $x=4$ you should get $y=10$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "$m=\\frac{10-(-6)}{4-0}=\\frac{16}{4}=4$. $A(0, -6)$ is on the y-axis, so $c=-6$. The line is $y=4x-6$. Check $B$: $4(4)-6=10$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope-intercept",
+    "two-points"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

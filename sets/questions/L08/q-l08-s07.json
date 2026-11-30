@@ -1,0 +1,74 @@
+{
+  "id": "q-l08-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "D = {a, b}. Which of these is an element of the power set P(D)?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "a"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "a is an element of D, but the elements of P(D) are subsets of D. The letter a on its own is not a set."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{a}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. {a} is a subset of D, so it is one of the elements of P(D)."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{a, b, {a}}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This set holds {a} as a member, and {a} is not a member of D, so this set is not a subset of D."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "2"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "2 is the number of elements of D. It is not a subset of D, so it is not in P(D)."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "P(D) = {∅, {a}, {b}, {a, b}}. Its elements are the four subsets of D, so {a} is an element of P(D), while the letter a is not."
+  },
+  "hints": [
+    {
+      "en": "Write out all four subsets of D first."
+    },
+    {
+      "en": "An element of P(D) must itself be a subset of D."
+    }
+  ],
+  "tags": [
+    "sets",
+    "power-set",
+    "element"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedBy": "owner",
+    "reviewedAt": "2026-10-31"
+  }
+}

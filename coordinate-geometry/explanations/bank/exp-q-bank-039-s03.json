@@ -1,0 +1,69 @@
+{
+  "id": "exp-q-bank-039-s03",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-039-s03.md",
+  "graph": {
+    "points": [
+      {
+        "x": -1,
+        "y": 6,
+        "label": "D(-1, 6)"
+      },
+      {
+        "x": 4,
+        "y": 4,
+        "label": "E(4, 4)"
+      },
+      {
+        "x": 8,
+        "y": 14,
+        "label": "F(8, 14)"
+      }
+    ],
+    "functions": [
+      {
+        "points": [
+          [
+            -1,
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "label": "DE, slope -2/5"
+      },
+      {
+        "points": [
+          [
+            4,
+            4
+          ],
+          [
+            8,
+            14
+          ]
+        ],
+        "label": "EF, slope 5/2"
+      }
+    ],
+    "xDomain": [
+      -3,
+      10
+    ],
+    "yDomain": [
+      0,
+      16
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Sides DE and EF meeting at a right angle at E(4, 4), with D at (-1, 6) and F at (8, 14)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "_comment": "Ex 5.4 Q3: 350 + 175 = 525. mistake cases-overcount (2100) is the refutation fork (detours/det-l06-spare).",
+  "id": "q-l06-n04",
+  "type": "math-workspace@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "tags": [
+    "combination",
+    "casework",
+    "at-least",
+    "exam"
+  ],
+  "stem": {
+    "en": "A paper has 12 questions: 7 in Part A and 5 in Part B. You must attempt 7, with at least 3 from each part. In how many ways can you select them? Write one expression or the number. If you type nCr, put brackets round each one."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "plan": {
+    "beltId": "counting",
+    "need": "select",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "confidence": true,
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L06/exp-q-l06-s12.json"
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of selections"
+      },
+      "answer": "525",
+      "mistakes": [
+        {
+          "value": "2100",
+          "mistakeId": "cases-overcount",
+          "why": {
+            "en": "Picking 3, 3 and then 1 more counts one paper several times."
+          }
+        },
+        {
+          "value": "61250",
+          "mistakeId": "multiply-for-add",
+          "why": {
+            "en": "Only one case happens on a paper, so add the cases. Multiply only inside a case."
+          }
+        },
+        {
+          "value": "350",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "That is one case only. There is another way to split 7 questions with at least 3 from each part."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "How can 7 be split between the parts, with at least 3 in each?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "Inside one case, choose from A and choose from B. Both happen."
+          }
+        },
+        {
+          "strategy": {
+            "en": "One paper follows only one case. Which rule joins the cases?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Split the 7 by how many come from each part, with at least 3 from each. Inside a case both parts are chosen, so multiply. The cases share no paper, so add them."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-010",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "relations-domain-range",
+  "chapterId": "relations-and-functions/ch1",
+  "practice": "daily",
+  "stem": {
+    "en": "For $A = \\{1, 2, 3, 4\\}$ and $B = \\{3, 5, 7, 9\\}$, let $R = \\{(a, b) : b = 2a + 1\\}$ from $A$ to $B$. How many pairs are in $R$?"
+  },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "explanation": {
+    "en": "For $a = 1, 2, 3, 4$, we get $b = 3, 5, 7, 9$, and each value belongs to $B$. So $R = \\{(1, 3), (2, 5), (3, 7), (4, 9)\\}$ has $4$ ordered pairs."
+  },
+  "hints": [
+    {
+      "en": "Substitute each $a$ from $A$ into $b = 2a + 1$."
+    },
+    {
+      "en": "Check whether each resulting $b$ belongs to $B$."
+    }
+  ],
+  "wrongValues": [
+    {
+      "value": 16,
+      "feedback": {
+        "en": "$16$ is $n(A \\times B)$, the count of all pairs. Only pairs with $b = 2a + 1$ belong to $R$."
+      }
+    },
+    {
+      "value": 8,
+      "feedback": {
+        "en": "$8$ is $n(A) + n(B)$. Check $b = 2a + 1$ for each $a$ in $A$."
+      }
+    }
+  ],
+  "tags": [
+    "relations",
+    "roster-form",
+    "counting"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

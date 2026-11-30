@@ -1,0 +1,72 @@
+{
+  "id": "q-l04-s05a",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $\\log_7 3+\\log_7 5$ as a single logarithm."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\log_7 15$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Adding logs multiplies the numbers inside: $3\\times5=15$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\log_7 8$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Adding logs multiplies the numbers inside: $3\\times5$, not $3+5$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$8$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The answer stays a log, and the numbers multiply: $\\log_7(3\\times5)$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It cannot be written as one logarithm."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both logs have base 7, so the product rule joins them into one log."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Adding logs multiplies the numbers inside: $\\log_7 3+\\log_7 5=\\log_7(3\\times5)=\\log_7 15$."
+  },
+  "hints": [
+    {
+      "en": "Steps add when numbers multiply. Which number is $3\\times5$?"
+    }
+  ],
+  "tags": [
+    "product-rule",
+    "logarithm",
+    "base-7"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

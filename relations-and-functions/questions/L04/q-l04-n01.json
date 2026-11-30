@@ -1,0 +1,79 @@
+{
+  "id": "q-l04-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The graph of a function is the segment from $(-1, 0)$ to $(4, 5)$, both ends included. Its domain is an interval $[a, b]$. Find $a$ and $b$. Each slot takes one number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Domain"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "a",
+          "answer": "-1",
+          "check": "equivalent"
+        },
+        {
+          "id": "b",
+          "label": "b",
+          "answer": "4",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "a",
+          "value": "0",
+          "why": {
+            "en": "That end comes from the y-coordinates: that is the range. The domain is the projection on the x-axis."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "5",
+          "why": {
+            "en": "That end comes from the y-coordinates: that is the range. The domain is the projection on the x-axis."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "The domain is the projection of the graph on the x-axis. Use the x-axis, not the y-axis."
+          }
+        },
+        {
+          "strategy": {
+            "en": "Read the x-coordinate of each end of the segment: the smaller one is $a$, the larger one is $b$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Project the segment on the x-axis. The x-coordinates of its ends are $-1$ and $4$, and both ends are included, so the domain is $[-1, 4]$. The interval $[0, 5]$ is the projection on the y-axis: that is the range."
+  },
+  "tags": [
+    "graphs",
+    "domain",
+    "range",
+    "projection"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "q-l06-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A line is parallel to $y=5x-12$ and cuts the y-axis at $(0, 9)$. What is its equation?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$y=5x-9$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The slope is right, but this line cuts the y-axis at $(0, -9)$. The point given is $(0, 9)$, so $c=9$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$y=5x+9$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Parallel lines have the same slope, so $m=5$, and $(0, 9)$ gives $c=9$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$y=-\\frac{1}{5}x+9$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Slope $-\\frac{1}{5}$ makes the line perpendicular to $y=5x-12$. A parallel line keeps the slope 5."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$y=9x-12$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "9 is the y-intercept, not the slope. Parallel lines share the slope 5 and differ in $c$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Parallel lines have equal slopes, so $m=5$. The line cuts the y-axis at $(0, 9)$, so $c=9$. The equation is $y=5x+9$."
+  },
+  "hints": [
+    {
+      "en": "Parallel lines have the same slope. Which number in $y=5x-12$ is the slope?"
+    },
+    {
+      "en": "The line cuts the y-axis at $(0, c)$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope-intercept",
+    "parallel"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

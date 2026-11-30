@@ -1,0 +1,49 @@
+{
+  "_comment": "Assertion-Reason key 'c': 4 distinct red beads + 3 distinct green beads together = 5! x 3! = 720 (A true, R false).",
+  "id": "q-bank-039",
+  "type": "assertion-reason@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "permutation",
+    "kept-together"
+  ],
+  "assertion": {
+    "en": "Four distinct red beads and 3 distinct green beads can be arranged in a row in $5! \\times 3! = 720$ ways with all green beads together."
+  },
+  "reason": {
+    "en": "The 3 green beads form 1 block with the 4 red beads, and the green beads have only 1 order inside the block."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is false: the $3$ distinct green beads can be arranged in $3! = 6$ orders inside their block."
+    },
+    "b": {
+      "en": "The Reason is false: because the green beads are distinct, they do not stay in only $1$ order inside the block."
+    },
+    "d": {
+      "en": "The Assertion is true ($5! \\times 3! = 720$), whereas the Reason wrongly claims the green beads have only $1$ internal order."
+    }
+  },
+  "hints": [
+    {
+      "en": "Check whether the 3 distinct green beads can swap places inside their block."
+    },
+    {
+      "en": "Decide whether each statement is true on its own before comparing them."
+    }
+  ],
+  "explanation": {
+    "en": "The Assertion is true: $4$ red beads plus $1$ green block give $5$ units ($5!$ ways), and the $3$ distinct green beads arrange inside their block in $3!$ ways, giving $5! \\times 3! = 720$. The Reason is false because those $3$ green beads have $3! = 6$ internal orders, not $1$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

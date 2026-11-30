@@ -1,0 +1,40 @@
+{
+  "id": "q-bank-015",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "topicId": "sum-to-infinity",
+  "chapterId": "kemh1-ch8",
+  "practice": "daily",
+  "assertion": {
+    "en": "The GP $6, -4, \\frac{8}{3}, \\ldots$ has a sum to infinity."
+  },
+  "reason": {
+    "en": "Its common ratio is $-\\frac{2}{3}$, which lies between $-1$ and $1$."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true here - look again at whether the ratio between $-1$ and $1$ is exactly what makes the sum exist."
+    },
+    "c": {
+      "en": "The Reason is true, not false: $\\frac{-4}{6} = -\\frac{2}{3}$ really is between $-1$ and $1$."
+    },
+    "d": {
+      "en": "The Assertion is true, not false: the terms $6, -4, \\frac{8}{3}, \\ldots$ shrink, so their sum settles on a number."
+    }
+  },
+  "explanation": {
+    "en": "R correctly explains A: $\\frac{-4}{6} = -\\frac{2}{3}$ and $\\frac{8/3}{-4} = -\\frac{2}{3}$, and any ratio inside $-1 < r < 1$ gives a sum to infinity. Here $S = \\frac{6}{1 + \\frac{2}{3}} = \\frac{18}{5}$."
+  },
+  "hints": [
+    {
+      "en": "Check each statement on its own first: find the ratio, then ask whether it sits between $-1$ and $1$."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

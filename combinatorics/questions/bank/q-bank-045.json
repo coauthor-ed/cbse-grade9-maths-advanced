@@ -1,0 +1,74 @@
+{
+  "_comment": "Easy daily MCQ key 'a': symmetry identity 11C8 = 11C3.",
+  "id": "q-bank-045",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 30,
+  "tags": [
+    "combination",
+    "symmetry"
+  ],
+  "stem": {
+    "en": "Which expression is always equal to ${}^{11}\\text{C}_{8}$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "${}^{11}\\text{C}_{3}$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "${}^{11}\\text{P}_{3}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Permutations count order, while ${}^{11}\\text{C}_{8}$ counts selections where order does not matter."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "${}^{8}\\text{C}_{3}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The symmetry rule keeps $n = 11$ fixed and replaces $r$ with $11 - 8$, not $n$ with $8$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "${}^{11}\\text{C}_{7}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Subtracting $8$ from $11$ gives $3$, not $7$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [
+    {
+      "en": "Use the symmetry identity ${}^{n}\\text{C}_{r} = {}^{n}\\text{C}_{n - r}$."
+    },
+    {
+      "en": "Keep $n = 11$ and find $11 - 8$."
+    }
+  ],
+  "explanation": {
+    "en": "By the symmetry property ${}^{n}\\text{C}_{r} = {}^{n}\\text{C}_{n - r}$, choosing $8$ from $11$ leaves $11 - 8 = 3$, so ${}^{11}\\text{C}_{8} = {}^{11}\\text{C}_{3}$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

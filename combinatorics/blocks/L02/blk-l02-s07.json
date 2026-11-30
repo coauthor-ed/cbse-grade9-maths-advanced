@@ -1,0 +1,15 @@
+{
+  "_comment": "The lesson's game: three counts, the restricted place filled first each time. No prose file.",
+  "id": "blk-l02-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L02/SlotFillerGameScene.js",
+  "objective": {
+    "en": "Count three kinds of numbers. Each time, fill the restricted place first and give the number of options at each place."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

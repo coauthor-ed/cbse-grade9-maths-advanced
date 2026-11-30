@@ -1,0 +1,206 @@
+{
+  "id": "q-bank-018",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "relations-domain-range",
+  "chapterId": "relations-and-functions/ch1",
+  "practice": "weekly",
+  "passageTitle": {
+    "en": "Kochi School Sports Trial Sign-ups"
+  },
+  "passage": {
+    "en": "An illustrative sign-up list for a Kochi school sports trial shows five students in set $A = \\{\\text{Ananya}, \\text{Dev}, \\text{Farhan}, \\text{Kavya}, \\text{Rohan}\\}$ and four events in set $B = \\{\\text{100 m}, \\text{High Jump}, \\text{Long Jump}, \\text{Shot Put}\\}$. The relation $R$ from $A$ to $B$ pairs each student with each event they chose.\n\n| Student ($A$) | Chosen event(s) ($B$) |\n| --- | --- |\n| Ananya | 100 m, Long Jump |\n| Dev | High Jump |\n| Farhan | None |\n| Kavya | 100 m |\n| Rohan | Long Jump |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-018-i1",
+        "type": "numeric-value@1",
+        "bloomLevel": "apply",
+        "stem": {
+          "en": "What is $n(A \\times B)$, the total number of possible student-event pairs?"
+        },
+        "expectedValue": 20,
+        "tolerance": 0,
+        "wrongValues": [
+          {
+            "value": 9,
+            "feedback": {
+              "en": "$9$ is $n(A) + n(B)$. To count all ordered pairs in $A \\times B$, multiply $5 \\times 4$."
+            }
+          },
+          {
+            "value": 5,
+            "feedback": {
+              "en": "$5$ is the number of pairs signed up in $R$, not the total pairs in $A \\times B$."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-018-i2",
+        "type": "numeric-value@1",
+        "bloomLevel": "apply",
+        "stem": {
+          "en": "How many ordered pairs belong to the sign-up relation $R$?"
+        },
+        "expectedValue": 5,
+        "tolerance": 0,
+        "wrongValues": [
+          {
+            "value": 4,
+            "feedback": {
+              "en": "$4$ students signed up, but Ananya chose two events, so she contributes $2$ ordered pairs to $R$."
+            }
+          },
+          {
+            "value": 20,
+            "feedback": {
+              "en": "$20$ is $n(A \\times B)$. Count only the student-event pairs actually chosen in the table."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-018-i3",
+        "type": "mcq-single@2",
+        "bloomLevel": "understand",
+        "stem": {
+          "en": "Which set is the domain of the sign-up relation $R$?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "$\\{\\text{Ananya}, \\text{Dev}, \\text{Farhan}, \\text{Kavya}, \\text{Rohan}\\}$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "That is all of $A$. Farhan chose no event, so Farhan is not in the domain of $R$."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "$\\{\\text{100 m}, \\text{High Jump}, \\text{Long Jump}\\}$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Those are the chosen events, which form the range of $R$, not the domain."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "$\\{\\text{Ananya}\\}$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Dev, Kavya, and Rohan also chose events, so they belong to the domain too."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "$\\{\\text{Ananya}, \\text{Dev}, \\text{Kavya}, \\text{Rohan}\\}$"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Correct. Only these four students appear as first elements of pairs in $R$."
+            }
+          }
+        ],
+        "correctOptionId": "d"
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-018-i4",
+        "type": "mcq-single@2",
+        "bloomLevel": "understand",
+        "stem": {
+          "en": "Which element of the codomain $B$ is not in the range of $R$?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Shot Put"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Correct. No student chose Shot Put, so it is in $B$ but not in the range."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "High Jump"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Dev chose High Jump, so $(\\text{Dev}, \\text{High Jump}) \\in R$ and High Jump is in the range."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Long Jump"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Ananya and Rohan chose Long Jump, so it is in the range of $R$."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Farhan"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Farhan is in set $A$, not in the codomain $B$."
+            }
+          }
+        ],
+        "correctOptionId": "a"
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Since $n(A) = 5$ and $n(B) = 4$, $n(A \\times B) = 20$. The table gives $5$ pairs in $R$, domain $\\{\\text{Ananya}, \\text{Dev}, \\text{Kavya}, \\text{Rohan}\\}$, and range $\\{\\text{100 m}, \\text{High Jump}, \\text{Long Jump}\\}$, leaving Shot Put out of the range."
+  },
+  "hints": [
+    {
+      "en": "Write out every student-event pair from the table before finding the counts, domain, and range."
+    },
+    {
+      "en": "A student who chose 'None' contributes no pair to $R$, and an unchosen event stays in $B$ outside the range."
+    }
+  ],
+  "tags": [
+    "relations",
+    "domain",
+    "range",
+    "codomain"
+  ],
+  "estimatedTimeSec": 300,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

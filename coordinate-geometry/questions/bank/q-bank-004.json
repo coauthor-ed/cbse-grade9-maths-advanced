@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-004",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "cartesian-plane-ordered-pairs",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Two benches on a parade ground sit at $R(2, 7)$ and $S(9, 7)$. How many units to the right of $R$ is $S$?"
+  },
+  "expectedValue": 7,
+  "tolerance": 0,
+  "unit": "units",
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 9,
+      "feedback": {
+        "en": "$9$ is the x-coordinate of $S$ from the y-axis, not from $R$. Subtract $R$'s x-coordinate: $9 - 2 = 7$."
+      }
+    },
+    {
+      "value": -7,
+      "feedback": {
+        "en": "This is $2 - 9$, subtracted in reverse. Units to the right are positive: $9 - 2 = 7$."
+      }
+    },
+    {
+      "value": 11,
+      "feedback": {
+        "en": "Do not add the x-coordinates. Find the gap between $2$ and $9$: $9 - 2 = 7$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Both points share $y = 7$, so $S$ lies straight to the right of $R$. Subtract their x-coordinates: $9 - 2 = 7$ units."
+  },
+  "hints": [
+    {
+      "en": "Both benches have the same y-coordinate, $7$, so they lie on the same horizontal row."
+    },
+    {
+      "en": "Subtract the x-coordinate of $R$ from the x-coordinate of $S$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "ordered-pair",
+    "horizontal-gap"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

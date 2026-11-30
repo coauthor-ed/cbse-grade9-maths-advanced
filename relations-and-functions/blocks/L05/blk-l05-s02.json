@@ -1,0 +1,40 @@
+{
+  "id": "blk-l05-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L05/blk-l05-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Zero and the positive numbers, as for x²",
+      "feedback": "A negative number cubed stays negative: (−2)³ = −8. So the range goes below zero too."
+    },
+    {
+      "id": "b",
+      "text": "All real numbers",
+      "feedback": "Yes. Negative x gives a negative cube, positive x a positive cube, and every real number is the cube of some number."
+    },
+    {
+      "id": "c",
+      "text": "Only the positive numbers",
+      "feedback": "0³ = 0, and (−1)³ = −1. Zero and the negative numbers are in the range too."
+    },
+    {
+      "id": "d",
+      "text": "Only −1, 0 and 1",
+      "feedback": "Those are the cubes of −1, 0 and 1. The domain is all real numbers, so there are many more cubes."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L05/CubeSetupScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:05.542Z",
+    "reviewedBy": "review-bar"
+  }
+}

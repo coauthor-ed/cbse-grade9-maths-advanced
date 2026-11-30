@@ -1,0 +1,40 @@
+{
+  "id": "blk-l03-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L03/blk-l03-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Yes: each element of A has one arrow",
+      "feedback": "Yes. Each element of A sends one arrow: −2 and 2 to 4, −1 and 1 to 1. Two elements may share an image."
+    },
+    {
+      "id": "b",
+      "text": "No: two arrows end at the same element",
+      "feedback": "Two elements of A may share an image. What is not allowed is one element of A with two images."
+    },
+    {
+      "id": "c",
+      "text": "No: 9 in B gets no arrow",
+      "feedback": "Elements of B may be left out. Here the range is {1, 4}, and B is the codomain."
+    },
+    {
+      "id": "d",
+      "text": "No: A has more elements than B",
+      "feedback": "The sizes of A and B do not decide it. The arrows leaving A do."
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L03/ArrowMapScene-manytoone.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:56.424Z",
+    "reviewedBy": "review-bar"
+  }
+}

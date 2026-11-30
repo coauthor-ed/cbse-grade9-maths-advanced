@@ -1,0 +1,73 @@
+{
+  "id": "q-l07-s05b",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A shopkeeper clears one shelf and puts nothing on it. Which set describes that shelf?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "∅, the empty set, which has no members at all."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Nothing on the shelf means no members, and that is the empty set."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{0}, because a shelf holding nothing holds the number zero."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "To write {0} you need the number 0 to be on the shelf. Nothing being on it is a different thing."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "∅ and {0} are two ways of writing the same set."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "∅ has no members and {0} has one, so they are two different sets."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is not a set at all, because a set must hold at least one member."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The empty set is a set. It simply has no members."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The empty set ∅ has no members, while {0} holds the single member 0, so an empty shelf is described by ∅."
+  },
+  "hints": [
+    {
+      "en": "Ask how many members each set holds."
+    },
+    {
+      "en": "A box holding the number 0 is not the same as a box holding nothing."
+    }
+  ],
+  "tags": [
+    "sets",
+    "empty-set"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

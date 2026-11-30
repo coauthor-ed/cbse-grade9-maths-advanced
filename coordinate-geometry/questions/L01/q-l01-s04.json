@@ -1,0 +1,74 @@
+{
+  "id": "q-l01-s04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Point $A$ is at $(3, 4)$ and point $B$ is at $(3, 1)$. How many units below $A$ is $B$?"
+  },
+  "graph": {
+    "points": [
+      {
+        "x": 3,
+        "y": 4,
+        "label": "A"
+      },
+      {
+        "x": 3,
+        "y": 1,
+        "label": "B"
+      }
+    ],
+    "xDomain": [
+      -1,
+      6
+    ],
+    "yDomain": [
+      -1,
+      6
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Point A at (3, 4) and point B at (3, 1) on the coordinate plane. Both have x-coordinate 3, so B is straight below A."
+  },
+  "expectedValue": 3,
+  "tolerance": 0,
+  "unit": "units",
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": -3,
+      "feedback": {
+        "en": "This is $1-4$, taken the wrong way round. A number of units is never negative: take the smaller y from the bigger, $4-1=3$."
+      }
+    },
+    {
+      "value": 4,
+      "feedback": {
+        "en": "This counts the grid lines 1, 2, 3, 4. Count units, the gaps between them: from y = 1 up to y = 4 is $4-1=3$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Both points have x-coordinate 3, so $B$ is straight below $A$. $A$ is 4 units up and $B$ is 1 unit up, so $B$ is $4-1=3$ units below $A$."
+  },
+  "hints": [
+    {
+      "en": "Both points have x = 3. Compare only their y-coordinates."
+    },
+    {
+      "en": "Take the smaller y from the bigger y."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "ordered-pair",
+    "distance"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

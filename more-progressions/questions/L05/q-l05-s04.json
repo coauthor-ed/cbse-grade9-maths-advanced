@@ -1,0 +1,58 @@
+{
+  "id": "q-l05-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "For the AP 4, 7, 10, … (b = 4, a = 3, d = 0), which gives the sum of the first n terms?"
+  },
+  "options": [
+    {
+      "id": "b",
+      "text": {
+        "en": "4n + 3n(n + 1)/2"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "4 + 3(n − 1)"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "4n + 3n(n − 1)/2"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "4n + 3n²"
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "S = b × C(n, 1) + a × C(n, 2) = 4n + 3n(n − 1)/2. Check n = 2: 8 + 3 = 11 = 4 + 7. Option c is the nth term, not the sum."
+  },
+  "hints": [
+    {
+      "en": "C(n, 2) = n(n − 1)/2."
+    }
+  ],
+  "tags": [
+    "method-of-differences",
+    "sums"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

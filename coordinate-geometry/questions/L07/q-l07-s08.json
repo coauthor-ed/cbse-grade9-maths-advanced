@@ -1,0 +1,153 @@
+{
+  "id": "q-l07-s08",
+  "type": "math-workspace@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A line is $kx-y+C=0$. Clue 1: it passes through $(3, 10)$. Clue 2: its x-intercept plus its y-intercept is equal to its slope. Find every such line. Clue 1 gives $3k-10+C=0$, so $C=10-3k$. As $y=kx+C$ the slope is $k$, the y-intercept is $C$ and the x-intercept is $-\\frac{C}{k}$. So clue 2 is the first line below. Solve it for $k$, then write each line."
+  },
+  "marks": 5,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "k"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find $k$"
+      },
+      "start": "-\\frac{10-3k}{k}+(10-3k)=k",
+      "goal": {
+        "latex": "k=\\frac{5}{4}\\text{ or }k=2"
+      },
+      "modelSolution": [
+        "-(10-3k)+(10-3k)k=k^2",
+        "-10+13k-3k^2=k^2",
+        "4k^2-13k+10=0",
+        "(4k-5)(k-2)=0",
+        "k=\\frac{5}{4}\\text{ or }k=2"
+      ],
+      "milestones": [
+        "4k^2-13k+10=0"
+      ],
+      "mistakes": [
+        {
+          "latex": "-(10-3k)+(10-3k)=k^2",
+          "why": {
+            "en": "Every term is multiplied by $k$: $(10-3k)$ becomes $(10-3k)k$."
+          }
+        },
+        {
+          "latex": "(4k+5)(k+2)=0",
+          "why": {
+            "en": "Check the signs: $(4k+5)(k+2)$ gives $+13k$, but the line has $-13k$."
+          }
+        },
+        {
+          "latex": "k=2",
+          "why": {
+            "en": "$k=\\frac{5}{4}$ fits as well. Keep both roots: each one gives a line."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Multiply every term by $k$ to clear the fraction."
+          },
+          "template": "-(10-3k)+(10-3k)k=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Expand the brackets and collect like terms."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Take every term to the right side, so the $k^2$ term is positive."
+          },
+          "template": "\\placeholder{}=0"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Factorise: find two numbers with product $4\\times10=40$ and sum $-13$."
+          },
+          "template": "(4k-\\placeholder{})(k-\\placeholder{})=0"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "Set each bracket equal to 0."
+          },
+          "template": "k=\\placeholder{}\\text{ or }k=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 8
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "label": {
+        "en": "The two lines, with whole numbers"
+      },
+      "slots": [
+        {
+          "id": "big",
+          "label": "\\text{line for the larger }k",
+          "answer": "2x-y+4=0",
+          "check": "upToScalar"
+        },
+        {
+          "id": "small",
+          "label": "\\text{line for the smaller }k",
+          "answer": "5x-4y+25=0",
+          "check": "upToScalar"
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Put the larger $k$ into $C=10-3k$, then into $kx-y+C=0$. Check the sign of $C$."
+          },
+          "slot": "big"
+        },
+        {
+          "strategy": {
+            "en": "For a fraction $k$, multiply every term of the line by its denominator, $C$ too."
+          },
+          "slot": "small"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Clue 1: $C=10-3k$. Clue 2: $-\\frac{10-3k}{k}+(10-3k)=k$. Multiply by $k$ and collect: $4k^2-13k+10=0$, so $(4k-5)(k-2)=0$ and $k=\\frac{5}{4}$ or $k=2$. For $k=2$, $C=4$: $2x-y+4=0$. For $k=\\frac{5}{4}$, $C=\\frac{25}{4}$: $5x-4y+25=0$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L07/exp-q-l07-s08.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "intercepts",
+    "challenge"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

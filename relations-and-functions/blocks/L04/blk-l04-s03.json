@@ -1,0 +1,16 @@
+{
+  "id": "blk-l04-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s03.md",
+  "poeRole": "observe",
+  "simulation": {
+    "src": "simulations/L04/VerticalLineScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:00.870Z",
+    "reviewedBy": "review-bar"
+  }
+}

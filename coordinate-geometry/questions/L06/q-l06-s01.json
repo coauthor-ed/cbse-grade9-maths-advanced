@@ -1,0 +1,74 @@
+{
+  "id": "q-l06-s01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Look at the line $y=3x-4$. Which statement about it is right?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Slope $-4$; it cuts the y-axis at $(0, 3)$."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two numbers are swapped. The number that multiplies $x$ is the slope, so $m=3$. The number on its own is $c=-4$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Slope $3$; it cuts the y-axis at $(0, -4)$."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. In $y=mx+c$, $m=3$. Put $x=0$: $y=-4$, so the line cuts the y-axis at $(0, -4)$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Slope $3$; it cuts the y-axis at $(0, 4)$."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The minus sign of $c$ is missing. Put $x=0$: $y=3(0)-4=-4$, so the point is $(0, -4)$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Slope $3$; it cuts the x-axis at $(-4, 0)$."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$c$ is where the line cuts the y-axis, not the x-axis. On the x-axis $y=0$: $3x-4=0$ gives $x=\\frac{4}{3}$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In $y=mx+c$, $m$ is the slope and the line cuts the y-axis at $(0, c)$. Here $m=3$ and $c=-4$, so the slope is 3 and the line cuts the y-axis at $(0, -4)$."
+  },
+  "hints": [
+    {
+      "en": "In $y=mx+c$, the number that multiplies $x$ is the slope."
+    },
+    {
+      "en": "On the y-axis $x=0$. Put $x=0$ in $y=3x-4$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope-intercept",
+    "y-intercept"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

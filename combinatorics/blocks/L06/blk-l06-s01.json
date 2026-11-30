@@ -1,0 +1,15 @@
+{
+  "_comment": "After the committee predict: 24 arrangements of 3 from A-D gather into 4 piles of 6, so 24 / 3! = 4 groups.",
+  "id": "blk-l06-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-s01.md",
+  "simulation": {
+    "src": "simulations/L06/OvercountScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

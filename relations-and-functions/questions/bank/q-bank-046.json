@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-046",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graph-transformations",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The graph of $y = |x|$ has its lowest point at $(0, 0)$. After shifting to $y = |x + 5|$, find the $x$-coordinate of this point."
+  },
+  "expectedValue": -5,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 5,
+      "feedback": {
+        "en": "At $x = 5$, $|5 + 5| = 10$, not $0$. Adding $5$ inside $|x + 5|$ shifts the graph left to $x = -5$."
+      }
+    },
+    {
+      "value": 0,
+      "feedback": {
+        "en": "$(0, 0)$ is the lowest point of $y = |x|$. At $x = 0$, $|0 + 5| = 5$, not $0$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Adding $k > 0$ inside $|x + k|$ shifts the graph sideways."
+    },
+    {
+      "en": "Find the value of $x$ that makes $x + 5 = 0$."
+    }
+  ],
+  "explanation": {
+    "en": "In $y = |x + 5|$, adding $5$ inside shifts $y = |x|$ left by $5$ units. Since $|x + 5| = 0$ at $x = -5$, the lowest point moves from $(0, 0)$ to $(-5, 0)$."
+  },
+  "tags": [
+    "transformations",
+    "horizontal-shift",
+    "modulus-function"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "q-l06-s06c",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $1+2\\log_4 3-3\\log_4 4$ as a single log (base 4)."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\log_4 3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$3\\log_4 4$ is $\\log_4 4^3=\\log_4 64$, not $\\log_4 12$. Move each coefficient up into a power."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\log_4 2304$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The minus sign divides: take away the step of 64, so divide by 64 instead of multiplying."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\log_4\\frac{9}{64}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The plain 1 was left out. It is a step too: $1=\\log_4 4$, so the top is $4\\times9=36$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\log_4\\frac{9}{16}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $\\log_4 4+\\log_4 9-\\log_4 64=\\log_4\\frac{36}{64}=\\log_4\\frac{9}{16}$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Write $1=\\log_4 4$, $2\\log_4 3=\\log_4 9$ and $3\\log_4 4=\\log_4 64$. Then $\\log_4 4+\\log_4 9-\\log_4 64=\\log_4\\frac{36}{64}=\\log_4\\frac{9}{16}$."
+  },
+  "hints": [
+    {
+      "en": "Write the plain 1 as $\\log_4 4$ and move each coefficient up into a power. Then join the logs."
+    }
+  ],
+  "tags": [
+    "single-log",
+    "power-rule",
+    "plain-number-as-log"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

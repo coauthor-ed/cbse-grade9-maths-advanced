@@ -1,0 +1,61 @@
+{
+  "id": "q-bank-016",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "logarithmic-scales-applications",
+  "stem": {
+    "en": "Pure water has pH 7. Tomato juice has 1000 times as many hydrogen ions as pure water. Lime juice has 100 times as many as tomato juice. Find the pH of lime juice."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 12,
+      "feedback": {
+        "en": "You counted 5 steps up from 7. More hydrogen ions means a lower pH, so count down: $7 - 3 - 2 = 2$."
+      }
+    },
+    {
+      "value": 4,
+      "feedback": {
+        "en": "pH 4 is tomato juice. Lime juice has 100 times as many again, which is 2 more steps down: $4 - 2 = 2$."
+      }
+    },
+    {
+      "value": 5,
+      "feedback": {
+        "en": "You used only the last step from pure water. First find tomato juice: $7 - 3 = 4$. Then $4 - 2 = 2$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Each step down the pH scale means 10 times as many hydrogen ions. Tomato juice: $1000 = 10^3$ is 3 steps, so its pH is $7 - 3 = 4$. Lime juice: $100 = 10^2$ is 2 more steps, so its pH is $4 - 2 = 2$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-016.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Each factor of 10 in hydrogen ions is one step on the pH scale. More ions means a lower pH."
+    },
+    {
+      "en": "Find the pH of tomato juice first, then use it for lime juice."
+    }
+  ],
+  "tags": [
+    "ph-scale",
+    "two-steps",
+    "powers-of-10"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "exp-q-bank-030-s03",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-030-s03.md",
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            -8,
+            11
+          ],
+          [
+            13,
+            -3
+          ]
+        ],
+        "label": "m = -2/3"
+      }
+    ],
+    "points": [
+      {
+        "x": -5,
+        "y": 9,
+        "label": "P(-5, 9)"
+      },
+      {
+        "x": 1,
+        "y": 5,
+        "label": "Q(1, 5)"
+      },
+      {
+        "x": 10,
+        "y": -1,
+        "label": "R(10, -1)"
+      }
+    ],
+    "xDomain": [
+      -8,
+      13
+    ],
+    "yDomain": [
+      -3,
+      11
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "A straight line of slope minus two thirds passing through P(-5, 9), Q(1, 5), and R(10, -1)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

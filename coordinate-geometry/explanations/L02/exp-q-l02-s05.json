@@ -1,0 +1,20 @@
+{
+  "id": "exp-q-l02-s05",
+  "type": "content-block@1",
+  "markdownRef": "explanations/L02/exp-q-l02-s05.md",
+  "graph": {
+    "points": [
+      { "x": -6, "y": 3, "label": "Q" }
+    ],
+    "xDomain": [-8, 2],
+    "yDomain": [-2, 6],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Point Q at (-6, 3) in quadrant II, six units left of the y-axis and three units above the x-axis."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

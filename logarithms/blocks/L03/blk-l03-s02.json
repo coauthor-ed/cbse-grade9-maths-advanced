@@ -1,0 +1,40 @@
+{
+  "id": "blk-l03-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L03/blk-l03-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "10 days: twice the teams, so twice the days",
+      "feedback": "Twice the teams does not mean twice the days. Each day halves the number of teams, and 64 needs only one more halving than 32."
+    },
+    {
+      "id": "b",
+      "text": "32 days: the first round has 32 matches, one each day",
+      "feedback": "The first round does have 32 matches and sends 32 teams home, but all of them are played on the same day. Each day plays one whole round."
+    },
+    {
+      "id": "c",
+      "text": "6 days: 64 needs one more halving than 32",
+      "feedback": "64, 32, 16, 8, 4, 2, 1 is six halvings, so six days."
+    },
+    {
+      "id": "d",
+      "text": "8 days: 64 is 8 x 8",
+      "feedback": "64 = 8 x 8 is true, but the days count halvings: 64, 32, 16, 8, 4, 2, 1 is six of them."
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L03/KnockoutBracketScene-64.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

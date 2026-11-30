@@ -1,0 +1,116 @@
+{
+  "id": "q-l04-n01",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the slope of the line through $A(-2, 7)$ and $B(4, -5)$. Go from $A$ to $B$: take $B$'s numbers first and $A$'s second, on top and below. Fill the slots in order: rise, then run, then $m$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "From $A$ to $B$"
+      },
+      "slots": [
+        {
+          "id": "rise",
+          "label": "\\text{rise}=y_2-y_1",
+          "answer": "-12",
+          "check": "equivalent"
+        },
+        {
+          "id": "run",
+          "label": "\\text{run}=x_2-x_1",
+          "answer": "6",
+          "check": "equivalent"
+        },
+        {
+          "id": "m",
+          "label": "m",
+          "answer": "-2",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "rise",
+          "value": "12",
+          "why": {
+            "en": "Subtract in the same order, $B$ first: $-5-7=-12$. The line falls, so the rise is negative."
+          }
+        },
+        {
+          "slot": "run",
+          "value": "-6",
+          "why": {
+            "en": "Take the $x$'s in the same order as the $y$'s, $B$ first: $4-(-2)=6$."
+          }
+        },
+        {
+          "slot": "run",
+          "value": "2",
+          "why": {
+            "en": "Taking away $-2$ adds 2: $4-(-2)=4+2=6$."
+          }
+        },
+        {
+          "slot": "m",
+          "value": "2",
+          "why": {
+            "en": "The minus sign was lost. A negative rise over a positive run gives a negative slope: $\\frac{-12}{6}=-2$."
+          }
+        },
+        {
+          "slot": "m",
+          "value": "-\\frac{1}{2}",
+          "why": {
+            "en": "This is run over rise. The slope is rise over run: $\\frac{-12}{6}=-2$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "rise",
+          "strategy": {
+            "en": "The rise is $B$'s $y$ take away $A$'s $y$. The run is $B$'s $x$ take away $A$'s $x$, in the same order."
+          }
+        },
+        {
+          "slot": "run",
+          "strategy": {
+            "en": "Use the same pattern for the run, $B$ first. Keep the brackets round a negative number."
+          },
+          "template": "\\placeholder{}-(\\placeholder{})"
+        },
+        {
+          "slot": "m",
+          "strategy": {
+            "en": "The rise is $-5-7=-12$. Divide it by your run."
+          },
+          "template": "m=\\frac{\\placeholder{}}{\\placeholder{}}"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "With $A$ first and $B$ second: rise $=-5-7=-12$ and run $=4-(-2)=6$. So $m=\\frac{-12}{6}=-2$. The line falls from left to right, so a negative slope makes sense."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "two-points",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

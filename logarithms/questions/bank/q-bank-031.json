@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-031",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "product-and-quotient-rules",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Simplify and evaluate the expression $\\log_2(32 / 4)$."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$8$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "8 is the quotient $32 / 4$. Find the power: $2^3 = 8$, so the logarithm is 3."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$7$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Adding the logs gives $5 + 2 = 7$, but that is for a product. Here we divide, so subtract."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\frac{5}{2}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Dividing numbers inside subtracts their logs: $5 - 2 = 3$, not $5 / 2$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$3$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. $\\log_2(32 / 4) = \\log_2 8 = 3$, or $\\log_2 32 - \\log_2 4 = 5 - 2 = 3$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Divide inside the brackets first: $\\log_2(32 / 4) = \\log_2 8$. Since $2^3 = 8$, the value is 3. Or use the quotient rule: $\\log_2 32 - \\log_2 4 = 5 - 2 = 3$."
+  },
+  "hints": [
+    {
+      "en": "First divide 32 by 4 inside the brackets, or subtract $\\log_2 4$ from $\\log_2 32$."
+    },
+    {
+      "en": "Find the power of 2 that equals 8."
+    }
+  ],
+  "tags": [
+    "quotient-rule",
+    "evaluate-log",
+    "base-2"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

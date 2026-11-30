@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-034",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "single-log-and-linear-combinations",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Given $\\log_3 4 = a$ and $\\log_3 5 = b$, express $\\log_3 20$ in terms of $a$ and $b$."
+  },
+  "options": [
+    {
+      "id": "opt-1",
+      "text": {
+        "en": "$a + b$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Since $20 = 4 \\times 5$, the product rule gives $\\log_3 20 = \\log_3 4 + \\log_3 5 = a + b$."
+      }
+    },
+    {
+      "id": "opt-2",
+      "text": {
+        "en": "$ab$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Multiplying inputs adds their logarithms. The letters are added, not multiplied."
+      }
+    },
+    {
+      "id": "opt-3",
+      "text": {
+        "en": "$b - a$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Subtracting gives $\\log_3(5/4)$. Since $20 = 4 \\times 5$, the logarithms must add."
+      }
+    },
+    {
+      "id": "opt-4",
+      "text": {
+        "en": "$a - b$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Subtracting gives $\\log_3(4/5)$. Since $20 = 4 \\times 5$, the logarithms must add."
+      }
+    }
+  ],
+  "correctOptionId": "opt-1",
+  "explanation": {
+    "en": "Factor $20$ as $4 \\times 5$. By the product rule, $\\log_3 20 = \\log_3(4 \\times 5) = \\log_3 4 + \\log_3 5$. Substituting the given values gives $a + b$."
+  },
+  "hints": [
+    {
+      "en": "Factor $20$ into $4 \\times 5$ and apply the product rule of logarithms."
+    }
+  ],
+  "tags": [
+    "product-rule",
+    "substitution",
+    "linear-combination"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

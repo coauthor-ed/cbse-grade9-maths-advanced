@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-007",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "powers-of-ten-and-scale",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A town grows from $1{,}000$ people to $1{,}00{,}000$ people. How many steps does it move up on the times-10 ruler?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$99{,}000$ steps"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$99{,}000$ is the gap in people. On the times-10 ruler each step multiplies by 10, so count the factors of 10."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "100 steps"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The town grew 100 times. 100 is $10^2$, which is two factors of 10, so two steps."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "2 steps"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $1{,}000$ is $10^3$ at step 3, and $1{,}00{,}000$ is $10^5$ at step 5. The move is $5 - 3 = 2$ steps."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "5 steps"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Step 5 is where $1{,}00{,}000$ sits. The town started at step 3, so it moved $5 - 3 = 2$ steps."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Each step on the times-10 ruler multiplies by 10. $1{,}000$ is $10^3$, so it sits at step 3. $1{,}00{,}000$ is $10^5$, so it sits at step 5. The town moves $5 - 3 = 2$ steps."
+  },
+  "hints": [
+    {
+      "en": "Write $1{,}000$ and $1{,}00{,}000$ as powers of 10, then subtract the steps."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-10",
+    "scale",
+    "population"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

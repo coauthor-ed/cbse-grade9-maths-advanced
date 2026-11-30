@@ -1,0 +1,15 @@
+{
+  "_comment": "Arcade: sort situations into order matters or order does not matter (words reskinned by the scene agent). Position below, as before.",
+  "id": "blk-l07-a01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07/blk-l07-a01.md",
+  "simulation": {
+    "src": "simulations/L07/OrderMattersSortScene.js",
+    "position": "below"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "_comment": "nPr = n!/(n - r)!: 10!/7! cancels to 10 x 9 x 8. Three asks after s1 (beats s1, a1, a2, a3, s2).",
+  "id": "blk-l05-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s03.md",
+  "simulation": {
+    "src": "simulations/L05/PermutationRuleScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "s1",
+      "ask": {
+        "en": "How many factors are left on the top after the cancel?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "3, one for each medal"
+          },
+          "reply": {
+            "en": "Yes. Three places, three factors: 10, 9 and 8."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "7"
+          },
+          "reply": {
+            "en": "7 factors cancelled. The 3 left are 10, 9 and 8, one for each medal."
+          }
+        }
+      ],
+      "then": "same"
+    },
+    {
+      "id": "a2",
+      "after": "s1",
+      "ask": {
+        "en": "How many factors cancelled?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "7, which is 10 - 3"
+          },
+          "reply": {
+            "en": "Yes. n - r factors cancel, so we divide by (n - r)!."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "3"
+          },
+          "reply": {
+            "en": "3 factors stay. The other 10 - 3 = 7 cancel."
+          }
+        }
+      ],
+      "then": "same"
+    },
+    {
+      "id": "a3",
+      "after": "s1",
+      "ask": {
+        "en": "So for 3 places from 10 runners, which gives the count?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "10! divided by 7!"
+          },
+          "reply": {
+            "en": "Yes. That is n! divided by (n - r)!, with n = 10 and r = 3."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "10! divided by 3!"
+          },
+          "reply": {
+            "en": "That cancels 3 factors and keeps 7. We keep 3, so we divide by 7!."
+          },
+          "tag": "formula-mixup"
+        },
+        {
+          "id": "z",
+          "text": {
+            "en": "10 divided by 3"
+          },
+          "reply": {
+            "en": "Dividing the numbers counts nothing. 10! divided by 7! keeps the three factors."
+          },
+          "tag": "factorial-split"
+        }
+      ],
+      "then": "same"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

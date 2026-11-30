@@ -1,0 +1,73 @@
+{
+  "id": "q-l03-s06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $\\log_2\\frac12=-1$ in exponential form."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$2\\times\\frac12=1$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This multiplies the base by the number. The value of the log, $-1$, must become the power of the base."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\left(\\frac12\\right)^1=2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The base and the number inside have swapped. The base is 2, and $\\left(\\frac12\\right)^1$ is $\\frac12$, not 2."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$2^{-1}=\\frac12$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. One step left of 1 divides by 2."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$2^{1}=\\frac12$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The minus sign has been dropped. $2^1=2$; one step left of 1 is $2^{-1}=\\frac12$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The equation $\\log_2\\frac12=-1$ says that $\\frac12$ sits one step left of 1 on the times-2 ruler. One step left divides by 2, which is the power $-1$: $2^{-1}=\\frac12$."
+  },
+  "hints": [
+    {
+      "en": "The value of the log becomes the power of the base. A negative power means steps to the left of 1."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "exponential-form",
+    "negative-powers",
+    "base-2"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

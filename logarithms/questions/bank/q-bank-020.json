@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-020",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "logarithm-definition-and-domain",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Evaluate the logarithm $\\log_6 216$."
+  },
+  "expectedValue": 3,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 36,
+      "feedback": {
+        "en": "You divided 216 by 6. A logarithm asks for the power: $6^x = 216$."
+      }
+    },
+    {
+      "value": 2,
+      "feedback": {
+        "en": "Remember $6^2 = 36$. For 216, multiply by 6 once more: $6^3 = 216$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Let $\\log_6 216 = x$. In exponential form, $6^x = 216$. Since $6^3 = 216$, the value is $3$."
+  },
+  "hints": [
+    {
+      "en": "Ask what power of 6 equals 216: $6^x = 216$."
+    }
+  ],
+  "tags": [
+    "logarithms",
+    "evaluation",
+    "base-6"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

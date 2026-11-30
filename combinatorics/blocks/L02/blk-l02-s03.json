@@ -1,0 +1,36 @@
+{
+  "_comment": "Predict: how many of the 10,000 codes are left with no repeats. Correct 5,040; deferred to s04.",
+  "id": "blk-l02-s03",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L02/blk-l02-s03.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "9,000"
+    },
+    {
+      "id": "b",
+      "text": "About 7,500"
+    },
+    {
+      "id": "c",
+      "text": "5,040"
+    },
+    {
+      "id": "d",
+      "text": "1,000"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L02/NoRepeatPredictScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-047",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "power-rule-and-change-of-base",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which expression represents $\\log_5 12$ in base-10 common logarithms?"
+  },
+  "options": [
+    {
+      "id": "opt-1",
+      "text": {
+        "en": "$\\frac{\\log 5}{\\log 12}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The old base 5 must go in the denominator: $\\frac{\\log 12}{\\log 5}$."
+      }
+    },
+    {
+      "id": "opt-2",
+      "text": {
+        "en": "$\\log 12 - \\log 5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$\\log 12 - \\log 5$ equals $\\log\\left(\\frac{12}{5}\\right)$ by the quotient rule, not $\\log_5 12$."
+      }
+    },
+    {
+      "id": "opt-3",
+      "text": {
+        "en": "$\\frac{\\log 12}{\\log 5}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "By change of base, $\\log_5 12 = \\frac{\\log 12}{\\log 5}$. The old base becomes the bottom argument."
+      }
+    },
+    {
+      "id": "opt-4",
+      "text": {
+        "en": "$\\log\\left(\\frac{12}{5}\\right)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the logarithm of a quotient. Change of base divides two separate logarithms."
+      }
+    }
+  ],
+  "correctOptionId": "opt-3",
+  "explanation": {
+    "en": "By the change of base formula, $\\log_a M = \\frac{\\log M}{\\log a}$. Therefore, $\\log_5 12 = \\frac{\\log 12}{\\log 5}$."
+  },
+  "hints": [
+    {
+      "en": "Recall the change of base formula: the old base goes into the denominator."
+    }
+  ],
+  "tags": [
+    "change-of-base",
+    "common-logarithm"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

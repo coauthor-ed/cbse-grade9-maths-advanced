@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-028",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graphs-vertical-line-test",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The graph shows the constant function $f(x) = -4$. Find the single number in the range of $f$."
+  },
+  "graph": {
+    "functions": [
+      {
+        "expression": "-4",
+        "label": "f(x) = -4"
+      }
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "xDomain": [
+      -5,
+      5
+    ],
+    "yDomain": [
+      -6,
+      2
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "a11yCaption": "Horizontal line y = -4 across x from -5 to 5."
+  },
+  "expectedValue": -4,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 4,
+      "feedback": {
+        "en": "Check the sign: the horizontal line lies $4$ units below the $x$-axis, at $y = -4$."
+      }
+    },
+    {
+      "value": 0,
+      "feedback": {
+        "en": "$0$ is the $x$-coordinate where the line crosses the $y$-axis, not the constant height $y = -4$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Project every point of the horizontal line onto the $y$-axis."
+    },
+    {
+      "en": "Every point on the line shares the same $y$-coordinate."
+    }
+  ],
+  "explanation": {
+    "en": "Every point on the horizontal line $y = -4$ projects onto $(0, -4)$ on the $y$-axis. The range is $\\{-4\\}$, so the single number is $-4$."
+  },
+  "tags": [
+    "graphs",
+    "constant-function",
+    "range",
+    "projection"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

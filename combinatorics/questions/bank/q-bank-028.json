@@ -1,0 +1,74 @@
+{
+  "_comment": "Rewritten P-136 (was HCF/LCM of factorials, a near repeat of lesson q-l04-c01). 5!/5! + 0! = 1 + 1 = 2. Key at c.",
+  "id": "q-bank-028",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorial-equations-and-identities",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 30,
+  "tags": [
+    "factorial",
+    "zero-factorial"
+  ],
+  "stem": {
+    "en": "What is the value of $\\frac{5!}{5!} + 0!$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$1$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That takes $0!$ as $0$. The value of $0!$ is $1$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A number divided by itself is $1$, not $5$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$2$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $\\frac{5!}{5!} = 1$ and $0! = 1$, so the sum is $2$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$120$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is $5!$. The top and bottom $5!$ cancel to $1$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "A number divided by itself is $1$. What is the value of $0!$?"
+    }
+  ],
+  "explanation": {
+    "en": "$\\frac{5!}{5!} = 1$, and by definition $0! = 1$. So the value is $1 + 1 = 2$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

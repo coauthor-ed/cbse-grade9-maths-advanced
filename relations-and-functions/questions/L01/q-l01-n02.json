@@ -1,0 +1,80 @@
+{
+  "id": "q-l01-n02",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The ordered pairs are equal: $(2a - 1,\\ b + 3) = (7,\\ 1)$. Find $a$ and $b$. Each slot takes one number."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "First elements equal, second elements equal"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "a",
+          "answer": "4",
+          "check": "equivalent"
+        },
+        {
+          "id": "b",
+          "label": "b",
+          "answer": "-2",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "a",
+          "value": "3",
+          "why": {
+            "en": "First elements: $2a - 1 = 7$ gives $2a = 8$, so $a = 4$."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "4",
+          "why": {
+            "en": "Second elements: $b + 3 = 1$. Take 3 away from 1, so $b = -2$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Equal pairs give two equations: first element with first element, second element with second element."
+          }
+        },
+        {
+          "slot": "a",
+          "strategy": {
+            "en": "For $a$, the first elements give this equation. Add 1 to both sides, then divide by 2."
+          },
+          "template": "2a-1=\\placeholder{}"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "First elements are equal: $2a - 1 = 7$, so $2a = 8$ and $a = 4$. Second elements are equal: $b + 3 = 1$, so $b = 1 - 3 = -2$. Check: $(2 \\times 4 - 1,\\ -2 + 3) = (7,\\ 1)$."
+  },
+  "tags": [
+    "ordered-pairs",
+    "equal-pairs",
+    "linear-equation"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

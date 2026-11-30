@@ -1,0 +1,15 @@
+{
+  "_comment": "Counting in India: vikalpa, Pingala's Chandahshastra, the Sushruta Samhita's 63 taste mixtures (scene bridged in place from the old s10).",
+  "id": "blk-l07-s06",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07/blk-l07-s06.md",
+  "simulation": {
+    "src": "simulations/L07/CountingTimelineScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

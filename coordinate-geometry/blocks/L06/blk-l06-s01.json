@@ -1,0 +1,39 @@
+{
+  "id": "blk-l06-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L06/blk-l06-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "(0, 4)",
+      "feedback": "Yes. On the y-axis x = 0, and y = 2(0) + 4 = 4."
+    },
+    {
+      "id": "b",
+      "text": "(4, 0)",
+      "feedback": "(4, 0) is on the x-axis. On the y-axis x = 0: put x = 0 and find y."
+    },
+    {
+      "id": "c",
+      "text": "(0, 2)",
+      "feedback": "2 is the slope, how fast y grows. Put x = 0 to find where the line cuts the y-axis."
+    },
+    {
+      "id": "d",
+      "text": "(−2, 0)",
+      "feedback": "(−2, 0) is where the line cuts the x-axis. The y-axis is where x = 0."
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  },
+  "simulation": {
+    "src": "simulations/L06/LaserAimScene.js",
+    "position": "right",
+    "role": "setup"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "q-l05-s13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "What is the domain of f(x) = $\\sqrt{x}$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$[0, \\infty)$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $\\sqrt{x}$ is a real number only when x is 0 or more, and $\\sqrt{0} = 0$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "All real numbers"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A negative number has no real square root: $\\sqrt{-4}$ is not defined."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$(0, \\infty)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$\\sqrt{0} = 0$, so 0 is in the domain."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "All real numbers except 0"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the domain of 1/x. For $\\sqrt{x}$, 0 is fine but negative numbers are not."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A negative number has no real square root, so x must be 0 or more. $\\sqrt{0} = 0$ is defined. So the domain is $[0, \\infty)$."
+  },
+  "hints": [
+    {
+      "en": "Can you take the square root of −4 in real numbers?"
+    },
+    {
+      "en": "Is $\\sqrt{0}$ defined?"
+    }
+  ],
+  "tags": [
+    "graphs",
+    "square-root-function",
+    "domain"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:05.542Z",
+    "reviewedBy": "review-bar"
+  }
+}

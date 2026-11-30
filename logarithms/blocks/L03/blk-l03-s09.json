@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s09",
+  "type": "mini-game@1",
+  "src": "simulations/L03/RollNumberGuessGame.js",
+  "objective": {
+    "en": "Find each hidden roll number before you run out of questions. Win all three rounds."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

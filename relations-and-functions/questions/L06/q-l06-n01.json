@@ -1,0 +1,88 @@
+{
+  "id": "q-l06-n01",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The graph of $y = |x| - 2$ is the graph of $y = |x|$ moved 2 units down. (1) Its range is $[a, \\infty)$. Find $a$. (2) It meets the x-axis at $x = -c$ and $x = c$, where $c > 0$. Find $c$. Each slot takes one number."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Range and x-axis points"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "a",
+          "answer": "-2",
+          "check": "equivalent"
+        },
+        {
+          "id": "c",
+          "label": "c",
+          "answer": "2",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "a",
+          "value": "0",
+          "why": {
+            "en": "That is the lowest value of $|x|$. Every point moved down 2 units: $0 - 2 = -2$."
+          }
+        },
+        {
+          "slot": "a",
+          "value": "2",
+          "why": {
+            "en": "The graph moved down, not up: $0 - 2 = -2$."
+          }
+        },
+        {
+          "slot": "c",
+          "value": "-2",
+          "why": {
+            "en": "$c$ is the positive one: $|2| - 2 = 0$, so $c = 2$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "a",
+          "strategy": {
+            "en": "The lowest point of $y = |x|$ is $(0, 0)$. Where is the lowest point after the graph moves 2 units down?"
+          }
+        },
+        {
+          "slot": "c",
+          "strategy": {
+            "en": "The graph meets the x-axis where $y = 0$. Which positive x gives $|x| - 2 = 0$?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The lowest point of $y = |x|$ is $(0, 0)$. Moved 2 units down, it is $(0, -2)$, so the range is $[-2, \\infty)$ and $a = -2$. The graph meets the x-axis where $|x| - 2 = 0$, that is $|x| = 2$, so $x = -2$ or $x = 2$ and $c = 2$."
+  },
+  "tags": [
+    "transformations",
+    "vertical-shift",
+    "modulus-function",
+    "range"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

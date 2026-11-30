@@ -1,0 +1,71 @@
+{
+  "id": "q-l09-s08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "U = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}, A = {1, 2, 3}, B = {3, 4} and C = {4, 5}. Which set is A - (B ∪ C)?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{1, 2}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: B ∪ C = {3, 4, 5}, and 1 and 2 are the members of A that it does not hold."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{3}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is A ∩ (B ∪ C), the members of A that are also in B or in C."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{1, 2, 3}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is A unchanged. The difference has to drop 3, which sits in B."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{4, 5}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is C, and none of its members are in A in the first place."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "B ∪ C = {3, 4, 5}, so A - (B ∪ C) keeps the members of A that B and C do not hold: {1, 2}."
+  },
+  "hints": [
+    {
+      "en": "Start by joining B and C into one set, since A is being compared with both of them at once."
+    }
+  ],
+  "tags": [
+    "sets",
+    "difference",
+    "three-sets"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

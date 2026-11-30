@@ -1,0 +1,78 @@
+{
+  "_comment": "Round trip A-B-C-B-A, 3 roads then 4 roads, no road used twice: 3 x 4 x 3 x 2 = 72. Key at d.",
+  "id": "q-bank-067",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fpc-and-or-rules",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 50,
+  "tags": [
+    "multiplication-rule",
+    "no-road-twice",
+    "round-trip"
+  ],
+  "stem": {
+    "en": "3 roads join town A to town B. 4 roads join B to C. Ravi goes from A to C and back. No road is used twice. How many round trips are possible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$144$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That lets him use the same road on the way back. Here no road is used twice."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$12$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts only the trip from A to C. The trip back is more steps."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$14$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That adds the roads, $7 + 7$. The steps happen together, so multiply."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$72$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $3 \\times 4 \\times 3 \\times 2 = 72$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "hints": [
+    {
+      "en": "A round trip has 4 steps: A to B, B to C, C to B, B to A."
+    },
+    {
+      "en": "On the way back, the roads he already used are no longer allowed."
+    }
+  ],
+  "explanation": {
+    "en": "Going: $3$ roads from A to B, then $4$ from B to C. Coming back: $3$ roads from C to B (one is used), then $2$ from B to A (one is used). All steps happen together, so $3 \\times 4 \\times 3 \\times 2 = 72$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

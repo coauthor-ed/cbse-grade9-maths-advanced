@@ -1,0 +1,58 @@
+{
+  "id": "q-l02-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which of these GPs has a sum to infinity?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "5 + 2.5 + 1.25 + …"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "1 + 2 + 4 + …"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "3 − 3 + 3 − …"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "2 + 3 + 4.5 + …"
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Only 5 + 2.5 + 1.25 + … has r between −1 and 1 (r = 1/2). The others have r = 2, r = −1 and r = 1.5."
+  },
+  "hints": [
+    {
+      "en": "Find r for each list."
+    }
+  ],
+  "tags": [
+    "gp",
+    "sum-to-infinity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

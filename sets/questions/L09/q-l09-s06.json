@@ -1,0 +1,71 @@
+{
+  "id": "q-l09-s06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A = {2, 4, 6} and B = {6, 4, 2, 4}. Which statement about A and B is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A and B are different sets, because the members are written in a different order."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Order does not decide a set. Only the members that are present matter."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "B has four members and A has three, so they are different sets."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Count the members, not the entries: the repeated 4 in B adds nothing, so both have three members."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A and B are equal sets with three members each, because order and repeats do not matter."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: {2, 4, 6} and {6, 4, 2, 4} hold the same three members, so A = B and n(A) = n(B) = 3."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A and B cannot be compared, because only one of the two lists is written in order."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Two sets can always be compared member by member; a list written in order is still just a set."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A set is decided by the members it holds, so order does not matter and a repeat adds nothing: A = B and both have three members."
+  },
+  "hints": [
+    {
+      "en": "Cross out the repeated 4 in B, then read the two lists in the same order."
+    }
+  ],
+  "tags": [
+    "sets",
+    "equality",
+    "roster-form"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

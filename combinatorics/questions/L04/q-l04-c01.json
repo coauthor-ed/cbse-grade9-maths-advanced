@@ -1,0 +1,92 @@
+{
+  "_comment": "Ex 5.2 Q1: 6! = 6 x 5!, so HCF 5! = 120 and LCM 6! = 720. Key placed at c.",
+  "id": "q-l04-c01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "tags": [
+    "factorial",
+    "hcf-lcm"
+  ],
+  "stem": {
+    "en": "What are the HCF and the LCM of $6!$ and $5!$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "HCF 720 and LCM 120"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The HCF cannot be bigger than the LCM. The HCF is the smaller factorial."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "HCF 1 and LCM 86,400"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "5! is a factor of 6!, so they share every factor of 5!. 86,400 is a common multiple, but not the least."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "HCF 120 and LCM 720"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. 5! is a factor of 6!."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "HCF 5 and LCM 6"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That compares 5 and 6. The question is about 5! and 6!."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "correctReasonId": "r1",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "5! is a factor of 6!"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "6! is 6 more than 5!"
+      },
+      "feedback": {
+        "en": "6! is 6 times 5!, not 6 more."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Two factorials have no common factor"
+      },
+      "feedback": {
+        "en": "5! and 6! share every factor of 5!."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Since $6! = 6 \\times 5!$, the HCF is $5! = 120$ and the LCM is $6! = 720$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

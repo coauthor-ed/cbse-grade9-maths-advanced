@@ -1,0 +1,73 @@
+{
+  "id": "q-l04-s03",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A line passes through $A(2, 1)$ and $B(6, 9)$. What is its slope $m$?"
+  },
+  "graph": {
+    "points": [
+      {
+        "x": 2,
+        "y": 1,
+        "label": "A"
+      },
+      {
+        "x": 6,
+        "y": 9,
+        "label": "B"
+      }
+    ],
+    "xDomain": [
+      0,
+      8
+    ],
+    "yDomain": [
+      0,
+      10
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Point A at (2, 1) and point B at (6, 9) on the coordinate plane. B is 4 units to the right of A and 8 units above it."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 0.5,
+      "feedback": {
+        "en": "This is run over rise, $\\frac{4}{8}$. The slope is rise over run: $\\frac{8}{4}=2$."
+      }
+    },
+    {
+      "value": -2,
+      "feedback": {
+        "en": "The $y$'s and the $x$'s were taken in different orders. Take $B$ first in both: $\\frac{9-1}{6-2}=\\frac{8}{4}=2$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$m=\\frac{y_2-y_1}{x_2-x_1}=\\frac{9-1}{6-2}=\\frac{8}{4}=2$."
+  },
+  "hints": [
+    {
+      "en": "The rise is $9-1$. The run is $6-2$, with the $x$'s in the same order."
+    },
+    {
+      "en": "Divide the rise by the run."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "two-points"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

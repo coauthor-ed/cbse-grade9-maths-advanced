@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-042",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "intercepts-and-general-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the y-intercept of the line $7x + 4y + 24 = 0$."
+  },
+  "expectedValue": -6,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 6,
+      "feedback": {
+        "en": "Check the sign: $4y + 24 = 0$ gives $4y = -24$, so $y = -6$, not $6$."
+      }
+    },
+    {
+      "value": -24,
+      "feedback": {
+        "en": "Divide $-24$ by the coefficient of $y$: $4y = -24$ gives $y = -6$."
+      }
+    },
+    {
+      "value": 24,
+      "feedback": {
+        "en": "$24$ is the constant $C$. Put $x = 0$ and solve $4y + 24 = 0$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Every point on the y-axis has $x = 0$. Substituting $x = 0$ gives $4y + 24 = 0$, so $4y = -24$ and the y-intercept is $-6$."
+  },
+  "hints": [
+    {
+      "en": "On the y-axis, the x-coordinate is always $0$."
+    },
+    {
+      "en": "Put $x = 0$ in $7x + 4y + 24 = 0$, move $24$ across, and divide by $4$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "y-intercept"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

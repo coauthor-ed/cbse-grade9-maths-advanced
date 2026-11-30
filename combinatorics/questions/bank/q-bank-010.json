@@ -1,0 +1,50 @@
+{
+  "_comment": "No repeats: president, secretary and captain from 7 students, one role each = 7 x 6 x 5 = 210.",
+  "id": "q-bank-010",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "repetition-and-restricted-slots",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "without-repetition",
+    "slots"
+  ],
+  "stem": {
+    "en": "A club has 7 members. They pick a president, a secretary and a captain. No one holds two posts. How many ways are there?"
+  },
+  "expectedValue": 210,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 343,
+      "feedback": {
+        "en": "That lets a member hold more than one post ($7^3$). Once a member has a post, they cannot be chosen again."
+      }
+    },
+    {
+      "value": 18,
+      "feedback": {
+        "en": "That adds $7 + 6 + 5$. All three posts must be filled together, so multiply."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "How many members can be president?"
+    },
+    {
+      "en": "Once the president is chosen, how many members remain for secretary?"
+    }
+  ],
+  "explanation": {
+    "en": "There are 7 choices for president, 6 for secretary and 5 for captain. Multiplying gives $7 \\times 6 \\times 5 = 210$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

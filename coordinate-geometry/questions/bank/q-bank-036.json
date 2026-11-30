@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-036",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "parallel-and-perpendicular-lines",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Each choice gives two lines (by equations, or by two points on each line). Which pair is perpendicular?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$x = -2$ and $x = 5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both lines are vertical, so they never meet and are parallel to each other."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$y = 4$ and $x = -3$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $y = 4$ is horizontal and $x = -3$ is vertical, so they meet at a right angle at $(-3, 4)$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$(0, 1),(1, 3)$ and $(0, 2),(1, 0)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "These lines have slopes $2$ and $-2$. Their product is $-4$, not $-1$, so they are not perpendicular."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$(1, 1),(2, 4)$ and $(0, 1),(3, 2)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "These lines have slopes $3$ and $\\frac{1}{3}$. Their product is $1$, not $-1$, so they are not perpendicular."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Any horizontal line ($y = 4$) and any vertical line ($x = -3$) are perpendicular to each other. In the other pairs, the lines are parallel or their slopes do not multiply to $-1$."
+  },
+  "hints": [
+    {
+      "en": "Remember that $y = c$ is horizontal and $x = c$ is vertical."
+    },
+    {
+      "en": "For two non-vertical lines, check whether $m_1 m_2 = -1$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "perpendicular",
+    "horizontal-vertical"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

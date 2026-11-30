@@ -1,0 +1,56 @@
+{
+  "_comment": "With repetition: 4 survey questions x 3 choices = 3^4 = 81.",
+  "id": "q-bank-009",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "repetition-and-restricted-slots",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "with-repetition",
+    "powers"
+  ],
+  "stem": {
+    "en": "A class survey has 4 questions, each with 3 choices: Yes, No or Skip. How many different completed sheets are possible?"
+  },
+  "expectedValue": 81,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 12,
+      "feedback": {
+        "en": "That multiplies 4 questions by 3 choices. Each question is a step, so multiply 3 four times."
+      }
+    },
+    {
+      "value": 64,
+      "feedback": {
+        "en": "That swaps the base and power ($4^3$). Each of the 4 questions has 3 choices."
+      }
+    },
+    {
+      "value": 24,
+      "feedback": {
+        "en": "That assumes choices cannot repeat. A student may pick the same choice on different questions."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "How many choices does the first question have?"
+    },
+    {
+      "en": "Can a student mark Yes on more than one question?"
+    }
+  ],
+  "explanation": {
+    "en": "Each of the 4 questions has 3 choices, and choices may repeat. By the multiplication rule, there are $3^4 = 81$ completed sheets."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

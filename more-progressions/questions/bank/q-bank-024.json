@@ -1,0 +1,154 @@
+{
+  "id": "q-bank-024",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "sinfty-applications",
+  "chapterId": "kemh1-ch8",
+  "passageTitle": {
+    "en": "A Filter That Halves the Dirt"
+  },
+  "passage": {
+    "en": "A water filter removes half of the dirt still left in the water on every pass. The table shows the dirt left after each of the first four passes; the numbers are illustrative.\n\n| Pass | Dirt left |\n|---|---|\n| 1 | 50% |\n| 2 | a |\n| 3 | b |\n| 4 | 6.25% |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-024-i1",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find $a$."
+        },
+        "expectedValue": 25,
+        "tolerance": 0,
+        "unit": "%",
+        "wrongValues": [
+          {
+            "value": 12.5,
+            "feedback": {
+              "en": "You halved twice. Pass 2 is one halving of the 50% from pass 1."
+            }
+          },
+          {
+            "value": 0,
+            "feedback": {
+              "en": "You took away all 50. Each pass removes half of what is left, not all of it."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "Each pass leaves half of what it started with: $50 \\div 2 = 25$."
+        }
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-024-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find $b$."
+        },
+        "expectedValue": 12.5,
+        "tolerance": 0.05,
+        "unit": "%",
+        "wrongValues": [
+          {
+            "value": 6.25,
+            "feedback": {
+              "en": "You halved twice. Pass 3 is one halving of the value from pass 2."
+            }
+          },
+          {
+            "value": 37.5,
+            "feedback": {
+              "en": "You added half instead of taking half. Each pass leaves half of the value before it."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "Again half of the value before: $25 \\div 2 = 12.5$."
+        }
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-024-i3",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "If the passes continue forever, what does the dirt left approach?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "$6.25$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "That is only the fourth pass. Keep halving: each pass takes the left-over closer to zero."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "$0$"
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Right. The left-over is a GP with ratio $\\frac{1}{2}$, and it approaches $0$."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "$3.125$"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "That is the next pass, but the halving does not stop there. It keeps going forever."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "It never settles down"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "It does settle. Each pass leaves exactly half of before, so the values close in on one number."
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "The dirt left after each pass forms a GP with ratio $\\frac{1}{2}$: $50, 25, 12.5, 6.25, \\ldots$. A GP with $\\left|r\\right| < 1$ has terms that approach $0$, so the dirt left approaches $0$."
+        }
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Each pass leaves half of the dirt before it, so the table runs $50, 25, 12.5, 6.25$ and keeps halving forever towards $0$."
+  },
+  "hints": [
+    {
+      "en": "Fill the letters first by halving, then read the pattern the whole column follows."
+    }
+  ],
+  "tags": [
+    "halving",
+    "sum-to-infinity",
+    "illustrative-data"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 300,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

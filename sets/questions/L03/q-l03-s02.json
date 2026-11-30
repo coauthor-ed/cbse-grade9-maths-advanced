@@ -1,0 +1,70 @@
+{
+  "id": "q-l03-s02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A = {1, 3, 5, 8} and B = {3, 7, 8, 9}. Which set is A - B?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{3, 8}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Those are the members the two sets share. A - B needs the members of A that B does not have."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{1, 5}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: 1 and 5 are in A, and neither of them is in B."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{7, 9}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is B - A. The order of the sets decides which one you start from."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{1, 3, 5, 7, 8, 9}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That keeps every member of both sets, which is the union, not the difference."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A - B keeps the members of A that B does not have: 3 and 8 are in B, so they go, and 1 and 5 stay."
+  },
+  "hints": [
+    {
+      "en": "Start from A and cross out every member that also appears in B."
+    }
+  ],
+  "tags": [
+    "sets",
+    "difference"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

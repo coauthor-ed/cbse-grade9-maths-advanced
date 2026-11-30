@@ -1,0 +1,39 @@
+{
+  "id": "blk-l03-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L03/blk-l03-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "(4, −3)",
+      "feedback": "Yes. The x-axis mirror flips up and down. P is 3 above it, so the image is 3 below it, and x stays 4."
+    },
+    {
+      "id": "b",
+      "text": "(−4, 3)",
+      "feedback": "That is the image in the y-axis. A mirror on the x-axis flips up and down, so y changes sign."
+    },
+    {
+      "id": "c",
+      "text": "(−4, −3)",
+      "feedback": "Only one axis is the mirror here, so only one sign changes. Both signs change for a reflection in the origin."
+    },
+    {
+      "id": "d",
+      "text": "(3, 4)",
+      "feedback": "A reflection does not swap the two numbers. It changes the sign of one of them."
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L03/MirrorJumpScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

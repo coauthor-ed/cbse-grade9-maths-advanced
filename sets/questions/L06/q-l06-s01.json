@@ -1,0 +1,73 @@
+{
+  "id": "q-l06-s01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which of these collections is a set?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The students who are good at maths"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Two people can disagree about who is good at maths, so there is doubt about who is in."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The girls playing in the Kho-Kho team this year"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: the signed team list settles who is in, so the collection is well-defined."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The 3 most interesting books in the library"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Two readers pick three different books, so the deciding is not clear."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The best songs of this month"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Different people will name different songs, so there is doubt about what is in."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A set is a well-defined collection: for every object, two careful people decide the same way whether it belongs."
+  },
+  "hints": [
+    {
+      "en": "Ask one test of each: can you always tell who is in?"
+    },
+    {
+      "en": "Look for a word that two people could judge differently."
+    }
+  ],
+  "tags": [
+    "sets",
+    "well-defined"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

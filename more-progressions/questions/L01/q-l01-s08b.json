@@ -1,0 +1,29 @@
+{
+  "id": "q-l01-s08b",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the sum of the first 3 terms of 0.4 + 0.12 + 0.036 + … Give the answer as a decimal."
+  },
+  "expectedValue": 0.556,
+  "tolerance": 0.001,
+  "explanation": {
+    "en": "a = 0.4 and r = 0.3, so the sum = (4/7)(1 − 0.3³) = (4/7)(0.973) = 0.556. Check: 0.4 + 0.12 + 0.036 = 0.556."
+  },
+  "hints": [
+    {
+      "en": "0.3³ = 0.027."
+    }
+  ],
+  "tags": [
+    "gp",
+    "sum-of-n-terms"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

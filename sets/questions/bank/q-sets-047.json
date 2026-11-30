@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-047",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "finite-infinite-empty",
+  "stem": { "en": "Which set is finite?" },
+  "options": [
+    { "id": "a", "text": { "en": "Multiples of 5" }, "isCorrect": false, "feedback": { "en": "5, 10, 15, ... never stops. This set is infinite." } },
+    { "id": "b", "text": { "en": "Fractions between 0 and 1" }, "isCorrect": false, "feedback": { "en": "$\\frac{1}{2}, \\frac{1}{3}, \\frac{1}{4}, \\dots$ never stops. This set is infinite." } },
+    { "id": "c", "text": { "en": "Negative integers" }, "isCorrect": false, "feedback": { "en": "-1, -2, -3, ... never stops. This set is infinite." } },
+    { "id": "d", "text": { "en": "Districts of Kerala" }, "isCorrect": true }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "Counting the districts of Kerala comes to an end, so that set is finite. Each of the other three goes on without end." },
+  "hints": [
+    { "en": "Would counting the members ever come to an end?" }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

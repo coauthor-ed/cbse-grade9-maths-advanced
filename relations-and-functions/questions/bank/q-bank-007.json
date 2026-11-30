@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-007",
+  "type": "math-workspace@1",
+  "_comment": "Slots check for equating two coordinates of equal ordered pairs; each coordinate gives a two-step linear equation.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "ordered-pairs-cartesian-product",
+  "practice": "weekly",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Given $(4x - 5,\\ 3y + 2) = (19,\\ 14)$, determine the values of $x$ and $y$."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "_comment": "Two independent numeric slots for x and y with transpose-sign and unfinished-step mistakes tagged.",
+      "label": {
+        "en": "Equate matching coordinates to solve for $x$ and $y$"
+      },
+      "slots": [
+        {
+          "id": "x",
+          "label": "x",
+          "answer": "6",
+          "check": "equivalent"
+        },
+        {
+          "id": "y",
+          "label": "y",
+          "answer": "4",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "x",
+          "value": "\\frac{7}{2}",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "Moving $-5$ to the other side makes it $+5$, so $4x = 19 + 5 = 24$, not $14$."
+          }
+        },
+        {
+          "slot": "y",
+          "value": "\\frac{16}{3}",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "Moving $+2$ to the other side makes it $-2$, so $3y = 14 - 2 = 12$, not $16$."
+          }
+        },
+        {
+          "slot": "x",
+          "value": "24",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "$24$ is $4x$, not $x$. Divide $24$ by $4$ to get $x = 6$."
+          }
+        },
+        {
+          "slot": "y",
+          "value": "12",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "$12$ is $3y$, not $y$. Divide $12$ by $3$ to get $y = 4$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Two ordered pairs are equal when their first elements match and their second elements match."
+          }
+        },
+        {
+          "slot": "x",
+          "strategy": {
+            "en": "Set $4x - 5 = 19$. Add $5$ to both sides, then divide by $4$."
+          },
+          "template": "4x=\\placeholder{}"
+        },
+        {
+          "slot": "y",
+          "strategy": {
+            "en": "Set $3y + 2 = 14$. Subtract $2$ from both sides, then divide by $3$."
+          },
+          "template": "3y=\\placeholder{}"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Equating first elements gives $4x - 5 = 19$, so $4x = 24$ and $x = 6$. Equating second elements gives $3y + 2 = 14$, so $3y = 12$ and $y = 4$."
+  },
+  "tags": [
+    "ordered-pairs",
+    "equal-pairs",
+    "linear-equation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

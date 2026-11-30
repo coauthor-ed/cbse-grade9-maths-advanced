@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-001",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "ordered-pairs-cartesian-product",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "If the ordered pairs $(3x - 2, 7)$ and $(13, 7)$ are equal, find $x$."
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 13,
+      "feedback": {
+        "en": "That copies the first element of $(13, 7)$. Set $3x - 2 = 13$ and solve for $x$."
+      }
+    },
+    {
+      "value": 3,
+      "feedback": {
+        "en": "You equated $3x - 2$ to the second element $7$. Equate the first elements: $3x - 2 = 13$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Two ordered pairs are equal only when their first elements are equal and their second elements are equal."
+    },
+    {
+      "en": "Set $3x - 2 = 13$, then add $2$ to both sides before dividing by $3$."
+    }
+  ],
+  "explanation": {
+    "en": "Equal ordered pairs have equal first elements, so $3x - 2 = 13$. Adding $2$ gives $3x = 15$, so $x = 5$."
+  },
+  "tags": [
+    "ordered-pairs",
+    "equal-pairs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "q-l03-n01",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$M(a, b)$ lies in quadrant II. It is 6 units from the x-axis and 8 units from the y-axis. Find $\\frac{b-a}{b+a}$. The first two lines are worked: (1) the distance from the x-axis is 6, so $|b|=6$; (2) the distance from the y-axis is 8, so $|a|=8$. Continue: choose the signs for quadrant II, then find the value."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "$a$, $b$, then the value"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "a",
+          "answer": "-8",
+          "check": "equivalent"
+        },
+        {
+          "id": "b",
+          "label": "b",
+          "answer": "6",
+          "check": "equivalent"
+        },
+        {
+          "id": "v",
+          "label": "\\frac{b-a}{b+a}",
+          "answer": "-7",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "a",
+          "value": "8",
+          "why": {
+            "en": "In quadrant II, x is negative: $|a|=8$ gives $a=-8$, not 8."
+          }
+        },
+        {
+          "slot": "a",
+          "value": "-6",
+          "why": {
+            "en": "The sizes are swapped. 8 units from the y-axis is the size of x: $|a|=8$."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "8",
+          "why": {
+            "en": "The sizes are swapped. 6 units from the x-axis is how far up: $|b|=6$."
+          }
+        },
+        {
+          "slot": "b",
+          "value": "-6",
+          "why": {
+            "en": "In quadrant II, y is positive: $|b|=6$ gives $b=6$."
+          }
+        },
+        {
+          "slot": "v",
+          "value": "7",
+          "why": {
+            "en": "This comes from the swapped sizes, $a=-6$ and $b=8$. With $a=-8$ and $b=6$: $\\frac{6-(-8)}{6+(-8)}=\\frac{14}{-2}=-7$."
+          }
+        },
+        {
+          "slot": "v",
+          "value": "-\\frac{1}{7}",
+          "why": {
+            "en": "This uses $a=8$. In quadrant II, $a=-8$: $\\frac{6+8}{6-8}=\\frac{14}{-2}=-7$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "a",
+          "strategy": {
+            "en": "The distances give the sizes; the quadrant gives the signs. Quadrant II is $(-, +)$."
+          }
+        },
+        {
+          "slot": "v",
+          "strategy": {
+            "en": "Put $a=-8$ in brackets when you substitute: $b-(-8)$ and $b+(-8)$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "$|b|=6$ and $|a|=8$. Quadrant II is $(-, +)$, so $a=-8$ and $b=6$: $M(-8, 6)$. Then $\\frac{b-a}{b+a}=\\frac{6-(-8)}{6+(-8)}=\\frac{14}{-2}=-7$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "quadrants",
+    "distances-from-axes",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

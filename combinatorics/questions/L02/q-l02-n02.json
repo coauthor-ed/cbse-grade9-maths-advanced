@@ -1,0 +1,109 @@
+{
+  "_comment": "Ex 5.1 Q5: units first, 3 x 4 x 3 = 36 and 3 x 5 x 5 = 75, after a stake.",
+  "id": "q-l02-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "restricted-first",
+    "without-repetition",
+    "with-repetition"
+  ],
+  "stem": {
+    "en": "How many 3-digit even numbers can be made from the digits 1, 2, 3, 4 and 6 without repetition? How many if repetition is allowed?"
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Two counts"
+      },
+      "slots": [
+        {
+          "id": "no",
+          "label": "\\text{without repetition}",
+          "answer": "36"
+        },
+        {
+          "id": "rep",
+          "label": "\\text{with repetition}",
+          "answer": "75"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "no",
+          "value": "60",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "That counts every 3-digit number from these digits. An even one must end in 2, 4 or 6."
+          }
+        },
+        {
+          "slot": "no",
+          "value": "75",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That lets a digit come again. In this count it cannot."
+          }
+        },
+        {
+          "slot": "rep",
+          "value": "125",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "That counts odd numbers too. Fill the units place first."
+          }
+        },
+        {
+          "slot": "rep",
+          "value": "36",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That is the count without repetition. Here a used digit stays in the options."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "no",
+          "strategy": {
+            "en": "Which place has the condition?"
+          }
+        },
+        {
+          "slot": "no",
+          "strategy": {
+            "en": "Fill the units place, then see how many digits are left."
+          }
+        },
+        {
+          "slot": "rep",
+          "strategy": {
+            "en": "The units place keeps its condition."
+          }
+        },
+        {
+          "slot": "rep",
+          "strategy": {
+            "en": "A used digit stays in the options for the other places."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The units place has 3 options. Without repetition the others have 4 and 3, giving $3 \\times 4 \\times 3 = 36$. With repetition they have 5 each, giving $3 \\times 5 \\times 5 = 75$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

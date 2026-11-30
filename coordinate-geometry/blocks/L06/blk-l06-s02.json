@@ -1,0 +1,16 @@
+{
+  "id": "blk-l06-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-s02.md",
+  "poeRole": "observe",
+  "poeRecapStep": 0,
+  "simulation": {
+    "src": "simulations/L06/LaserAimScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

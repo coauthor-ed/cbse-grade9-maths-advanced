@@ -1,0 +1,74 @@
+{
+  "id": "q-l04-s04",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "What is the slope of the vertical line $x=3$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$0$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "0 is the slope of a horizontal line, whose rise is 0. Here the run is 0."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "3 is where the line cuts the x-axis, not how steep it is."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\frac{1}{3}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The line never goes across, so there is no run of 3. Every point on it has $x=3$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "undefined"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The run is 0, and we cannot divide by 0, so the slope is undefined."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Every point on $x=3$ has $x$-coordinate 3, so the run between any two points is 0. The slope is rise over run, and we cannot divide by 0. So a vertical line has no slope number: its slope is undefined."
+  },
+  "hints": [
+    {
+      "en": "Take two points on the line, such as $(3, 1)$ and $(3, 5)$. What is the change in $x$?"
+    },
+    {
+      "en": "Slope is $\\frac{\\text{rise}}{\\text{run}}$. What happens when the run is 0?"
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "vertical-line"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

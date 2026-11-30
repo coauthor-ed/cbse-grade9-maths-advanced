@@ -1,0 +1,119 @@
+{
+  "id": "q-bank-034",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graphs-vertical-line-test",
+  "practice": "test",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Consider the graph of the relation $R = \\{(x, y) : x = |y|,\\ x \\in \\mathbb{Z},\\ 0 \\le x \\le 4\\}$. Using the vertical line test, explain why $R$ is not a function and name one vertical line (with its intersection points) that proves it."
+  },
+  "rubric": [
+    {
+      "id": "vlt-failure",
+      "label": {
+        "en": "States that $R$ fails the vertical line test because a vertical line meets the graph at two points"
+      },
+      "level1": {
+        "en": "Recall what the vertical line test requires for a graph to represent a function."
+      },
+      "clue": {
+        "en": "A graph is a function only if no vertical line meets it at more than one point."
+      },
+      "level2Template": {
+        "en": "By the vertical line test, $R$ is not a function because ___."
+      },
+      "accepted": [
+        "a vertical line meets the graph at two points, giving one input two images",
+        "a vertical line intersects the graph at more than one point",
+        "some vertical line cuts the graph at two points",
+        "a vertical line meets two plotted points with the same $x$-coordinate"
+      ]
+    },
+    {
+      "id": "counterexample-line",
+      "label": {
+        "en": "Names one vertical line $x = k$ ($k \\in \\{1, 2, 3, 4\\}$) and its two intersection points $(k, k)$ and $(k, -k)$"
+      },
+      "level1": {
+        "en": "Pick any integer $x$ from $1$ to $4$ and list the points of $R$ on that vertical line."
+      },
+      "clue": {
+        "en": "For any integer $x$ from $1$ to $4$, both $y = x$ and $y = -x$ satisfy $x = |y|$."
+      },
+      "level2Template": {
+        "en": "For example, ___."
+      },
+      "accepted": [
+        "the vertical line $x = 2$ meets the graph at $(2, 2)$ and $(2, -2)$",
+        "the vertical line $x = 1$ meets the graph at $(1, 1)$ and $(1, -1)$",
+        "the vertical line $x = 3$ meets the graph at $(3, 3)$ and $(3, -3)$",
+        "the vertical line $x = 4$ meets the graph at $(4, 4)$ and $(4, -4)$",
+        "the line $x = 2$ intersects the graph at $(2, 2)$ and $(2, -2)$",
+        "the line $x = 1$ intersects the graph at $(1, 1)$ and $(1, -1)$",
+        "the line $x = 3$ intersects the graph at $(3, 3)$ and $(3, -3)$",
+        "the line $x = 4$ intersects the graph at $(4, 4)$ and $(4, -4)$"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Checking the graph"
+      },
+      "text": {
+        "en": "Each point $(x, y)$ on the graph of $R$ satisfies $x = |y|$ for integers $x$ from $0$ to $4$."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Vertical line test"
+      },
+      "text": {
+        "en": "By the vertical line test, $R$ is not a function because ___."
+      },
+      "rubricId": "vlt-failure"
+    },
+    {
+      "eyebrow": {
+        "en": "Specific vertical line"
+      },
+      "text": {
+        "en": "For example, ___."
+      },
+      "rubricId": "counterexample-line"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "$R$ is not a function because a vertical line meets its graph at two points. For example, the vertical line $x = 2$ meets the graph at $(2, 2)$ and $(2, -2)$, giving $2$ two images."
+  },
+  "hints": [
+    {
+      "en": "State what the vertical line test tells us when a vertical line hits more than one point."
+    },
+    {
+      "en": "Choose any positive $x$ in $\\{1, 2, 3, 4\\}$ and write both points $(x, y)$ on that line."
+    }
+  ],
+  "tags": [
+    "graphs",
+    "vertical-line-test",
+    "relations",
+    "functions"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

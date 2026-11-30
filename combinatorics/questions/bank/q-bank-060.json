@@ -1,0 +1,161 @@
+{
+  "_comment": "Comprehension set (4 marks): TechnoUtsav 3-event registration table -> 1 MCQ on tool choice + 2 numeric counts (Quiz Squad 8C3 = 56, Robotics Badge Code 6^3 = 216).",
+  "id": "q-bank-060",
+  "type": "comprehension-set@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 240,
+  "tags": [
+    "choose-method",
+    "combination",
+    "permutation",
+    "power"
+  ],
+  "passageTitle": {
+    "en": "TechnoUtsav Event Registration"
+  },
+  "passage": {
+    "en": "The illustrative table below lists the rules for three events at the TechnoUtsav school tech fest.\n\n| Event | Available pool | Rule |\n|---|---|---|\n| Quiz Squad | $8$ students | Pick $3$ students; all $3$ have equal roles |\n| Robotics Badge Code | Digits $1$ to $6$ | Make a $3$-digit code; digits may repeat |\n| Anchoring Pair | $7$ volunteers | Pick $1$ Lead Host and $1$ Co-Host; no one holds both posts |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-060-i1",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Which counting tools apply to the Quiz Squad and the Anchoring Pair?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Permutation for both events"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Quiz Squad members share equal roles, so swapping two members gives the same squad."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Combination for Quiz Squad, Permutation for Anchoring Pair"
+            },
+            "isCorrect": true
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Permutation for Quiz Squad, Combination for Anchoring Pair"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "That swaps the two tools: Anchoring Pair has distinct posts (order matters), while Quiz Squad does not."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Combination for both events"
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Lead Host and Co-Host are distinct posts, so swapping the two volunteers creates a different pair."
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "Quiz Squad has no distinct roles, so order does not matter (combination). Anchoring Pair has two distinct posts, so order matters (permutation)."
+        }
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-060-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "How many distinct Quiz Squads can be picked from the $8$ students?"
+        },
+        "expectedValue": 56,
+        "tolerance": 0,
+        "wrongValues": [
+          {
+            "value": 336,
+            "feedback": {
+              "en": "That is ${}^{8}\\text{P}_{3}$, which treats the same $3$ students in different orders as separate squads."
+            }
+          },
+          {
+            "value": 168,
+            "feedback": {
+              "en": "That divides $8 \\times 7 \\times 6$ by $2$ instead of $3! = 6$."
+            }
+          },
+          {
+            "value": 24,
+            "feedback": {
+              "en": "Use ${}^{8}\\text{C}_{3} = \\frac{8 \\times 7 \\times 6}{3!}$, not $8 \\times 3$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "Because roles are equal, there are ${}^{8}\\text{C}_{3} = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56$ Quiz Squads."
+        }
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 2,
+      "question": {
+        "id": "q-bank-060-i3",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "How many valid $3$-digit Robotics Badge Codes can be made from digits $1$ to $6$?"
+        },
+        "expectedValue": 216,
+        "tolerance": 0,
+        "wrongValues": [
+          {
+            "value": 120,
+            "feedback": {
+              "en": "That is ${}^{6}\\text{P}_{3} = 6 \\times 5 \\times 4$, which bans repeating digits."
+            }
+          },
+          {
+            "value": 18,
+            "feedback": {
+              "en": "Each of the $3$ places has $6$ choices, so multiply $6 \\times 6 \\times 6$ instead of $6 \\times 3$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "Each of the $3$ places has $6$ digit choices with repetition allowed, giving $6^3 = 216$ codes."
+        }
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "For each event, ask two questions: does order matter, and may choices repeat?"
+    },
+    {
+      "en": "Use ${}^{n}\\text{C}_{r}$ for equal-role selections, ${}^{n}\\text{P}_{r}$ for distinct posts, and $n^r$ when repeats are allowed."
+    }
+  ],
+  "explanation": {
+    "en": "Quiz Squad ignores order (${}^{8}\\text{C}_{3} = 56$), Anchoring Pair has distinct roles (${}^{7}\\text{P}_{2}$), and Robotics Badge Code allows repeats ($6^3 = 216$)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

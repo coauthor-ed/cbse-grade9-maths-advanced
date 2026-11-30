@@ -1,0 +1,74 @@
+{
+  "id": "q-l07-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Which of these sets has no members at all?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The set of even prime numbers."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That set is {2}, so it has exactly one member."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The set of prime numbers less than 4."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That set is {2, 3}, so it has two members."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The set of numbers that are both rational and irrational."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Every real number is one or the other, never both, so this set is empty."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The set of whole numbers that are not natural numbers."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "0 is a whole number but not a natural number, so this set is {0}."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A real number cannot be rational and irrational at the same time, so the set of such numbers is the empty set ∅, while the other three each hold one or more members."
+  },
+  "hints": [
+    {
+      "en": "Write out the members of each set before deciding."
+    },
+    {
+      "en": "A pair of sets with nothing in common gives ∅ when you keep what they share."
+    }
+  ],
+  "tags": [
+    "sets",
+    "empty-set",
+    "rational-numbers"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "q-bank-021",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "sinfty-applications",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which fraction equals $0.8333\\ldots$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\frac{83}{100}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That reads only the printed digits. The 3s go on forever, so the value is a little more than $0.83$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\frac{5}{6}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $0.8333\\ldots = 0.8 + 0.0333\\ldots = \\frac{8}{10} + \\frac{1}{30} = \\frac{25}{30} = \\frac{5}{6}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\frac{833}{990}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the pure-repeat rule, dividing three digits by $990$. Here only the 3s repeat; the 8 does not."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\frac{1}{30}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is only the repeating part $0.0333\\ldots$. Keep the leading $0.8$ and add it back."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Split the decimal: $0.8333\\ldots = 0.8 + 0.0333\\ldots$. The repeating tail is $\\frac{3}{90} = \\frac{1}{30}$, so the sum is $\\frac{8}{10} + \\frac{1}{30} = \\frac{24 + 1}{30} = \\frac{25}{30} = \\frac{5}{6}$."
+  },
+  "hints": [
+    {
+      "en": "The 8 comes once, then $0.0333\\ldots$ repeats. Handle the two parts separately."
+    }
+  ],
+  "tags": [
+    "recurring-decimal",
+    "mixed-repeat",
+    "sum-to-infinity"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

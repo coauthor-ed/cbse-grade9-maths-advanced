@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-012",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "topicId": "relations-domain-range",
+  "chapterId": "relations-and-functions/ch1",
+  "practice": "daily",
+  "stem": {
+    "en": "Roll numbers are paired with sports. $R = \\{(11, \\text{cricket}), (14, \\text{hockey}), (14, \\text{kho-kho})\\}$ is a relation from $A = \\{11, 12, 14, 15\\}$ to $B = \\{\\text{cricket}, \\text{hockey}, \\text{kabaddi}, \\text{kho-kho}\\}$. Which set is the domain of $R$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\{11, 12, 14, 15\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is all of $A$. Roll numbers $12$ and $15$ appear in no pair of $R$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\{11, 14\\}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. The first elements of the pairs in $R$ are $11$ and $14$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\{\\text{cricket}, \\text{hockey}, \\text{kho-kho}\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Those are the second elements of $R$, which form the range."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\{\\text{cricket}, \\text{hockey}, \\text{kabaddi}, \\text{kho-kho}\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is all of $B$, the codomain of $R$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The domain of $R$ is the set of all first elements in its pairs. From $(11, \\text{cricket})$, $(14, \\text{hockey})$ and $(14, \\text{kho-kho})$, the first elements are $11$ and $14$, giving $\\{11, 14\\}$."
+  },
+  "hints": [
+    {
+      "en": "Look only at the ordered pairs in $R$, not all of $A$."
+    },
+    {
+      "en": "Collect the first element of each pair without repeating."
+    }
+  ],
+  "tags": [
+    "relations",
+    "domain",
+    "codomain"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

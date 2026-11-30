@@ -1,0 +1,101 @@
+{
+  "id": "exp-q-bank-032-s04",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-032-s04.md",
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            2,
+            7
+          ],
+          [
+            8,
+            10
+          ]
+        ],
+        "label": "segment AB",
+        "color": "muted"
+      },
+      {
+        "points": [
+          [
+            1,
+            9
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "label": "PA (m = -2)",
+        "color": "primary"
+      },
+      {
+        "points": [
+          [
+            5,
+            1
+          ],
+          [
+            8.5,
+            11.5
+          ]
+        ],
+        "label": "PB (m = 3)",
+        "color": "success"
+      },
+      {
+        "points": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            11.5
+          ]
+        ],
+        "label": "vertical x = 5",
+        "color": "error"
+      }
+    ],
+    "points": [
+      {
+        "x": 5,
+        "y": 1,
+        "label": "P(5, 1)"
+      },
+      {
+        "x": 2,
+        "y": 7,
+        "label": "A(2, 7)"
+      },
+      {
+        "x": 8,
+        "y": 10,
+        "label": "B(8, 10)"
+      }
+    ],
+    "xDomain": [
+      0,
+      10
+    ],
+    "yDomain": [
+      0,
+      12
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Segment AB from A(2, 7) to B(8, 10), point P(5, 1) below it, line PA of slope -2, line PB of slope 3, and the vertical line x = 5 through P."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

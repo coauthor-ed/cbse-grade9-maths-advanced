@@ -1,0 +1,77 @@
+{
+  "_comment": "Optional lesson: L05-L07 need nothing from it. A learner who passes the module entry check gets each explaining slide as its challenge question; a missed challenge brings the slide back.",
+  "id": "les-04",
+  "lessonId": "les-04",
+  "type": "lesson",
+  "title": {
+    "en": "Factorial puzzles"
+  },
+  "chapterId": "kemh1-ch6",
+  "blocks": [
+    {
+      "blockRef": "blocks/L04/blk-l04-s01.json",
+      "compressible": true,
+      "challenge": "questions/L04/qc-l04-01.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-n01.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-n02.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s02.json",
+      "compressible": true,
+      "challenge": "questions/L04/qc-l04-02.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-n03.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-n04.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s03.json",
+      "compressible": true,
+      "challenge": "questions/L04/qc-l04-03.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-c02.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-n05.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-n06.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s04.json",
+      "compressible": true,
+      "challenge": "questions/L04/qc-l04-04.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-c01.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s05.json",
+      "compressible": true,
+      "challenge": "questions/L04/qc-l04-05.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-c03.json"
+    },
+    {
+      "blockRef": "questions/L04/q-l04-c04.json"
+    },
+    {
+      "blockRef": "blocks/L04/blk-l04-s06.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "q-l08-s06b",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "What is the power set of the empty set ∅?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "P(∅) = ∅, because a set with no members can have no subsets."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The empty set is a subset of every set, and of itself, so there is one subset to write down, not none."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "P(∅) = {∅, {∅}}, which is just {∅} with one extra layer."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Those two subsets are the subsets of {∅}, so this is the power set of {∅} and not of ∅."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "P(∅) = {0}, because ∅ and 0 name the same thing."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "0 is a number like any other, so {0} is a set holding one number, and it is not the empty set."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "P(∅) = {∅}, because ∅ has exactly one subset, and that subset is ∅ itself."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The power set collects all the subsets, so it is the one-element set whose single member is ∅."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The only subset of ∅ is ∅ itself, since a set is always a subset of itself and ∅ has nothing else. So the power set is the one-element set {∅}."
+  },
+  "hints": [
+    {
+      "en": "List the subsets of ∅ first, then write them down as the members of one set."
+    },
+    {
+      "en": "Remember that a set is always a subset of itself."
+    }
+  ],
+  "tags": [
+    "sets",
+    "power-set",
+    "empty-set"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

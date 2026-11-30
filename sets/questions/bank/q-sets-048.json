@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-048",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "finite-infinite-empty",
+  "stem": { "en": "A is the set of two-digit numbers whose digits add up to 5. What is the cardinality $n(A)$?" },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "unit": "members",
+  "wrongValues": [
+    { "value": 6, "feedback": { "en": "05 is not a two-digit number. The first digit cannot be 0." } },
+    { "value": 4, "feedback": { "en": "Did you miss 50? Its digits are 5 and 0." } }
+  ],
+  "explanation": { "en": "The first digit can be 1 to 5, and the second digit makes the sum 5: 14, 23, 32, 41, 50. So A has 5 members, and $n(A) = 5$." },
+  "hints": [
+    { "en": "Choose the tens digit first, from 1 upwards." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

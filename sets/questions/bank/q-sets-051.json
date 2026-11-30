@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-051",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "finite-infinite-empty",
+  "assertion": { "en": "$\\{x : x \\in W, x < 1\\}$ is the empty set." },
+  "reason": { "en": "0 is not a natural number." },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": { "en": "The Assertion is false. 0 is a whole number and $0 < 1$, so the set is {0}." },
+    "b": { "en": "The Assertion is false. 0 is a whole number and $0 < 1$, so the set is {0}." },
+    "c": { "en": "The Reason is true: N starts at 1. It is the Assertion that is false." }
+  },
+  "explanation": { "en": "The set uses W, the whole numbers {0, 1, 2, ...}. 0 is a whole number less than 1, so the set is {0}, not the empty set. The Assertion is false. The Reason is true: N starts at 1. It would make the set empty only if the set used N instead of W." },
+  "hints": [
+    { "en": "Check which number set the rule uses: N or W." }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

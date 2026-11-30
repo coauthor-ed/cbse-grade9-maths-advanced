@@ -1,0 +1,36 @@
+{
+  "id": "blk-l02-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L02/blk-l02-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "13 - adding the two filters gives 7 + 6."
+    },
+    {
+      "id": "b",
+      "text": "Fewer than 13, because an item that is both veg and under ₹30 is listed only once."
+    },
+    {
+      "id": "c",
+      "text": "7 - the bigger filter wins."
+    },
+    {
+      "id": "d",
+      "text": "At most 6, because a second filter can only narrow the list."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L02/MenuFilterScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

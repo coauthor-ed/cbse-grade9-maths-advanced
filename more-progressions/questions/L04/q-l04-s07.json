@@ -1,0 +1,57 @@
+{
+  "id": "q-l04-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "What is the next term of 2, 5, 10, 17, 26, …?"
+  },
+  "options": [
+    {
+      "id": "b",
+      "text": {
+        "en": "35"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "36"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "39"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "37"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The differences are 3, 5, 7, 9 and the second differences are all 2. So the next difference is 11 and the next term is 26 + 11 = 37."
+  },
+  "hints": [
+    {
+      "en": "Make the difference table first."
+    }
+  ],
+  "tags": [
+    "method-of-differences"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

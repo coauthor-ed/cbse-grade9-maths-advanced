@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-038",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "parallel-and-perpendicular-lines",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "Two lines with slopes $5$ and $-5$ are not perpendicular to each other."
+  },
+  "reason": {
+    "en": "Two non-vertical lines are perpendicular if and only if the sum of their slopes is $0$."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is false, not true: perpendicular slopes multiply to $-1$, so their sum does not need to be $0$."
+    },
+    "b": {
+      "en": "The Reason is false, not true: the rule for perpendicular lines is $m_1 m_2 = -1$, not $m_1 + m_2 = 0$."
+    },
+    "d": {
+      "en": "The Assertion is true because $5 \\times (-5) = -25 \\neq -1$, while the Reason is false."
+    }
+  },
+  "explanation": {
+    "en": "$A$ is true because $5 \\times (-5) = -25 \\neq -1$, so the lines are not perpendicular. $R$ is false because perpendicular non-vertical lines satisfy $m_1 m_2 = -1$, not $m_1 + m_2 = 0$."
+  },
+  "hints": [
+    {
+      "en": "Check whether $A$ and $R$ are each true on their own."
+    },
+    {
+      "en": "Recall the perpendicularity rule: is it about the product $m_1 m_2$ or the sum $m_1 + m_2$?"
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "perpendicular",
+    "assertion-reason"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

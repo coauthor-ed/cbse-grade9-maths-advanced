@@ -1,0 +1,32 @@
+{
+  "id": "blk-l01-s04",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L01/blk-l01-s04.md",
+  "options": [
+    {
+      "id": "b",
+      "text": "Exactly 800 cm²."
+    },
+    {
+      "id": "c",
+      "text": "More than 800 cm²."
+    },
+    {
+      "id": "a",
+      "text": "Less than 800 cm²."
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L01/RangoliSquaresScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

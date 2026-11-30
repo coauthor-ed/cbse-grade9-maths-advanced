@@ -1,0 +1,50 @@
+{
+  "id": "exp-q-l05-s04",
+  "type": "content-block@1",
+  "markdownRef": "explanations/L05/exp-q-l05-s04.md",
+  "graph": {
+    "points": [
+      {
+        "x": -2,
+        "y": 4,
+        "label": "C"
+      },
+      {
+        "x": 1,
+        "y": 10,
+        "label": "D"
+      }
+    ],
+    "functions": [
+      {
+        "points": [
+          [
+            -2,
+            4
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "label": "l2, slope 2"
+      }
+    ],
+    "xDomain": [
+      -4,
+      3
+    ],
+    "yDomain": [
+      0,
+      12
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Line l2 drawn through C(-2, 4) and D(1, 10). It rises 6 units for a run of 3, so its slope is 2."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

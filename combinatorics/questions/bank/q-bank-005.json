@@ -1,0 +1,77 @@
+{
+  "_comment": "Tree diagram leaf count: 3 metro lines x 4 autos x 2 school gates = 24 endpoints.",
+  "id": "q-bank-005",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fpc-and-or-rules",
+  "estimatedTimeSec": 40,
+  "tags": [
+    "tree-diagram",
+    "multiplication-rule"
+  ],
+  "stem": {
+    "en": "A tree diagram starts at Home, splits into 3 metro lines, then 4 autos each, then 2 gates each. How many endpoints?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "9"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That adds $3 + 4 + 2$. In a tree diagram, multiply the branch counts at each step."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "14"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That multiplies $3 \\times 4$ and then adds $2$. Each of the 12 auto branches splits into 2 gates."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "12"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts only up to the autos ($3 \\times 4$). Each auto branch splits again into 2 gates."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "24"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Multiplying the branches at each step gives $3 \\times 4 \\times 2 = 24$ endpoints."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "hints": [
+    {
+      "en": "How many branches reach the auto step before splitting into gates?"
+    },
+    {
+      "en": "Multiply the number of branches at every step of the tree diagram."
+    }
+  ],
+  "explanation": {
+    "en": "Each step splits every earlier branch, so the tree diagram ends in $3 \\times 4 \\times 2 = 24$ endpoints."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-006",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "gp-sum-n-terms",
+  "chapterId": "kemh1-ch8",
+  "practice": "daily",
+  "stem": {
+    "en": "Find the sum of the first 4 terms of $40 + 4 + 0.4 + \\ldots$"
+  },
+  "expectedValue": 44.44,
+  "tolerance": 0.005,
+  "explanation": {
+    "en": "$a = 40$ and $r = 0.1$. $S_4 = \\frac{40(1 - 0.1^4)}{1 - 0.1} = \\frac{40 \\times 0.9999}{0.9} = 44.44$. Check: $40 + 4 + 0.4 + 0.04 = 44.44$."
+  },
+  "wrongValues": [
+    {
+      "value": 44.4,
+      "tol": 0.001,
+      "feedback": {
+        "en": "The last term slipped away. There are 4 terms: $40 + 4 + 0.4 + 0.04 = 44.44$."
+      }
+    },
+    {
+      "value": 4.444,
+      "tol": 0.001,
+      "feedback": {
+        "en": "The decimal point moved. The first term is $40$, so the sum starts near $40$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Find $r$ by dividing the second term by the first, then use $n = 4$."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

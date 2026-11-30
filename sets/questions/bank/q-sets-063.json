@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-063",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "set-rules",
+  "stem": { "en": "The case table has four rows: x in both A and B, A only, B only, neither. In how many rows is $x \\in A \\cup B'$?" },
+  "expectedValue": 3,
+  "tolerance": 0,
+  "unit": "rows",
+  "wrongValues": [
+    { "value": 2, "feedback": { "en": "Check the row 'in both': x is in A, so it is in $A \\cup B'$." } },
+    { "value": 1, "feedback": { "en": "That is $A \\cap B'$. A union needs only one of the two parts to hold." } }
+  ],
+  "explanation": { "en": "$x \\in A \\cup B'$ means $x \\in A$ or $x \\notin B$. In both: in A, yes. A only: yes. B only: not in A and in B, no. Neither: not in B, yes. So 3 rows." },
+  "hints": [
+    { "en": "Write the rule: $x \\in A$ or $x \\notin B$. Test each row." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

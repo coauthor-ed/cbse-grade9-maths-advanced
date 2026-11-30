@@ -1,0 +1,69 @@
+{
+  "id": "q-bank-018",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "logarithm-definition-and-domain",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write the logarithmic equation $\\log_4 64 = 3$ in exponential form."
+  },
+  "options": [
+    {
+      "id": "opt-a",
+      "text": {
+        "en": "$3^4 = 64$"
+      },
+      "feedback": {
+        "en": "The base of the logarithm is 4, which must remain the base of the power: $4^3 = 64$."
+      }
+    },
+    {
+      "id": "opt-b",
+      "text": {
+        "en": "$4^3 = 64$"
+      },
+      "feedback": {
+        "en": "Correct! The base is 4, the exponent is 3, and the value is 64."
+      }
+    },
+    {
+      "id": "opt-c",
+      "text": {
+        "en": "$64^3 = 4$"
+      },
+      "feedback": {
+        "en": "In $\\log_b a = x$, the base is $b$ and the argument is $a$, so $b^x = a$."
+      }
+    },
+    {
+      "id": "opt-d",
+      "text": {
+        "en": "$4^{64} = 3$"
+      },
+      "feedback": {
+        "en": "The logarithm value 3 is the exponent, not 64."
+      }
+    }
+  ],
+  "correctOptionId": "opt-b",
+  "explanation": {
+    "en": "By definition, $\\log_b a = x$ means $b^x = a$. Here the base is $4$, the exponent is $3$, and the argument is $64$, giving $4^3 = 64$."
+  },
+  "hints": [
+    {
+      "en": "Identify the base of the logarithm and use it as the base of the power."
+    }
+  ],
+  "tags": [
+    "logarithms",
+    "exponential-form",
+    "definition"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

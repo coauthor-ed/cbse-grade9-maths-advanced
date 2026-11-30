@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-045",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "set-definition",
+  "stem": { "en": "Write $\\{x : x \\in W \\text{ and } x^2 = x\\}$ in roster form." },
+  "options": [
+    { "id": "a", "text": { "en": "{1}" }, "isCorrect": false, "feedback": { "en": "W includes 0, and $0^2 = 0$. So 0 belongs too." } },
+    { "id": "b", "text": { "en": "{0}" }, "isCorrect": false, "feedback": { "en": "$1^2 = 1$, so 1 belongs too." } },
+    { "id": "c", "text": { "en": "{0, 1}" }, "isCorrect": true },
+    { "id": "d", "text": { "en": "{-1, 0, 1}" }, "isCorrect": false, "feedback": { "en": "$(-1)^2 = 1$, not $-1$. Also, $-1$ is not a whole number." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Test whole numbers: $0^2 = 0$ and $1^2 = 1$ work. For 2 or more, $x^2$ is bigger than $x$. So the set is {0, 1}." },
+  "hints": [
+    { "en": "W = {0, 1, 2, 3, ...}. Test the first few." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "q-l05-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A market research group asked 1000 consumers to rate three shampoos 5 stars: 35% rated A, 30% rated B and 250 rated C, 200 rated both A and B, 150 rated both B and C, 15% rated both A and C, and 100 rated all three. How many consumers rated exactly two shampoos 5 stars?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "400"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That takes the 100 who rated all three off once. They sit in all three pair totals, so 500 - 3 × 100 = 200."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "200"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes: the pair regions hold 100, 50 and 50, and 100 + 50 + 50 = 200."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "500"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That adds the pair totals 200 + 150 + 150 as they stand. Each of them still includes the 100 who rated all three."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "100"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is only the A and B region. The other two pair regions hold 50 each."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Each pair total includes the 100 who rated all three. Taking them off leaves 100, 50 and 50, so 200 consumers rated exactly two shampoos."
+  },
+  "hints": [
+    {
+      "en": "Exactly two shampoos means a pair region, without the middle."
+    },
+    {
+      "en": "Take the 100 who rated all three off each pair total, then add the three results."
+    }
+  ],
+  "tags": [
+    "sets",
+    "three-sets",
+    "exactly-two"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

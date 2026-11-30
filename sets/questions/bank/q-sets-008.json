@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-008",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "set-operations",
+  "stem": { "en": "A = {3, 8, 11, 15} and B = {8, 9, 15}. What is $A \\cup B$?" },
+  "options": [
+    { "id": "a", "text": { "en": "{8, 15}" }, "isCorrect": false, "feedback": { "en": "These are the members in both sets. That is $A \\cap B$, not $A \\cup B$." } },
+    { "id": "b", "text": { "en": "{3, 9, 11}" }, "isCorrect": false, "feedback": { "en": "8 and 15 are in A and in B. 'Or' includes both, so they belong in the union too." } },
+    { "id": "c", "text": { "en": "{3, 8, 9, 11, 15}" }, "isCorrect": true },
+    { "id": "d", "text": { "en": "{3, 8, 11, 15}" }, "isCorrect": false, "feedback": { "en": "This is just A. The union also takes 9 from B." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "$A \\cup B$ holds every number that is in A or in B or in both. From A: 3, 8, 11, 15. From B, add the new one: 9. So $A \\cup B$ = {3, 8, 9, 11, 15}." },
+  "hints": [
+    { "en": "Union means in A, or in B, or in both." },
+    { "en": "Write the members of A, then add any member of B that is not there yet." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

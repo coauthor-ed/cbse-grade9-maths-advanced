@@ -1,0 +1,33 @@
+{
+  "id": "q-l06-s03b",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "How many elements does the set {1, 2, 2, 2, 7, 7} have?"
+  },
+  "expectedValue": 3,
+  "unit": "elements",
+  "tolerance": 0,
+  "explanation": {
+    "en": "A set keeps one copy of each member, so {1, 2, 2, 2, 7, 7} is the set {1, 2, 7}, which has 3 elements."
+  },
+  "hints": [
+    {
+      "en": "Read the members one at a time and keep a member only the first time it appears."
+    },
+    {
+      "en": "The letters of BANANA follow the same rule: six letters, but each letter counted once."
+    }
+  ],
+  "tags": [
+    "sets",
+    "elements"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

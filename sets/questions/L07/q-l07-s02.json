@@ -1,0 +1,74 @@
+{
+  "id": "q-l07-s02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which statement about the set of all the animals alive on earth is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "It is an infinite set, because there are far too many animals ever to be counted."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Having a great many members is not the same as having no end. Every animal alive is one animal, and a count of them finishes."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "It is not a set at all, because nobody has managed to count every animal."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You can always tell who is in a set, even when counting them is hard. Not knowing the total does not take away the membership."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It is finite, but since nobody knows how many there are, it has no cardinality."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The cardinality is the number of members. It is a whole number here; we simply do not know which one it is."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It is finite, because however many animals there are, the counting comes to an end."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The test is whether the count reaches an end, not how big the number is."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "A set is finite when every member can be counted to the end, however large that count is, so the animals on earth form a finite set."
+  },
+  "hints": [
+    {
+      "en": "Ask whether the list machine would ever stop on this set."
+    },
+    {
+      "en": "There is a last animal counted, even though nobody can say who it is."
+    }
+  ],
+  "tags": [
+    "sets",
+    "finite",
+    "cardinality"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

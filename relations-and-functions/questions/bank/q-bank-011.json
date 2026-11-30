@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-011",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "topicId": "relations-domain-range",
+  "chapterId": "relations-and-functions/ch1",
+  "practice": "daily",
+  "stem": {
+    "en": "Given $P = \\{a, b, c\\}$ and $Q = \\{7, 8, 9\\}$, how many relations can be formed from $P$ to $Q$?"
+  },
+  "expectedValue": 512,
+  "tolerance": 0,
+  "explanation": {
+    "en": "Since $n(P) = 3$ and $n(Q) = 3$, there are $3 \\times 3 = 9$ pairs in $P \\times Q$. A set with $9$ elements has $2^9 = 512$ subsets, so there are $512$ relations."
+  },
+  "hints": [
+    {
+      "en": "First find $n(P \\times Q)$, the total number of ordered pairs."
+    },
+    {
+      "en": "Any subset of $P \\times Q$ is a relation, so count the subsets."
+    }
+  ],
+  "wrongValues": [
+    {
+      "value": 9,
+      "feedback": {
+        "en": "$9$ is $n(P \\times Q)$, the number of ordered pairs. Each subset of $P \\times Q$ is a relation, giving $2^9$ relations."
+      }
+    },
+    {
+      "value": 18,
+      "feedback": {
+        "en": "$18$ is $2 \\times 9$. Each of the $9$ pairs gives $2$ choices, so multiply $2$ nine times: $2^9 = 512$."
+      }
+    }
+  ],
+  "tags": [
+    "relations",
+    "counting",
+    "cartesian-product"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

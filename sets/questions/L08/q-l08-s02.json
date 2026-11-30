@@ -1,0 +1,59 @@
+{
+  "id": "q-l08-s02",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "{2, 3, 4} is a subset of {1, 2, 3, 4, 5}."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "{1, 2, 3, 4, 5} is a subset of {2, 3, 4}."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "{x | x = 4n}, where n is a natural number, is a proper subset of {x | x = 2n}, where n is a natural number."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "A set holding exactly one member can never be a proper subset of another set."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Subset is one-way: {2, 3, 4} holds only members that are in {1, 2, 3, 4, 5}, so the first statement is true, while 1 and 5 are members of the bigger set that the smaller one does not have, so the second is false. Every multiple of 4 is even, so the set of multiples of 4 is a subset of the even numbers, and it is a proper subset because 2 and 6 are even without being multiples of 4. The last statement is false: {2} is a proper subset of {1, 2, 3}, since every member of {2} is in it and the two sets are not the same."
+  },
+  "hints": [
+    {
+      "en": "For each pair, check every member of the left set and ask whether it is in the right set."
+    },
+    {
+      "en": "Once A is a subset of B, it is proper as soon as B has a member that A does not have."
+    }
+  ],
+  "tags": [
+    "sets",
+    "subset",
+    "proper-subset",
+    "statement-judgment"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

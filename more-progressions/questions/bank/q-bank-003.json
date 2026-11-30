@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-003",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "gp-sum-n-terms",
+  "chapterId": "kemh1-ch8",
+  "practice": "daily",
+  "stem": {
+    "en": "A sculpture model pastes squares whose areas go $1600, 800, 400, \\ldots\\ \\text{cm}^2$. Find the total area of the first 6 squares."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$1575\\ \\text{cm}^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$1600(1 - \\frac{1}{64})$ is only the top of the formula. Divide by $1 - r = \\frac{1}{2}$ too."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$2800\\ \\text{cm}^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the first 3 squares only. The question asks for 6 squares."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$3150\\ \\text{cm}^2$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$3200\\ \\text{cm}^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the sum of all squares forever. Only 6 squares are pasted."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The areas form a GP with $a = 1600$ and $r = \\frac{1}{2}$. $S_6 = \\frac{1600(1 - \\frac{1}{64})}{\\frac{1}{2}} = 1600 \\times \\frac{63}{64} \\times 2 = 3150$. Check: $1600 + 800 + 400 + 200 + 100 + 50 = 3150$."
+  },
+  "hints": [
+    {
+      "en": "The areas halve each time, so $r$ is a fraction. Use the sum formula with $n = 6$."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

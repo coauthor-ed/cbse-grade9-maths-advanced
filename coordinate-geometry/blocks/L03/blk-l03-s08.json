@@ -1,0 +1,14 @@
+{
+  "id": "blk-l03-s08",
+  "type": "mini-game@1",
+  "src": "simulations/L03/MirrorPuzzleGame.js",
+  "objective": {
+    "en": "Place the image of the point after the reflection each round names: in the x-axis, in the y-axis or in the origin."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

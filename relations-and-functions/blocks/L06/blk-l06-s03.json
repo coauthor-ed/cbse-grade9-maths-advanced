@@ -1,0 +1,16 @@
+{
+  "id": "blk-l06-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-s03.md",
+  "poeRole": "observe",
+  "simulation": {
+    "src": "simulations/L06/ShiftSideScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:10.390Z",
+    "reviewedBy": "review-bar"
+  }
+}

@@ -1,0 +1,338 @@
+{
+ "terms": [
+  {
+   "id": "cartesian-plane",
+   "term": "Cartesian plane",
+   "match": [],
+   "plain": {
+    "en": "the coordinate plane, named after Descartes"
+   },
+   "means": {
+    "en": "The plane made by two number lines, the x-axis and the y-axis, crossing at right angles at the origin O. It is named after René Descartes."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "coordinates",
+   "term": "coordinates",
+   "match": [
+    "coordinate"
+   ],
+   "plain": {
+    "en": "the two numbers that fix a point on the plane"
+   },
+   "means": {
+    "en": "The pair of numbers (x, y) that gives the place of a point. P(3, 2) is 3 units across from O and 2 units up."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "ordered-pair",
+   "term": "ordered pair",
+   "match": [
+    "ordered pairs"
+   ],
+   "plain": {
+    "en": "two numbers written in a fixed order"
+   },
+   "means": {
+    "en": "Two numbers in brackets where the order matters: x comes first, y comes second. (2, 5) and (5, 2) are different points."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "x-axis",
+   "term": "x-axis",
+   "match": [],
+   "plain": {
+    "en": "the flat number line across the plane"
+   },
+   "means": {
+    "en": "The horizontal number line of the coordinate plane. Every point on it has y = 0."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "y-axis",
+   "term": "y-axis",
+   "match": [],
+   "plain": {
+    "en": "the upright number line of the plane"
+   },
+   "means": {
+    "en": "The vertical number line of the coordinate plane. Every point on it has x = 0."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "origin",
+   "term": "origin",
+   "match": [],
+   "plain": {
+    "en": "the point where the two axes meet"
+   },
+   "means": {
+    "en": "The point O where the x-axis and the y-axis cross. Its coordinates are (0, 0)."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "x-coordinate",
+   "term": "x-coordinate",
+   "match": [
+    "x-coordinates"
+   ],
+   "plain": {
+    "en": "the first number of a point"
+   },
+   "means": {
+    "en": "The first number in (x, y). It tells how far the point is to the right (positive) or left (negative) of the y-axis."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "y-coordinate",
+   "term": "y-coordinate",
+   "match": [
+    "y-coordinates"
+   ],
+   "plain": {
+    "en": "the second number of a point"
+   },
+   "means": {
+    "en": "The second number in (x, y). It tells how far the point is above (positive) or below (negative) the x-axis."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "abscissa",
+   "term": "abscissa",
+   "match": [],
+   "plain": {
+    "en": "another name for the x-coordinate"
+   },
+   "means": {
+    "en": "The x-coordinate of a point. For P(4, −3) the abscissa is 4."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "ordinate",
+   "term": "ordinate",
+   "match": [],
+   "plain": {
+    "en": "another name for the y-coordinate"
+   },
+   "means": {
+    "en": "The y-coordinate of a point. For P(4, −3) the ordinate is −3."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "quadrant",
+   "term": "quadrant",
+   "match": [
+    "quadrants"
+   ],
+   "plain": {
+    "en": "one of the four parts the axes cut the plane into"
+   },
+   "means": {
+    "en": "The axes cut the plane into four quadrants, I to IV, going anticlockwise from the top right. In quadrant I both coordinates are positive. A point on an axis is in no quadrant."
+   },
+   "lesson": 2,
+   "group": "concept"
+  },
+  {
+   "id": "reflection",
+   "term": "reflection",
+   "match": [
+    "reflections",
+    "reflect",
+    "reflected"
+   ],
+   "plain": {
+    "en": "the mirror image of a point"
+   },
+   "means": {
+    "en": "Moving a point to its mirror image. In the y-axis, x changes sign; in the x-axis, y changes sign; in the origin, both change sign."
+   },
+   "lesson": 2,
+   "group": "concept"
+  },
+  {
+   "id": "translation",
+   "term": "translation",
+   "match": [
+    "translations"
+   ],
+   "plain": {
+    "en": "sliding a point without turning or flipping it"
+   },
+   "means": {
+    "en": "Sliding a point a number of units right or left and up or down. Right or left changes x; up or down changes y."
+   },
+   "lesson": 3,
+   "group": "concept"
+  },
+  {
+   "id": "slope",
+   "term": "slope",
+   "match": [
+    "slopes"
+   ],
+   "plain": {
+    "en": "how steep a line is"
+   },
+   "means": {
+    "en": "A number for the steepness of a line: m = rise / run between any two points on it. It is positive when the line goes up to the right, negative when it goes down."
+   },
+   "lesson": 4,
+   "group": "concept"
+  },
+  {
+   "id": "rise",
+   "term": "rise",
+   "match": [],
+   "plain": {
+    "en": "the change in y between two points"
+   },
+   "means": {
+    "en": "How far up (or down, as a negative number) you go between two points of a line: y2 − y1."
+   },
+   "lesson": 4,
+   "group": "concept"
+  },
+  {
+   "id": "run",
+   "term": "run",
+   "match": [],
+   "plain": {
+    "en": "the change in x between two points"
+   },
+   "means": {
+    "en": "How far across you go between two points of a line: x2 − x1."
+   },
+   "lesson": 4,
+   "group": "concept"
+  },
+  {
+   "id": "undefined",
+   "term": "undefined",
+   "match": [],
+   "plain": {
+    "en": "has no number value"
+   },
+   "means": {
+    "en": "A vertical line has run 0, and we cannot divide by 0, so its slope is undefined. It is not 0: the slope of a horizontal line is 0."
+   },
+   "lesson": 4,
+   "group": "concept"
+  },
+  {
+   "id": "angle-of-inclination",
+   "term": "angle of inclination",
+   "match": [],
+   "plain": {
+    "en": "the angle a line makes with the x-axis"
+   },
+   "means": {
+    "en": "The angle from the positive x-axis to the line, measured anticlockwise."
+   },
+   "lesson": 4,
+   "group": "concept"
+  },
+  {
+   "id": "parallel",
+   "term": "parallel",
+   "match": [],
+   "plain": {
+    "en": "never meeting, always the same distance apart"
+   },
+   "means": {
+    "en": "Two lines that never meet. Non-vertical parallel lines have equal slopes."
+   },
+   "lesson": 5,
+   "group": "concept"
+  },
+  {
+   "id": "perpendicular",
+   "term": "perpendicular",
+   "match": [],
+   "plain": {
+    "en": "meeting at a right angle"
+   },
+   "means": {
+    "en": "Two lines that meet at a right angle. For two non-vertical perpendicular lines, the slopes multiply to −1."
+   },
+   "lesson": 5,
+   "group": "concept"
+  },
+  {
+   "id": "intercept",
+   "term": "intercept",
+   "match": [
+    "intercepts",
+    "x-intercept",
+    "y-intercept"
+   ],
+   "plain": {
+    "en": "where a line cuts an axis"
+   },
+   "means": {
+    "en": "The point where a line cuts an axis. The x-intercept is where y = 0; the y-intercept is where x = 0."
+   },
+   "lesson": 6,
+   "group": "concept"
+  },
+  {
+   "id": "general-form",
+   "term": "general form",
+   "match": [],
+   "plain": {
+    "en": "a line written as Ax + By + C = 0"
+   },
+   "means": {
+    "en": "Every straight line can be written as Ax + By + C = 0, where A and B are not both 0. Its slope is −A/B when B is not 0."
+   },
+   "lesson": 6,
+   "group": "concept"
+  },
+  {
+   "id": "slope-intercept-form",
+   "term": "slope-intercept form",
+   "match": [],
+   "plain": {
+    "en": "a line written as y = mx + c"
+   },
+   "means": {
+    "en": "A line written as y = mx + c, where m is the slope and the line cuts the y-axis at (0, c)."
+   },
+   "lesson": 7,
+   "group": "concept"
+  },
+  {
+   "id": "intercept-form",
+   "term": "intercept form",
+   "match": [],
+   "plain": {
+    "en": "a line written as x/a + y/b = 1"
+   },
+   "means": {
+    "en": "A line written as x/a + y/b = 1. It cuts the x-axis at (a, 0) and the y-axis at (0, b)."
+   },
+   "lesson": 7,
+   "group": "concept"
+  }
+ ]
+}

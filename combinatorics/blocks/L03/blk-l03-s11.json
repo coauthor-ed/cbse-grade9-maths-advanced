@@ -1,0 +1,16 @@
+{
+  "_comment": "The lesson's mini-game: three class-photo rounds, the learner sizes the friend row so n! orders outlast the target pace (one per day / per minute / per second); the count stays hidden until Check. Win = n! against the target (tie level L2).",
+  "id": "blk-l03-s11",
+  "type": "mini-game@1",
+  "src": "simulations/L03/ShuffleCalendarGameScene.js",
+  "objective": {
+    "en": "For each round, add or remove friends so that n! line-up orders outlast the target pace, using the smallest row that works."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

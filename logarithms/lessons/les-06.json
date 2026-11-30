@@ -1,0 +1,93 @@
+{
+  "id": "les-06",
+  "lessonId": "les-06",
+  "type": "lesson",
+  "title": {
+    "en": "The power rule and change of base"
+  },
+  "chapterId": "logarithms/ch1",
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L06/blk-l06-a01.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s01.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s02.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s02a.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s02b.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n01.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s03d.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s03.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s03a.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s03b.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s03c.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s04a.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s06c.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s06b.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s06d.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s04.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n02.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-n01.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n03.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n04.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s06a.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s05a.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s05b.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s06.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-s07.json"
+    }
+  ]
+}

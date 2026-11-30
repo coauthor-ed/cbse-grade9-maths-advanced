@@ -1,0 +1,143 @@
+{
+  "_comment": "Hard math-workspace slots: 4-char IDs from 5 letters and 5 digits with repetition, complement method: 10^4 = 10000, 5^4 = 625, at least 1 digit = 9375.",
+  "id": "q-bank-058",
+  "type": "math-workspace@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 120,
+  "tags": [
+    "power",
+    "complement-method",
+    "choose-method"
+  ],
+  "stem": {
+    "en": "Make $4$-character library IDs from $5$ letters $\\{A, B, C, D, E\\}$ and $5$ digits $\\{1, 2, 3, 4, 5\\}$ with repetition allowed. Find total IDs, all-letter IDs, and IDs with at least one digit."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "_comment": "Three slots: total 4-char IDs (10^4 = 10000), all-letter IDs (5^4 = 625), and complement (9375).",
+      "label": {
+        "en": "Counts by complement method"
+      },
+      "slots": [
+        {
+          "id": "total",
+          "label": "\\text{total IDs}",
+          "answer": "10000"
+        },
+        {
+          "id": "letters",
+          "label": "\\text{all-letter IDs}",
+          "answer": "625"
+        },
+        {
+          "id": "atleast1",
+          "label": "\\text{at least one digit}",
+          "answer": "9375"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "total",
+          "value": "5040",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "Repetition is allowed, so each of the $4$ places has $10$ choices ($10^4$), not $10 \\times 9 \\times 8 \\times 7$."
+          }
+        },
+        {
+          "slot": "total",
+          "value": "40",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "All $4$ places are filled together, so multiply $10 \\times 10 \\times 10 \\times 10$ instead of adding."
+          }
+        },
+        {
+          "slot": "letters",
+          "value": "120",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "With repetition allowed across $4$ places, $5$ letters give $5^4 = 625$, not $5 \\times 4 \\times 3 \\times 2$."
+          }
+        },
+        {
+          "slot": "letters",
+          "value": "20",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "Multiply the $5$ choices across all $4$ places: $5^4 = 625$, not $5 + 5 + 5 + 5$."
+          }
+        },
+        {
+          "slot": "atleast1",
+          "value": "4920",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That uses no-repeat counts ($5040 - 120$). Both total and all-letter counts allow repetition."
+          }
+        },
+        {
+          "slot": "atleast1",
+          "value": "20000",
+          "mistakeId": "cases-overcount",
+          "why": {
+            "en": "Fixing $1$ digit and filling the rest freely overcounts IDs with $2$, $3$ or $4$ digits. Subtract all-letter IDs from total IDs."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "total",
+          "strategy": {
+            "en": "There are $5 + 5 = 10$ characters available for each of the $4$ places, with repeats allowed."
+          }
+        },
+        {
+          "slot": "letters",
+          "strategy": {
+            "en": "For an all-letter ID, each of the $4$ places uses only the $5$ letters."
+          }
+        },
+        {
+          "slot": "atleast1",
+          "strategy": {
+            "en": "An ID with no digits is an all-letter ID. Subtract all-letter IDs from total IDs."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "With $10$ characters and repetition allowed, there are $10^4 = 10000$ total IDs. All-letter IDs use only $5$ letters per place, giving $5^4 = 625$. Subtracting gives $10000 - 625 = 9375$ IDs with at least one digit."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-058-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-058-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-058-s03.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "q-bank-014",
+  "type": "assertion-reason@1",
+  "difficulty": "easy",
+  "bloomLevel": "analyze",
+  "topicId": "relations-domain-range",
+  "chapterId": "relations-and-functions/ch1",
+  "practice": "daily",
+  "assertion": {
+    "en": "For any relation $R$ from set $A$ to set $B$, the range of $R$ is a subset of its codomain $B$."
+  },
+  "reason": {
+    "en": "Every ordered pair $(a, b)$ in $R$ comes from $A \\times B$, so every second element $b$ belongs to $B$."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and $b \\in B$ for every $(a, b) \\in R$ directly explains why the range is a subset of $B$."
+    },
+    "c": {
+      "en": "The Reason is true: since $R \\subseteq A \\times B$, every second element $b$ must come from $B$."
+    },
+    "d": {
+      "en": "The Assertion is true: the range of any relation from $A$ to $B$ is always contained in $B$."
+    }
+  },
+  "explanation": {
+    "en": "Since $R \\subseteq A \\times B$, every pair $(a, b) \\in R$ has $b \\in B$. Every element of the range therefore lies in the codomain $B$, so the Reason explains the Assertion."
+  },
+  "hints": [
+    {
+      "en": "Check if each statement is true on its own, then see if the Reason proves the Assertion."
+    }
+  ],
+  "tags": [
+    "relations",
+    "range",
+    "codomain"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

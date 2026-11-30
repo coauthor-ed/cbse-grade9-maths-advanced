@@ -1,0 +1,85 @@
+{
+  "_comment": "Choose 3 of 7, then a captain from the 3: 7C3 x 3 = 35 x 3 = 105 (or 7 x 6C2 = 105). Key at b.",
+  "id": "q-bank-065",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "estimatedTimeSec": 55,
+  "tags": [
+    "combination",
+    "two-stage",
+    "selection-then-role"
+  ],
+  "stem": {
+    "en": "From 7 students, a team of 3 is chosen. Then one of the 3 is made captain. In how many ways can this be done?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$35$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts only the teams. The captain is a second step, with 3 choices."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$105$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $35 \\times 3 = 105$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$210$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is ${}^{7}\\text{P}_{3}$. It gives all 3 members different posts. Here only the captain is special."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$38$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That adds $35 + 3$. Both steps happen together, so multiply."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "Do the two steps one after the other. Is the first step a selection or an arrangement?"
+    },
+    {
+      "en": "After the team is chosen, how many choices are there for captain?"
+    }
+  ],
+  "explanation": {
+    "en": "The team is a selection: ${}^{7}\\text{C}_{3} = 35$. The captain is chosen from the 3 members in 3 ways. Both steps happen together, so $35 \\times 3 = 105$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      { "blockRef": "explanations/bank/exp-q-bank-065-s01.json" },
+      { "blockRef": "explanations/bank/exp-q-bank-065-s02.json" }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "exp-q-bank-022-s04",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-022-s04.md",
+  "graph": {
+    "points": [
+      {
+        "x": 31,
+        "y": -5,
+        "label": "A(31, -5)"
+      },
+      {
+        "x": -31,
+        "y": -5,
+        "label": "B(-31, -5)"
+      },
+      {
+        "x": -24,
+        "y": 8,
+        "label": "C(-24, 8)"
+      },
+      {
+        "x": -24,
+        "y": -8,
+        "label": "D(-24, -8)"
+      }
+    ],
+    "xDomain": [
+      -36,
+      36
+    ],
+    "yDomain": [
+      -12,
+      12
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Points A(31, -5) in quadrant IV, B(-31, -5) in quadrant III, C(-24, 8) in quadrant II, and D(-24, -8) in quadrant III."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

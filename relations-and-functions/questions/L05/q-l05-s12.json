@@ -1,0 +1,47 @@
+{
+  "id": "q-l05-s12",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find |−7| + |2|."
+  },
+  "expectedValue": 9,
+  "tolerance": 0,
+  "explanation": {
+    "en": "Take each modulus first. |−7| = −(−7) = 7, because −7 is negative. |2| = 2. So |−7| + |2| = 7 + 2 = 9."
+  },
+  "hints": [
+    {
+      "en": "|x| = −x when x is negative."
+    },
+    {
+      "en": "Find |−7| and |2| first, then add."
+    }
+  ],
+  "tags": [
+    "modulus-function",
+    "evaluate"
+  ],
+  "wrongValues": [
+    {
+      "value": -5,
+      "feedback": {
+        "en": "|−7| is 7, not −7: the modulus of a number is never negative. 7 + 2 = 9."
+      }
+    },
+    {
+      "value": 5,
+      "feedback": {
+        "en": "That is |−7 + 2|. Take each modulus first: |−7| = 7 and |2| = 2, then add."
+      }
+    }
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:05.542Z",
+    "reviewedBy": "review-bar"
+  }
+}

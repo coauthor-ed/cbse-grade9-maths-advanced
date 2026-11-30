@@ -1,0 +1,185 @@
+{
+  "id": "q-l05-s05",
+  "type": "math-workspace@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Line $p$ has slope 2. Line $q$ passes through $M(3a, 4)$ and $N(a, 5)$. Lines $p$ and $q$ are perpendicular. Find $a$, then the coordinates of $M$ and $N$. The first line multiplies the two slopes; continue."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "a"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find $a$"
+      },
+      "start": "2\\times\\frac{5-4}{a-3a}=-1",
+      "goal": {
+        "latex": "a=1"
+      },
+      "modelSolution": [
+        "2\\times\\frac{1}{-2a}=-1",
+        "-\\frac{1}{a}=-1",
+        "-1=-a",
+        "a=1"
+      ],
+      "mistakes": [
+        {
+          "latex": "2\\times\\frac{a-3a}{5-4}=-1",
+          "why": {
+            "en": "This is run over rise for $q$. The slope is rise over run: $\\frac{5-4}{a-3a}$."
+          }
+        },
+        {
+          "latex": "2\\times\\frac{1}{-2a}=1",
+          "why": {
+            "en": "For perpendicular lines the slopes multiply to $-1$, not 1."
+          }
+        },
+        {
+          "latex": "\\frac{1}{-2a}=2",
+          "why": {
+            "en": "Equal slopes make lines parallel. For perpendicular lines, $m_1m_2=-1$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Work out the rise $5-4$ and the run $a-3a$."
+          },
+          "template": "2\\times\\frac{1}{\\placeholder{}}=-1"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "The 2 on top cancels the 2 underneath."
+          },
+          "template": "-\\frac{1}{a}=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Multiply both sides by $a$."
+          },
+          "template": "-1=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Divide both sides by $-1$."
+          },
+          "template": "a=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "label": {
+        "en": "$M$ and $N$"
+      },
+      "slots": [
+        {
+          "id": "mx",
+          "label": "M_x",
+          "answer": "3",
+          "check": "equivalent"
+        },
+        {
+          "id": "my",
+          "label": "M_y",
+          "answer": "4",
+          "check": "equivalent"
+        },
+        {
+          "id": "nx",
+          "label": "N_x",
+          "answer": "1",
+          "check": "equivalent"
+        },
+        {
+          "id": "ny",
+          "label": "N_y",
+          "answer": "5",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "mx",
+          "value": "-3",
+          "why": {
+            "en": "This uses $a=-1$, from slopes that multiply to 1. With $m_1m_2=-1$, $a=1$ and $M$ is $(3, 4)$."
+          }
+        },
+        {
+          "slot": "mx",
+          "value": "1",
+          "why": {
+            "en": "$M$ is $(3a, 4)$: with $a=1$, its x is $3\\times1=3$. The 1 is the x of $N$."
+          }
+        },
+        {
+          "slot": "nx",
+          "value": "3",
+          "why": {
+            "en": "$N$ is $(a, 5)$: with $a=1$, its x is 1. The 3 is the x of $M$."
+          }
+        },
+        {
+          "slot": "nx",
+          "value": "-1",
+          "why": {
+            "en": "This uses $a=-1$, from slopes that multiply to 1. With $m_1m_2=-1$, $a=1$ and $N$ is $(1, 5)$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "mx",
+          "strategy": {
+            "en": "Put $a=1$ into $M(3a, 4)$ and $N(a, 5)$."
+          }
+        },
+        {
+          "slot": "nx",
+          "strategy": {
+            "en": "Only the x of each point has $a$ in it; the y's stay 4 and 5."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "$q$ has slope $\\frac{5-4}{a-3a}=\\frac{1}{-2a}$. Perpendicular: $2\\times\\frac{1}{-2a}=-1$, so $-\\frac{1}{a}=-1$ and $a=1$. Then $M(3, 4)$ and $N(1, 5)$. Check: $q$ has slope $\\frac{5-4}{1-3}=-\\frac{1}{2}$, and $2\\times\\left(-\\frac{1}{2}\\right)=-1$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L05/exp-q-l05-s05.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "perpendicular",
+    "challenge"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "q-l05-s07",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A survey of 100 students found that 60 speak English, 50 speak German and 35 speak Spanish; 40 speak both English and German, 30 both German and Spanish, 25 both English and Spanish, and 25 speak all three. How many students speak at most one language?"
+  },
+  "expectedValue": 55,
+  "tolerance": 0,
+  "unit": "students",
+  "explanation": {
+    "en": "45 students speak at least two languages, and everyone else speaks one language or none, so 100 - 45 = 55. The regions agree: 20 + 5 + 5 speak exactly one and 25 speak none."
+  },
+  "hints": [
+    {
+      "en": "At most one means one language or no language at all."
+    },
+    {
+      "en": "You have already found how many speak at least two. Everyone else speaks at most one."
+    }
+  ],
+  "tags": [
+    "sets",
+    "three-sets",
+    "at-most-one"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

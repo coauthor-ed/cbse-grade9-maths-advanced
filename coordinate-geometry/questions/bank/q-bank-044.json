@@ -1,0 +1,112 @@
+{
+  "id": "q-bank-044",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "intercepts-and-general-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which general-form equation matches the straight line shown on the graph?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "expression": "1.25*x - 5",
+        "label": "line"
+      }
+    ],
+    "points": [
+      {
+        "x": 4,
+        "y": 0,
+        "label": "(4, 0)"
+      },
+      {
+        "x": 0,
+        "y": -5,
+        "label": "(0, -5)"
+      }
+    ],
+    "xDomain": [
+      -2,
+      6
+    ],
+    "yDomain": [
+      -7,
+      3
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "A straight line crossing the x-axis at (4, 0) and the y-axis at (0, -5)."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$5x - 4y + 20 = 0$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Putting $y = 0$ in $5x - 4y + 20 = 0$ gives $x = -4$, not $4$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$5x - 4y - 20 = 0$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. At $(4, 0)$ we get $5(4) - 0 - 20 = 0$, and at $(0, -5)$ we get $0 - 4(-5) - 20 = 0$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$4x - 5y - 20 = 0$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The coefficients are swapped: this line crosses the axes at $(5, 0)$ and $(0, -4)$ instead."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$5x + 4y - 20 = 0$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Putting $x = 0$ here gives $4y = 20$, so $y = 5$, which is above the origin instead of at $(0, -5)$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The line passes through $(4, 0)$ and $(0, -5)$. Both points satisfy $5x - 4y - 20 = 0$: $5(4) - 4(0) - 20 = 0$ and $5(0) - 4(-5) - 20 = 0$."
+  },
+  "hints": [
+    {
+      "en": "Test the two marked axis points $(4, 0)$ and $(0, -5)$ in the equation."
+    },
+    {
+      "en": "Setting $y = 0$ should give $x = 4$, and setting $x = 0$ should give $y = -5$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "intercepts",
+    "graph-reading"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "_comment": "Zero cannot lead: 3-digit room numbers from {0,1,2,3,4,5} with repetition = 5 x 6 x 6 = 180.",
+  "id": "q-bank-013",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "repetition-and-restricted-slots",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "zero-cannot-lead",
+    "with-repetition"
+  ],
+  "stem": {
+    "en": "A school gives each room a 3-digit number using the digits 0 to 5. A digit may repeat. How many room numbers are possible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$6 \\times 6 \\times 6$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That allows 0 in the hundreds place, which makes a 2-digit number such as 042."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$5 \\times 5 \\times 5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only the hundreds place bans 0. The tens and units places can still use 0."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$5 \\times 5 \\times 4$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That forbids repetition after the first digit. Here a digit may be used again."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$5 \\times 6 \\times 6$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The hundreds place has 5 non-zero choices, and the other two places have all 6 digits."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "hints": [
+    {
+      "en": "Can a 3-digit room number start with 0?"
+    },
+    {
+      "en": "How many choices do the tens and units places have when repetition is allowed?"
+    }
+  ],
+  "explanation": {
+    "en": "The hundreds place cannot be 0, leaving 5 choices. The tens and units places can use any of the 6 digits, giving $5 \\times 6 \\times 6 = 180$ numbers."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-012",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "set-operations",
+  "assertion": { "en": "The sets {2, 4} and {5, 7} are disjoint." },
+  "reason": { "en": "Two sets are disjoint when their union has no members." },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": { "en": "The Reason is false. The union of {2, 4} and {5, 7} has 4 members." },
+    "b": { "en": "The Reason is false, so it cannot be a true statement at all." },
+    "d": { "en": "The Assertion is true: no member of {2, 4} is in {5, 7}." }
+  },
+  "explanation": { "en": "{2, 4} and {5, 7} have no member in common, so the Assertion is true. Disjoint means the intersection has no members, not the union. Their union is {2, 4, 5, 7}, so the Reason is false." },
+  "hints": [
+    { "en": "Which operation finds the members two sets share: union or intersection?" }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

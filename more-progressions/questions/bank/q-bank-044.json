@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-044",
+  "type": "assertion-reason@1",
+  "chapterId": "kemh1-ch8",
+  "topicId": "differences-find-sums",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "The sums row $1, 5, 14, 30, \\dots$ of the square numbers has constant second differences."
+  },
+  "reason": {
+    "en": "The second differences of $1, 5, 14, 30, \\dots$ are $5$, $7$ and $9$."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements cannot be true here: the second differences $5, 7, 9$ keep growing, so the Assertion is false."
+    },
+    "b": {
+      "en": "The Assertion is false here, not true - only the Reason holds."
+    },
+    "c": {
+      "en": "The Reason is true, not false: $5, 7, 9$ are exactly the sums row's second differences."
+    }
+  },
+  "explanation": {
+    "en": "The sums row grows by the squares themselves: $+4$, $+9$, $+16$, so its first differences are $4, 9, 16$ and its second differences are $5, 7, 9$. These still grow, so the Assertion is false. The Reason states exactly those second differences, so it is true. A false Assertion with a true Reason gives the fourth option."
+  },
+  "hints": [
+    {
+      "en": "Build the sums row: $1$, $1 + 4$, $1 + 4 + 9$, $1 + 4 + 9 + 16$. Then take differences twice and watch whether the row settles."
+    }
+  ],
+  "tags": [
+    "square-numbers",
+    "sums-row",
+    "second-differences"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

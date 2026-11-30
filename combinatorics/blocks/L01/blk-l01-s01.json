@@ -1,0 +1,36 @@
+{
+  "_comment": "Opening predict: a board says Over 30 meals (5 mains, 4 drinks, 2 sweets). Correct 40; deferred to s03.",
+  "id": "blk-l01-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L01/blk-l01-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "11"
+    },
+    {
+      "id": "b",
+      "text": "20"
+    },
+    {
+      "id": "c",
+      "text": "40"
+    },
+    {
+      "id": "d",
+      "text": "120"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L01/CanteenBoardScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

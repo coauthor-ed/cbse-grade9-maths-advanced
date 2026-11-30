@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-019",
+  "type": "plot-function@1",
+  "difficulty": "easy",
+  "topicId": "axis-distances-and-translations",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Plot $A(-1, 1)$, its shift $2$ units right and $4$ units up, and its shift $1$ unit left and $2$ units down."
+  },
+  "targetFunction": "2*x + 3",
+  "xLabel": "x",
+  "yLabel": "y",
+  "xDomain": [
+    -4,
+    4
+  ],
+  "yDomain": [
+    -3,
+    7
+  ],
+  "minPoints": 3,
+  "maxPoints": 3,
+  "tolerance": 0.5,
+  "snapStep": 1,
+  "connectPoints": false,
+  "explanation": {
+    "en": "Start at $A(-1, 1)$. Shifting $2$ right and $4$ up gives $(-1 + 2, 1 + 4) = (1, 5)$. Shifting $1$ left and $2$ down gives $(-1 - 1, 1 - 2) = (-2, -1)$."
+  },
+  "hints": [
+    {
+      "en": "Plot $A(-1, 1)$ first, then apply each translation from $A$."
+    },
+    {
+      "en": "Right adds to $x$ and left subtracts from $x$; up adds to $y$ and down subtracts from $y$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "translation",
+    "plotting"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-013",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "sum-to-infinity",
+  "chapterId": "kemh1-ch8",
+  "practice": "daily",
+  "stem": {
+    "en": "A GP runs $5, -\\frac{5}{3}, \\frac{5}{9}, \\ldots$. Find its sum to infinity."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\frac{4}{15}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The division is upside down. $a$ sits on top: $\\frac{5}{\\frac{4}{3}}$, not $\\frac{\\frac{4}{3}}{5}$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\frac{15}{2}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The ratio is $-\\frac{1}{3}$, so the bottom is $1 - (-\\frac{1}{3}) = \\frac{4}{3}$, not $\\frac{2}{3}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\frac{15}{4}$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\frac{20}{3}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You multiplied by $1 - r$. The sum divides by $1 - r$: $\\frac{5}{\\frac{4}{3}}$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The ratio is $r = -\\frac{1}{3}$, and $|r| < 1$. $S = \\frac{a}{1 - r} = \\frac{5}{1 + \\frac{1}{3}} = \\frac{5}{\\frac{4}{3}} = \\frac{15}{4}$."
+  },
+  "hints": [
+    {
+      "en": "Be careful with the sign of $r$ when you work out $1 - r$."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

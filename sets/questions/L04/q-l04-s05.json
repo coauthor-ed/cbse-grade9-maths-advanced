@@ -1,0 +1,34 @@
+{
+  "id": "q-l04-s05",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "For a competitive exam, 85% of the students opted for a Mathematics mock test and 75% opted for a Science mock test. What is the smallest possible percentage of students who opted for both tests?"
+  },
+  "expectedValue": 60,
+  "tolerance": 0.5,
+  "unit": "%",
+  "explanation": {
+    "en": "The two sets can hold at most 100% of the students, so the overlap cannot be less than 85 + 75 - 100 = 60. That smallest overlap is reached when every student opted for at least one test."
+  },
+  "hints": [
+    {
+      "en": "The two sets together cannot hold more than 100% of the students."
+    },
+    {
+      "en": "The smallest overlap comes when the two sets together cover the whole class."
+    }
+  ],
+  "tags": [
+    "sets",
+    "counting",
+    "limits"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

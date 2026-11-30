@@ -1,0 +1,105 @@
+{
+  "id": "q-l05-s04a",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Here $\\log_3 7=a$ and $\\log_3 4=b$ (base 3). The numbers inside are already split for you: (a) $\\log_3\\frac{4}{7}=\\log_3 4-\\log_3 7$ and (b) $\\log_3\\frac{7}{3}=\\log_3 7-\\log_3 3$. Write each in terms of $a$ and $b$."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "a",
+    "b"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Write each in terms of $a$ and $b$"
+      },
+      "slots": [
+        {
+          "id": "s1",
+          "label": "\\text{(a)}",
+          "answer": "b-a",
+          "check": "equivalent"
+        },
+        {
+          "id": "s2",
+          "label": "\\text{(b)}",
+          "answer": "a-1",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "s1",
+          "value": "a-b",
+          "why": {
+            "en": "The number on top keeps its step and the number below is taken away: $\\log_3 4-\\log_3 7=b-a$."
+          }
+        },
+        {
+          "slot": "s1",
+          "value": "\\frac{b}{a}",
+          "why": {
+            "en": "Dividing numbers subtracts their steps; the letters are not divided. So the answer is $b-a$."
+          }
+        },
+        {
+          "slot": "s2",
+          "value": "a",
+          "why": {
+            "en": "The 3 below still takes away a step: 3 is the base, so $\\log_3 3=1$, and the answer is $a-1$."
+          }
+        },
+        {
+          "slot": "s2",
+          "value": "a+1",
+          "why": {
+            "en": "Dividing by 3 takes one step away, so it is $a-1$, not $a+1$."
+          }
+        },
+        {
+          "slot": "s2",
+          "value": "1-a",
+          "why": {
+            "en": "The 7 is on top, so its step comes first: $a-1$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "s1",
+          "strategy": {
+            "en": "Swap each log for its letter: $\\log_3 4$ is $b$ and $\\log_3 7$ is $a$."
+          }
+        },
+        {
+          "slot": "s2",
+          "strategy": {
+            "en": "3 is the base. At which step of the times-3 ruler does the base sit?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "(a) $\\log_3\\frac{4}{7}=\\log_3 4-\\log_3 7=b-a$. (b) $\\log_3\\frac{7}{3}=\\log_3 7-\\log_3 3=a-1$, because the base 3 sits at step 1."
+  },
+  "tags": [
+    "in-terms-of",
+    "quotient-rule",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "q-l07-s05c",
+  "type": "math-workspace@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Find every value of $x$ for which $(\\log_2 x)^2+\\log_2 x^3=10$. Treat $\\log_2 x$ as one number, and keep the log in every line."
+  },
+  "marks": 5,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "(\\log_2 x)^2+\\log_2 x^3=10",
+      "goal": {
+        "latex": "x=\\frac{1}{32} \\lor x=4"
+      },
+      "milestones": [
+        {
+          "latex": "(\\log_2 x+5)(\\log_2 x-2)=0",
+          "label": {
+            "en": "Factorised"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "(\\log_2 x)^2+3\\log_2 x-10=0",
+        "(\\log_2 x+5)(\\log_2 x-2)=0",
+        "\\log_2 x=-5 \\lor \\log_2 x=2",
+        "x=2^{-5} \\lor x=2^{2}",
+        "x=\\frac{1}{32} \\lor x=4"
+      ],
+      "mistakes": [
+        {
+          "latex": "(\\log_2 x-5)(\\log_2 x+2)=0",
+          "why": {
+            "en": "The signs in the brackets are swapped. The two numbers must multiply to $-10$ and add to $+3$: they are $+5$ and $-2$."
+          }
+        },
+        {
+          "latex": "\\log_2 x=2",
+          "why": {
+            "en": "This line keeps only $\\log_2 x=2$. The equation also has $\\log_2 x=-5$, and a negative log is fine: $x=2^{-5}$ is positive."
+          }
+        },
+        {
+          "latex": "x=-5 \\lor x=2",
+          "why": {
+            "en": "These are the values of $\\log_2 x$, not of $x$. Undo each log with a power: $x=2^{-5}$ or $x=2^{2}$."
+          }
+        },
+        {
+          "latex": "x=-10 \\lor x=4",
+          "why": {
+            "en": "$\\log_2 x=-5$ means $x=2^{-5}$, not $2\\times(-5)$."
+          }
+        },
+        {
+          "latex": "x=4",
+          "why": {
+            "en": "A negative log is fine: $x=2^{-5}=\\frac{1}{32}$ is positive, so the first line is defined there and $\\frac{1}{32}$ is a root too."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Use the power rule on $\\log_2 x^3$, then take 10 to the left side so that the right side is 0."
+          },
+          "template": "(\\log_2 x)^2+\\placeholder{}\\log_2 x-\\placeholder{}=0"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Treat $\\log_2 x$ as one number. Find two numbers that multiply to $-10$ and add to $3$."
+          },
+          "template": "(\\log_2 x+\\placeholder{})(\\log_2 x-\\placeholder{})=0"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "A product is 0 when one of its brackets is 0. Set each bracket to 0."
+          },
+          "template": "\\log_2 x=\\placeholder{} \\lor \\log_2 x=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Undo each log with a power: $\\log_2 x=k$ means $x=2^k$."
+          },
+          "template": "x=2^{\\placeholder{}} \\lor x=2^{\\placeholder{}}"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "Work out each power. A negative power means one over: $2^{-5}=\\frac{1}{2^5}$. Then check that both values of $x$ are positive."
+          }
+        }
+      ],
+      "maxSteps": 8
+    }
+  ],
+  "explanation": {
+    "en": "The power rule turns $\\log_2 x^3$ into $3\\log_2 x$, so $(\\log_2 x)^2+3\\log_2 x-10=0$. Treat $\\log_2 x$ as one number: $(\\log_2 x+5)(\\log_2 x-2)=0$, so $\\log_2 x=-5$ or $\\log_2 x=2$. Undo each log with a power: $x=2^{-5}=\\frac{1}{32}$ or $x=2^2=4$. Both are positive, so every log in the first line is defined, and both roots stand."
+  },
+  "tags": [
+    "log-equation",
+    "log-as-one-number",
+    "power-rule",
+    "negative-exponent"
+  ],
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L07/exp-q-l07-s05c.json"
+      }
+    ]
+  },
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

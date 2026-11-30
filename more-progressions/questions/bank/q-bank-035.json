@@ -1,0 +1,102 @@
+{
+  "id": "q-bank-035",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "differences-find-terms",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "analyze",
+  "prompt": {
+    "en": "The first five terms of a list are $2, 5, 9, 18, 36$. One student says the next term is 67. Another says it is 72. Explain how both answers can be right when only these five terms are shown, and state the rule each student used."
+  },
+  "marks": 2,
+  "rubric": [
+    {
+      "id": "five-terms-not-proof",
+      "label": {
+        "en": "Five shown terms cannot decide the next term: more than one rule fits all five"
+      },
+      "level1": {
+        "en": "Can two different rules both produce the same five shown terms?"
+      },
+      "clue": {
+        "en": "Test each rule against all five terms before deciding which one is right."
+      },
+      "level2Template": {
+        "en": "The five shown terms do not decide the next one, because more than one rule can ___."
+      },
+      "accepted": [
+        "fit all five terms",
+        "match the five shown terms",
+        "give the same five terms"
+      ]
+    },
+    {
+      "id": "two-rules-67-72",
+      "label": {
+        "en": "Constant third differences (all 4) give 67; doubling each term from the 3rd on gives 72"
+      },
+      "level1": {
+        "en": "Build the difference table for the five terms. Which row stays constant? What other pattern do the last three terms follow?"
+      },
+      "clue": {
+        "en": "The third differences are 4 and 4. Also look at 9, 18, 36."
+      },
+      "level2Template": {
+        "en": "The next term is ___, depending on which rule you follow."
+      },
+      "accepted": [
+        "67 under the constant-third-difference rule and 72 under the doubling rule",
+        "72 if the terms double from the 3rd on, and 67 if the third differences stay 4"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Setting the scene"
+      },
+      "text": {
+        "en": "Both students followed a rule that fits every term shown, and five terms are not enough to rule one of them out."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Why both answers work"
+      },
+      "text": {
+        "en": "The five shown terms do not decide the next one, because more than one rule can ___."
+      },
+      "rubricId": "five-terms-not-proof"
+    },
+    {
+      "eyebrow": {
+        "en": "The two rules"
+      },
+      "text": {
+        "en": "The next term is ___, depending on which rule you follow."
+      },
+      "rubricId": "two-rules-67-72"
+    }
+  ],
+  "explanation": {
+    "en": "The difference table: first differences $3, 4, 9, 18$; second differences $1, 5, 9$; third differences $4, 4$. Keeping the third differences at $4$ forever gives next second difference $9 + 4 = 13$, next first difference $18 + 13 = 31$, and next term $36 + 31 = 67$. But from the 3rd term on the list also doubles: $9, 18, 36$, and doubling gives $72$. Both rules fit the five shown terms, so the shown terms alone cannot decide."
+  },
+  "hints": [
+    {
+      "en": "Build the difference table first. Then check the last three terms for a simpler pattern."
+    }
+  ],
+  "tags": [
+    "five-terms-not-proof",
+    "third-differences",
+    "difference-table"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

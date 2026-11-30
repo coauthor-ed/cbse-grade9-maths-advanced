@@ -1,0 +1,19 @@
+{
+  "id": "q-sets-044",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "set-definition",
+  "stem": { "en": "How many members does $\\{x : x \\in N, x \\text{ is a multiple of } 7, x < 50\\}$ have?" },
+  "expectedValue": 7,
+  "tolerance": 0,
+  "unit": "members",
+  "wrongValues": [
+    { "value": 8, "feedback": { "en": "0 is not in N, and 56 is not less than 50. The list runs from 7 to 49." } }
+  ],
+  "explanation": { "en": "The set is {7, 14, 21, 28, 35, 42, 49}. The next multiple, 56, is not less than 50. So the set has 7 members." },
+  "hints": [
+    { "en": "List the multiples of 7 from 7 upwards, and stop before 50." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "les-05",
+  "lessonId": "les-05",
+  "type": "lesson",
+  "title": {
+    "en": "Podiums and posts"
+  },
+  "chapterId": "kemh1-ch6",
+  "topicIds": [
+    "permutations-and-combinations"
+  ],
+  "blocks": [
+    {
+      "blockRef": "blocks/L05/blk-l05-s01.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s02.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s03.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s04.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-n01.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-c01.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-n02.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-c02.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-c04.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-c05.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-c03.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-c08.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s05.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-n03.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-c07.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-c06.json"
+    },
+    {
+      "blockRef": "questions/L05/q-l05-n04.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s06.json"
+    },
+    {
+      "blockRef": "blocks/L05/blk-l05-s07.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": null,
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

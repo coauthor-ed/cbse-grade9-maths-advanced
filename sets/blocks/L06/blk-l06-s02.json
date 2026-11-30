@@ -1,0 +1,31 @@
+{
+  "id": "blk-l06-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L06/blk-l06-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "6, one member for every letter I wrote"
+    },
+    {
+      "id": "b",
+      "text": "3, because the set holds B, A and N"
+    },
+    {
+      "id": "c",
+      "text": "It cannot be a set, because letters repeat"
+    },
+    {
+      "id": "d",
+      "text": "2, counting only the letters that repeat"
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "q-bank-026",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "slope-of-a-line",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The graph shows a line through grid points $P$ and $Q$. What is its slope?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            -4.5,
+            7
+          ],
+          [
+            4.5,
+            -5
+          ]
+        ]
+      }
+    ],
+    "points": [
+      {
+        "x": -3,
+        "y": 5,
+        "label": "P"
+      },
+      {
+        "x": 3,
+        "y": -3,
+        "label": "Q"
+      }
+    ],
+    "xDomain": [
+      -5,
+      5
+    ],
+    "yDomain": [
+      -5,
+      7
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "A straight downhill line passing through grid points P(-3, 5) and Q(3, -3)."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\frac{4}{3}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The line goes downhill from left to right, so its slope must be negative."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$-\\frac{3}{4}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This is run over rise, $\\frac{6}{-8}$. Slope is rise over run: $\\frac{-8}{6} = -\\frac{4}{3}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$-\\frac{4}{3}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. From $P(-3, 5)$ to $Q(3, -3)$, the rise is $-8$ and the run is $6$, giving $-\\frac{4}{3}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\frac{3}{4}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This both swaps rise and run and drops the minus sign for a downhill line."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "From $P(-3, 5)$ to $Q(3, -3)$, the line drops $8$ units (rise $= -8$) across a run of $6$ units, so $m = \\frac{-8}{6} = -\\frac{4}{3}$."
+  },
+  "hints": [
+    {
+      "en": "Read the coordinates of $P$ and $Q$ from the grid first."
+    },
+    {
+      "en": "Notice the line falls from left to right, so the slope is negative; divide rise by run."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "graph-reading",
+    "negative-slope"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

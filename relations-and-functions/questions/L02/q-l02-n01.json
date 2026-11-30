@@ -1,0 +1,99 @@
+{
+  "id": "q-l02-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Let $A = \\{1, 2, 3, 4\\}$, $B = \\{1, 4, 9, 20, 25\\}$ and $R = \\{(a, b) : a^2 = b\\}$, a relation from A to B. How many ordered pairs does R have, and which element of A is not in the domain of R? Each slot takes one number."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Count the pairs, then find the missing first element"
+      },
+      "slots": [
+        {
+          "id": "pairs",
+          "label": "\\text{pairs in } R",
+          "answer": "3",
+          "check": "equivalent"
+        },
+        {
+          "id": "missing",
+          "label": "\\text{not in domain}",
+          "answer": "4",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "pairs",
+          "value": "4",
+          "why": {
+            "en": "Not every element of A gives a pair: $4^2 = 16$, and 16 is not in B. Only 3 pairs."
+          }
+        },
+        {
+          "slot": "pairs",
+          "value": "5",
+          "why": {
+            "en": "B has 5 elements, but R counts ordered pairs $(a, b)$ with $a^2 = b$. Square each element of A and look for it in B."
+          }
+        },
+        {
+          "slot": "missing",
+          "value": "1",
+          "why": {
+            "en": "Look again at 1: $1^2 = 1$, and 1 is in B, so $(1, 1)$ is in R and 1 is in the domain."
+          }
+        },
+        {
+          "slot": "missing",
+          "value": "3",
+          "why": {
+            "en": "Look again at 3: $3^2 = 9$, and 9 is in B, so $(3, 9)$ is in R and 3 is in the domain."
+          }
+        },
+        {
+          "slot": "missing",
+          "value": "16",
+          "why": {
+            "en": "16 is the square that is missing from B. The question asks for the element of A whose square it is."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Square each element of A: $1^2$, $2^2$, $3^2$, $4^2$."
+          }
+        },
+        {
+          "strategy": {
+            "en": "Look for each square in B. A square found in B gives one pair; an element of A whose square is not in B has no pair."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Square each element of A: $1^2 = 1$, $2^2 = 4$, $3^2 = 9$ and $4^2 = 16$. The first three are in B, so $R = \\{(1, 1), (2, 4), (3, 9)\\}$ has 3 pairs. 16 is not in B, so 4 has no pair: the domain is $\\{1, 2, 3\\}$ and 4 is not in it."
+  },
+  "tags": [
+    "relations",
+    "domain",
+    "roster-form"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

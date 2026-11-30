@@ -1,0 +1,18 @@
+{
+  "id": "blk-l07-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07/blk-l07-s07.md",
+  "image": {
+    "src": "media/L07/cantor-portrait.png",
+    "alt": "Black-and-white photograph of Georg Cantor, bald with a trimmed white beard, in a dark suit coat",
+    "caption": "Georg Cantor (1845-1918)",
+    "credit": "Portrait cropped from the chapter source PDF, p.2",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

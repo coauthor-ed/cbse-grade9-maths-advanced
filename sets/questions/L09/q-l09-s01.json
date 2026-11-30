@@ -1,0 +1,74 @@
+{
+  "id": "q-l09-s01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "U = {1, 2, 3, 4, 5, 6, 7, 8}, A = {1, 2, 3, 4, 5} and B = {4, 5, 6, 7, 8}. Which set is A ∩ B'?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{4, 5, 6, 7, 8}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is B itself. You need the members that are in B' first, and 4 and 5 are in B."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{1, 2, 3}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: B' holds the members 1, 2 and 3, and all three are in A."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{1, 2, 3, 4, 5}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is A with no check on B at all. B' is what removes 4 and 5."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{6, 7, 8}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Those three are in B and not in A, so B - A is {6, 7, 8} and not A ∩ B'."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "B' = {1, 2, 3}, and every one of those is in A, so A ∩ B' = A - B = {1, 2, 3}."
+  },
+  "hints": [
+    {
+      "en": "Write B' down first: list the members of U that B does not have."
+    },
+    {
+      "en": "Then keep only the members of B' that are also in A."
+    }
+  ],
+  "tags": [
+    "sets",
+    "complement",
+    "difference"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "terms": [
+    {
+      "id": "logarithm",
+      "term": "logarithm",
+      "match": [
+        "logarithms",
+        "log",
+        "logs"
+      ],
+      "plain": {
+        "en": "the number of steps from 1 to a number on a times-b ruler"
+      },
+      "means": {
+        "en": "The power you raise the base to, to get a number: $\\log_b a=x$ means $b^x=a$. For example $\\log_2 8=3$ because $2^3=8$."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "base",
+      "term": "base",
+      "match": [
+        "bases"
+      ],
+      "plain": {
+        "en": "the number each step multiplies by"
+      },
+      "means": {
+        "en": "In $\\log_b a$ the base is $b$: each step on the ruler multiplies by $b$. A base must be positive and not 1."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "argument",
+      "term": "argument",
+      "match": [
+        "arguments"
+      ],
+      "plain": {
+        "en": "the number inside a log"
+      },
+      "means": {
+        "en": "In $\\log_b a$ the argument is $a$, the number inside the log. It must be positive."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "exponent",
+      "term": "exponent",
+      "match": [
+        "exponents",
+        "power",
+        "powers"
+      ],
+      "plain": {
+        "en": "how many times the base is used as a factor"
+      },
+      "means": {
+        "en": "In $b^x$ the exponent is $x$: the base $b$ is used $x$ times as a factor. $2^5=2\\times2\\times2\\times2\\times2=32$."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "common-logarithm",
+      "term": "common logarithm",
+      "match": [
+        "common log",
+        "common logarithms"
+      ],
+      "plain": {
+        "en": "a log with base 10"
+      },
+      "means": {
+        "en": "A logarithm with base 10. $\\log a$ with no base written means $\\log_{10} a$."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "natural-logarithm",
+      "term": "natural logarithm",
+      "match": [
+        "ln",
+        "natural log"
+      ],
+      "plain": {
+        "en": "a log with base e"
+      },
+      "means": {
+        "en": "A logarithm with base $e$, a number between 2 and 3 that never ends, like $\\pi$. It is written $\\ln x$."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "logarithmic-form",
+      "term": "logarithmic form",
+      "match": [],
+      "plain": {
+        "en": "a fact written with a log"
+      },
+      "means": {
+        "en": "$\\log_b a=x$ is the logarithmic form of the fact $b^x=a$."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "exponential-form",
+      "term": "exponential form",
+      "match": [
+        "power form"
+      ],
+      "plain": {
+        "en": "a fact written with a power"
+      },
+      "means": {
+        "en": "$b^x=a$ is the exponential form of the fact $\\log_b a=x$."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "product-rule",
+      "term": "product rule",
+      "match": [],
+      "plain": {
+        "en": "log of a product = sum of logs"
+      },
+      "means": {
+        "en": "$\\log_b(MN)=\\log_b M+\\log_b N$. Multiplying numbers adds their steps."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "quotient-rule",
+      "term": "quotient rule",
+      "match": [],
+      "plain": {
+        "en": "log of a quotient = difference of logs"
+      },
+      "means": {
+        "en": "$\\log_b\\frac{M}{N}=\\log_b M-\\log_b N$. Dividing numbers subtracts their steps."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "power-rule",
+      "term": "power rule",
+      "match": [],
+      "plain": {
+        "en": "a power inside a log comes out in front"
+      },
+      "means": {
+        "en": "$\\log_b M^k=k\\log_b M$. Raising to the power $k$ takes $k$ times as many steps."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "change-of-base",
+      "term": "change of base",
+      "match": [],
+      "plain": {
+        "en": "turns a log in one base into another base"
+      },
+      "means": {
+        "en": "$\\log_a M=\\frac{\\log_b M}{\\log_b a}$. The new base goes in both logs, and $\\log_b a$ is on the bottom."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "extraneous-root",
+      "term": "extraneous root",
+      "match": [
+        "extraneous roots",
+        "extraneous"
+      ],
+      "plain": {
+        "en": "a root the first line rejects"
+      },
+      "means": {
+        "en": "A value the algebra gives that does not satisfy the first equation, for example because it puts a negative number inside a log."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "golden-rule",
+      "term": "golden rule",
+      "match": [],
+      "plain": {
+        "en": "check every root in the first line"
+      },
+      "means": {
+        "en": "The book's rule for log equations: put every root back into every log of the first line, and keep only the roots that give positive numbers inside."
+      },
+      "lesson": 7,
+      "group": "concept"
+    },
+    {
+      "id": "ph",
+      "term": "pH",
+      "match": [],
+      "plain": {
+        "en": "a log scale for how acidic a liquid is"
+      },
+      "means": {
+        "en": "pH $=-\\log_{10}[H^+]$. A smaller pH means more hydrogen ions; each pH step is 10 times as many."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "decibel",
+      "term": "decibel",
+      "match": [
+        "decibels",
+        "dB"
+      ],
+      "plain": {
+        "en": "a log unit for loudness"
+      },
+      "means": {
+        "en": "Ten decibels make one bel. Each step of 10 dB means 10 times the sound intensity."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "magnitude",
+      "term": "magnitude",
+      "match": [
+        "magnitudes"
+      ],
+      "plain": {
+        "en": "a log scale for the strength of an earthquake"
+      },
+      "means": {
+        "en": "Each step of 1 in magnitude means 10 times as much ground shaking, compared with a fixed small shaking."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "octave",
+      "term": "octave",
+      "match": [
+        "octaves"
+      ],
+      "plain": {
+        "en": "a doubling of pitch"
+      },
+      "means": {
+        "en": "Going up one octave doubles the frequency of a note, for example from 128 Hz to 256 Hz."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "bel",
+      "term": "bel",
+      "match": [
+        "bels"
+      ],
+      "plain": {
+        "en": "one step of x10 in sound intensity"
+      },
+      "means": {
+        "en": "A sound 1000 times as intense as the faintest sound is 3 bels, because $\\log 1000=3$. One bel is 10 decibels."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "amplitude",
+      "term": "amplitude",
+      "match": [
+        "amplitudes"
+      ],
+      "plain": {
+        "en": "how big a shaking or wave is"
+      },
+      "means": {
+        "en": "The height of a seismograph trace. Magnitude 7 means an amplitude $10^7$ times a fixed small shaking."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "seismograph",
+      "term": "seismograph",
+      "match": [
+        "seismographs"
+      ],
+      "plain": {
+        "en": "an instrument that draws the shaking of the ground"
+      },
+      "means": {
+        "en": "It draws the shaking as a wavy trace; the height of the trace is the amplitude."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "frequency",
+      "term": "frequency",
+      "match": [
+        "frequencies",
+        "Hz"
+      ],
+      "plain": {
+        "en": "how many times something vibrates each second"
+      },
+      "means": {
+        "en": "Measured in hertz (Hz). A string at 256 Hz vibrates 256 times each second."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "slide-rule",
+      "term": "slide rule",
+      "match": [
+        "slide rules"
+      ],
+      "plain": {
+        "en": "two log rulers that multiply by sliding"
+      },
+      "means": {
+        "en": "A tool made of two rulers marked by logs. Sliding one along the other adds lengths, which multiplies the numbers."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "napier",
+      "term": "John Napier",
+      "match": [
+        "Napier"
+      ],
+      "plain": {
+        "en": "Scottish mathematician who invented logarithms"
+      },
+      "means": {
+        "en": "John Napier (1550-1617) invented logarithms to make long multiplication quicker."
+      },
+      "lesson": 3,
+      "group": "person"
+    },
+    {
+      "id": "briggs",
+      "term": "Henry Briggs",
+      "match": [
+        "Briggs"
+      ],
+      "plain": {
+        "en": "made the first base-10 log tables"
+      },
+      "means": {
+        "en": "Henry Briggs worked with Napier and made the first tables of logarithms with base 10."
+      },
+      "lesson": 3,
+      "group": "person"
+    },
+    {
+      "id": "mirror-image",
+      "term": "mirror image",
+      "match": [
+        "mirror images"
+      ],
+      "plain": {
+        "en": "the same shape flipped across a line"
+      },
+      "means": {
+        "en": "Two graphs are mirror images in a line when folding along that line puts one exactly on the other. The graphs of $y=2^x$ and $y=\\log_2 x$ are mirror images in the line $y=x$."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "quotient",
+      "term": "quotient",
+      "match": [
+        "quotients"
+      ],
+      "plain": {
+        "en": "the answer to a division"
+      },
+      "means": {
+        "en": "The quotient of $M$ and $N$ is $\\frac{M}{N}$. For example, the quotient of 256 and 32 is 8."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "coefficient",
+      "term": "coefficient",
+      "match": [
+        "coefficients"
+      ],
+      "plain": {
+        "en": "a number that multiplies a term"
+      },
+      "means": {
+        "en": "In $2\\log_2 3$ the coefficient is 2. The power rule moves it up into a power: $2\\log_2 3=\\log_2 3^2=\\log_2 9$."
+      },
+      "lesson": 6,
+      "group": "concept"
+    },
+    {
+      "id": "kibibyte",
+      "term": "kibibyte",
+      "match": [
+        "kibibytes"
+      ],
+      "plain": {
+        "en": "1024 bytes of computer memory"
+      },
+      "means": {
+        "en": "A kibibyte is $2^{10}=1024$ bytes. A kilobyte is exactly 1000 bytes, but many computers use the word kilobyte for 1024 bytes."
+      },
+      "lesson": 6,
+      "group": "concept"
+    }
+  ]
+}

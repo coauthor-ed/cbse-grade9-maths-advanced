@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-008",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "quadrants-and-reflections",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Point $D(6, -5)$ in quadrant IV is reflected across the y-axis. Find the x-coordinate of the reflected point."
+  },
+  "expectedValue": -6,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 6,
+      "feedback": {
+        "en": "Reflecting across the y-axis changes the sign of x. So $+6$ flips to $-6$."
+      }
+    },
+    {
+      "value": -5,
+      "feedback": {
+        "en": "$-5$ is the y-coordinate, which stays fixed. The x-coordinate flips from $6$ to $-6$."
+      }
+    },
+    {
+      "value": 5,
+      "feedback": {
+        "en": "This flips y and swaps the coordinates. Keep $y = -5$ and flip x to $-6$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Reflecting across the y-axis changes the sign of the x-coordinate while keeping y fixed. $D(6, -5)$ reflects to $(-6, -5)$, so x is $-6$."
+  },
+  "hints": [
+    {
+      "en": "In a reflection across the y-axis, the y-coordinate stays fixed and x changes sign."
+    },
+    {
+      "en": "Change the sign of $6$ to move across to the left of the y-axis."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "reflection",
+    "y-axis"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

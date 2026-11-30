@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-037",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "parallel-and-perpendicular-lines",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Decide whether each statement about parallel and perpendicular lines is true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Two lines with slopes $4$ and $-4$ are perpendicular."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Their slopes multiply to $4 \\times (-4) = -16$, not $-1$, so the lines are not perpendicular."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Two distinct non-vertical lines with equal slopes are parallel."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Two non-vertical lines are perpendicular when the product of their slopes is $1$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Perpendicular non-vertical lines have slopes whose product is $-1$, not $1$."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "Every horizontal line is perpendicular to every vertical line."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Parallel non-vertical lines have $m_1 = m_2$. Perpendicular non-vertical lines satisfy $m_1 m_2 = -1$, not $1$ or opposite signs alone, and horizontal lines are always perpendicular to vertical lines."
+  },
+  "hints": [
+    {
+      "en": "Check the sign and value of $m_1 m_2$ for perpendicular lines."
+    },
+    {
+      "en": "A horizontal line goes straight across and a vertical line goes straight up."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "parallel",
+    "perpendicular"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

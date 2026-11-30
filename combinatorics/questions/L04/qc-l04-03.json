@@ -1,0 +1,71 @@
+{
+  "_comment": "Challenge for blk-l04-s03: x! = 720 gives 6; x! = 1 for x = 0 and x = 1.",
+  "id": "qc-l04-03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "challenge"
+  ],
+  "stem": {
+    "en": "(a) Find $x$ if $x! = 720$. (b) How many whole numbers $x$ have $x! = 1$?"
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Two answers"
+      },
+      "slots": [
+        {
+          "id": "a",
+          "label": "\\text{(a)}",
+          "answer": "6"
+        },
+        {
+          "id": "b",
+          "label": "\\text{(b)}",
+          "answer": "2"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "b",
+          "value": "1",
+          "mistakeId": "zero-factorial-missed",
+          "why": {
+            "en": "0! = 1 and 1! = 1."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "a",
+          "strategy": {
+            "en": "Divide 720 by 2, then 3, then 4 ..."
+          }
+        },
+        {
+          "slot": "b",
+          "strategy": {
+            "en": "Do not forget 0!."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Part (a): $720 = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1$, so $x = 6$. Part (b): $0! = 1$ and $1! = 1$: two numbers."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

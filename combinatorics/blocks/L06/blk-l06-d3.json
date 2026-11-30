@@ -1,0 +1,46 @@
+{
+  "_comment": "Refutation of 2100: two pick orders, one paper. Beats s1, d3a, s2.",
+  "id": "blk-l06-d3",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-d3.md",
+  "simulation": {
+    "src": "simulations/L06/DetourPaperScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "d3a",
+      "after": "s1",
+      "ask": {
+        "en": "Are these two different papers?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "No, the same seven questions"
+          },
+          "reply": {
+            "en": "Yes. Only the question called 1 more has changed."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "Yes, a different one was added last"
+          },
+          "reply": {
+            "en": "An answer paper does not remember which question was picked last. Compare the seven questions."
+          },
+          "tag": "cases-overcount"
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

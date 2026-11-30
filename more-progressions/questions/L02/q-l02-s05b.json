@@ -1,0 +1,29 @@
+{
+  "id": "q-l02-s05b",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the sum to infinity of 10 + 5 + 2.5 + …"
+  },
+  "expectedValue": 20,
+  "tolerance": 0.001,
+  "explanation": {
+    "en": "a = 10 and r = 1/2, so S = 10/(1 − 1/2) = 20."
+  },
+  "hints": [
+    {
+      "en": "S = a/(1 − r)."
+    }
+  ],
+  "tags": [
+    "gp",
+    "sum-to-infinity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "bundleManifestId": "cbse-grade9-maths-advanced",
+  "title": {
+    "en": "Class 9 Mathematics (Advanced)"
+  },
+  "description": {
+    "en": "The CBSE Advanced Class 9 mathematics curriculum (https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/MathsAd_SecP1_2026-27.pdf): sets, logarithms, relations and functions, coordinate geometry, counting (combinatorics) and more progressions. Drag, try and check your answers as you learn. Works offline."
+  },
+  "blurb": {
+    "en": "Six CBSE Advanced Class 9 maths modules: sets, logarithms, functions, coordinates, counting and progressions."
+  },
+  "highlights": [
+    {
+      "en": "Follows the CBSE Advanced Class 9 mathematics curriculum"
+    },
+    {
+      "en": "Puzzles first, then the rule that solves them"
+    },
+    {
+      "en": "Short questions after each idea, with a hint when you need one"
+    },
+    {
+      "en": "Works offline once a lesson is opened"
+    }
+  ],
+  "sources": [
+    {
+      "manifestUrl": "sets/manifest.json"
+    },
+    {
+      "manifestUrl": "logarithms/manifest.json"
+    },
+    {
+      "manifestUrl": "relations-and-functions/manifest.json"
+    },
+    {
+      "manifestUrl": "coordinate-geometry/manifest.json"
+    },
+    {
+      "manifestUrl": "combinatorics/manifest.json"
+    },
+    {
+      "manifestUrl": "more-progressions/manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l06-s08",
+  "type": "mini-game@1",
+  "src": "simulations/L06/ShiftMatchGame.js",
+  "objective": {
+    "en": "Get all four rounds right: move the graph to match each equation."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:10.390Z",
+    "reviewedBy": "review-bar"
+  }
+}

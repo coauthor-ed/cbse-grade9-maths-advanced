@@ -1,0 +1,65 @@
+{
+  "id": "q-sets-029",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "two-set-counting",
+  "passageTitle": { "en": "Vehicles in a housing society (illustrative)" },
+  "passage": { "en": "A housing society in Nagpur has 150 households. The secretary made a list of vehicles. 95 households have a two-wheeler. 70 households have a car. 30 households have neither a two-wheeler nor a car. These numbers are illustrative." },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-sets-029-i1",
+        "type": "numeric-value@1",
+        "stem": { "en": "How many households have at least one of the two vehicles?" },
+        "expectedValue": 120,
+        "tolerance": 0,
+        "unit": "households",
+        "wrongValues": [
+          { "value": 165, "feedback": { "en": "$95 + 70$ counts households with both vehicles twice. Use the households with neither instead." } }
+        ],
+        "explanation": { "en": "Every household is either in the union or has neither. So $n(T \\cup C) = 150 - 30 = 120$." },
+        "hints": [ { "en": "Neither $= n(U) - n(T \\cup C)$. Turn it around." } ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-sets-029-i2",
+        "type": "numeric-value@1",
+        "stem": { "en": "How many households have both a two-wheeler and a car?" },
+        "expectedValue": 45,
+        "tolerance": 0,
+        "unit": "households",
+        "wrongValues": [
+          { "value": 15, "feedback": { "en": "$165 - 150$ uses all households. The 30 with neither are outside both rings, so use 120." } }
+        ],
+        "explanation": { "en": "$n(T \\cup C) = n(T) + n(C) - n(T \\cap C)$, so $120 = 95 + 70 - n(T \\cap C)$. That gives $n(T \\cap C) = 165 - 120 = 45$." },
+        "hints": [ { "en": "Use your answer to the first part in $n(T \\cup C) = n(T) + n(C) - n(T \\cap C)$." } ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-sets-029-i3",
+        "type": "mcq-single@2",
+        "stem": { "en": "How many households have exactly one of the two vehicles?" },
+        "options": [
+          { "id": "a", "text": { "en": "120" }, "isCorrect": false, "feedback": { "en": "120 have at least one. Take away the households that have both." } },
+          { "id": "b", "text": { "en": "165" }, "isCorrect": false, "feedback": { "en": "$95 + 70$ counts the households with both twice." } },
+          { "id": "c", "text": { "en": "75" }, "isCorrect": true },
+          { "id": "d", "text": { "en": "30" }, "isCorrect": false, "feedback": { "en": "30 households have neither vehicle." } }
+        ],
+        "correctOptionId": "c",
+        "explanation": { "en": "Exactly one $= n(T) + n(C) - 2n(T \\cap C) = 95 + 70 - 90 = 75$. Check: two-wheeler only $50$, car only $25$, and $50 + 25 = 75$." },
+        "hints": [ { "en": "Two-wheeler only plus car only." } ]
+      }
+    }
+  ],
+  "explanation": { "en": "At least one: $150 - 30 = 120$. Both: $95 + 70 - 120 = 45$. Exactly one: $120 - 45 = 75$." },
+  "estimatedTimeSec": 240,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

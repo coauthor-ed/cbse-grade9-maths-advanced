@@ -1,0 +1,314 @@
+{
+  "id": "q-bank-021",
+  "type": "math-workspace@1",
+  "_comment": "Hard two-part item: step-chain solves |2t-16|=3|t+2| using Q II signs; slots finds P(x, y).",
+  "difficulty": "hard",
+  "topicId": "axis-distances-and-translations",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A point $P(2t - 16, t + 2)$ sits inside quadrant II, off both axes. Its y-axis distance equals three times its x-axis distance. Start from $|2t - 16| = 3|t + 2|$ using $2t - 16 < 0$ and $t + 2 > 0$. Solve for $t$, then find $P(x, y)$."
+  },
+  "marks": 5,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "t"
+  ],
+  "assume": {
+    "t": "(-2, 8)"
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "_comment": "Solve |2t-16|=3|t+2| for t under t in (-2, 8).",
+      "label": {
+        "en": "Solve for $t$"
+      },
+      "start": "|2t-16|=3|t+2|",
+      "goal": {
+        "latex": "t=2"
+      },
+      "modelSolution": [
+        "16-2t=3(t+2)",
+        "16-2t=3t+6",
+        "5t=10",
+        "t=2"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Apply quadrant II signs ($x < 0$, $y > 0$)"
+            },
+            "result": "16-2t=3(t+2)",
+            "correct": true,
+            "why": {
+              "en": "In quadrant II, $2t - 16 < 0$, so $|2t - 16| = 16 - 2t$, while $t + 2 > 0$ keeps $t + 2$."
+            }
+          },
+          {
+            "label": {
+              "en": "Drop the bars without changing signs"
+            },
+            "result": "2t-16=3(t+2)",
+            "correct": false,
+            "why": {
+              "en": "Because $2t - 16$ is negative in quadrant II, its distance is $-(2t - 16) = 16 - 2t$."
+            }
+          },
+          {
+            "label": {
+              "en": "Put $3$ on the left side"
+            },
+            "result": "3(16-2t)=t+2",
+            "correct": false,
+            "why": {
+              "en": "Distance from the y-axis is $3$ times distance from the x-axis, so $3$ multiplies $|t + 2|$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Expand the right-hand bracket"
+            },
+            "result": "16-2t=3t+6",
+            "correct": true,
+            "why": {
+              "en": "Multiply $3$ by both $t$ and $2$ to get $3t + 6$."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply only the first term"
+            },
+            "result": "16-2t=3t+2",
+            "correct": false,
+            "why": {
+              "en": "The $3$ multiplies both terms inside the bracket: $3(t + 2) = 3t + 6$, not $3t + 2$."
+            }
+          },
+          {
+            "label": {
+              "en": "Divide both sides by $2$"
+            },
+            "result": "8-t=\\frac{3}{2}(t+2)",
+            "correct": false,
+            "why": {
+              "en": "This is true, but it brings in fractions. Expanding $3(t + 2)$ keeps whole numbers."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Collect $t$ terms and constants"
+            },
+            "result": "5t=10",
+            "correct": true,
+            "why": {
+              "en": "Add $2t$ to both sides and subtract $6$ from both sides: $16 - 6 = 3t + 2t$."
+            }
+          },
+          {
+            "label": {
+              "en": "Move $-2t$ without changing its sign"
+            },
+            "result": "t=10",
+            "correct": false,
+            "why": {
+              "en": "Moving $-2t$ to the other side changes its sign to $+2t$, giving $3t + 2t = 5t$."
+            }
+          },
+          {
+            "label": {
+              "en": "Move $+6$ without changing its sign"
+            },
+            "result": "5t=22",
+            "correct": false,
+            "why": {
+              "en": "Moving $+6$ to the other side subtracts $6$ from $16$, giving $10$, not $22$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Divide both sides by $5$"
+            },
+            "result": "t=2",
+            "correct": true,
+            "why": {
+              "en": "Dividing $5t = 10$ by $5$ gives $t = 2$."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract $5$ from both sides"
+            },
+            "result": "t=5",
+            "correct": false,
+            "why": {
+              "en": "$5t$ means $5 \\times t$, so divide by $5$ rather than subtracting $5$."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "2t-16=3(t+2)",
+          "mistakeId": "distribute-minus",
+          "why": {
+            "en": "In quadrant II, $2t - 16$ is negative, so $|2t - 16| = -(2t - 16) = 16 - 2t$."
+          }
+        },
+        {
+          "latex": "16-2t=3t+2",
+          "mistakeId": "distribute-partial",
+          "why": {
+            "en": "Multiply $3$ by both terms in the bracket: $3(t + 2) = 3t + 6$."
+          }
+        },
+        {
+          "latex": "5t=22",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "Moving $+6$ to the other side changes its sign to $-6$, so $16 - 6 = 10$."
+          }
+        },
+        {
+          "latex": "t=5",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Divide both sides of $5t = 10$ by $5$ to get $t = 2$, rather than subtracting $5$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Since $2t - 16 < 0$ in quadrant II, replace $|2t - 16|$ with $-(2t - 16) = 16 - 2t$."
+          },
+          "template": "16-2t=3(\\placeholder{})"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Expand $3(t + 2)$ by multiplying $3$ with each term inside."
+          },
+          "template": "16-2t=3t+\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Bring $t$ terms to one side and numbers to the other."
+          },
+          "template": "5t=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Divide both sides by $5$."
+          },
+          "template": "t=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "_comment": "Evaluate x = 2t - 16 and y = t + 2 at t = 2.",
+      "label": {
+        "en": "Coordinates of $P(x, y)$"
+      },
+      "slots": [
+        {
+          "id": "x",
+          "label": "x",
+          "answer": "-12",
+          "check": "equivalent"
+        },
+        {
+          "id": "y",
+          "label": "y",
+          "answer": "4",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "x",
+          "value": "12",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "In quadrant II, $x$ is negative: $2(2) - 16 = 4 - 16 = -12$."
+          }
+        },
+        {
+          "slot": "x",
+          "value": "-14",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Multiply $2 \\times 2$ first: $4 - 16 = -12$."
+          }
+        },
+        {
+          "slot": "y",
+          "value": "-4",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "In quadrant II, $y$ is positive: $t + 2 = 2 + 2 = 4$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "x",
+          "strategy": {
+            "en": "Put the value of $t$ from Part 1 into the rule for $x$, which is $2t - 16$."
+          }
+        },
+        {
+          "slot": "y",
+          "strategy": {
+            "en": "Put the value of $t$ from Part 1 into the rule for $y$, which is $t + 2$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "In quadrant II, $2t - 16 < 0$ and $t + 2 > 0$, so $16 - 2t = 3(t + 2) = 3t + 6$, giving $5t = 10$ and $t = 2$. Substituting $t = 2$ gives $P(-12, 4)$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-021-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-021-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-021-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "quadrants",
+    "distances-from-axes"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

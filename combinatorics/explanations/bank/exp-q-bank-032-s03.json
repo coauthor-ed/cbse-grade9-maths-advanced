@@ -1,0 +1,12 @@
+{
+  "_comment": "Step 3 of q-bank-032 worked solution: solve (n+1)^2 + n^2 = 145 to get n = 8.",
+  "id": "exp-q-bank-032-s03",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-032-s03.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

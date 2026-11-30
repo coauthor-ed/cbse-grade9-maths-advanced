@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-013",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "logarithmic-scales-applications",
+  "assertion": {
+    "en": "A magnitude 7 earthquake shakes the ground 1000 times as hard as a magnitude 4 earthquake."
+  },
+  "reason": {
+    "en": "Each step up the Richter scale adds 10 to the shaking amplitude."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is false. A step up the Richter scale multiplies the shaking by 10; it does not add 10."
+    },
+    "b": {
+      "en": "The Reason is false. Adding 10 three times would only add 30. The scale multiplies by 10 at each step."
+    },
+    "d": {
+      "en": "The Assertion is true: $7 - 4 = 3$ steps, and $10^3 = 1000$."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true: the gap is $7 - 4 = 3$ steps, and each step multiplies the shaking by 10, so $10 \\times 10 \\times 10 = 1000$. The Reason is false: a step multiplies the amplitude by 10, it does not add 10. So the answer is (c)."
+  },
+  "hints": [
+    {
+      "en": "Check each statement on its own. Does a step on the Richter scale add or multiply?"
+    }
+  ],
+  "tags": [
+    "richter-scale",
+    "assertion-reason",
+    "multiply-not-add"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "_comment": "Ex 5.3 Q2: 5P3 = 5 x 4 x 3 = 60. 125 is 5^3, 10 is 5C3, 120 is 5!. No plan (numeric).",
+  "id": "q-l05-c05",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation"
+  ],
+  "stem": {
+    "en": "How many 3-letter words (with or without meaning) can be made from the letters of LOGIC, with no letter used twice?"
+  },
+  "expectedValue": 60,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 125,
+      "mistakeId": "repeats-confused",
+      "feedback": {
+        "en": "That is 5 to the power 3, which lets a letter repeat."
+      }
+    },
+    {
+      "value": 10,
+      "mistakeId": "order-matters-confused",
+      "feedback": {
+        "en": "That only chooses 3 letters. LOG and GOL are different words."
+      }
+    },
+    {
+      "value": 120,
+      "mistakeId": "formula-mixup",
+      "feedback": {
+        "en": "That arranges all 5 letters. A word here has 3."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "LOGIC has 5 different letters. How many places does a word have?"
+    },
+    {
+      "en": "Multiply 5 x 4 x 3."
+    }
+  ],
+  "explanation": {
+    "en": "LOGIC has 5 different letters and a word fills 3 places, so ${}^{5}P_{3} = 5 \\times 4 \\times 3 = 60$ words."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

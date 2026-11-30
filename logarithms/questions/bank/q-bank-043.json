@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-043",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "power-rule-and-change-of-base",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Given $\\log_{10} 2 = 0.301$ and $\\log_{10} 3 = 0.477$, work out $\\log_{10} 12$ to three decimal places."
+  },
+  "expectedValue": 1.079,
+  "tolerance": 0.0005,
+  "wrongValues": [
+    {
+      "value": 0.778,
+      "tol": 0.0005,
+      "feedback": {
+        "en": "0.778 is $\\log 6 = \\log 2 + \\log 3$. But $12 = 2^2 \\times 3$, so you need $2\\log 2 + \\log 3$."
+      }
+    },
+    {
+      "value": 1.255,
+      "tol": 0.0005,
+      "feedback": {
+        "en": "1.255 is $\\log 2 + 2\\log 3 = \\log 18$. In 12 it is the 2 that is squared: $12 = 2^2 \\times 3$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$12 = 2^2 \\times 3$. By the product and power rules, $\\log 12 = 2\\log 2 + \\log 3 = 2(0.301) + 0.477 = 0.602 + 0.477 = 1.079$."
+  },
+  "hints": [
+    {
+      "en": "Write 12 as a product of powers of 2 and 3."
+    },
+    {
+      "en": "The power rule: $\\log(2^2) = 2\\log 2$."
+    }
+  ],
+  "tags": [
+    "power-rule",
+    "product-rule",
+    "log-values"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

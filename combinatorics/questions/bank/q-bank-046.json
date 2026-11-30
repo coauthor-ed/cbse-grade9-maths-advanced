@@ -1,0 +1,74 @@
+{
+  "_comment": "Easy daily MCQ key 'd': diagonals of a 9-sided polygon = 9C2 - 9.",
+  "id": "q-bank-046",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 40,
+  "tags": [
+    "combination",
+    "diagonals"
+  ],
+  "stem": {
+    "en": "Which expression gives the number of diagonals in a 9-sided polygon?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "${}^{9}\\text{C}_{2}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts every line joining two corners, including the $9$ sides of the polygon."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "${}^{9}\\text{P}_{2} - 9$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A line joining two corners has no order, so use ${}^{9}\\text{C}_{2}$ instead of ${}^{9}\\text{P}_{2}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "${}^{9}\\text{C}_{2} + 9$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The $9$ sides are not diagonals, so subtract $9$ instead of adding it."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "${}^{9}\\text{C}_{2} - 9$"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "hints": [
+    {
+      "en": "First count every line joining two of the 9 corners."
+    },
+    {
+      "en": "Remember that the 9 sides join neighbours and are not diagonals."
+    }
+  ],
+  "explanation": {
+    "en": "Two corners fix one line in ${}^{9}\\text{C}_{2}$ ways. Removing the $9$ sides leaves ${}^{9}\\text{C}_{2} - 9$ diagonals."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

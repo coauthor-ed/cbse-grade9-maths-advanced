@@ -1,0 +1,82 @@
+{
+  "_comment": "Ex 8: 3! + 4! = 30, 7! = 5040, so false. Option a (True) forks to det-l03-split (refute).",
+  "id": "q-l03-c01",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "tags": [
+    "factorial",
+    "factorial-myth"
+  ],
+  "stem": {
+    "en": "Is the statement $3! + 4! = 7!$ true or false?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "True"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Work out both sides: $3! + 4! = 6 + 24 = 30$, but $7! = 5040$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "False"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The left side is 30 and the right side is 5040."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "It cannot be worked out by hand"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both sides can be worked out by hand: 30 on the left and 5040 on the right."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "correctReasonId": "r1",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "$3! + 4! = 30$, but $7! = 5040$"
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Factorials can never be added"
+      },
+      "feedback": {
+        "en": "They can be added: $6 + 24 = 30$. The sum is just not $7!$."
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "A sum is always smaller than a factorial"
+      },
+      "feedback": {
+        "en": "Not always: $1! + 1! = 2 = 2!$. Here the two sides are 30 and 5040."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The left side is $3! + 4! = 30$ and $7! = 5040$, so the statement is false. In general $a! + b!$ is not $(a + b)!$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

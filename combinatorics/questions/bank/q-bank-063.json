@@ -1,0 +1,85 @@
+{
+  "_comment": "Team of 4 from 5 boys + 4 girls, at least 1 girl: 9C4 - 5C4 = 126 - 5 = 121. Key at d.",
+  "id": "q-bank-063",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "estimatedTimeSec": 55,
+  "tags": [
+    "combination",
+    "at-least-one",
+    "leave-out-the-bad-cases"
+  ],
+  "stem": {
+    "en": "A team of 4 is chosen from 5 boys and 4 girls. The team must have at least 1 girl. How many teams are possible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$126$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is ${}^{9}\\text{C}_{4}$, all teams. It includes the 5 teams with no girl."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$224$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That picks 1 girl first, then 3 others. A team with 2 girls gets counted more than once."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$125$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "There are 5 teams with only boys, not 1. Choose 4 of the 5 boys."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$121$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $126 - 5 = 121$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "hints": [
+    {
+      "en": "Count all teams first. Then think about which teams break the rule."
+    },
+    {
+      "en": "A team with no girl is a team of 4 boys chosen from 5 boys."
+    }
+  ],
+  "explanation": {
+    "en": "All teams of 4 from 9 children: ${}^{9}\\text{C}_{4} = 126$. Teams with no girl: ${}^{5}\\text{C}_{4} = 5$. So the teams with at least 1 girl are $126 - 5 = 121$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      { "blockRef": "explanations/bank/exp-q-bank-063-s01.json" },
+      { "blockRef": "explanations/bank/exp-q-bank-063-s02.json" }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

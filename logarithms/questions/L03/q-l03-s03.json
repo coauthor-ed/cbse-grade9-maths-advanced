@@ -1,0 +1,73 @@
+{
+  "id": "q-l03-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $9^{\\frac12}=3$ in logarithmic form."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\log_3 9=\\frac12$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This swaps the base and the argument. The base of $9^{\\frac12}$ is 9, so the log has base 9."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\log_{\\frac12}9=3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The power $\\frac12$ has become the base. The base stays 9."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\log_9\\frac12=3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The number inside the log should be the result, 3, and the value of the log should be the power, $\\frac12$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\log_9 3=\\frac12$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Base 9, power $\\frac12$, result 3."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Raising 9 to the power $\\frac12$ means taking its square root, which is 3. Base 9, power $\\frac12$, result 3, so $\\log_9 3=\\frac12$. On the times-9 ruler, 3 sits halfway along the first step, because $3\\times3=9$."
+  },
+  "hints": [
+    {
+      "en": "Keep 9 as the base. The power $\\frac12$ becomes the value of the log."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "logarithmic-form",
+    "fractional-powers",
+    "base-9"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

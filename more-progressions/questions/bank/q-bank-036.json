@@ -1,0 +1,55 @@
+{
+  "id": "q-bank-036",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "differences-find-terms",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "The list $1, 4, 11, 24, 45, 76, \\ldots$ has constant third differences. Use the four-row method to find $t_7$."
+  },
+  "expectedValue": 119,
+  "tolerance": 0,
+  "explanation": {
+    "en": "Difference table: row 2 is $3, 7, 13, 21, 31$; row 3 is $4, 6, 8, 10$; row 4 is $2, 2, 2$, so $b = 1$, $a = 3$, $d = 4$, $d_1 = 2$. With $n = 7$: $t_7 = 1 + 3 \\times 6 + 4 \\times \\frac{6 \\times 5}{2} + 2 \\times \\frac{6 \\times 5 \\times 4}{6} = 1 + 18 + 60 + 40 = 119$. Check: continuing the rows gives next first difference $31 + 12 = 43$, and $76 + 43 = 119$."
+  },
+  "wrongValues": [
+    {
+      "value": 79,
+      "feedback": {
+        "en": "You stopped before the last row. The $d_1 \\times \\frac{6 \\times 5 \\times 4}{6}$ part is missing."
+      }
+    },
+    {
+      "value": 176,
+      "feedback": {
+        "en": "You used $n = 8$ in the formula. For $t_7$ the counts are $6$, $\\frac{6 \\times 5}{2}$ and $\\frac{6 \\times 5 \\times 4}{6}$, built from $n - 1 = 6$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Read $b$, $a$, $d$ and $d_1$ as the first number of each row, then use $n = 7$ in the four-row formula."
+    }
+  ],
+  "tags": [
+    "four-row-method",
+    "third-differences",
+    "olympiad"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 240,
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-036.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

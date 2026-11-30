@@ -1,0 +1,46 @@
+{
+  "_comment": "Ex 5.1 Q1: 4 x 5 x 3 = 60 meals. 12 adds, 20 drops the dessert.",
+  "id": "q-l01-c02",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "multiplication-rule",
+    "three-steps"
+  ],
+  "stem": {
+    "en": "A restaurant offers 4 starters, 5 main courses and 3 desserts. In how many ways can a meal of three courses, one of each, be ordered?"
+  },
+  "expectedValue": 60,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 12,
+      "feedback": {
+        "en": "That counts the dishes. A meal needs one dish from each course."
+      }
+    },
+    {
+      "value": 20,
+      "feedback": {
+        "en": "That pairs starters with mains. The meal also has a dessert."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "How many steps make one meal?"
+    },
+    {
+      "en": "Every step happens. Which rule fits?"
+    }
+  ],
+  "explanation": {
+    "en": "All three steps happen, so there are $4 \\times 5 \\times 3 = 60$ meals."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

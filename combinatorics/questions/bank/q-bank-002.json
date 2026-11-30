@@ -1,0 +1,50 @@
+{
+  "_comment": "Three-group addition rule: 6 Hindi + 5 Tamil + 4 Marathi = 15 storybooks.",
+  "id": "q-bank-002",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fpc-and-or-rules",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "addition-rule",
+    "disjoint-cases"
+  ],
+  "stem": {
+    "en": "A shelf holds 6 Hindi, 5 Tamil and 4 Marathi storybooks, all distinct. In how many ways can Kabir borrow 1 storybook?"
+  },
+  "expectedValue": 15,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 120,
+      "feedback": {
+        "en": "That multiplies the three counts. Kabir borrows only 1 book, not one from each language."
+      }
+    },
+    {
+      "value": 11,
+      "feedback": {
+        "en": "That adds only the Hindi and Tamil books. Include the 4 Marathi books too."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Kabir picks just 1 book, so picking one language rules out the others."
+    },
+    {
+      "en": "The three groups are disjoint, so use the addition rule."
+    }
+  ],
+  "explanation": {
+    "en": "Kabir picks 1 book from three disjoint groups. By the addition rule, there are $6 + 5 + 4 = 15$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

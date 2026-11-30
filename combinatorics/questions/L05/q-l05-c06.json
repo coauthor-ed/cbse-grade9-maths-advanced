@@ -1,0 +1,114 @@
+{
+  "_comment": "Ex 5.3 Q3: Mathematics books fixed to the first 3 places, 3! x 5! = 720. 40320 is 8!, 120 is 5! alone, 4320 is the block count 6! x 3!.",
+  "id": "q-l05-c06",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation",
+    "restricted-place"
+  ],
+  "stem": {
+    "en": "A library has 5 different Science books and 3 different Mathematics books. In how many ways can they be arranged on a shelf if the Mathematics books must take the first 3 places? Write your working as one expression, or just the number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "plan": {
+    "beltId": "counting",
+    "need": "shuffle",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of ways"
+      },
+      "answer": "720",
+      "placeholder": "\\placeholder{}",
+      "mistakes": [
+        {
+          "value": "40320",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That is 8!, which lets the Mathematics books stand anywhere."
+          }
+        },
+        {
+          "value": "120",
+          "mistakeId": "inside-group-forgot",
+          "why": {
+            "en": "That arranges only the Science books. The 3 Mathematics books can change places among the first 3 places too."
+          }
+        },
+        {
+          "value": "4320",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That lets the Mathematics books move as a block. Here they must take the first 3 places."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "In how many orders can the 3 Mathematics books fill the first 3 places?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "Then the 5 Science books fill the last 5 places."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The Mathematics books fill the first 3 places in $3! = 6$ ways and the Science books fill the other 5 in $5! = 120$ ways, so there are $6 \\times 120 = 720$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

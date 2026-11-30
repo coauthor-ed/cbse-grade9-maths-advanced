@@ -1,0 +1,52 @@
+{
+  "_comment": "Ex 5.1 Q3: 10^3 = 1000 lock settings. 900 is the zero-cannot-lead rule used where it does not apply.",
+  "id": "q-l02-c03",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "with-repetition",
+    "slots"
+  ],
+  "stem": {
+    "en": "A bicycle lock has 3 dials, each with the digits 0 to 9. A digit may repeat. How many different settings can the lock have?"
+  },
+  "expectedValue": 1000,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 720,
+      "feedback": {
+        "en": "That bans repeats. The lock can be set to 777."
+      }
+    },
+    {
+      "value": 30,
+      "feedback": {
+        "en": "That counts the digits on the dials. All three dials are set, so multiply."
+      }
+    },
+    {
+      "value": 900,
+      "feedback": {
+        "en": "0 can be first on a lock: 045 is a setting."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Is 007 a setting of this lock?"
+    },
+    {
+      "en": "Give each dial a slot with its options."
+    }
+  ],
+  "explanation": {
+    "en": "Each of the 3 dials has 10 options, so there are $10^3 = 1000$ settings."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

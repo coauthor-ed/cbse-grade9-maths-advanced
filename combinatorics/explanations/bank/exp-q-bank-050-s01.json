@@ -1,0 +1,12 @@
+{
+  "_comment": "Step 1 of q-bank-050 worked solution: count all triples of the 11 points.",
+  "id": "exp-q-bank-050-s01",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-050-s01.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

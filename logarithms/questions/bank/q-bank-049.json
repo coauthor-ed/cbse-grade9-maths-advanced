@@ -1,0 +1,68 @@
+{
+  "id": "q-bank-049",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "power-rule-and-change-of-base",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Evaluate the exact integer product $(\\log_2 5) \\times (\\log_5 8)$."
+  },
+  "expectedValue": 3,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 40,
+      "feedback": {
+        "en": "That multiplies 5 by 8. Change to a common base to cancel $\\log 5$."
+      }
+    },
+    {
+      "value": 8,
+      "feedback": {
+        "en": "That takes the largest number. Use change of base: $(\\log_2 5) \\times (\\log_5 8) = \\log_2 8$."
+      }
+    },
+    {
+      "value": 4,
+      "feedback": {
+        "en": "Recall that $\\log_2 8 = 3$, because $2^3 = 8$, not $2^4$."
+      }
+    },
+    {
+      "value": 10,
+      "feedback": {
+        "en": "That multiplies the bases 2 and 5. Change both factors to base 10."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Change each logarithm to base 10: $\\frac{\\log 5}{\\log 2} \\times \\frac{\\log 8}{\\log 5} = \\frac{\\log 8}{\\log 2}$. This equals $\\log_2 8 = 3$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-049.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Rewrite each logarithm using base-10 common logarithms."
+    },
+    {
+      "en": "Notice that $\\log 5$ appears in both numerator and denominator and cancels out."
+    }
+  ],
+  "tags": [
+    "change-of-base",
+    "product-of-logs",
+    "chain-rule"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

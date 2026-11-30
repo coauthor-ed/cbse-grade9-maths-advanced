@@ -1,0 +1,34 @@
+{
+  "id": "blk-l07-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L07/blk-l07-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "2/3",
+      "feedback": "Close, but the sign is wrong. Make y the subject: 3y = −2x + 6, so the slope is negative."
+    },
+    {
+      "id": "b",
+      "text": "−2/3",
+      "feedback": "Yes. 3y = −2x + 6 gives y = −(2/3)x + 2. Each step of 1 in x changes y by −2/3, so the slope is −2/3."
+    },
+    {
+      "id": "c",
+      "text": "−3/2",
+      "feedback": "That fraction is upside down. The number with y goes below: divide by 3, not by 2."
+    },
+    {
+      "id": "d",
+      "text": "2",
+      "feedback": "2 is the number with x, but y has a number with it too. Make y the subject first."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

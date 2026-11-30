@@ -1,0 +1,54 @@
+{
+  "_comment": "Ex 5.3 Q1: 6P4 = 6 x 5 x 4 x 3 = 360. 15 is 6C4, 1296 is 6^4, 24 is 4!. No plan (numeric).",
+  "id": "q-l05-c04",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation"
+  ],
+  "stem": {
+    "en": "In how many ways can 4 different cars be parked in 6 empty spaces, one car to a space?"
+  },
+  "expectedValue": 360,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 15,
+      "mistakeId": "order-matters-confused",
+      "feedback": {
+        "en": "That only chooses which 4 spaces are used. The cars are different, so which car stands where matters."
+      }
+    },
+    {
+      "value": 1296,
+      "mistakeId": "repeats-confused",
+      "feedback": {
+        "en": "That lets two cars share a space."
+      }
+    },
+    {
+      "value": 24,
+      "mistakeId": "formula-mixup",
+      "feedback": {
+        "en": "That only arranges the 4 cars. Each car also chooses from the spaces left."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Car 1 has 6 spaces to choose from. How many does car 2 have?"
+    },
+    {
+      "en": "Multiply 6 x 5 x 4 x 3."
+    }
+  ],
+  "explanation": {
+    "en": "Car 1 has 6 spaces, car 2 has 5, car 3 has 4 and car 4 has 3, so there are ${}^{6}P_{4} = 360$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

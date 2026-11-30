@@ -1,0 +1,41 @@
+{
+  "id": "q-bank-028",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "differences-find-terms",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "The first differences of $4, 10, 18, 28, 40$ are $6, 8, 10, 12$. What is the next first difference?"
+  },
+  "expectedValue": 14,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 24,
+      "feedback": {
+        "en": "That doubles $12$. These differences are an AP: they grow by the same $2$ each step."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The differences $6, 8, 10, 12$ grow by $2$ each time, so they form an AP. The next one is $12 + 2 = 14$, which would make the next term $40 + 14 = 54$."
+  },
+  "hints": [
+    {
+      "en": "Find how much each difference grows by, then apply that growth once more."
+    }
+  ],
+  "tags": [
+    "method-of-differences",
+    "first-differences",
+    "ap"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

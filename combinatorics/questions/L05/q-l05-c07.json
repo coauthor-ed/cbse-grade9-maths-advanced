@@ -1,0 +1,115 @@
+{
+  "_comment": "Ex 5.3 Q4: 6 units (5 boys + girls' block), 6! x 2! = 1440, with a stake. 720 forgets the swap, 5040 is 7!, 240 is 5! x 2!.",
+  "id": "q-l05-c07",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation",
+    "kept-together"
+  ],
+  "stem": {
+    "en": "In how many ways can 5 boys and 2 girls sit in a row of 7 chairs if the 2 girls must always sit together? Write your working as one expression, or just the number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "plan": {
+    "beltId": "counting",
+    "need": "shuffle",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of ways"
+      },
+      "answer": "1440",
+      "placeholder": "\\placeholder{}",
+      "mistakes": [
+        {
+          "value": "720",
+          "mistakeId": "inside-group-forgot",
+          "why": {
+            "en": "The 2 girls can swap seats inside their block: multiply by 2!."
+          }
+        },
+        {
+          "value": "5040",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That is 7!, which lets the girls sit apart."
+          }
+        },
+        {
+          "value": "240",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That leaves the girls' block out of the row. The 5 boys and the block make 6 units."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Join the 2 girls into one block. How many units are there?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "Arrange the units, then the girls inside the block."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The 2 girls make one block, so there are 6 units: $6! = 720$ orders. The girls can swap inside the block, $2! = 2$ ways. So there are $720 \\times 2 = 1440$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

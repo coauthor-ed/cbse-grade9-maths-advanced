@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-010",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "logarithmic-scales-applications",
+  "stem": {
+    "en": "How many times larger is the ground shaking amplitude of a magnitude 6 earthquake compared to magnitude 4?"
+  },
+  "expectedValue": 100,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 2,
+      "feedback": {
+        "en": "2 is the difference in magnitude steps. Each step multiplies shaking amplitude by 10, so two steps give $10^2 = 100$."
+      }
+    },
+    {
+      "value": 20,
+      "feedback": {
+        "en": "Each step multiplies by 10; it does not add 10. Two steps give $10^2 = 100$."
+      }
+    },
+    {
+      "value": 10,
+      "feedback": {
+        "en": "One magnitude step is a factor of 10. A jump of two steps gives $10^2 = 100$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The difference is $6 - 4 = 2$ magnitude steps. Each 1-unit increase multiplies shaking amplitude by 10, so $10^2 = 100$ times."
+  },
+  "hints": [
+    {
+      "en": "Subtract the two magnitudes to find the number of steps, then raise 10 to that power."
+    }
+  ],
+  "tags": [
+    "richter-scale",
+    "earthquake",
+    "powers-of-10"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

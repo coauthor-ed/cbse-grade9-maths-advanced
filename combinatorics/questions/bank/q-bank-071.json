@@ -1,0 +1,78 @@
+{
+  "_comment": "5 different books on a shelf, the maths book not at the left end: 5! - 4! = 96. Key at a.",
+  "id": "q-bank-071",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 45,
+  "tags": [
+    "permutation",
+    "restricted-place",
+    "complement"
+  ],
+  "stem": {
+    "en": "5 different books stand in a row on a shelf. The Maths book must not be at the left end. How many arrangements are possible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$96$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. $5! - 4! = 120 - 24 = 96$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$120$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is $5!$. It still has the arrangements with the Maths book at the left end."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$24$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That counts the arrangements with the Maths book at the left end. Those are the ones to remove."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$119$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That removes only 1 arrangement. The other 4 books can be arranged in $4!$ ways."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [
+    {
+      "en": "Count all arrangements, then take away those that break the rule."
+    },
+    {
+      "en": "If the Maths book is fixed at the left end, how many ways are there to arrange the other 4 books?"
+    }
+  ],
+  "explanation": {
+    "en": "All arrangements: $5! = 120$. With the Maths book fixed at the left end, the other 4 books can be arranged in $4! = 24$ ways. So the allowed arrangements are $120 - 24 = 96$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

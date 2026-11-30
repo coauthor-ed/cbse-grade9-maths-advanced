@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-032",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "topicId": "differences-find-terms",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The list $2, 9, 22, 41, 66, \\ldots$ has first differences $7, 13, 19, 25$ and constant second differences $6$, so $b = 2$, $a = 7$, $d = 6$. With $n = 6$ in $t_n = b + a(n-1) + d\\frac{(n-1)(n-2)}{2}$, work down from the given line to find the 6th term."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "progressions",
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Evaluate $t_6$ from the formula"
+      },
+      "weight": 1,
+      "start": "t_6=2+7(6-1)+6\\cdot\\frac{(6-1)(6-2)}{2}",
+      "goal": {
+        "latex": "t_6=97"
+      },
+      "milestones": [
+        {
+          "latex": "t_6=2+35+60",
+          "label": {
+            "en": "Each part worked out"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "t_6=2+7\\times5+6\\times\\frac{5\\times4}{2}",
+        "t_6=2+35+60",
+        "t_6=97"
+      ],
+      "mistakes": [
+        {
+          "latex": "t_6=2+7\\times6+6\\times\\frac{6\\times5}{2}",
+          "mistakeId": "ap-term-index",
+          "why": {
+            "en": "That uses $n = 6$ in every slot. The formula counts steps from the first term, so each slot takes $n - 1$."
+          }
+        },
+        {
+          "latex": "t_6=2+35+120",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "$\\frac{5\\times4}{2} = 10$, not $20$ - divide by $2$ after multiplying."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Work out each bracket first: $6-1$ and $6-2$."
+          },
+          "template": "t_6=\\placeholder{}+\\placeholder{}\\times\\placeholder{}+\\placeholder{}\\times\\frac{\\placeholder{}\\times\\placeholder{}}{2}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Multiply each part out. Remember to divide $5\\times4$ by $2$."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Add the three numbers."
+          }
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "The second differences are constant at $6$, so $t_n = b + a(n-1) + d\\frac{(n-1)(n-2)}{2}$ with $b = 2$, $a = 7$, $d = 6$. With $n = 6$: $t_6 = 2 + 7 \\times 5 + 6 \\times \\frac{5 \\times 4}{2} = 2 + 35 + 60 = 97$. Check: the next first difference is $25 + 6 = 31$, and $66 + 31 = 97$."
+  },
+  "hints": [
+    {
+      "en": "Replace each bracket with its value first, then multiply, then add."
+    }
+  ],
+  "tags": [
+    "method-of-differences",
+    "nth-term-formula",
+    "step-chain"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

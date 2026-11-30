@@ -1,0 +1,88 @@
+{
+  "id": "q-l04-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The first two lines are worked for you; carry on. Find $x$ when $\\log_6 4+\\log_6 9=x$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Finish the working"
+      },
+      "start": "\\log_6 4+\\log_6 9=x",
+      "goal": {
+        "latex": "x=2"
+      },
+      "prefill": 2,
+      "modelSolution": [
+        "\\log_6(4\\times 9)=x",
+        "\\log_6 36=x",
+        "6^x=36",
+        "x=2"
+      ],
+      "mistakes": [
+        {
+          "latex": "x=36",
+          "why": {
+            "en": "36 is the product. Its step on the times-6 ruler is 2, because $6^2=36$."
+          }
+        },
+        {
+          "latex": "x=6",
+          "why": {
+            "en": "$6\\times6=36$ uses two sixes, so the step is 2."
+          }
+        },
+        {
+          "latex": "36^x=6",
+          "why": {
+            "en": "The base stays 6: $\\log_6 36=x$ means $6^x=36$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Rewrite $\\log_6 36=x$ in exponential form."
+          },
+          "template": "6^x=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Which power of 6 gives 36?"
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "The product rule gives $\\log_6(4\\times9)=\\log_6 36$. Then $6^x=36$, so $x=2$. Check: $\\log_6 4+\\log_6 9=\\log_6 36$, and $6^2=36$."
+  },
+  "tags": [
+    "product-rule",
+    "evaluate-log",
+    "faded-example",
+    "base-6"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

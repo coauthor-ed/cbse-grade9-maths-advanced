@@ -1,0 +1,86 @@
+{
+  "id": "q-l01-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The ordered pairs are equal: $\\left(\\frac{x}{3} + 1,\\ y - \\frac{2}{3}\\right) = \\left(\\frac{5}{3},\\ \\frac{1}{3}\\right)$. Find $x$. The first elements are equal, so $\\frac{x}{3} + 1 = \\frac{5}{3}$. The first line is worked for you; write the next lines. A fraction can be typed as $a/b$."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Solve $\\frac{x}{3} + 1 = \\frac{5}{3}$"
+      },
+      "start": "\\frac{x}{3}+1=\\frac{5}{3}",
+      "goal": {
+        "latex": "x=2"
+      },
+      "prefill": 1,
+      "modelSolution": [
+        "\\frac{x}{3}=\\frac{5}{3}-1",
+        "\\frac{x}{3}=\\frac{2}{3}",
+        "x=2"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\frac{x}{3}=\\frac{8}{3}",
+          "why": {
+            "en": "Moving + 1 across makes it − 1: $\\frac{5}{3} - 1 = \\frac{2}{3}$."
+          }
+        },
+        {
+          "latex": "x=\\frac{2}{9}",
+          "why": {
+            "en": "From $\\frac{x}{3} = \\frac{2}{3}$, multiply both sides by 3, do not divide."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Work out $\\frac{5}{3} - 1$. Write 1 as $\\frac{3}{3}$ first."
+          },
+          "template": "\\frac{x}{3}=\\frac{\\placeholder{}}{3}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Now $x$ is divided by 3. Multiply both sides by 3 to get $x$ alone."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Three times $\\frac{2}{3}$ is the number you need. Then check: $\\frac{x}{3} + 1$ should come to $\\frac{5}{3}$."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "Equal ordered pairs have equal first elements: $\\frac{x}{3} + 1 = \\frac{5}{3}$. Take away 1: $\\frac{x}{3} = \\frac{5}{3} - \\frac{3}{3} = \\frac{2}{3}$. Multiply by 3: $x = 2$. Check: $\\frac{2}{3} + 1 = \\frac{5}{3}$."
+  },
+  "tags": [
+    "ordered-pairs",
+    "equal-pairs",
+    "linear-equation",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

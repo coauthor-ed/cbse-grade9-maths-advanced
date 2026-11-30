@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-005",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "cartesian-plane-ordered-pairs",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each point by where it lies on the coordinate plane."
+  },
+  "categories": [
+    {
+      "id": "on-x",
+      "label": {
+        "en": "On x-axis only"
+      }
+    },
+    {
+      "id": "on-y",
+      "label": {
+        "en": "On y-axis only"
+      }
+    },
+    {
+      "id": "off-both",
+      "label": {
+        "en": "Off both axes"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-8-0",
+      "text": {
+        "en": "$(8, 0)$"
+      },
+      "correctCategoryId": "on-x"
+    },
+    {
+      "id": "chip-0-5",
+      "text": {
+        "en": "$(0, 5)$"
+      },
+      "correctCategoryId": "on-y"
+    },
+    {
+      "id": "chip-6-4",
+      "text": {
+        "en": "$(6, 4)$"
+      },
+      "correctCategoryId": "off-both"
+    },
+    {
+      "id": "chip-2-0",
+      "text": {
+        "en": "$(2, 0)$"
+      },
+      "correctCategoryId": "on-x"
+    },
+    {
+      "id": "chip-0-9",
+      "text": {
+        "en": "$(0, 9)$"
+      },
+      "correctCategoryId": "on-y"
+    },
+    {
+      "id": "chip-3-7",
+      "text": {
+        "en": "$(3, 7)$"
+      },
+      "correctCategoryId": "off-both"
+    }
+  ],
+  "explanation": {
+    "en": "Points with $y = 0$, like $(8, 0)$ and $(2, 0)$, sit on the x-axis. Points with $x = 0$, like $(0, 5)$ and $(0, 9)$, sit on the y-axis. Points with both coordinates positive sit off both axes."
+  },
+  "hints": [
+    {
+      "en": "On the x-axis, the y-coordinate is always $0$. On the y-axis, the x-coordinate is always $0$."
+    },
+    {
+      "en": "If neither coordinate is $0$, the point does not lie on either axis."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "axes",
+    "ordered-pair"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

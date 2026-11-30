@@ -1,0 +1,15 @@
+{
+  "id": "blk-l02-s10b",
+  "type": "mini-game@1",
+  "src": "simulations/L02/StopAntGame.js",
+  "objective": {
+    "en": "Choose the common ratio r so that the ant gets closer and closer to the flag."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

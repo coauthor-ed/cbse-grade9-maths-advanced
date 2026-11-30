@@ -1,0 +1,114 @@
+{
+  "_comment": "2-mark descriptive item on why m + n overcounts when groups overlap and the disjoint condition.",
+  "id": "q-bank-008",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fpc-and-or-rules",
+  "estimatedTimeSec": 120,
+  "mode": "full-answer",
+  "tags": [
+    "addition-rule",
+    "disjoint",
+    "mutually-exclusive"
+  ],
+  "prompt": {
+    "en": "Explain why the addition rule $m + n$ overcounts when two choice groups overlap. Use a brief example of students in two school clubs. State when $m + n$ holds."
+  },
+  "rubric": [
+    {
+      "id": "overlap-overcounts",
+      "label": {
+        "en": "Shared items or students in both clubs are counted twice when adding $m + n$"
+      },
+      "level1": {
+        "en": "What happens to a student who is in both clubs when you add the two club sizes?"
+      },
+      "clue": {
+        "en": "A student belonging to both clubs appears in both lists, so adding $m + n$ counts that student twice instead of once."
+      },
+      "level2Template": {
+        "en": "Adding $m + n$ overcounts when groups overlap because ___."
+      },
+      "accepted": [
+        "students who belong to both clubs are counted twice, once in each group",
+        "items in both groups are counted twice in the sum",
+        "anyone in both clubs gets counted in both m and n",
+        "shared members are included in both club counts so the sum counts them twice"
+      ]
+    },
+    {
+      "id": "disjoint-condition",
+      "label": {
+        "en": "The addition rule $m + n$ holds only when the two groups are disjoint (mutually exclusive)"
+      },
+      "level1": {
+        "en": "What must be true about the two choice sets so that no item is counted twice?"
+      },
+      "clue": {
+        "en": "No choice may appear in both groups—the two sets must be disjoint, or mutually exclusive."
+      },
+      "level2Template": {
+        "en": "The addition rule $m + n$ gives the exact count only when the two groups are ___."
+      },
+      "accepted": [
+        "disjoint or mutually exclusive, with nothing in common",
+        "mutually exclusive with no overlap between them",
+        "disjoint sets sharing no member",
+        "non-overlapping so no option belongs to both groups"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Club example"
+      },
+      "text": {
+        "en": "Suppose 6 students are in a music club, 5 are in a drama club, and 2 belong to both clubs."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Why adding overcounts"
+      },
+      "text": {
+        "en": "Adding $6 + 5 = 11$ overcounts because ___."
+      },
+      "rubricId": "overlap-overcounts"
+    },
+    {
+      "eyebrow": {
+        "en": "Condition for the rule"
+      },
+      "text": {
+        "en": "The addition rule $m + n$ holds only when the two groups are ___."
+      },
+      "rubricId": "disjoint-condition"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Trace what happens to a student whose name is on both club lists when you add the two totals."
+    },
+    {
+      "en": "Name the property two groups must have so no item is in both."
+    }
+  ],
+  "explanation": {
+    "en": "If students belong to both clubs, adding $m + n$ counts those shared students twice. The addition rule $m + n$ holds only when the two groups are disjoint (mutually exclusive)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

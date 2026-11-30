@@ -1,0 +1,63 @@
+{
+  "id": "q-l03-s04",
+  "type": "fill-blank@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "template": {
+    "en": "In exponential form, $\\log_5 625=4$ says $5^x=625$, where the power $x$ is {a}."
+  },
+  "blanks": [
+    {
+      "id": "a",
+      "expected": [
+        "4"
+      ],
+      "options": [
+        {
+          "value": "3",
+          "label": {
+            "en": "3"
+          }
+        },
+        {
+          "value": "4",
+          "label": {
+            "en": "4"
+          }
+        },
+        {
+          "value": "5",
+          "label": {
+            "en": "5"
+          }
+        },
+        {
+          "value": "625",
+          "label": {
+            "en": "625"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_5 625=4$ says that 625 sits at step 4 of the times-5 ruler: four steps of $\\times5$ from 1. So $5^4=625$. Check: $5\\times5\\times5\\times5=625$."
+  },
+  "hints": [
+    {
+      "en": "In the logarithmic form the value of the log is the power. It becomes the power of the base."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "exponential-form",
+    "base-5"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

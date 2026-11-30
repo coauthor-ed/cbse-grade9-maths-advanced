@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s09",
+  "type": "mini-game@1",
+  "src": "simulations/L03/FunctionCheckGame.js",
+  "objective": {
+    "en": "Get all six relations right: tap Function, or tap the element of A that breaks it."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:56.424Z",
+    "reviewedBy": "review-bar"
+  }
+}

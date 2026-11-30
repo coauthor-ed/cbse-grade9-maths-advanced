@@ -1,0 +1,150 @@
+{
+  "_comment": "Ex 5.4 Q6 in two slots: 5C3 = 10 in all, 2C1 x 3C2 = 6 with 1 man and 2 women.",
+  "id": "q-l06-c05",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "combination",
+    "committee",
+    "two-groups"
+  ],
+  "stem": {
+    "en": "A committee of 3 is chosen from 2 men and 3 women. How many committees are possible in all? How many of them have 1 man and 2 women?"
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "plan": {
+    "beltId": "counting",
+    "need": "select",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Two counts"
+      },
+      "slots": [
+        {
+          "id": "all",
+          "label": "\\text{all}",
+          "answer": "10"
+        },
+        {
+          "id": "mix",
+          "label": "\\text{1 man, 2 women}",
+          "answer": "6"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "all",
+          "value": "60",
+          "mistakeId": "order-matters-confused",
+          "why": {
+            "en": "That counts the three in order. A committee has no order."
+          }
+        },
+        {
+          "slot": "all",
+          "value": "20",
+          "mistakeId": "divide-r-not-factorial",
+          "why": {
+            "en": "Three people have $3! = 6$ orders, so divide by 6, not 3."
+          }
+        },
+        {
+          "slot": "mix",
+          "value": "5",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "The man and the women are both chosen, so multiply the two counts."
+          }
+        },
+        {
+          "slot": "mix",
+          "value": "12",
+          "mistakeId": "order-matters-confused",
+          "why": {
+            "en": "The two women have no order between them."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "all",
+          "strategy": {
+            "en": "Forget who is a man or a woman, and select 3 of the 5."
+          }
+        },
+        {
+          "slot": "all",
+          "strategy": {
+            "en": "Choosing 3 to take is choosing 2 to leave."
+          }
+        },
+        {
+          "slot": "mix",
+          "strategy": {
+            "en": "Choose the man and choose the women, as two steps."
+          }
+        },
+        {
+          "slot": "mix",
+          "strategy": {
+            "en": "Both steps happen. Which rule joins them?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "In all there are ${}^{5}C_{3} = 10$ committees. With 1 man and 2 women there are ${}^{2}C_{1} \\times {}^{3}C_{2} = 2 \\times 3 = 6$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

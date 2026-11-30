@@ -1,0 +1,25 @@
+{
+  "id": "q-sets-070",
+  "type": "assertion-reason@1",
+  "difficulty": "olympiad",
+  "topicId": "set-definition",
+  "assertion": { "en": "If $A \\cup B = A \\cap B$, then $A = B$." },
+  "reason": { "en": "For any two sets, $A \\cap B$ never has more members than $A \\cup B$." },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": { "en": "The Reason only compares sizes. Equal sets need the same members, and a size fact cannot show that." },
+    "c": { "en": "The Reason is true: every member of $A \\cap B$ is also in $A \\cup B$." },
+    "d": { "en": "The Assertion is true. Take any $x$ in A: it is in $A \\cup B$, so in $A \\cap B$, so in B. The same works from B to A." }
+  },
+  "explanation": { "en": "Assertion: take any $x \\in A$. Then $x \\in A \\cup B$. Since $A \\cup B = A \\cap B$, also $x \\in A \\cap B$, so $x \\in B$. In the same way every member of B is in A. So A and B have the same members, and $A = B$. The Assertion is true. The Reason is also true, but it only compares the number of members. The proof needs the member-by-member argument, so the Reason does not explain the Assertion." },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-sets-070.json" } ]
+  },
+  "hints": [
+    { "en": "Follow one member $x$ of A through the equation $A \\cup B = A \\cap B$." },
+    { "en": "Then ask: does the Reason, which is about sizes, give that argument?" }
+  ],
+  "estimatedTimeSec": 150,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

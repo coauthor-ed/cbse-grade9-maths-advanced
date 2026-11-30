@@ -1,0 +1,127 @@
+{
+  "id": "q-l07-s02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "The line $kx+3y-12=0$ cuts the x-axis at $x=\\frac{12}{k}$ and the y-axis at $y=4$. With the axes it makes a right-angled triangle of area 12 square units. The legs are the lengths $\\left|\\frac{12}{k}\\right|$ and 4, so the first line is the area. Find $k$, then all possible slopes of the line."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "k"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find $k$"
+      },
+      "start": "\\frac{1}{2}\\times\\left|\\frac{12}{k}\\right|\\times4=12",
+      "goal": {
+        "latex": "k=2\\text{ or }k=-2"
+      },
+      "modelSolution": [
+        "\\frac{24}{\\left|k\\right|}=12",
+        "\\left|k\\right|=2",
+        "k=2\\text{ or }k=-2"
+      ],
+      "milestones": [
+        "\\left|k\\right|=2"
+      ],
+      "mistakes": [
+        {
+          "latex": "k=2",
+          "why": {
+            "en": "The area uses lengths, so $|k|=2$: $k=-2$ fits as well. Then the triangle sits on the other side of the y-axis."
+          }
+        },
+        {
+          "latex": "\\frac{48}{\\left|k\\right|}=12",
+          "why": {
+            "en": "The half is missing. The area of a triangle is $\\frac{1}{2}\\times$ base $\\times$ height."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Multiply out the numbers: $\\frac{1}{2}\\times12\\times4$."
+          },
+          "template": "\\frac{\\placeholder{}}{\\left|k\\right|}=12"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Multiply both sides by $|k|$, then divide by 12."
+          },
+          "template": "\\left|k\\right|=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Two numbers have this size, one positive and one negative. Write both, joined by or."
+          },
+          "template": "k=\\placeholder{}\\text{ or }k=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 5
+    },
+    {
+      "id": "p2",
+      "shape": "solution-set",
+      "label": {
+        "en": "All possible slopes $m$"
+      },
+      "answer": [
+        "-\\frac{2}{3}",
+        "\\frac{2}{3}"
+      ],
+      "mistakes": [
+        {
+          "value": "-\\frac{3}{2}",
+          "why": {
+            "en": "This is $-\\frac{B}{A}$, upside down. The slope is $m=-\\frac{A}{B}=-\\frac{k}{3}$."
+          }
+        },
+        {
+          "value": "\\frac{3}{2}",
+          "why": {
+            "en": "This is upside down. The slope is $m=-\\frac{A}{B}=-\\frac{k}{3}$, so the run part is $B=3$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "In $Ax+By+C=0$ the slope is $-\\frac{A}{B}$. Here $A=k$ and $B=3$."
+          }
+        },
+        {
+          "strategy": {
+            "en": "Put each value of $k$ into $-\\frac{k}{3}$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Put $y=0$: $x=\\frac{12}{k}$. Put $x=0$: $y=4$. The area is $\\frac{1}{2}\\times\\left|\\frac{12}{k}\\right|\\times4=\\frac{24}{|k|}=12$, so $|k|=2$ and $k=2$ or $k=-2$. The slope is $-\\frac{k}{3}$: $-\\frac{2}{3}$ when $k=2$, and $\\frac{2}{3}$ when $k=-2$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "intercepts",
+    "area",
+    "challenge"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

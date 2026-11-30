@@ -1,0 +1,15 @@
+{
+  "_comment": "Worked example: 5C2 = 5P2 / 2! = 10, then checked by listing the ten pairs.",
+  "id": "blk-l06-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-s03.md",
+  "simulation": {
+    "src": "simulations/L06/PairDutyScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

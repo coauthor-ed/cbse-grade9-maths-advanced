@@ -1,0 +1,26 @@
+{
+  "id": "q-sets-010",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "topicId": "set-operations",
+  "stem": { "en": "Sort each pair of sets. Are the two sets disjoint, or do they share a member?" },
+  "categories": [
+    { "id": "disjoint", "label": { "en": "Disjoint" }, "tone": 1 },
+    { "id": "share", "label": { "en": "Share a member" }, "tone": 2 }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "{1, 3} and {2, 4}" }, "correctCategoryId": "disjoint" },
+    { "id": "chip-2", "text": { "en": "{2, 5} and {5, 7}" }, "correctCategoryId": "share" },
+    { "id": "chip-3", "text": { "en": "Odds and evens" }, "correctCategoryId": "disjoint" },
+    { "id": "chip-4", "text": { "en": "Primes and evens" }, "correctCategoryId": "share" },
+    { "id": "chip-5", "text": { "en": "{a, b} and {c, d}" }, "correctCategoryId": "disjoint" },
+    { "id": "chip-6", "text": { "en": "Factors of 6, 9" }, "correctCategoryId": "share" }
+  ],
+  "explanation": { "en": "Disjoint sets have no member in common. {1, 3} and {2, 4}, the odd and even numbers, and {a, b} and {c, d} share nothing. {2, 5} and {5, 7} share 5. The primes and the even numbers share 2. The factors of 6 and of 9 share 1 and 3." },
+  "hints": [
+    { "en": "Look for one member that is in both sets." },
+    { "en": "Is 2 a prime? Is 1 a factor of every number?" }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

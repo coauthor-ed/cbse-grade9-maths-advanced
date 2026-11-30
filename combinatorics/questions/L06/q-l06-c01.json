@@ -1,0 +1,46 @@
+{
+  "_comment": "Ex 20: 9C6 = 9C3 = 84, choosing is leaving. No plan: the belt collapses on numeric-value (QUEUE, Q-135 pilot); saved in M/scratch/plan-c01-c04.json.",
+  "id": "q-l06-c01",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "combination",
+    "choose-or-leave"
+  ],
+  "stem": {
+    "en": "In an examination, a student must answer any 6 of 9 questions. In how many ways can the student make the selection?"
+  },
+  "expectedValue": 84,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 60480,
+      "feedback": {
+        "en": "That counts the orders of picking. The same six questions make one selection."
+      }
+    },
+    {
+      "value": 504,
+      "feedback": {
+        "en": "You counted the 3 questions left out in order. Their order does not matter, so divide by $3!$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Which is shorter to count, the questions answered or the questions left out?"
+    },
+    {
+      "en": "Choose the questions to leave out. Remember that their order does not matter."
+    }
+  ],
+  "explanation": {
+    "en": "Choosing 6 to answer is choosing 3 to leave, so ${}^{9}C_{6} = {}^{9}C_{3} = \\frac{9 \\times 8 \\times 7}{3!} = 84$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

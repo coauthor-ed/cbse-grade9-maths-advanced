@@ -1,0 +1,26 @@
+{
+  "id": "q-sets-062",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "topicId": "set-rules",
+  "stem": { "en": "Are the two sets in each pair equal for every A and B, or not always?" },
+  "categories": [
+    { "id": "always", "label": { "en": "Always equal" }, "tone": 1 },
+    { "id": "not-always", "label": { "en": "Not always" }, "tone": 2 }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "$A \\cap B$ and $B \\cap A$" }, "correctCategoryId": "always" },
+    { "id": "chip-2", "text": { "en": "$(A')'$ and $A$" }, "correctCategoryId": "always" },
+    { "id": "chip-3", "text": { "en": "$A - B$ and $A - (A \\cap B)$" }, "correctCategoryId": "always" },
+    { "id": "chip-4", "text": { "en": "$A \\cup B$ and $A - B$" }, "correctCategoryId": "not-always" },
+    { "id": "chip-5", "text": { "en": "$(A \\cup B) - B$ and $A$" }, "correctCategoryId": "not-always" },
+    { "id": "chip-6", "text": { "en": "$A \\cap (A \\cup B)$ and $A$" }, "correctCategoryId": "always" }
+  ],
+  "explanation": { "en": "Check the four kinds of member: in both, in A only, in B only, in neither. Order does not matter for $\\cap$. The complement of $A'$ is A again. $A - B$ and $A - (A \\cap B)$ both keep exactly the members in A only. $A \\cap (A \\cup B)$ keeps every member of A. But a member in B only is in $A \\cup B$ and not in $A - B$. And a member in both A and B is in A but not in $(A \\cup B) - B$." },
+  "hints": [
+    { "en": "For each pair, test the four kinds of member: in both, A only, B only, neither." },
+    { "en": "One kind of member that lands in one set and not the other means 'not always'." }
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

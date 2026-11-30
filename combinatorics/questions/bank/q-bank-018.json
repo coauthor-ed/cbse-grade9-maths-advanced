@@ -1,0 +1,51 @@
+{
+  "_comment": "Evaluate 7! directly as a whole number: 7 x 6! = 5040.",
+  "id": "q-bank-018",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorials-and-simplification",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "factorial"
+  ],
+  "stem": {
+    "en": "Evaluate $7!$ as a whole number."
+  },
+  "expectedValue": 5040,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 720,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "That is $6!$. Multiply $720$ by $7$ to get $7!$."
+      }
+    },
+    {
+      "value": 28,
+      "mistakeId": "add-for-multiply",
+      "feedback": {
+        "en": "That adds $7 + 6 + 5 + 4 + 3 + 2 + 1$. A factorial multiplies."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Write $7!$ as the product of all whole numbers from $7$ down to $1$."
+    },
+    {
+      "en": "You know $6! = 720$, so multiply $720$ by $7$."
+    }
+  ],
+  "explanation": {
+    "en": "By definition, $7! = 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 5040$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

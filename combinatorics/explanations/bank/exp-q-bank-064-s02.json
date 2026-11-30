@@ -1,0 +1,12 @@
+{
+  "_comment": "Step 2 of q-bank-064 worked solution: remove committees with both.",
+  "id": "exp-q-bank-064-s02",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-064-s02.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T00:00:00.000Z",
+    "reviewedBy": "P-136 auto-approve (D71)"
+  }
+}

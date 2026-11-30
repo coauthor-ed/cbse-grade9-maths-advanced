@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-062",
+  "type": "assertion-reason@1",
+  "difficulty": "olympiad",
+  "topicId": "power-rule-and-change-of-base",
+  "bloomLevel": "evaluate",
+  "assertion": {
+    "en": "$\\log_3 4 \\times \\log_4 5 \\times \\log_5 6 \\times \\dots \\times \\log_{80} 81 = 4$. (Each base is the number inside the log before it.)"
+  },
+  "reason": {
+    "en": "The rule $\\log_a b \\times \\log_b c = \\log_a c$ holds only when $a$, $b$ and $c$ are all powers of the same number."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "The Reason is false. The rule works for any allowed bases, for example $\\log_2 3 \\times \\log_3 5 = \\log_2 5$, and $2$, $3$, $5$ are not powers of one number."
+    },
+    "b": {
+      "en": "The Reason is false, not just unhelpful. Change of base gives $\\log_a b \\times \\log_b c = \\frac{\\log b}{\\log a} \\times \\frac{\\log c}{\\log b} = \\log_a c$ for any allowed $a$, $b$, $c$."
+    },
+    "d": {
+      "en": "The Assertion is true. Write each factor with common logs: the product is $\\frac{\\log 4}{\\log 3} \\times \\frac{\\log 5}{\\log 4} \\times \\dots \\times \\frac{\\log 81}{\\log 80} = \\frac{\\log 81}{\\log 3} = \\log_3 81 = 4$."
+    }
+  },
+  "explanation": {
+    "en": "By change of base, $\\log_3 4 = \\frac{\\log 4}{\\log 3}$, $\\log_4 5 = \\frac{\\log 5}{\\log 4}$, and so on up to $\\log_{80} 81 = \\frac{\\log 81}{\\log 80}$. In the product, each top cancels the next bottom. Only $\\frac{\\log 81}{\\log 3} = \\log_3 81 = 4$ is left, so the Assertion is true. The Reason is false: the same steps show $\\log_a b \\times \\log_b c = \\log_a c$ for any allowed bases, whether or not they are powers of one number. Most factors here, like $\\log_3 4$, are not whole numbers, yet the product is $4$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-062-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-062-s02.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Change every factor to common logs: $\\log_a b = \\frac{\\log b}{\\log a}$."
+    },
+    {
+      "en": "Write the product as one long multiplication of fractions. What cancels?"
+    }
+  ],
+  "tags": [
+    "change-of-base",
+    "chain-of-logs",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

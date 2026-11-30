@@ -1,0 +1,15 @@
+{
+  "id": "blk-l01-s08",
+  "type": "mini-game@1",
+  "src": "simulations/L01/ProductBuildGame.js",
+  "objective": {
+    "en": "Build A × B in two rounds, then pick the pairs that meet the rule in two more."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:46.541Z",
+    "reviewedBy": "review-bar"
+  }
+}

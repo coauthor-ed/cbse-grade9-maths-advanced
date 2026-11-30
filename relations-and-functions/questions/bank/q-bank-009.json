@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-009",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "ordered-pairs-cartesian-product",
+  "practice": "test",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Two finite sets $A$ and $B$ have $n(A) = 6$, $n(B) = 5$, and $n(A \\cap B) = 3$. Find $n((A \\times B) \\cup (B \\times A))$."
+  },
+  "expectedValue": 51,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 60,
+      "feedback": {
+        "en": "You added $30 + 30$ without removing the shared pairs. Pairs with both elements in $A \\cap B$ appear in both products."
+      }
+    },
+    {
+      "value": 57,
+      "feedback": {
+        "en": "You subtracted $3$ instead of $3 \\times 3 = 9$. The overlap $(A \\cap B) \\times (A \\cap B)$ has $3^2 = 9$ pairs."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Count $n(A \\times B)$ and $n(B \\times A)$, then find how many ordered pairs are counted in both."
+    },
+    {
+      "en": "A pair $(x, y)$ lies in both $A \\times B$ and $B \\times A$ precisely when $x \\in A \\cap B$ and $y \\in A \\cap B$."
+    }
+  ],
+  "explanation": {
+    "en": "Both $A \\times B$ and $B \\times A$ have $6 \\times 5 = 30$ pairs. Their intersection is $(A \\cap B) \\times (A \\cap B)$, which has $3 \\times 3 = 9$ pairs, so the union has $30 + 30 - 9 = 51$ pairs."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-009-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-009-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-009-03.json"
+      }
+    ]
+  },
+  "tags": [
+    "cartesian-product",
+    "counting",
+    "inclusion-exclusion"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

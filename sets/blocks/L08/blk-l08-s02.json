@@ -1,0 +1,21 @@
+{
+  "id": "blk-l08-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L08/blk-l08-s02.md",
+  "mathColors": {
+    "X": "var(--sim-series-1-ink)",
+    "Y": "var(--sim-series-4-ink)",
+    "A": "var(--sim-series-1-ink)",
+    "B": "var(--sim-series-4-ink)"
+  },
+  "simulation": {
+    "src": "simulations/L08/NestedRingsScene-subset.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

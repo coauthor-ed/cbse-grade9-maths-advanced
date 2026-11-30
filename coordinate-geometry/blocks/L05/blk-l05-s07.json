@@ -1,0 +1,14 @@
+{
+  "id": "blk-l05-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L05/SquareRoomGame.js",
+  "objective": {
+    "en": "Draw the line each round asks for through the given point: parallel or perpendicular to the line shown."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

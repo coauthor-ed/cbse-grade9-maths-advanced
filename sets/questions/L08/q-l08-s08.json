@@ -1,0 +1,72 @@
+{
+  "id": "q-l08-s08",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A = {1, 5, 9} and B = {1, 2, 4, 5, 7, 9}. What is A - B?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{2, 4, 7}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is B - A. The difference A - B starts from A."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{1, 5, 9}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is A itself. B holds 1, 5 and 9, so all three are removed."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "∅, the empty set"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: A is a subset of B, so B removes every member of A and nothing is left."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{0}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "{0} holds the number 0, which is not in A. A set with nothing left in it is ∅."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A is a subset of B, so every member of A is also in B. A - B keeps the members of A that are not in B, and there are none: A - B = ∅."
+  },
+  "hints": [
+    {
+      "en": "Start from A, and cross out each member that is also in B."
+    }
+  ],
+  "tags": [
+    "sets",
+    "difference",
+    "subset",
+    "empty-set"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

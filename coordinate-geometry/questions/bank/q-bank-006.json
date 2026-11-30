@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-006",
+  "type": "plot-function@1",
+  "difficulty": "easy",
+  "topicId": "cartesian-plane-ordered-pairs",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Plot these three points on the coordinate plane: $(1, 5)$, $(5, 1)$, and $(6, 0)$."
+  },
+  "targetFunction": "6 - x",
+  "xLabel": "x",
+  "yLabel": "y",
+  "xDomain": [
+    0,
+    7
+  ],
+  "yDomain": [
+    0,
+    7
+  ],
+  "minPoints": 3,
+  "maxPoints": 3,
+  "tolerance": 0.5,
+  "snapStep": 1,
+  "connectPoints": false,
+  "explanation": {
+    "en": "Start at the origin $(0, 0)$. Move $1$ right and $5$ up for $(1, 5)$, $5$ right and $1$ up for $(5, 1)$, and $6$ right along the x-axis for $(6, 0)$."
+  },
+  "hints": [
+    {
+      "en": "Count the first number to the right along the x-axis, then count the second number up."
+    },
+    {
+      "en": "For $(6, 0)$, stay on the x-axis because the y-coordinate is $0$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "plotting-points",
+    "ordered-pair"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "q-l06-s03b",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $\\log 2+2\\log 7$ as a single log $\\log x$, and find $x$. (Log alone means base 10.) Write one move on each line."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Write the working"
+      },
+      "start": "\\log 2+2\\log 7=\\log x",
+      "goal": {
+        "latex": "x=98"
+      },
+      "modelSolution": [
+        "\\log 2+\\log 7^2=\\log x",
+        "\\log 2+\\log 49=\\log x",
+        "\\log 98=\\log x",
+        "x=98"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log 2+\\log 14=\\log x",
+          "why": {
+            "en": "$2\\log 7=\\log 7^2=\\log 49$, not $\\log(2\\times7)$."
+          }
+        },
+        {
+          "latex": "x=28",
+          "why": {
+            "en": "Only the 7 is squared: $2\\log 7=\\log 49$, so $2\\times49=98$."
+          }
+        },
+        {
+          "latex": "x=51",
+          "why": {
+            "en": "Adding logs multiplies the numbers inside: $2\\times49=98$, not $2+49$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Move the coefficient 2 up into a power of 7."
+          },
+          "template": "\\log 2+\\log 7^{\\placeholder{}}=\\log x"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Work out $7^2$."
+          },
+          "template": "\\log 2+\\log\\placeholder{}=\\log x"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Adding logs multiplies the numbers inside."
+          },
+          "template": "\\log\\placeholder{}=\\log x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "The same step on the same ruler is the same number."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "$2\\log 7=\\log 7^2=\\log 49$, so $\\log 2+\\log 49=\\log 98$, and $x=98$."
+  },
+  "tags": [
+    "single-log",
+    "power-rule",
+    "coefficient",
+    "common-logarithm"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

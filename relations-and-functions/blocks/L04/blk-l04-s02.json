@@ -1,0 +1,40 @@
+{
+  "id": "blk-l04-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L04/blk-l04-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "No two points lie one above the other",
+      "feedback": "Yes. Two points one above the other have the same first element, so that element would have two images."
+    },
+    {
+      "id": "b",
+      "text": "No two points lie at the same height",
+      "feedback": "Two points at the same height share an image. In a function, two elements may share an image."
+    },
+    {
+      "id": "c",
+      "text": "The points always rise from left to right",
+      "feedback": "A function may go down as well as up. What matters is the images of each first element."
+    },
+    {
+      "id": "d",
+      "text": "All the points lie on a straight line",
+      "feedback": "Many functions have curved graphs. What matters is the images of each first element."
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L04/GraphPairsSetupScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:00.870Z",
+    "reviewedBy": "review-bar"
+  }
+}

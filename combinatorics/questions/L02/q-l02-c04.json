@@ -1,0 +1,52 @@
+{
+  "_comment": "Ex 5.1 Q4: thousands fixed at 2, so 1 x 5 x 4 x 3 = 60.",
+  "id": "q-l02-c04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "restricted-first",
+    "without-repetition"
+  ],
+  "stem": {
+    "en": "How many numbers between 2000 and 3000 can be made from the digits 2, 3, 4, 5, 6 and 7 without repetition?"
+  },
+  "expectedValue": 60,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 360,
+      "feedback": {
+        "en": "That counts every 4-digit number from these digits. Between 2000 and 3000 the first digit is fixed."
+      }
+    },
+    {
+      "value": 216,
+      "feedback": {
+        "en": "That allows repeats. A used digit cannot come again."
+      }
+    },
+    {
+      "value": 20,
+      "feedback": {
+        "en": "That fills only two more places. After the thousands place there are three places to fill."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Which place is restricted, and to what?"
+    },
+    {
+      "en": "After filling it, how many digits are left?"
+    }
+  ],
+  "explanation": {
+    "en": "The thousands place has only 2, so it has 1 option. The others have 5, 4 and 3, so there are $1 \\times 5 \\times 4 \\times 3 = 60$ numbers."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

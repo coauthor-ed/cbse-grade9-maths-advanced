@@ -1,0 +1,93 @@
+{
+  "id": "q-l07-s05b",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The first two lines are worked for you; carry on. Find every value of $x$ for which $(\\log_3 x)^2-4\\log_3 x+3=0$. Keep the log in every line until you undo it."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Finish the working"
+      },
+      "start": "(\\log_3 x)^2-4\\log_3 x+3=0",
+      "goal": {
+        "latex": "x=3 \\lor x=27"
+      },
+      "prefill": 2,
+      "modelSolution": [
+        "(\\log_3 x-1)(\\log_3 x-3)=0",
+        "\\log_3 x=1 \\lor \\log_3 x=3",
+        "x=3^{1} \\lor x=3^{3}",
+        "x=3 \\lor x=27"
+      ],
+      "mistakes": [
+        {
+          "latex": "x=1 \\lor x=3",
+          "why": {
+            "en": "These are the values of $\\log_3 x$, not of $x$. Undo each log with a power: $x=3^1$ or $x=3^3$."
+          }
+        },
+        {
+          "latex": "x=3 \\lor x=9",
+          "why": {
+            "en": "$\\log_3 x=3$ means $x=3^3=27$, not $3\\times3$."
+          }
+        },
+        {
+          "latex": "x=1 \\lor x=27",
+          "why": {
+            "en": "$\\log_3 x=1$ means $x=3^1=3$. The base is 3 and the 1 is the power."
+          }
+        },
+        {
+          "latex": "x=3",
+          "why": {
+            "en": "At $x=27$, $\\log_3 27=3$, and $9-12+3=0$, so $x=27$ is a root too."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Undo each log with a power: $\\log_3 x=k$ means $x=3^k$."
+          },
+          "template": "x=3^{\\placeholder{}} \\lor x=3^{\\placeholder{}}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Work out each power. Then check that both values of $x$ are positive."
+          },
+          "template": "x=\\placeholder{} \\lor x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "Treat $\\log_3 x$ as one number: $(\\log_3 x-1)(\\log_3 x-3)=0$, so $\\log_3 x=1$ or $\\log_3 x=3$. Undo each log with a power: $x=3^1=3$ or $x=3^3=27$. Both are positive, so both roots stand."
+  },
+  "tags": [
+    "log-equation",
+    "log-as-one-number",
+    "faded-example",
+    "base-3"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

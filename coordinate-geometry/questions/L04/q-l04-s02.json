@@ -1,0 +1,74 @@
+{
+  "id": "q-l04-s02",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Two lines pass through the origin $O$. Line P makes an angle of $30^\\circ$ with the positive x-axis, and line Q makes an angle of $60^\\circ$. Both angles are between $0^\\circ$ and $90^\\circ$. Which line has the bigger slope?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Line P, because its angle with the x-axis is smaller"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A smaller angle keeps the line closer to the x-axis, so it rises less for each unit across."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Both the same, because both lines pass through O"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Passing through $O$ fixes where a line starts, not how steep it is. The angles differ."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Line Q, because its angle with the x-axis is bigger"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Between $0^\\circ$ and $90^\\circ$, a bigger angle gives a bigger slope."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Cannot tell, because no rise or run is given"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The angle already fixes the rise for each unit of run, so the angles decide it."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The angle of inclination is measured from the positive x-axis. Between $0^\\circ$ and $90^\\circ$, a bigger angle means the line rises more for each unit across, so its slope is bigger. Line Q, at $60^\\circ$, has the bigger slope."
+  },
+  "hints": [
+    {
+      "en": "Picture both lines leaving $O$. Go 1 unit across. Which line is higher there?"
+    },
+    {
+      "en": "For the same run, the line with the bigger rise has the bigger slope."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "angle-of-inclination"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

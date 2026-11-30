@@ -1,0 +1,16 @@
+{
+  "_comment": "Explain slide for s01's deferred verdict: order matters (ABC and BCA are two seatings), then the permutation count 10 x 9 x 8 = 720.",
+  "id": "blk-l05-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s02.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L05/SeatingOrderScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

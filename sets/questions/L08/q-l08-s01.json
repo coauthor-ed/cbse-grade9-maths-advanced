@@ -1,0 +1,74 @@
+{
+  "id": "q-l08-s01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A playlist is saved as {Monsoon, Ember}. You make it again, picking Ember first and Monsoon second. Is this a new playlist?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Yes, and it replaces the old one, because the order saved last is what counts."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Order is not part of a set, so the order saved last changes nothing."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No, it is the same playlist, because the order of the songs does not matter."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. A playlist is a set, so {Monsoon, Ember} and {Ember, Monsoon} are one playlist, not two."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Yes, because the songs were picked in a different order."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Order is the one thing a set forgets. Both playlists hold the same two songs."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Yes, because picking the songs again adds them to the list a second time."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A song is in a playlist once or not at all, so nothing is added twice."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A playlist is a set: it keeps its members and forgets their order, so two lists that differ only in order are the same playlist."
+  },
+  "hints": [
+    {
+      "en": "List the two songs in each playlist."
+    },
+    {
+      "en": "Ask whether the two playlists hold different members, not whether they were built differently."
+    }
+  ],
+  "tags": [
+    "sets",
+    "roster",
+    "playlist"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

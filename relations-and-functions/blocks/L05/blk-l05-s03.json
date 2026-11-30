@@ -1,0 +1,16 @@
+{
+  "id": "blk-l05-s03",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s03.md",
+  "poeRole": "observe",
+  "simulation": {
+    "src": "simulations/L05/CubeGraphScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:05.542Z",
+    "reviewedBy": "review-bar"
+  }
+}

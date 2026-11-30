@@ -1,0 +1,353 @@
+{
+  "id": "q-bank-030",
+  "type": "math-workspace@1",
+  "_comment": "Hard two-part step-chain item: find x from slope PQ = -2/3 and y from slope QR = -2/3 for collinear P, Q, R.",
+  "difficulty": "hard",
+  "topicId": "slope-of-a-line",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Three stations $P(x, 9)$, $Q(1, 5)$, and $R(10, y)$ lie in a straight line on a coordinate map with slope $-\\frac{2}{3}$. Solve the two slope equations step by step to determine $x$ and $y$."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "x",
+    "y"
+  ],
+  "parts": [
+    {
+      "id": "a",
+      "shape": "step-chain",
+      "_comment": "Solve (5 - 9)/(1 - x) = -2/3 for x = -5.",
+      "label": {
+        "en": "(a) Slope from $P$ to $Q$: find $x$"
+      },
+      "start": "\\frac{5-9}{1-x}=-\\frac{2}{3}",
+      "goal": {
+        "latex": "x=-5"
+      },
+      "modelSolution": [
+        "\\frac{-4}{1-x}=-\\frac{2}{3}",
+        "-12=-2(1-x)",
+        "6=1-x",
+        "x=-5"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Simplify the rise $5 - 9$"
+            },
+            "result": "\\frac{-4}{1-x}=-\\frac{2}{3}",
+            "correct": true,
+            "why": {
+              "en": "Work out $5 - 9 = -4$ in the numerator first."
+            }
+          },
+          {
+            "label": {
+              "en": "Swap rise and run"
+            },
+            "result": "\\frac{1-x}{5-9}=-\\frac{2}{3}",
+            "correct": false,
+            "why": {
+              "en": "Slope is rise over run: $y_2 - y_1$ goes on top and $x_2 - x_1$ below."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Cross-multiply by $3(1 - x)$"
+            },
+            "result": "-12=-2(1-x)",
+            "correct": true,
+            "why": {
+              "en": "Multiplying both sides by $3(1 - x)$ gives $-4 \\times 3 = -2(1 - x)$."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply only the right side by $3$"
+            },
+            "result": "-4=-2(1-x)",
+            "correct": false,
+            "why": {
+              "en": "Clearing the denominators multiplies $-4$ by $3$ as well, giving $-12$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Divide both sides by $-2$"
+            },
+            "result": "6=1-x",
+            "correct": true,
+            "why": {
+              "en": "Dividing $-12$ by $-2$ gives $+6$."
+            }
+          },
+          {
+            "label": {
+              "en": "Keep a minus sign on $6$"
+            },
+            "result": "-6=1-x",
+            "correct": false,
+            "why": {
+              "en": "A negative divided by a negative is positive: $\\frac{-12}{-2} = 6$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Solve for $x$"
+            },
+            "result": "x=-5",
+            "correct": true,
+            "why": {
+              "en": "From $6 = 1 - x$, move $x$ to the left and $6$ to the right: $x = 1 - 6 = -5$."
+            }
+          },
+          {
+            "label": {
+              "en": "Move $1$ without changing sign"
+            },
+            "result": "x=7",
+            "correct": false,
+            "why": {
+              "en": "Moving $1$ across or rearranging $6 = 1 - x$ gives $x = 1 - 6 = -5$, not $7$."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "\\frac{1-x}{5-9}=-\\frac{2}{3}",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "This is run over rise. Slope is rise over run: $\\frac{5 - 9}{1 - x}$."
+          }
+        },
+        {
+          "latex": "-12=-2-2x",
+          "mistakeId": "distribute-minus",
+          "why": {
+            "en": "Multiplying $-2$ by $-x$ gives $+2x$: $-2(1 - x) = -2 + 2x$."
+          }
+        },
+        {
+          "latex": "2x=-14",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "From $-12 = -2 + 2x$, moving $-2$ across changes its sign to $+2$: $-12 + 2 = -10$, so $2x = -10$ and $x = -5$."
+          }
+        },
+        {
+          "latex": "x=7",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "From $6 = 1 - x$, rearranging gives $x = 1 - 6 = -5$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Work out $5 - 9$ in the numerator first."
+          },
+          "template": "\\frac{\\placeholder{}}{1-x}=-\\frac{2}{3}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Cross-multiply by $3(1 - x)$."
+          },
+          "template": "\\placeholder{}=-2(1-x)"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Divide both sides by $-2$."
+          },
+          "template": "\\placeholder{}=1-x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Isolate $x$: $x = 1 - 6$."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    },
+    {
+      "id": "b",
+      "shape": "step-chain",
+      "_comment": "Solve (y - 5)/(10 - 1) = -2/3 for y = -1.",
+      "label": {
+        "en": "(b) Slope from $Q$ to $R$: find $y$"
+      },
+      "start": "\\frac{y-5}{10-1}=-\\frac{2}{3}",
+      "goal": {
+        "latex": "y=-1"
+      },
+      "modelSolution": [
+        "\\frac{y-5}{9}=-\\frac{2}{3}",
+        "y-5=-6",
+        "y=-1"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Simplify the run $10 - 1$"
+            },
+            "result": "\\frac{y-5}{9}=-\\frac{2}{3}",
+            "correct": true,
+            "why": {
+              "en": "The run from $Q(1, 5)$ to $R(10, y)$ is $10 - 1 = 9$."
+            }
+          },
+          {
+            "label": {
+              "en": "Add $10$ and $1$"
+            },
+            "result": "\\frac{y-5}{11}=-\\frac{2}{3}",
+            "correct": false,
+            "why": {
+              "en": "The run is $x_2 - x_1 = 10 - 1 = 9$, not $10 + 1$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Multiply both sides by $9$"
+            },
+            "result": "y-5=-6",
+            "correct": true,
+            "why": {
+              "en": "Multiplying $-\\frac{2}{3}$ by $9$ gives $-6$."
+            }
+          },
+          {
+            "label": {
+              "en": "Drop the minus sign on the right"
+            },
+            "result": "y-5=6",
+            "correct": false,
+            "why": {
+              "en": "The slope is $-\\frac{2}{3}$, so $9 \\times (-\\frac{2}{3}) = -6$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Add $5$ to both sides"
+            },
+            "result": "y=-1",
+            "correct": true,
+            "why": {
+              "en": "Moving $-5$ to the right gives $y = -6 + 5 = -1$."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract $5$ instead of adding"
+            },
+            "result": "y=-11",
+            "correct": false,
+            "why": {
+              "en": "Moving $-5$ across the $=$ changes its sign to $+5$: $y = -6 + 5 = -1$."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "y-5=6",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Keep the minus sign from the slope: $9 \\times (-\\frac{2}{3}) = -6$."
+          }
+        },
+        {
+          "latex": "y=-11",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "Moving $-5$ across changes its sign to $+5$, so $y = -6 + 5 = -1$."
+          }
+        },
+        {
+          "latex": "y=1",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "From $y - 5 = -6$, adding $5$ to $-6$ gives $-1$, not $+1$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Work out the run $10 - 1$ in the denominator first."
+          },
+          "template": "\\frac{y-5}{\\placeholder{}}=-\\frac{2}{3}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Multiply both sides by $9$."
+          },
+          "template": "y-5=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Add $5$ to both sides."
+          },
+          "template": "y=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "(a) $\\frac{5 - 9}{1 - x} = -\\frac{2}{3}$ gives $-12 = -2(1 - x)$, so $6 = 1 - x$ and $x = -5$. (b) $\\frac{y - 5}{10 - 1} = -\\frac{2}{3}$ gives $y - 5 = -6$, so $y = -1$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-030-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-030-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-030-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "missing-coordinate",
+    "collinear"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

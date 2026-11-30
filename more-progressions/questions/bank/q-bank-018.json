@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-018",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "topicId": "sum-to-infinity",
+  "chapterId": "kemh1-ch8",
+  "practice": "test",
+  "stem": {
+    "en": "Midpoints of the sides of an equilateral triangle of side $12\\ \\text{cm}$ are joined, again and again. Find the total area of all the triangles."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$48\\sqrt{3}\\ \\text{cm}^2$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$72\\sqrt{3}\\ \\text{cm}^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Halving the side divides the area by $2^2 = 4$, not by $2$: the ratio of areas is $\\frac{1}{4}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$36\\sqrt{3}\\ \\text{cm}^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is only the outer triangle. The inner triangles still add area."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$12\\sqrt{3}\\ \\text{cm}^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That leaves out the outer triangle, which carries $\\frac{3}{4}$ of the total."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The outer area is $\\frac{\\sqrt{3}}{4} \\times 12^2 = 36\\sqrt{3}\\ \\text{cm}^2$. Joining midpoints halves each side, so every new area is $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$ of the one before: a GP with $a = 36\\sqrt{3}$ and $r = \\frac{1}{4}$. $S = \\frac{36\\sqrt{3}}{1 - \\frac{1}{4}} = 48\\sqrt{3}\\ \\text{cm}^2$."
+  },
+  "hints": [
+    {
+      "en": "Find the outer area first. Then see what fraction of area each new triangle has."
+    }
+  ],
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-018.json"
+      }
+    ]
+  },
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

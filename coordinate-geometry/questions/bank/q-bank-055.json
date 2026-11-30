@@ -1,0 +1,111 @@
+{
+  "id": "q-bank-055",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "slope-intercept-and-intercept-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which intercept-form equation matches the straight line shown on the coordinate grid?"
+  },
+  "graph": {
+    "points": [
+      {
+        "x": -5,
+        "y": 0,
+        "label": "(-5, 0)"
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "label": "(0, 3)"
+      }
+    ],
+    "functions": [
+      {
+        "expression": "0.6*x + 3",
+        "label": "line"
+      }
+    ],
+    "xDomain": [
+      -7,
+      3
+    ],
+    "yDomain": [
+      -2,
+      6
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "A straight line crossing the x-axis at (-5, 0) and the y-axis at (0, 3)."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\frac{x}{3} + \\frac{y}{-5} = 1$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This swaps the two intercepts. Put the x-intercept $-5$ under $x$ and the y-intercept $3$ under $y$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\frac{x}{5} + \\frac{y}{3} = 1$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The line crosses the x-axis on the negative side at $(-5, 0)$, so $a = -5$, not $+5$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\frac{x}{5} + \\frac{y}{-3} = 1$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The minus sign belongs with the x-intercept $-5$, whereas the y-intercept at $(0, 3)$ is positive."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\frac{x}{-5} + \\frac{y}{3} = 1$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Here $a = -5$ and $b = 3$, giving $\\frac{x}{-5} + \\frac{y}{3} = 1$."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "The line crosses the x-axis at $(-5, 0)$ and the y-axis at $(0, 3)$, so $a = -5$ and $b = 3$. Intercept form $\\frac{x}{a} + \\frac{y}{b} = 1$ gives $\\frac{x}{-5} + \\frac{y}{3} = 1$."
+  },
+  "hints": [
+    {
+      "en": "Read where the line crosses the x-axis for $a$ and the y-axis for $b$."
+    },
+    {
+      "en": "Keep the minus sign on $a = -5$ when substituting into $\\frac{x}{a} + \\frac{y}{b} = 1$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "intercept-form",
+    "graph"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

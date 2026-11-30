@@ -1,0 +1,1 @@
+Sort each solving step of a three-ring survey into the order it has to be done.

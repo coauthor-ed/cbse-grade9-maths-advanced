@@ -1,0 +1,113 @@
+{
+  "id": "q-l03-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$f$ is a function from $A = \\{1, 2, 3, 4\\}$ to the natural numbers $\\mathbb{N} = \\{1, 2, 3, \\dots\\}$, given by $f(x) = x^2 + 1$. Find the image of each element of $A$. Each slot takes one number."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "The image of each element"
+      },
+      "slots": [
+        {
+          "id": "f1",
+          "label": "f(1)",
+          "answer": "2",
+          "check": "equivalent"
+        },
+        {
+          "id": "f2",
+          "label": "f(2)",
+          "answer": "5",
+          "check": "equivalent"
+        },
+        {
+          "id": "f3",
+          "label": "f(3)",
+          "answer": "10",
+          "check": "equivalent"
+        },
+        {
+          "id": "f4",
+          "label": "f(4)",
+          "answer": "17",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "f3",
+          "value": "7",
+          "why": {
+            "en": "This is $2 \\times 3 + 1$. $x^2$ means $x \\times x$: $3^2=9$, then add 1."
+          }
+        },
+        {
+          "slot": "f4",
+          "value": "9",
+          "why": {
+            "en": "This is $2 \\times 4 + 1$. $x^2$ means $x \\times x$: $4^2=16$, then add 1."
+          }
+        },
+        {
+          "slot": "f3",
+          "value": "9",
+          "why": {
+            "en": "Good, $3^2=9$. Now add the 1: $f(3)=9+1=10$."
+          }
+        },
+        {
+          "slot": "f4",
+          "value": "16",
+          "why": {
+            "en": "Good, $4^2=16$. Now add the 1: $f(4)=16+1=17$."
+          }
+        },
+        {
+          "slot": "f2",
+          "value": "4",
+          "why": {
+            "en": "Good, $2^2=4$. Now add the 1: $f(2)=4+1=5$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Put the number in place of $x$, square it, then add 1."
+          }
+        },
+        {
+          "slot": "f3",
+          "strategy": {
+            "en": "For $f(3)$, put 3 in place of $x$."
+          },
+          "template": "(\\placeholder{})^2+1"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Put each element in place of $x$: $f(1)=1^2+1=2$, $f(2)=2^2+1=5$, $f(3)=3^2+1=10$ and $f(4)=4^2+1=17$. These four numbers are the images; together they make the range $\\{2, 5, 10, 17\\}$."
+  },
+  "tags": [
+    "functions",
+    "image",
+    "formula"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

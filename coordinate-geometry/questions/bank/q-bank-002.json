@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-002",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "cartesian-plane-ordered-pairs",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "Point $K$ has coordinates $(2, 9)$. What are the abscissa and ordinate of $K$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "abscissa $9$, ordinate $2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Abscissa and ordinate are swapped here. The first number is the abscissa, and the second is the ordinate."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "abscissa $2$, ordinate $0$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An ordinate of $0$ puts the point on the x-axis. Here the second coordinate is $9$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "abscissa $2$, ordinate $9$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. For $(2, 9)$, the abscissa is $2$ and the ordinate is $9$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "abscissa $0$, ordinate $9$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "An abscissa of $0$ puts the point on the y-axis. Here the first coordinate is $2$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "In an ordered pair $(x, y)$, the abscissa is x and the ordinate is y. For $K(2, 9)$, the abscissa is $2$ and the ordinate is $9$."
+  },
+  "hints": [
+    {
+      "en": "Abscissa means the x-coordinate, and ordinate means the y-coordinate."
+    },
+    {
+      "en": "In $(2, 9)$, x is written first and y second."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "abscissa",
+    "ordinate"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

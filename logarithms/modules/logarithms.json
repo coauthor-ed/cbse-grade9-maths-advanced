@@ -1,0 +1,80 @@
+{
+  "id": "logarithms",
+  "moduleId": "logarithms",
+  "type": "module",
+  "authorId": "logarithms",
+  "title": {
+    "en": "Logarithms: steps instead of amounts"
+  },
+  "curriculumAlignment": "core",
+  "chapterId": "logarithms/ch1",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "logarithm",
+      "common-logarithm",
+      "base",
+      "argument",
+      "powers-of-ten",
+      "logarithmic-scale",
+      "product-rule",
+      "quotient-rule",
+      "power-rule",
+      "change-of-base",
+      "slide-rule",
+      "decibel",
+      "pH",
+      "earthquake-magnitude",
+      "solving-logarithmic-equations",
+      "extraneous-root"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "Too big for one ruler"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "Real scales: earthquakes, sound, acids"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "The times-2 ruler: logs in any base"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "Multiply by adding"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "Build the slide rule"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-06.json",
+      "title": {
+        "en": "A ×10 table from a ×2 table"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-07.json",
+      "title": {
+        "en": "Find the hidden x"
+      }
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

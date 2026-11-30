@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-014",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "quadrants-and-reflections",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "understand",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Answer both parts in clear sentences:\n1. Why does a point $(0, -c)$ with $c > 0$ lie in no quadrant?\n2. Why does reflecting a point across the y-axis change its x-coordinate while keeping its y-coordinate fixed?"
+  },
+  "rubric": [
+    {
+      "id": "axis-point-no-quadrant",
+      "label": {
+        "en": "Because x = 0, the point lies on the y-axis, and points on an axis lie on the boundary rather than inside any quadrant"
+      },
+      "level1": {
+        "en": "Look at the x-coordinate of $(0, -c)$. Where does every point with $x = 0$ lie?"
+      },
+      "clue": {
+        "en": "Since $x = 0$, the point sits directly on the y-axis, and quadrants are only the four regions between the axes."
+      },
+      "level2Template": {
+        "en": "Since its x-coordinate is $0$, the point $(0, -c)$ lies ___."
+      },
+      "accepted": [
+        "on the y-axis, and points on an axis lie in no quadrant",
+        "on the y-axis itself rather than inside any quadrant",
+        "on the vertical axis where x is 0, which is outside all four quadrants",
+        "on the boundary between quadrants III and IV, so it is in no quadrant"
+      ]
+    },
+    {
+      "id": "y-axis-reflection-rule",
+      "label": {
+        "en": "The y-axis acts as a vertical mirror, so vertical height stays the same while left and right swap and x changes sign"
+      },
+      "level1": {
+        "en": "Picture the y-axis as an upright mirror. Does crossing it change your height or your left-right side?"
+      },
+      "clue": {
+        "en": "Across a vertical mirror (the y-axis), vertical height y stays fixed while horizontal position x reverses to the opposite side."
+      },
+      "level2Template": {
+        "en": "Treating the y-axis as a vertical mirror keeps the height fixed, so ___."
+      },
+      "accepted": [
+        "the y-coordinate stays unchanged while the x-coordinate flips to the opposite side",
+        "vertical distance from the x-axis stays the same and only x changes sign",
+        "left and right swap so x changes sign while y stays fixed",
+        "height above or below the x-axis does not change while left-right position reverses"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Axes and quadrants"
+      },
+      "text": {
+        "en": "The two axes cut the plane into four quadrants."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Why (0, -c) is in no quadrant"
+      },
+      "text": {
+        "en": "Since its x-coordinate is $0$, the point $(0, -c)$ lies ___."
+      },
+      "rubricId": "axis-point-no-quadrant"
+    },
+    {
+      "eyebrow": {
+        "en": "Reflecting across the y-axis"
+      },
+      "text": {
+        "en": "Treating the y-axis as a vertical mirror keeps the height fixed, so ___."
+      },
+      "rubricId": "y-axis-reflection-rule"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Because $x = 0$, $(0, -c)$ lies on the y-axis, and axis points lie in no quadrant. Reflecting across the vertical y-axis keeps height y fixed and flips left-right position x."
+  },
+  "hints": [
+    {
+      "en": "For the first part, ask which line holds every point with $x = 0$."
+    },
+    {
+      "en": "For the second part, think of the y-axis as an upright mirror: what changes and what stays fixed?"
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "quadrants",
+    "reflection",
+    "y-axis"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

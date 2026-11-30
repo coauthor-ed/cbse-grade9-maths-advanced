@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-030",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "product-and-quotient-rules",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "For any base $a > 0$ with $a \\neq 1$, the value of $\\log_a 1$ is equal to 0."
+  },
+  "reason": {
+    "en": "For any positive base $a$, raising $a$ to the power 0 equals 1, so $a^0 = 1$."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, but $a^0 = 1$ directly explains why $\\log_a 1 = 0$ in exponential form."
+    },
+    "c": {
+      "en": "The Reason is true: any non-zero base raised to the power 0 equals 1."
+    },
+    "d": {
+      "en": "The Assertion is true: the logarithm of 1 to any valid base is always 0."
+    }
+  },
+  "explanation": {
+    "en": "Since $a^0 = 1$ for any base $a > 0, a \\neq 1$, converting $a^0 = 1$ to logarithmic form gives $\\log_a 1 = 0$. Both Assertion and Reason are true, and Reason is the correct explanation of Assertion."
+  },
+  "hints": [
+    {
+      "en": "Check whether each statement is true on its own first."
+    },
+    {
+      "en": "Recall the definition: $\\log_a 1 = x$ means $a^x = 1$."
+    }
+  ],
+  "tags": [
+    "logarithm-of-one",
+    "assertion-reason",
+    "logarithm-definition",
+    "base-conditions"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

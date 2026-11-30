@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-009",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "set-operations",
+  "stem": { "en": "P is the set of factors of 18. Q is the set of factors of 24. How many members does $P \\cap Q$ have?" },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "unit": "members",
+  "wrongValues": [
+    { "value": 10, "feedback": { "en": "10 is the number of members of $P \\cup Q$. The intersection keeps only the factors common to both." } },
+    { "value": 14, "feedback": { "en": "$6 + 8$ adds the two sets. The intersection keeps only the factors common to both." } }
+  ],
+  "explanation": { "en": "P = {1, 2, 3, 6, 9, 18} and Q = {1, 2, 3, 4, 6, 8, 12, 24}. The members in both are 1, 2, 3 and 6. So $P \\cap Q$ has 4 members." },
+  "hints": [
+    { "en": "List the factors of 18, then the factors of 24." },
+    { "en": "Intersection means in both lists." }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "blk-l07-s08",
+  "type": "mini-game@1",
+  "src": "simulations/L07/LaserTriangleGame.js",
+  "objective": {
+    "en": "Each round gives a line in general form. Tap where it cuts the x-axis and the y-axis to show the triangle it cuts off with the axes."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

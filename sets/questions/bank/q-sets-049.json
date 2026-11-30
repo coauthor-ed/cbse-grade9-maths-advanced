@@ -1,0 +1,26 @@
+{
+  "id": "q-sets-049",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "finite-infinite-empty",
+  "stem": { "en": "Sort each set: finite, infinite or empty." },
+  "categories": [
+    { "id": "finite", "label": { "en": "Finite, not empty" }, "tone": 1 },
+    { "id": "infinite", "label": { "en": "Infinite" }, "tone": 2 },
+    { "id": "empty", "label": { "en": "Empty" }, "tone": 3 }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "Rivers of India" }, "correctCategoryId": "finite" },
+    { "id": "chip-2", "text": { "en": "Multiples of 9" }, "correctCategoryId": "infinite" },
+    { "id": "chip-3", "text": { "en": "Even primes > 2" }, "correctCategoryId": "empty" },
+    { "id": "chip-4", "text": { "en": "Points on a line" }, "correctCategoryId": "infinite" },
+    { "id": "chip-5", "text": { "en": "A 32-day month" }, "correctCategoryId": "empty" },
+    { "id": "chip-6", "text": { "en": "Seats in a bus" }, "correctCategoryId": "finite" }
+  ],
+  "explanation": { "en": "The rivers of India and the seats in a bus can be counted to the end: finite. The multiples of 9 and the points on a line never end: infinite. No even prime is bigger than 2, and no month has 32 days: both are empty." },
+  "hints": [
+    { "en": "First ask: does it have any member at all? Then ask: does counting end?" }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

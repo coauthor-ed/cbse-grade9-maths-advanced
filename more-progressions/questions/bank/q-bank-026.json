@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-026",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "sinfty-applications",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "$40, -30, 22.5, \\ldots$ has a finite sum to infinity."
+  },
+  "reason": {
+    "en": "Every GP with a negative common ratio has a finite sum to infinity."
+  },
+  "correctOptionId": "c",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Reason: $-2, 4, -8, \\ldots$ has a negative ratio but no finite sum, so a negative ratio alone is not enough."
+    },
+    "b": {
+      "en": "The Reason is false. What matters is the size of $r$: $-2, 4, -8, \\ldots$ has $r = -2$ and its terms grow."
+    },
+    "d": {
+      "en": "The Assertion is true: here $r = -\\frac{3}{4}$, and $\\left|r\\right| < 1$, so the sum to infinity is finite."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true: $r = -\\frac{3}{4}$ and $\\left|r\\right| = \\frac{3}{4} < 1$, so the sum to infinity is finite - it is $\\frac{40}{1 + \\frac{3}{4}} = \\frac{160}{7}$. The Reason is false: the sign of $r$ does not decide this, the band does. $-2, 4, -8, \\ldots$ has a negative ratio $r = -2$, but its terms grow and no finite sum exists. A GP has a finite sum to infinity only when $\\left|r\\right| < 1$."
+  },
+  "hints": [
+    {
+      "en": "Test each statement on its own first. Then ask whether the size of $r$ or its sign decides a finite sum."
+    }
+  ],
+  "tags": [
+    "sum-to-infinity",
+    "negative-ratio",
+    "convergence-condition"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

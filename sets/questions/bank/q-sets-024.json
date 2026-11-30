@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-024",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "two-set-counting",
+  "stem": { "en": "A class has 45 students. 24 play chess, 18 play football and 9 play both. How many play neither game?" },
+  "expectedValue": 12,
+  "tolerance": 0,
+  "unit": "students",
+  "wrongValues": [
+    { "value": 3, "feedback": { "en": "$45 - 24 - 18$ takes the 9 who play both away twice. Find $n(C \\cup F)$ first." } },
+    { "value": 33, "feedback": { "en": "33 play at least one game. Neither is what is left of the class." } }
+  ],
+  "explanation": { "en": "First the union: $24 + 18 - 9 = 33$ play at least one game. Neither $= n(U) - n(C \\cup F) = 45 - 33 = 12$ students." },
+  "hints": [
+    { "en": "Find how many play at least one game." },
+    { "en": "Neither $= n(U) - n(A \\cup B)$." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

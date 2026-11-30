@@ -1,0 +1,74 @@
+{
+  "id": "q-l01-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Compare the points $(4, 1)$ and $(1, 4)$. Which statement is true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The same point, as both use 4 and 1"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Using the same two numbers is not enough. The order decides which number counts across."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The same point, as $4+1=1+4$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two numbers are never added. x and y count different things: units across and units up."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Different points: across and up swap"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $(4, 1)$ is 4 across and 1 up; $(1, 4)$ is 1 across and 4 up."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Different points, both 4 units up"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Only $(1, 4)$ is 4 units up. In $(4, 1)$ the second number is 1, so it is 1 unit up."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "x comes first and y second. $(4, 1)$ is 4 units across and 1 unit up; $(1, 4)$ is 1 unit across and 4 units up. Swapping the numbers gives a different point."
+  },
+  "hints": [
+    {
+      "en": "Read each pair in the same order: x across first, then y up."
+    },
+    {
+      "en": "Plot both in your head: where does each one end up?"
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "ordered-pair",
+    "misconception"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

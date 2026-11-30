@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-011",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "set-operations",
+  "stem": { "en": "A is the multiples of 4 up to 20. B is the multiples of 6 up to 20. How many members does $A \\cup B$ have?" },
+  "expectedValue": 7,
+  "tolerance": 0,
+  "unit": "members",
+  "wrongValues": [
+    { "value": 8, "feedback": { "en": "12 is in A and in B. In the union it is counted once." } },
+    { "value": 1, "feedback": { "en": "1 is the number of shared members, in $A \\cap B$. The union takes all of them." } }
+  ],
+  "explanation": { "en": "A = {4, 8, 12, 16, 20} and B = {6, 12, 18}. 12 is in both. So $A \\cup B$ = {4, 6, 8, 12, 16, 18, 20}, which has 7 members." },
+  "hints": [
+    { "en": "List both sets first." },
+    { "en": "A member in both sets is written once in the union." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

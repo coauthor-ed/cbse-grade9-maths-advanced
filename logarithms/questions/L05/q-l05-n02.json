@@ -1,0 +1,102 @@
+{
+  "id": "q-l05-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The first two lines are worked for you; carry on. Write $2+\\log 3-\\log 6$ as a single log $\\log x$, and find $x$. (Log alone means base 10.)"
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Write the working"
+      },
+      "start": "2+\\log 3-\\log 6=\\log x",
+      "goal": {
+        "latex": "x=50"
+      },
+      "prefill": 2,
+      "modelSolution": [
+        "\\log 100+\\log 3-\\log 6=\\log x",
+        "\\log 300-\\log 6=\\log x",
+        "\\log\\frac{300}{6}=\\log x",
+        "\\log 50=\\log x",
+        "x=50"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log 294=\\log x",
+          "why": {
+            "en": "Subtracting logs divides the numbers: $\\frac{300}{6}$, not $300-6$."
+          }
+        },
+        {
+          "latex": "x=1800",
+          "why": {
+            "en": "The minus sign divides: $300\\div6=50$. Multiplying is for a plus sign."
+          }
+        },
+        {
+          "latex": "x=1",
+          "why": {
+            "en": "The plain 2 is two steps, $\\log 100$, not $\\log 2$."
+          }
+        },
+        {
+          "latex": "x=10",
+          "why": {
+            "en": "$2=\\log 100$, because $10^2=100$. $\\log 20$ is about 1.3, not 2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Subtracting logs divides the numbers inside."
+          },
+          "template": "\\log\\frac{\\placeholder{}}{\\placeholder{}}=\\log x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Work out the division."
+          },
+          "template": "\\log\\placeholder{}=\\log x"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "The same step on the same ruler is the same number."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 8
+    }
+  ],
+  "explanation": {
+    "en": "$2=\\log 100$, so the expression is $\\log 100+\\log 3-\\log 6=\\log 300-\\log 6=\\log\\frac{300}{6}=\\log 50$. So $x=50$."
+  },
+  "tags": [
+    "single-log",
+    "plain-number-as-log",
+    "common-logarithm",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

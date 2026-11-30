@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-019",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "logarithm-definition-and-domain",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "If $\\log_3 81 = x$, find the value of $x$."
+  },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 27,
+      "feedback": {
+        "en": "You divided 81 by 3. We need the power of 3 that equals 81, so $3^x = 81$."
+      }
+    },
+    {
+      "value": 3,
+      "feedback": {
+        "en": "Note that $3^3 = 27$. For 81, we need $3^4 = 81$."
+      }
+    },
+    {
+      "value": 243,
+      "feedback": {
+        "en": "We are solving for the exponent $x$ in $3^x = 81$, not computing $3 \\times 81$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Rewrite $\\log_3 81 = x$ in exponential form as $3^x = 81$. Since $3^4 = 81$, we have $x = 4$."
+  },
+  "hints": [
+    {
+      "en": "Write the equation in exponential form: $3^x = 81$."
+    }
+  ],
+  "tags": [
+    "logarithms",
+    "evaluation",
+    "definition"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

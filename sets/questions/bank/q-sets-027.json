@@ -1,0 +1,37 @@
+{
+  "id": "q-sets-027",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "topicId": "two-set-counting",
+  "stem": { "en": "A building has 60 families. 38 read a Hindi paper, 27 read an English paper and 15 read both. Fill in the number of families in each region." },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "sets",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": { "en": "Families in each region of the two-ring picture" },
+      "slots": [
+        { "id": "hindi-only", "label": "\\text{Hindi only}", "answer": "23", "check": "equivalent" },
+        { "id": "english-only", "label": "\\text{English only}", "answer": "12", "check": "equivalent" },
+        { "id": "neither", "label": "\\text{neither}", "answer": "10", "check": "equivalent" }
+      ],
+      "mistakes": [
+        { "value": "38", "slot": "hindi-only", "why": { "en": "The 38 Hindi readers include the 15 who read both. Take those away." } },
+        { "value": "27", "slot": "english-only", "why": { "en": "The 27 English readers include the 15 who read both. Take those away." } },
+        { "value": "-5", "slot": "neither", "why": { "en": "$60 - 38 - 27$ takes the 15 who read both away twice. Use $n(H \\cup E) = 38 + 27 - 15$ first." } },
+        { "value": "25", "slot": "neither", "why": { "en": "$60 - 23 - 12$ leaves out the 15 who read both. Take them away too." } }
+      ],
+      "hints": [
+        { "slot": "hindi-only", "strategy": { "en": "Hindi only is the Hindi readers minus the ones who read both." }, "template": "\\placeholder{}-\\placeholder{}" },
+        { "slot": "english-only", "strategy": { "en": "English only works the same way as Hindi only." } },
+        { "slot": "neither", "strategy": { "en": "Neither is the families left after all three regions inside the rings." }, "template": "60-(\\placeholder{}+\\placeholder{}+\\placeholder{})" }
+      ]
+    }
+  ],
+  "explanation": { "en": "Hindi only: $38 - 15 = 23$. English only: $27 - 15 = 12$. Inside the rings: $23 + 15 + 12 = 50$, which matches $38 + 27 - 15 = 50$. Neither: $60 - 50 = 10$ families." },
+  "estimatedTimeSec": 150,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

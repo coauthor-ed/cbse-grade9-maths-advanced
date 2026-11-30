@@ -1,0 +1,51 @@
+{
+  "_comment": "Combined AND and OR rules: (3 x 4) + (2 x 5) = 22 routes from A to D.",
+  "id": "q-bank-003",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fpc-and-or-rules",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "multiplication-rule",
+    "addition-rule",
+    "steps-and-cases"
+  ],
+  "stem": {
+    "en": "From town A to D, go via B (3 then 4 roads) or via C (2 then 5 roads), all distinct. Count routes."
+  },
+  "expectedValue": 22,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 14,
+      "feedback": {
+        "en": "That adds all four road counts. Inside a route via B or C, both legs happen so multiply first."
+      }
+    },
+    {
+      "value": 120,
+      "feedback": {
+        "en": "That multiplies all four counts. You travel via B or via C, never both."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Count the routes via B and the routes via C separately using the multiplication rule."
+    },
+    {
+      "en": "A trip goes via B or via C, so add the two disjoint case counts."
+    }
+  ],
+  "explanation": {
+    "en": "There are $3 \\times 4 = 12$ routes via B and $2 \\times 5 = 10$ routes via C. Because these two cases are disjoint, there are $12 + 10 = 22$ routes."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

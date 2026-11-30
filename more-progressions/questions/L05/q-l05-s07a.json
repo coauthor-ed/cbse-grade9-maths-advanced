@@ -1,0 +1,29 @@
+{
+  "id": "q-l05-s07a",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "For 2, 6, 12, 20, 30, …, find the 10th term."
+  },
+  "expectedValue": 110,
+  "tolerance": 0,
+  "explanation": {
+    "en": "b = 2, a = 4, d = 2: the 10th term is 2 + 4 × 9 + 2 × 36 = 110."
+  },
+  "hints": [
+    {
+      "en": "C(9, 1) = 9, C(9, 2) = 36."
+    }
+  ],
+  "tags": [
+    "method-of-differences",
+    "sums"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

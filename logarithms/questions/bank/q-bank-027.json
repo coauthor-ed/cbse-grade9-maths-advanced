@@ -1,0 +1,55 @@
+{
+  "id": "q-bank-027",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "product-and-quotient-rules",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Use the product rule to find the value of $\\log_4 8 + \\log_4 2$."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 16,
+      "feedback": {
+        "en": "16 is the product $8 \\times 2$. Find the power: $4^2 = 16$, so the logarithm is 2."
+      }
+    },
+    {
+      "value": 10,
+      "feedback": {
+        "en": "Adding logs multiplies the numbers inside: $8 \\times 2 = 16$, not $8 + 2 = 10$."
+      }
+    },
+    {
+      "value": 1,
+      "feedback": {
+        "en": "Dividing inside applies to subtracting logs. Here the logs add, so multiply: $8 \\times 2 = 16$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "By the product rule, $\\log_4 8 + \\log_4 2 = \\log_4(8 \\times 2) = \\log_4 16$. Since $4^2 = 16$, the value is 2."
+  },
+  "hints": [
+    {
+      "en": "Combine the two logarithms into one: $\\log_4(8 \\times 2)$."
+    },
+    {
+      "en": "Find the power of 4 that equals 16."
+    }
+  ],
+  "tags": [
+    "product-rule",
+    "evaluate-log",
+    "base-4"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "_comment": "The module's one teach-Quill chain: the method in five links, shuffled in the file. Quill fails a quiz item when a needed link is missing.",
+  "id": "q-l07-t01",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "tags": [
+    "choose-method",
+    "teach-quill"
+  ],
+  "stem": {
+    "en": "Put the steps for solving a counting problem in order."
+  },
+  "items": [
+    {
+      "id": "l3",
+      "text": {
+        "en": "Ask: may things repeat?"
+      }
+    },
+    {
+      "id": "l5",
+      "text": {
+        "en": "Multiply for steps, add for cases"
+      }
+    },
+    {
+      "id": "l1",
+      "text": {
+        "en": "Split the problem into steps (all happen) or cases (only one happens)"
+      }
+    },
+    {
+      "id": "l4",
+      "text": {
+        "en": "Ask: are all used, or only some?"
+      }
+    },
+    {
+      "id": "l2",
+      "text": {
+        "en": "Ask: does order matter?"
+      }
+    }
+  ],
+  "correctOrder": [
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "l5"
+  ],
+  "teach": {
+    "quiz": [
+      {
+        "id": "t1",
+        "question": {
+          "en": "Choose 2 class monitors with the same job from 9. How many ways?"
+        },
+        "needs": [
+          "l2"
+        ],
+        "right": {
+          "en": "36. Order does not matter, so 9 x 8 is divided by 2!."
+        },
+        "wrong": {
+          "en": "72. Without the order question, AB and BA count as two."
+        }
+      },
+      {
+        "id": "t2",
+        "question": {
+          "en": "A 4-digit PIN may repeat digits. How many PINs?"
+        },
+        "needs": [
+          "l2",
+          "l3"
+        ],
+        "right": {
+          "en": "10,000. Each of the 4 places has all 10 digits."
+        },
+        "wrong": {
+          "en": "5,040. Without the repeats question, no digit is used twice."
+        }
+      },
+      {
+        "id": "t3",
+        "question": {
+          "en": "A meal is 1 of 3 starters and 1 of 4 mains, or a single thali from 5. How many meals?"
+        },
+        "needs": [
+          "l1",
+          "l5"
+        ],
+        "right": {
+          "en": "17. The two steps multiply, 3 x 4 = 12, and the thali case adds 5."
+        },
+        "wrong": {
+          "en": "12. Without splitting into steps and cases, everything is added: 3 + 4 + 5."
+        }
+      }
+    ]
+  },
+  "explanation": {
+    "en": "Split first, then ask the three questions in order (order, repeats, all or some), then multiply steps and add cases."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

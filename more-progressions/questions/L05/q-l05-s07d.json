@@ -1,0 +1,29 @@
+{
+  "id": "q-l05-s07d",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "For 5, 6, 9, 14, 21, …, find the sum of the first 10 terms."
+  },
+  "expectedValue": 335,
+  "tolerance": 0,
+  "explanation": {
+    "en": "The sum is 5 × 10 + 1 × 45 + 2 × 120 = 335."
+  },
+  "hints": [
+    {
+      "en": "Use b = 5, a = 1, d = 2."
+    }
+  ],
+  "tags": [
+    "method-of-differences",
+    "sums"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "q-l02-s09c",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A GP has first term 4 and sum to infinity 10. What is r?"
+  },
+  "options": [
+    {
+      "id": "b",
+      "text": {
+        "en": "0.4"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "2.5"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "1.5"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "0.6"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "4/(1 − r) = 10, so 1 − r = 0.4 and r = 0.6. Check: 4/0.4 = 10."
+  },
+  "hints": [
+    {
+      "en": "Solve 4/(1 − r) = 10 for 1 − r first."
+    }
+  ],
+  "tags": [
+    "gp",
+    "sum-to-infinity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

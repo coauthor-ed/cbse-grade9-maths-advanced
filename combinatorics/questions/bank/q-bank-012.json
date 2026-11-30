@@ -1,0 +1,77 @@
+{
+  "_comment": "Power form with repetition: 5 slots x 6 symbols = 6^5.",
+  "id": "q-bank-012",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "repetition-and-restricted-slots",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "with-repetition",
+    "powers"
+  ],
+  "stem": {
+    "en": "A 5-character lab pass uses any of 6 distinct symbols, with repeats allowed. How many total passes are possible?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$5^6$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That swaps the base and power. Each of the 5 slots has 6 symbol choices."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$6^5$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Each of the 5 slots has 6 choices, so you multiply 6 five times."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$6 \\times 5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That multiplies 6 by 5 once instead of multiplying 6 across all 5 slots."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$6!$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That arranges 6 different symbols without repetition, not 5 slots with repeats allowed."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "How many choices go into each of the 5 slots?"
+    },
+    {
+      "en": "With $n$ options in each of $r$ slots, the count is $n^r$."
+    }
+  ],
+  "explanation": {
+    "en": "Each of the 5 positions takes any of the 6 symbols, so the total number of passes is $6 \\times 6 \\times 6 \\times 6 \\times 6 = 6^5$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

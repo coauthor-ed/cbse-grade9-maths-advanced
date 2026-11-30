@@ -1,0 +1,28 @@
+{
+  "id": "q-l03-s04b",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "0.636363… = p/11. Find p."
+  },
+  "expectedValue": 7,
+  "tolerance": 0,
+  "explanation": {
+    "en": "0.6363… = (63/100)/(99/100) = 63/99 = 7/11, so p = 7."
+  },
+  "hints": [
+    {
+      "en": "63/99 can be simplified by 9."
+    }
+  ],
+  "tags": [
+    "recurring-decimals"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

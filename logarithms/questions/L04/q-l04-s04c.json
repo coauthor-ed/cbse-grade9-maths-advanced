@@ -1,0 +1,46 @@
+{
+  "id": "q-l04-s04c",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Find $\\log_7 1$."
+  },
+  "expectedValue": 0,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 1,
+      "feedback": {
+        "en": "$\\log_7 7=1$. The number 1 sits at step 0, because $7^0=1$."
+      }
+    },
+    {
+      "value": 7,
+      "feedback": {
+        "en": "The log is a step, not a number on the ruler. 1 sits at step 0: $7^0=1$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "1 sits at step 0 on every ruler, because $7^0=1$. So $\\log_7 1=0$."
+  },
+  "hints": [
+    {
+      "en": "Which power of 7 gives 1?"
+    }
+  ],
+  "tags": [
+    "log-of-1",
+    "logarithm",
+    "base-7"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

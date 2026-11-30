@@ -1,0 +1,73 @@
+{
+  "id": "q-l01-s11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "If (x + 2, y − 1) = (6, 5), what are the values of x and y?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "x = 6 and y = 5, as in the pair"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That copies the pair (6, 5). Solve x + 2 = 6 and y − 1 = 5."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "x = 8 and y = 4"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "x + 2 = 6 means x = 6 − 2 = 4: take 2 away, do not add it. And y = 5 + 1 = 6."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "x = 4 and y = 4"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "x = 4 is right. For y − 1 = 5, add 1 to both sides: y = 6."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "x = 4 and y = 6"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. First elements: x + 2 = 6, so x = 4. Second elements: y − 1 = 5, so y = 6."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Equal pairs give two equations. First elements: x + 2 = 6, so x = 4. Second elements: y − 1 = 5, so y = 6. Check: (4 + 2, 6 − 1) = (6, 5)."
+  },
+  "hints": [
+    {
+      "en": "Set the first elements equal, then the second elements."
+    },
+    {
+      "en": "Solve x + 2 = 6 and y − 1 = 5 one at a time."
+    }
+  ],
+  "tags": [
+    "ordered-pairs"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:46.541Z",
+    "reviewedBy": "review-bar"
+  }
+}

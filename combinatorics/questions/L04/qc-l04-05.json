@@ -1,0 +1,40 @@
+{
+  "_comment": "Challenge for blk-l04-s05: telescoping, 5! - 1! = 119.",
+  "id": "qc-l04-05",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "challenge"
+  ],
+  "stem": {
+    "en": "Work out $1 \\times 1! + 2 \\times 2! + 3 \\times 3! + 4 \\times 4!$."
+  },
+  "expectedValue": 119,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 120,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "The sum is $5! - 1!$, not $5!$."
+      }
+    },
+    {
+      "value": 23,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "That stops at 3 x 3!."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Each term is a difference: the sum is $5! - 1! = 119$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

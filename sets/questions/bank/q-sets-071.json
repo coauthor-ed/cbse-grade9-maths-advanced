@@ -1,0 +1,25 @@
+{
+  "id": "q-sets-071",
+  "type": "sequence-order@1",
+  "difficulty": "olympiad",
+  "topicId": "subsets-power-set",
+  "stem": { "en": "S has $n$ members, and $a$ is one of them. Put the steps in order to show that exactly half of the subsets of S contain $a$." },
+  "items": [
+    { "id": "step-groups", "text": { "en": "Split the subsets of S into two groups: those without $a$, and those with $a$." } },
+    { "id": "step-match", "text": { "en": "Match each subset T without $a$ to the subset $T \\cup \\{a\\}$, which has $a$." } },
+    { "id": "step-once", "text": { "en": "Each subset with $a$ is matched exactly once: removing $a$ gives back its partner." } },
+    { "id": "step-half", "text": { "en": "So the two groups are the same size, and each holds $2^{n-1}$ of the $2^n$ subsets." } }
+  ],
+  "correctOrder": [ "step-groups", "step-match", "step-once", "step-half" ],
+  "explanation": { "en": "First name the two groups. Then pair them: adding $a$ to a subset without $a$ gives a subset with $a$. Removing $a$ undoes it, so no subset with $a$ is left out or used twice. Two groups that pair off exactly have the same size, so each is half of $2^n$, which is $2^{n-1}$." },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-sets-071.json" } ]
+  },
+  "hints": [
+    { "en": "You cannot match two groups before you have named them." },
+    { "en": "A matching shows equal size only if nothing is missed or used twice." }
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

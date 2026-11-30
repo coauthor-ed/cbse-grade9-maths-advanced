@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-052",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "finite-infinite-empty",
+  "stem": { "en": "Which set is infinite?" },
+  "options": [
+    { "id": "a", "text": { "en": "$\\{x : x \\in Z, x^2 < 50\\}$" }, "isCorrect": false, "feedback": { "en": "Only $-7$ to $7$ have squares below 50. That is 15 integers: finite." } },
+    { "id": "b", "text": { "en": "$\\{x : x \\in W, 2x + 1 < 0\\}$" }, "isCorrect": false, "feedback": { "en": "For a whole number, $2x + 1$ is at least 1. No member fits, so this set is empty." } },
+    { "id": "c", "text": { "en": "$\\{x : x \\in Q, 1 < x < 2\\}$" }, "isCorrect": true },
+    { "id": "d", "text": { "en": "Factors of 1000" }, "isCorrect": false, "feedback": { "en": "A factor of 1000 is at most 1000, so counting them ends. Finite." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "Between 1 and 2 there are rational numbers without end: $\\frac{3}{2}, \\frac{4}{3}, \\frac{5}{4}, \\dots$ So that set is infinite. The integers with $x^2 < 50$ and the factors of 1000 are finite, and the whole numbers with $2x + 1 < 0$ form the empty set." },
+  "hints": [
+    { "en": "A set of integers or factors inside a fixed range has an end. Fractions do not have to." }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

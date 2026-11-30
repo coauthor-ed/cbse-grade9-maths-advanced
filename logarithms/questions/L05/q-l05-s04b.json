@@ -1,0 +1,71 @@
+{
+  "id": "q-l05-s04b",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Here $\\log_3 7=a$ and $\\log_3 4=b$ (base 3). Write $\\log_3 28$ in terms of $a$ and $b$."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$ab$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "When numbers multiply, their steps add; the letters are not multiplied. $28=4\\times7$, so the answer is $b+a$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$a-b$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Subtracting steps divides the numbers: $a-b$ is $\\log_3\\frac{7}{4}$. But 28 is $4\\times7$, a product."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$a+b$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $28=4\\times7$, so $\\log_3 28=\\log_3 4+\\log_3 7=b+a$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$b-a$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is $\\log_3\\frac{4}{7}$. But 28 is $4\\times7$, a product, so the steps add."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Split 28 into factors: $28=4\\times7$. Multiplying numbers adds their steps, so $\\log_3 28=\\log_3 4+\\log_3 7=b+a$."
+  },
+  "hints": [
+    {
+      "en": "Write 28 as a product of 4 and 7. What happens to the steps when numbers multiply?"
+    }
+  ],
+  "tags": [
+    "in-terms-of",
+    "product-rule"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

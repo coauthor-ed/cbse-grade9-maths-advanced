@@ -1,0 +1,67 @@
+{
+  "id": "q-l02-s09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "What is {1, 2, 3, 6, 9} ∩ {1, 4, 5, 9, 13}?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{1, 4, 5, 9, 13}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the second set on its own. The intersection keeps only what both sets have."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{3, 6}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "3 and 6 are in the first set but not in the second one."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{1, 3, 6, 9}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "3 and 6 are missing from the second set, so they cannot be in the intersection."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{1, 9}"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Check each member of the first set: 1 and 9 also appear in the second set, while 2, 3 and 6 do not. So the intersection is {1, 9}."
+  },
+  "hints": [
+    {
+      "en": "Go through the first set one number at a time and ask whether that number is also in the second set."
+    }
+  ],
+  "tags": [
+    "sets",
+    "intersection"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

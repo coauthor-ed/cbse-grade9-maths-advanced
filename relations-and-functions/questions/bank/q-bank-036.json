@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-036",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "standard-function-families",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Evaluate $[-5.4]$, where $[x]$ denotes the greatest integer function."
+  },
+  "expectedValue": -6,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": -5,
+      "feedback": {
+        "en": "$-5$ is greater than $-5.4$. The greatest integer less than or equal to $-5.4$ is $-6$."
+      }
+    },
+    {
+      "value": 5,
+      "feedback": {
+        "en": "$[-5.4]$ cannot be positive, because it must be less than or equal to $-5.4$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Locate $-5.4$ between two consecutive integers on the number line."
+    },
+    {
+      "en": "Pick the integer just to the left of $-5.4$, since $[x] \\le x$."
+    }
+  ],
+  "explanation": {
+    "en": "On the number line, $-5.4$ lies between $-6$ and $-5$. Since $-5 > -5.4$, the greatest integer less than or equal to $-5.4$ is $-6$."
+  },
+  "tags": [
+    "greatest-integer-function",
+    "evaluate"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

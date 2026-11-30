@@ -1,0 +1,99 @@
+{
+  "id": "q-l05-s01",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Line $l_1$ passes through $P(1, 2)$ and $Q(5, 4)$. Which line is parallel to $l_1$?"
+  },
+  "graph": {
+    "points": [
+      {
+        "x": 1,
+        "y": 2,
+        "label": "P"
+      },
+      {
+        "x": 5,
+        "y": 4,
+        "label": "Q"
+      }
+    ],
+    "xDomain": [
+      -1,
+      7
+    ],
+    "yDomain": [
+      0,
+      6
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Point P at (1, 2) and point Q at (5, 4) on the coordinate plane. Q is 4 units to the right of P and 2 units above it."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The line through $(0, 1)$ and $(4, 4)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This line rises 3 for a run of 4, so its slope is $\\frac{3}{4}$. The slope of $l_1$ is $\\frac{1}{2}$, so the two lines meet."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The line through $(0, 5)$ and $(6, 8)$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $l_1$ has slope $\\frac{4-2}{5-1}=\\frac{2}{4}=\\frac{1}{2}$, and this line has slope $\\frac{8-5}{6-0}=\\frac{3}{6}=\\frac{1}{2}$. Equal slopes: parallel."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The line through $(3, 1)$ and $(7, 5)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This line rises 4 for a run of 4, so its slope is 1. Both lines rise, but parallel lines need equal slopes, and $1\\neq\\frac{1}{2}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The line through $(1, 4)$ and $(5, 2)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This line falls 2 for a run of 4, so its slope is $-\\frac{1}{2}$. The sign is different, so it is not parallel to $l_1$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "The slope of $l_1$ is $\\frac{4-2}{5-1}=\\frac{1}{2}$. A parallel line has the same slope. The line through $(0, 5)$ and $(6, 8)$ has slope $\\frac{8-5}{6-0}=\\frac{3}{6}=\\frac{1}{2}$."
+  },
+  "hints": [
+    {
+      "en": "Find the slope of $l_1$ first: rise over run, $\\frac{4-2}{5-1}$."
+    },
+    {
+      "en": "Work out the slope of each line in the same way. The parallel line has the same slope as $l_1$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "parallel"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

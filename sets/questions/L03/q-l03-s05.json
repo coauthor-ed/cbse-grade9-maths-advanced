@@ -1,0 +1,73 @@
+{
+  "id": "q-l03-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "U = {1, 2, 3, 4, 5, 6, 7, 8, 9}, A = {1, 2, 7} and B = {1, 6, 8, 9}. De Morgan's law says (A ∪ B)' and A' ∩ B' are the same set. Which set is it?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{3, 4, 5}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: everything in U that is in neither A nor B. Both routes end there."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{1, 2, 6, 7, 8, 9}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is A ∪ B itself, the set before you take its complement."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{2, 3, 4, 5, 7}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is B' on its own. You need the members that are in A' and B' both."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{1, 6, 8, 9}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is B. You need the numbers in neither A nor B."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Both routes throw out every member of A and every member of B, so only 3, 4 and 5 are left."
+  },
+  "hints": [
+    {
+      "en": "Start with (A ∪ B)': list the members of U that are in neither A nor B."
+    },
+    {
+      "en": "For the other route, cross out 1, 2, 7 from U, then cross out 1, 6, 8, 9 from what is left."
+    }
+  ],
+  "tags": [
+    "sets",
+    "de-morgan"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

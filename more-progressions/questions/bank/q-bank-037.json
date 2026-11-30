@@ -1,0 +1,42 @@
+{
+  "id": "q-bank-037",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch8",
+  "topicId": "differences-find-sums",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The sums row of the square numbers $1, 4, 9, \\dots$ begins $1, 5, 14$. Find its next value."
+  },
+  "expectedValue": 30,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 28,
+      "tol": 0,
+      "feedback": {
+        "en": "That comes from extending the sums row by its own differences. Each new difference here is the next square: the row grows by $4$, then $9$, then $16$, so $14 + 16 = 30$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The sums row grows by the next square each time: $1 + 4 = 5$, then $5 + 9 = 14$, then $14 + 16 = 30$. (The squares row is $1, 4, 9, 16$.)"
+  },
+  "hints": [
+    {
+      "en": "The differences of the sums row are the squares themselves: $4$, $9$, $16$. Add the next one."
+    }
+  ],
+  "tags": [
+    "square-numbers",
+    "sums-row",
+    "differences"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

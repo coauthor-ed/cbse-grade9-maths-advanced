@@ -1,0 +1,258 @@
+{
+  "terms": [
+    {
+      "id": "geometric-progression",
+      "term": "geometric progression",
+      "match": [
+        "geometric progressions",
+        "GP",
+        "GPs"
+      ],
+      "plain": {
+        "en": "a list where each term is the one before times the same number"
+      },
+      "means": {
+        "en": "A list such as 5, 15, 45, 135 in which each term is the one before times the same number (here 3)."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "first-term",
+      "term": "first term",
+      "match": [],
+      "plain": {
+        "en": "the number a list starts with"
+      },
+      "means": {
+        "en": "The number a list starts with, written a. In 5, 15, 45, a = 5."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "common-ratio",
+      "term": "common ratio",
+      "match": [
+        "ratio"
+      ],
+      "plain": {
+        "en": "the number each term is multiplied by"
+      },
+      "means": {
+        "en": "The fixed number r that each term of a GP is multiplied by to get the next. In 4, -2, 1, r = -1/2."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "nth-term",
+      "term": "nth term",
+      "match": [
+        "term"
+      ],
+      "plain": {
+        "en": "the term in place n of a list"
+      },
+      "means": {
+        "en": "The term in place n, written t_n. For a GP, t_n = a r^(n-1)."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "series",
+      "term": "series",
+      "match": [],
+      "plain": {
+        "en": "the terms of a list joined by + signs"
+      },
+      "means": {
+        "en": "The terms of a list joined by + signs, such as 400 + 200 + 100 + ..."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "sum-of-n-terms",
+      "term": "sum of the first n terms",
+      "match": [],
+      "plain": {
+        "en": "the total of the first n terms"
+      },
+      "means": {
+        "en": "The total of the first n terms, written S_n. For a GP with r not 1, S_n = a(1 - r^n)/(1 - r)."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "running-total",
+      "term": "running total",
+      "match": [
+        "running totals"
+      ],
+      "plain": {
+        "en": "the total so far, after each new term"
+      },
+      "means": {
+        "en": "The total after each new term is added: for 2 + 6 + 18 the running totals are 2, 8, 26."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "sum-to-infinity",
+      "term": "sum to infinity",
+      "match": [],
+      "plain": {
+        "en": "the number the running totals get closer and closer to"
+      },
+      "means": {
+        "en": "The number S that the running totals of an endless GP get closer and closer to. S = a/(1 - r), only when -1 < r < 1."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "recurring-decimal",
+      "term": "recurring decimal",
+      "match": [
+        "recurring decimals"
+      ],
+      "plain": {
+        "en": "a decimal whose digits repeat forever"
+      },
+      "means": {
+        "en": "A decimal whose digits repeat forever, such as 0.777... It is the sum of an infinite GP, so it equals a fraction (7/9)."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "midpoint",
+      "term": "midpoint",
+      "match": [
+        "midpoints"
+      ],
+      "plain": {
+        "en": "the point exactly halfway along a side"
+      },
+      "means": {
+        "en": "The point exactly halfway along a line segment or a side of a shape."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "equilateral-triangle",
+      "term": "equilateral triangle",
+      "match": [],
+      "plain": {
+        "en": "a triangle with all three sides equal"
+      },
+      "means": {
+        "en": "A triangle whose three sides are equal in length."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "square-numbers",
+      "term": "square numbers",
+      "match": [
+        "square number"
+      ],
+      "plain": {
+        "en": "1, 4, 9, 16, ...: dots that make squares"
+      },
+      "means": {
+        "en": "The numbers 1, 4, 9, 16, 25, ..., the squares of 1, 2, 3, 4, 5."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "triangular-numbers",
+      "term": "triangular numbers",
+      "match": [
+        "triangular number"
+      ],
+      "plain": {
+        "en": "1, 3, 6, 10, ...: dots that make triangles"
+      },
+      "means": {
+        "en": "The numbers 1, 3, 6, 10, 15, ..., the numbers of dots that make triangles."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "differences",
+      "term": "differences",
+      "match": [
+        "first differences"
+      ],
+      "plain": {
+        "en": "the gaps between neighbouring terms"
+      },
+      "means": {
+        "en": "The numbers you get by subtracting each term from the next. For 1, 5, 11 the differences are 4, 6."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "second-differences",
+      "term": "second differences",
+      "match": [],
+      "plain": {
+        "en": "the differences of the differences"
+      },
+      "means": {
+        "en": "The differences of the first differences. For 1, 5, 11, 19 they are 2, 2."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "third-differences",
+      "term": "third differences",
+      "match": [],
+      "plain": {
+        "en": "the differences of the second differences"
+      },
+      "means": {
+        "en": "The differences of the second differences. For 1, 3, 8, 20, 43 they are 4, 4."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "method-of-differences",
+      "term": "method of differences",
+      "match": [],
+      "plain": {
+        "en": "finding terms and sums from a table of differences"
+      },
+      "means": {
+        "en": "Writing a list, its differences, second differences and so on until a row of equal numbers appears, then using the first number of each row to find terms and sums."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "varasankalita",
+      "term": "Vārasaṅkalita",
+      "match": [],
+      "plain": {
+        "en": "an old Indian name for sums of sums"
+      },
+      "means": {
+        "en": "Repeated sums such as 1 + 2 + 3 + ..., 1 + 3 + 6 + 10 + ... and 1 + 4 + 10 + 20 + ..., discussed by Nārāyaṇa in Gaṇita Kaumudī."
+      },
+      "lesson": 5,
+      "group": "concept"
+    }
+  ]
+}

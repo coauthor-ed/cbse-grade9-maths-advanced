@@ -1,0 +1,59 @@
+{
+  "id": "q-bank-017",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "axis-distances-and-translations",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Sensor $R$ sits inside quadrant IV, $14$ units away from the x-axis and $9$ units away from the y-axis. State its ordinate."
+  },
+  "expectedValue": -14,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 14,
+      "feedback": {
+        "en": "In quadrant IV, $y$ is negative, so the ordinate is $-14$, not $14$."
+      }
+    },
+    {
+      "value": 9,
+      "feedback": {
+        "en": "$9$ units from the y-axis gives the abscissa ($x = 9$), not the ordinate ($y$)."
+      }
+    },
+    {
+      "value": -9,
+      "feedback": {
+        "en": "Distance from the x-axis ($14$) gives the ordinate's size. With the quadrant IV sign, $y = -14$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The ordinate is $y$, and distance from the x-axis is $|y| = 14$. Quadrant IV has signs $(+, -)$, so $y = -14$."
+  },
+  "hints": [
+    {
+      "en": "Ordinate means the y-coordinate, which comes from the distance to the x-axis."
+    },
+    {
+      "en": "Check the sign of $y$ in quadrant IV."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "distances-from-axes",
+    "ordinate",
+    "quadrants"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

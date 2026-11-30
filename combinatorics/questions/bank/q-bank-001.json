@@ -1,0 +1,50 @@
+{
+  "_comment": "Two-step multiplication rule: 7 kurtas x 5 dupattas = 35 outfits.",
+  "id": "q-bank-001",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fpc-and-or-rules",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "multiplication-rule",
+    "two-steps"
+  ],
+  "stem": {
+    "en": "Ananya has 7 distinct kurtas and 5 distinct dupattas. How many different outfits of 1 kurta and 1 dupatta can she wear?"
+  },
+  "expectedValue": 35,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 12,
+      "feedback": {
+        "en": "That adds the two counts. Each outfit needs a kurta and a dupatta, so both steps happen."
+      }
+    },
+    {
+      "value": 7,
+      "feedback": {
+        "en": "That counts only the kurtas. Pair each kurta with every one of the 5 dupattas."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "For any 1 kurta, how many dupattas can Ananya pair with it?"
+    },
+    {
+      "en": "Both choices happen together, so use the multiplication rule."
+    }
+  ],
+  "explanation": {
+    "en": "Ananya picks 1 kurta and 1 dupatta, so both steps happen. By the multiplication rule, there are $7 \\times 5 = 35$ outfits."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

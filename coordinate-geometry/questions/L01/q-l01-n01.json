@@ -1,0 +1,138 @@
+{
+  "id": "q-l01-n01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write the coordinates of three points. $A$ is 5 units to the right of $O$ and 2 units up. $B$ is on the y-axis, 6 units above $O$. $C$ is on the x-axis, 3 units to the right of $O$. Fill each slot with one number."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "$A(x, y)$, $B(x, y)$, $C(x, y)$"
+      },
+      "slots": [
+        {
+          "id": "Ax",
+          "label": "A:\\ x",
+          "answer": "5",
+          "check": "equivalent"
+        },
+        {
+          "id": "Ay",
+          "label": "A:\\ y",
+          "answer": "2",
+          "check": "equivalent"
+        },
+        {
+          "id": "Bx",
+          "label": "B:\\ x",
+          "answer": "0",
+          "check": "equivalent"
+        },
+        {
+          "id": "By",
+          "label": "B:\\ y",
+          "answer": "6",
+          "check": "equivalent"
+        },
+        {
+          "id": "Cx",
+          "label": "C:\\ x",
+          "answer": "3",
+          "check": "equivalent"
+        },
+        {
+          "id": "Cy",
+          "label": "C:\\ y",
+          "answer": "0",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "Ax",
+          "value": "2",
+          "why": {
+            "en": "The pair is swapped. x comes first: $A$ is 5 units across, so its x-coordinate is 5."
+          }
+        },
+        {
+          "slot": "Ay",
+          "value": "5",
+          "why": {
+            "en": "The pair is swapped. y is the units up: $A$ is 2 units up, so its y-coordinate is 2."
+          }
+        },
+        {
+          "slot": "Bx",
+          "value": "6",
+          "why": {
+            "en": "This writes $B$ as $(6, 0)$, a point on the x-axis. $B$ is on the y-axis, so it has gone 0 units across: x is 0."
+          }
+        },
+        {
+          "slot": "By",
+          "value": "0",
+          "why": {
+            "en": "This writes $B$ as $(6, 0)$. $B$ is 6 units up the y-axis, so its y-coordinate is 6."
+          }
+        },
+        {
+          "slot": "Cx",
+          "value": "0",
+          "why": {
+            "en": "This writes $C$ as $(0, 3)$, a point on the y-axis. $C$ is 3 units across on the x-axis, so x is 3."
+          }
+        },
+        {
+          "slot": "Cy",
+          "value": "3",
+          "why": {
+            "en": "This writes $C$ as $(0, 3)$. $C$ is on the x-axis, so it has gone 0 units up: y is 0."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "Ax",
+          "strategy": {
+            "en": "x counts the units across from $O$, and y counts the units up. Write x first."
+          }
+        },
+        {
+          "slot": "Bx",
+          "strategy": {
+            "en": "A point on the y-axis has not gone across at all. What is its x-coordinate?"
+          }
+        },
+        {
+          "slot": "Cy",
+          "strategy": {
+            "en": "A point on the x-axis has not gone up at all. What is its y-coordinate?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "$A$ is 5 across and 2 up: $A(5, 2)$. $B$ is on the y-axis, so x = 0: $B(0, 6)$. $C$ is on the x-axis, so y = 0: $C(3, 0)$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "ordered-pair",
+    "axis-point"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

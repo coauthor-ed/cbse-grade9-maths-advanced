@@ -1,0 +1,15 @@
+{
+  "id": "blk-l07-s06",
+  "type": "mini-game@1",
+  "src": "simulations/L07/TuneTheSetGameScene.js",
+  "objective": {
+    "en": "Tune one rule to make a set with exactly 4 members, then an empty set, then a set with no end."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

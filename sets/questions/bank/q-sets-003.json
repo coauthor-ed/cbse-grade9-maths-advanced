@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-003",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "universal-set-venn",
+  "stem": { "en": "Ring A: students who come by bus. Ring B: students who bring lunch from home. Priya walks to school and buys lunch. Where is she?" },
+  "options": [
+    { "id": "a", "text": { "en": "In ring A only" }, "isCorrect": false, "feedback": { "en": "Ring A is for bus riders. Priya walks." } },
+    { "id": "b", "text": { "en": "In both rings" }, "isCorrect": false, "feedback": { "en": "The overlap is for students who do both things. Priya does neither." } },
+    { "id": "c", "text": { "en": "In ring B only" }, "isCorrect": false, "feedback": { "en": "Ring B is for students who bring lunch from home. Priya buys hers." } },
+    { "id": "d", "text": { "en": "In the box, outside both rings" }, "isCorrect": true }
+  ],
+  "correctOptionId": "d",
+  "explanation": { "en": "Priya does not come by bus, so she is not in ring A. She does not bring lunch, so she is not in ring B. She is still a student, so she is in the box U, outside both rings." },
+  "hints": [
+    { "en": "Ask two questions: does she come by bus? Does she bring lunch from home?" },
+    { "en": "Every student of the class is somewhere inside the box." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

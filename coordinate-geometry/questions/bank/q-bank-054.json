@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-054",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "slope-intercept-and-intercept-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which slope-intercept equation describes a street perpendicular to $y = -\\frac{3}{5}x + 4$ that meets the y-axis at $(0, -2)$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$y = -\\frac{5}{3}x - 2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Perpendicular slopes multiply to $-1$, so change the sign as well as flipping the fraction: $+\\frac{5}{3}$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$y = -\\frac{3}{5}x - 2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$-\\frac{3}{5}$ is the slope of a parallel line. Take the negative reciprocal $\\frac{5}{3}$ for a perpendicular line."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$y = \\frac{5}{3}x - 2$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Since $-\\frac{3}{5} \\times \\frac{5}{3} = -1$ and $c = -2$, the equation is $y = \\frac{5}{3}x - 2$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$y = \\frac{5}{3}x + 2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Check the y-intercept: $(0, -2)$ gives $c = -2$, not $+2$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The given line has slope $-\\frac{3}{5}$, so a perpendicular line has slope $\\frac{5}{3}$. Passing through $(0, -2)$ gives $c = -2$, so $y = \\frac{5}{3}x - 2$."
+  },
+  "hints": [
+    {
+      "en": "Use $m_1 m_2 = -1$ to find the slope of the perpendicular line from $m_1 = -\\frac{3}{5}$."
+    },
+    {
+      "en": "Read the y-intercept $c$ from $(0, -2)$ and write $y = mx + c$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope-intercept-form",
+    "perpendicular"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

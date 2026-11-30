@@ -1,0 +1,15 @@
+{
+  "_comment": "The lesson's game: set the shelf n so the count of r-topping pizzas is exactly the order (r = 2 once, then r = 3 twice). No prose file.",
+  "id": "blk-l06-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L06/PizzaShopGameScene.js",
+  "objective": {
+    "en": "Fill three orders. Set the toppings on the shelf so that exactly that many different pizzas can be made. AB and BA are one pizza."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

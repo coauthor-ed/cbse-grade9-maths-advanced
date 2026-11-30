@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-040",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "standard-function-families",
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Sort each real-valued function by whether its domain is all real numbers $\\mathbb{R}$."
+  },
+  "categories": [
+    {
+      "id": "all-r",
+      "label": {
+        "en": "Domain is all $\\mathbb{R}$"
+      }
+    },
+    {
+      "id": "not-all-r",
+      "label": {
+        "en": "Domain not all $\\mathbb{R}$"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "$x^2$"
+      },
+      "correctCategoryId": "all-r"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "$x^3$"
+      },
+      "correctCategoryId": "all-r"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "$|x|$"
+      },
+      "correctCategoryId": "all-r"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "$[x]$"
+      },
+      "correctCategoryId": "all-r"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "$\\frac{1}{x}$"
+      },
+      "correctCategoryId": "not-all-r"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "$\\sqrt{x}$"
+      },
+      "correctCategoryId": "not-all-r"
+    }
+  ],
+  "hints": [
+    {
+      "en": "Ask whether you can substitute $0$ and negative numbers into the formula and still get a real number."
+    },
+    {
+      "en": "Watch out for division by zero or taking the square root of a negative number."
+    }
+  ],
+  "explanation": {
+    "en": "The functions $x^2$, $x^3$, $|x|$, and $[x]$ accept every real number $x$. In contrast, $\\frac{1}{x}$ excludes $x = 0$, and $\\sqrt{x}$ excludes all negative real numbers."
+  },
+  "tags": [
+    "domain",
+    "standard-functions",
+    "classification"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

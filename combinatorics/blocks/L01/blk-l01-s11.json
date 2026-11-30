@@ -1,0 +1,15 @@
+{
+  "id": "blk-l01-s11",
+  "type": "mini-game@1",
+  "src": "simulations/L01/ComboMenuGameScene.js",
+  "objective": {
+    "en": "Set each category's count so the menu hits the order's target exactly, using the AND rule and the OR rule."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

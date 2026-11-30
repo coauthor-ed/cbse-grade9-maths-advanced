@@ -1,0 +1,66 @@
+{
+  "id": "q-bank-035",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graphs-vertical-line-test",
+  "practice": "test",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "The relation $R = \\{(x, y) : x^2 + y^2 = 25,\\ x, y \\in \\mathbb{Z}\\}$ is plotted on the coordinate plane. How many vertical lines meet the graph of $R$ at exactly two points?"
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 7,
+      "feedback": {
+        "en": "The vertical lines $x = -5$ and $x = 5$ each meet the graph at only one point, $(-5, 0)$ and $(5, 0)$, not two."
+      }
+    },
+    {
+      "value": 12,
+      "feedback": {
+        "en": "$12$ is the total number of plotted points in $R$, not the number of vertical lines intersecting the graph at two points."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Test integer values of $x$ from $-5$ to $5$ and check when $25 - x^2$ is a perfect square."
+    },
+    {
+      "en": "A vertical line $x = k$ meets the graph at two points only when $25 - k^2$ is strictly positive and a perfect square."
+    }
+  ],
+  "explanation": {
+    "en": "Integer solutions occur when $25 - x^2$ is a square: $x = 0, \\pm 3, \\pm 4$ give two $y$-values each, while $x = \\pm 5$ give only $y = 0$. So $5$ vertical lines meet the graph at exactly two points."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-035-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "graphs",
+    "vertical-line-test",
+    "relations",
+    "counting"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "_comment": "Evaluate 9!/(7! 2!) - 0! = 36 - 1 = 35 using cancellation and 0! = 1.",
+  "id": "q-bank-020",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorials-and-simplification",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "factorial",
+    "factorial-simplification",
+    "zero-factorial"
+  ],
+  "stem": {
+    "en": "Evaluate $\\frac{9!}{7!\\,2!} - 0!$."
+  },
+  "expectedValue": 35,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 36,
+      "mistakeId": "zero-factorial-missed",
+      "feedback": {
+        "en": "That is $\\frac{9!}{7!\\,2!}$. Remember that $0! = 1$, so subtract $1$."
+      }
+    },
+    {
+      "value": 71,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "You cancelled $7!$ to get $72$, but forgot to divide by $2! = 2$ before subtracting $1$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Expand $9!$ down to $7!$ and cancel $7!$ first."
+    },
+    {
+      "en": "Remember that $2! = 2$ and $0! = 1$."
+    }
+  ],
+  "explanation": {
+    "en": "Cancelling $7!$ gives $\\frac{9 \\times 8}{2!} = 36$. Since $0! = 1$, subtracting gives $36 - 1 = 35$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

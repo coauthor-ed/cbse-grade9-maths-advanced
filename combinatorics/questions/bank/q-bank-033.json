@@ -1,0 +1,56 @@
+{
+  "_comment": "Basic permutation count: 9 distinct houses for 1st, 2nd and 3rd trophies = 9P3 = 504.",
+  "id": "q-bank-033",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "permutation",
+    "without-repetition"
+  ],
+  "stem": {
+    "en": "Nine distinct school houses run a relay. In how many ways can 1st, 2nd and 3rd trophies be awarded if no house wins twice?"
+  },
+  "expectedValue": 504,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 84,
+      "feedback": {
+        "en": "That uses ${}^{9}\\text{C}_{3}$ and ignores order. Winning 1st place differs from winning 3rd place."
+      }
+    },
+    {
+      "value": 729,
+      "feedback": {
+        "en": "That is $9^3$, which lets the same house win more than one trophy."
+      }
+    },
+    {
+      "value": 24,
+      "feedback": {
+        "en": "That adds $9 + 8 + 7$. Multiply the choices because all three trophies are awarded."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "How many houses can win 1st place, and how many remain for 2nd and 3rd?"
+    },
+    {
+      "en": "Order matters for trophy positions, so compute ${}^{9}\\text{P}_{3} = 9 \\times 8 \\times 7$."
+    }
+  ],
+  "explanation": {
+    "en": "There are $9$ choices for 1st place, $8$ for 2nd and $7$ for 3rd. So the trophies can be awarded in ${}^{9}\\text{P}_{3} = 9 \\times 8 \\times 7 = 504$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

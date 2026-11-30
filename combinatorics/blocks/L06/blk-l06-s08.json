@@ -1,0 +1,15 @@
+{
+  "_comment": "Close: a code is ordered and may repeat. Hands L07 the question 'arrange or select?' and answers nothing.",
+  "id": "blk-l06-s08",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-s08.md",
+  "simulation": {
+    "src": "simulations/L06/OrderCloseScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

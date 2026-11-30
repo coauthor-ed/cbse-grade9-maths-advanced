@@ -1,0 +1,40 @@
+{
+  "id": "blk-l06-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L06/blk-l06-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "1 unit to the right",
+      "feedback": "Yes. (x − 1)² is 0 at x = 1, so the lowest point is (1, 0): the graph moved 1 unit right."
+    },
+    {
+      "id": "b",
+      "text": "1 unit to the left, the way of the minus sign",
+      "feedback": "Try x = 1: (1 − 1)² = 0. The lowest point is at x = 1, to the right of 0."
+    },
+    {
+      "id": "c",
+      "text": "1 unit down",
+      "feedback": "The 1 is taken from x before squaring, so the values do not all drop by 1. (x − 1)² is never negative."
+    },
+    {
+      "id": "d",
+      "text": "1 unit up",
+      "feedback": "Nothing is added after squaring. The lowest value of (x − 1)² is still 0, now at x = 1."
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L06/ShiftSideSetupScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:10.390Z",
+    "reviewedBy": "review-bar"
+  }
+}

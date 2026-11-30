@@ -1,0 +1,72 @@
+{
+  "id": "q-l01-s03",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which line says $10^{-2}=0.01$ with a logarithm?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\log_{10}0.01=2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The minus sign was dropped. 0.01 is smaller than 1, so its step is to the left of 1: $-2$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\log_{10}0.01=-1$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Step $-1$ is 0.1. Reaching 0.01 takes two steps to the left, not one."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\log_{10}0.01=-2$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. 0.01 is $10^{-2}$, two steps to the left of 1."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\log_{10}100=-2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The number inside the log is 0.01, not 100. In fact $\\log_{10}100=2$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Write 0.01 as a power of 10: $0.01=\\frac{1}{100}=10^{-2}$, so 0.01 sits at step $-2$ of the times-10 ruler: $\\log_{10}0.01=-2$. The step is negative; the number 0.01 is positive."
+  },
+  "hints": [
+    {
+      "en": "The power in $10^{-2}$ is the step, and 0.01 is the number inside the log."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-10",
+    "log-form"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

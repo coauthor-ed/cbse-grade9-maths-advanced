@@ -1,0 +1,56 @@
+{
+  "_comment": "Ex 5.4 Q4: 10C2 - 10 = 35 diagonals. No plan: the belt collapses on numeric-value (QUEUE, Q-135 pilot); saved in M/scratch/plan-c01-c04.json.",
+  "id": "q-l06-c03",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "combination",
+    "diagonals",
+    "count-then-subtract"
+  ],
+  "stem": {
+    "en": "How many diagonals does a polygon with 10 sides have?"
+  },
+  "expectedValue": 35,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 45,
+      "feedback": {
+        "en": "That counts every line joining two corners, so it still includes the sides."
+      }
+    },
+    {
+      "value": 80,
+      "feedback": {
+        "en": "Subtracting the sides is right, but the count of joining lines had each one twice."
+      }
+    },
+    {
+      "value": 70,
+      "feedback": {
+        "en": "Each diagonal has two ends, so counting from every corner counts it twice."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "How many lines join two of the 10 corners?"
+    },
+    {
+      "en": "Which of those lines are not diagonals?"
+    },
+    {
+      "en": "Every side is in that count, so take the sides away."
+    }
+  ],
+  "explanation": {
+    "en": "There are ${}^{10}C_{2} = 45$ lines joining two corners and 10 of them are sides, so there are $45 - 10 = 35$ diagonals."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

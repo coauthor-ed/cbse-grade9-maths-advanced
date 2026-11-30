@@ -1,0 +1,74 @@
+{
+  "id": "q-l08-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which statement about the empty set is true?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "∅ ⊆ B for every set B, because ∅ has no member that could be missing from B."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The test asks for a member of A that is not in B, and an empty set cannot supply one."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "∅ ⊆ B only when B is empty, because a subset has to be checked member by member."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The check runs over the members of ∅, and there are none to go wrong. So the answer holds for every B, empty or not."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "∅ ∈ B for every set B with at least one member, because ∅ is smaller than all of them."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This swaps the two symbols. ∅ is not written among the members of B, so ∅ ∈ {1, 2, 3} is false."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "∅ is a subset of no set at all, because a set with nothing in it cannot fit inside another set."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This guess is easy to make, but holding nothing is exactly what makes the test impossible to fail."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A ⊆ B asks whether any member of A is missing from B. The empty set has no members at all, so none can be missing, and ∅ ⊆ B for every set B."
+  },
+  "hints": [
+    {
+      "en": "Write the test as a question: is there a member of A that is not in B?"
+    },
+    {
+      "en": "Run that question on A = ∅ and see what the search has to work with."
+    }
+  ],
+  "tags": [
+    "sets",
+    "subset",
+    "empty-set"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

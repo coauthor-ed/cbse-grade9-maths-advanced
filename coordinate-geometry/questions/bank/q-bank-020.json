@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-020",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "axis-distances-and-translations",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "The distance of the point $(-7, -11)$ from the x-axis is $11$ units."
+  },
+  "reason": {
+    "en": "The distance of any point $(x, y)$ from the x-axis equals $|y|$, the absolute value of its y-coordinate."
+  },
+  "correctOptionId": "a",
+  "optionFeedback": {
+    "b": {
+      "en": "Both statements are true, and $R$ directly gives the rule that makes the distance equal $|-11| = 11$."
+    },
+    "c": {
+      "en": "$R$ is true: distance is always positive or zero, so the distance from the x-axis is $|y|$."
+    },
+    "d": {
+      "en": "$A$ is true: $(-7, -11)$ lies $11$ units below the x-axis, so its distance from the x-axis is $11$ units."
+    }
+  },
+  "explanation": {
+    "en": "Both statements are true, and $R$ explains $A$: the point $(-7, -11)$ has y-coordinate $-11$, so its distance from the x-axis is $|-11| = 11$ units."
+  },
+  "hints": [
+    {
+      "en": "Check whether $A$ and $R$ are each true on their own first."
+    },
+    {
+      "en": "Does the rule in $R$ directly give the value $11$ in $A$?"
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "distances-from-axes",
+    "assertion-reason"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

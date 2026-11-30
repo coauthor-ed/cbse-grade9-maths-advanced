@@ -1,0 +1,239 @@
+{
+  "_comment": "Ex 18: 4 Mathematics books + 1 Science block = 5 units, 5! x 3! = 720. Nothing given: the start line is the worked part. N stands on the RIGHT until the last line (with no variable the start itself, of value 720, would end the chain). Reason step 1 = after the first line. The 3! before = sits in braces: the engine reads 3!=N as 3 != N.",
+  "id": "q-l05-n03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation",
+    "kept-together",
+    "faded-example"
+  ],
+  "stem": {
+    "en": "A library shelf has space for 7 books: 4 Mathematics books and 3 Science books, all different. In how many ways can they be arranged if the 3 Science books must always be kept together? Treat the Science books as one block. The working starts from $5! \\times 3!$."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [
+    "N"
+  ],
+  "plan": {
+    "beltId": "counting",
+    "need": "shuffle",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Number of ways"
+      },
+      "start": "5!\\times {3!}=N",
+      "goal": {
+        "latex": "N=720"
+      },
+      "maxSteps": 5,
+      "modelSolution": [
+        "120\\times 6=N",
+        "N=720"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Work out each factorial"
+            },
+            "result": "120\\times 6=N",
+            "correct": true,
+            "why": {
+              "en": "5! = 120 and 3! = 6."
+            }
+          },
+          {
+            "label": {
+              "en": "Drop the 3!"
+            },
+            "result": "120=N",
+            "correct": false,
+            "why": {
+              "en": "The Science books can still change places inside the block."
+            }
+          },
+          {
+            "label": {
+              "en": "Add them"
+            },
+            "result": "120+6=N",
+            "correct": false,
+            "why": {
+              "en": "Both steps happen, so multiply."
+            }
+          },
+          {
+            "label": {
+              "en": "Write 5! in full"
+            },
+            "result": "5\\times 4\\times 3\\times 2\\times 1\\times {3!}=N",
+            "correct": false,
+            "why": {
+              "en": "That is true, but it is longer. Work out each factorial."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Multiply"
+            },
+            "result": "N=720",
+            "correct": true,
+            "why": {
+              "en": "120 x 6 = 720."
+            }
+          }
+        ]
+      ],
+      "reasons": [
+        {
+          "step": 1,
+          "kind": "other",
+          "ask": {
+            "en": "Why is it 5! and not 7!?"
+          },
+          "options": [
+            {
+              "label": {
+                "en": "The 3 Science books move as one block, so there are 5 units"
+              },
+              "right": true
+            },
+            {
+              "label": {
+                "en": "Two books are left out"
+              },
+              "why": {
+                "en": "No book is left out: the 4 Mathematics books and 1 block make 5 units."
+              }
+            },
+            {
+              "label": {
+                "en": "There are 5 Mathematics books"
+              },
+              "why": {
+                "en": "There are 4 Mathematics books. The fifth unit is the Science block."
+              }
+            }
+          ],
+          "good": {
+            "en": "Yes. 4 books and 1 block make 5 units."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "latex": "N=120",
+          "mistakeId": "inside-group-forgot",
+          "why": {
+            "en": "The 3 Science books can swap inside the block: multiply by 3!."
+          }
+        },
+        {
+          "latex": "120=N",
+          "mistakeId": "inside-group-forgot",
+          "why": {
+            "en": "The 3 Science books can swap inside the block: multiply by 3!."
+          }
+        },
+        {
+          "latex": "N=5040",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That is 7!, which lets the Science books stand apart."
+          }
+        },
+        {
+          "latex": "5040=N",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That is 7!, which lets the Science books stand apart."
+          }
+        },
+        {
+          "latex": "N=144",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That leaves the block out of the row. The 4 books and the block make 5 units."
+          }
+        },
+        {
+          "latex": "144=N",
+          "mistakeId": "formula-mixup",
+          "why": {
+            "en": "That leaves the block out of the row. The 4 books and the block make 5 units."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Work out 5! and 3! first."
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Multiply 120 by 6."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The 3 Science books make one block, so there are 5 units: $5! = 120$ orders. Inside the block the books take $3! = 6$ orders. So there are $120 \\times 6 = 720$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

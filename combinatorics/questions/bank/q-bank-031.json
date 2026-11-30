@@ -1,0 +1,292 @@
+{
+  "_comment": "Hard step-chain: (n+1)!/(n-1)! + n!/(n-2)! = 72 -> (n+1)n + n(n-1) = 2n^2 = 72 -> n^2 = 36 -> n = 6 (n >= 2).",
+  "id": "q-bank-031",
+  "type": "math-workspace@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorial-equations-and-identities",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 120,
+  "tags": [
+    "factorial",
+    "factorial-fraction",
+    "factorial-equations"
+  ],
+  "stem": {
+    "en": "Meena picks a captain and a different vice-captain from a group of $n + 1$ students. This can be done in $\\frac{(n+1)!}{(n-1)!}$ ways. Her friend Arjun does the same in a group of $n$ students, in $\\frac{n!}{(n-2)!}$ ways. Together they find $72$ ways. Find $n$, where $n \\ge 2$. Expand each factorial down to the smaller one and cancel."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "n"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "_comment": "Expand each fraction to (n+1)n and n(n-1), add to get 2n^2 = 72, divide by 2, keep the positive root n = 6.",
+      "label": {
+        "en": "Solve for n"
+      },
+      "start": "\\frac{(n+1)!}{(n-1)!}+\\frac{n!}{(n-2)!}=72",
+      "goal": {
+        "latex": "n=6"
+      },
+      "maxSteps": 6,
+      "milestones": [
+        {
+          "latex": "2n^2=72",
+          "label": {
+            "en": "Like terms added"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "(n+1)n+n(n-1)=72",
+        "2n^2=72",
+        "n^2=36",
+        "n=6"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Expand each factorial down to the smaller one and cancel"
+            },
+            "result": "(n+1)n+n(n-1)=72",
+            "correct": true,
+            "why": {
+              "en": "(n + 1)! / (n - 1)! = (n + 1)n, and n! / (n - 2)! = n(n - 1)."
+            }
+          },
+          {
+            "label": {
+              "en": "Write (n + 1)! as (n + 1)n(n - 1)! only"
+            },
+            "result": "\\frac{(n+1)n\\,(n-1)!}{(n-1)!}+\\frac{n!}{(n-2)!}=72",
+            "correct": false,
+            "why": {
+              "en": "That is true, but nothing has been cancelled yet."
+            }
+          },
+          {
+            "label": {
+              "en": "Drop the ! signs"
+            },
+            "result": "(n+1)\\cdot\\frac{1}{n-1}+\\frac{n}{n-2}=72",
+            "correct": false,
+            "why": {
+              "en": "You cannot drop the ! signs. Expand the bigger factorial first, then cancel."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Open the brackets and add like terms"
+            },
+            "result": "2n^2=72",
+            "correct": true,
+            "why": {
+              "en": "$(n^2 + n) + (n^2 - n) = 2n^2$. The $n$ terms cancel."
+            }
+          },
+          {
+            "label": {
+              "en": "Take out the common factor n"
+            },
+            "result": "n(2n)=72",
+            "correct": false,
+            "why": {
+              "en": "That is true, but open the brackets and add to see $2n^2$ at once."
+            }
+          },
+          {
+            "label": {
+              "en": "Add the n terms instead of cancelling them"
+            },
+            "result": "2n^2+2n=72",
+            "correct": false,
+            "why": {
+              "en": "The terms are $+n$ and $-n$. They cancel, they do not add."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Divide both sides by 2"
+            },
+            "result": "n^2=36",
+            "correct": true,
+            "why": {
+              "en": "$72 \\div 2 = 36$."
+            }
+          },
+          {
+            "label": {
+              "en": "Divide only the left side by 2"
+            },
+            "result": "n^2=72",
+            "correct": false,
+            "why": {
+              "en": "Dividing one side only makes the line false. Divide both sides."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract 2 from both sides"
+            },
+            "result": "n^2=70",
+            "correct": false,
+            "why": {
+              "en": "$2n^2$ means $2 \\times n^2$. Divide by 2, do not subtract."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Take the positive square root"
+            },
+            "result": "n=6",
+            "correct": true,
+            "why": {
+              "en": "Since $n \\ge 2$, $n$ must be positive."
+            }
+          },
+          {
+            "label": {
+              "en": "Keep both square roots"
+            },
+            "result": "n=6 \\lor n=-6",
+            "correct": false,
+            "why": {
+              "en": "That is true algebraically, but $n$ cannot be negative here. Keep only 6."
+            }
+          },
+          {
+            "label": {
+              "en": "Halve both sides"
+            },
+            "result": "n=18",
+            "correct": false,
+            "why": {
+              "en": "Halving does not undo squaring. Take the square root."
+            }
+          }
+        ]
+      ],
+      "reasons": [
+        {
+          "step": 4,
+          "kind": "drop-root",
+          "ask": {
+            "en": "Why not $n = -6$?"
+          },
+          "options": [
+            {
+              "label": {
+                "en": "$n \\ge 2$, so $n$ must be positive"
+              },
+              "right": true
+            },
+            {
+              "label": {
+                "en": "A square root is never negative"
+              },
+              "why": {
+                "en": "Both $6$ and $-6$ square to $36$. We reject $-6$ because $n \\ge 2$."
+              }
+            },
+            {
+              "label": {
+                "en": "$36$ has only one square root"
+              },
+              "why": {
+                "en": "$36$ has two square roots, $6$ and $-6$. Here $n$ must be positive."
+              }
+            }
+          ],
+          "good": {
+            "en": "Yes. A group cannot have $-6$ students."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "latex": "n=-6",
+          "mistakeId": "extraneous-root-kept",
+          "why": {
+            "en": "Since $n \\ge 2$, $n$ is positive, so $n = 6$."
+          }
+        },
+        {
+          "latex": "n=36",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "$36$ is the value of $n^2$. Take the square root to get $n = 6$."
+          }
+        },
+        {
+          "latex": "n=7",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "$7$ is the size of Meena's group, $n + 1$. The question asks for $n = 6$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Write $(n+1)! = (n+1)\\,n\\,(n-1)!$ and cancel. Do the same for $n!$."
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Open both brackets. The $n$ terms cancel."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Divide both sides by the number in front of $n^2$."
+          }
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Take the positive square root, since $n \\ge 2$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Cancelling gives $(n+1)n + n(n-1) = 2n^2 = 72$, so $n^2 = 36$. Since $n \\ge 2$, $n = 6$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-031-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-031-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-031-s03.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

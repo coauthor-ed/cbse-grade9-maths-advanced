@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-021",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "difference-complement",
+  "stem": { "en": "U is the 38 students of Class 9C. A is the 9 students who wear glasses. How many members does $A'$ have?" },
+  "expectedValue": 29,
+  "tolerance": 0,
+  "unit": "students",
+  "wrongValues": [
+    { "value": 47, "feedback": { "en": "$A'$ is part of the class, so it cannot be more than 38. Take A away from U." } },
+    { "value": 9, "feedback": { "en": "9 is the number in A. $A'$ is the students who do not wear glasses." } }
+  ],
+  "explanation": { "en": "$A'$ is the students of the class who are not in A, that is, who do not wear glasses. $n(A') = 38 - 9 = 29$." },
+  "hints": [
+    { "en": "The complement is the rest of U." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

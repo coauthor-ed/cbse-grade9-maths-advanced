@@ -1,0 +1,15 @@
+{
+  "id": "blk-l03-s10b",
+  "type": "mini-game@1",
+  "src": "simulations/L03/FractionMatchGame.js",
+  "objective": {
+    "en": "Write each recurring decimal as a GP, then pick the fraction it equals."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

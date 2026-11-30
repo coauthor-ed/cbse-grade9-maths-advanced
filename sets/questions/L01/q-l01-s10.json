@@ -1,0 +1,30 @@
+{
+  "id": "q-l01-s10",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "30 students each picked at least one of two games. 18 picked chess and 20 picked carrom. How many picked both?"
+  },
+  "expectedValue": 8,
+  "tolerance": 0,
+  "unit": "students",
+  "explanation": {
+    "en": "18 + 20 = 38 names for 30 students, so 38 - 30 = 8 students were counted twice."
+  },
+  "hints": [
+    {
+      "en": "Add the two game counts, then see how much bigger that is than the number of students."
+    }
+  ],
+  "tags": [
+    "sets",
+    "venn"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

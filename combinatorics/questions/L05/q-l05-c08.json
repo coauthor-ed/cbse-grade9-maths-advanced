@@ -1,0 +1,114 @@
+{
+  "_comment": "Ex 5.3 Q5: thousands digit 6, 8 or 9, then 4P3 = 24: 72. 120 is 5P4, 48 forgets the 6, 375 is 3 x 5^3.",
+  "id": "q-l05-c08",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation",
+    "restricted-place"
+  ],
+  "stem": {
+    "en": "How many 4-digit numbers greater than 6000 can be made from the digits 2, 4, 6, 8 and 9, with no digit repeated? Write your working as one expression, or just the number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "plan": {
+    "beltId": "counting",
+    "need": "arrange",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of numbers"
+      },
+      "answer": "72",
+      "placeholder": "\\placeholder{}",
+      "mistakes": [
+        {
+          "value": "120",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "That counts every order of 4 of the 5 digits, and some start with 2 or 4. Fill the thousands place first."
+          }
+        },
+        {
+          "value": "48",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "6 may lead too: 6, 8 and 9 give 3 choices."
+          }
+        },
+        {
+          "value": "375",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That lets digits repeat. Here no digit is used twice."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Which digits can go first?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "After the first digit, 4 digits are left for 3 places."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The thousands digit is 6, 8 or 9, and the other three places take ${}^{4}P_{3} = 24$ orders, so there are $3 \\times 24 = 72$ numbers."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

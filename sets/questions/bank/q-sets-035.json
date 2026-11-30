@@ -1,0 +1,66 @@
+{
+  "id": "q-sets-035",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "three-set-counting",
+  "passageTitle": { "en": "Stalls at a school fair (illustrative)" },
+  "passage": { "en": "120 students came to a school fair in Bhopal. There were three stalls: rangoli (R), quiz (Q) and science models (S). 45 students visited R, 50 visited Q and 40 visited S. 15 visited both R and Q, 12 visited both Q and S, and 10 visited both R and S. 5 students visited all three stalls. These numbers are illustrative." },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-sets-035-i1",
+        "type": "numeric-value@1",
+        "stem": { "en": "How many students visited at least one stall?" },
+        "expectedValue": 103,
+        "tolerance": 0,
+        "unit": "students",
+        "wrongValues": [
+          { "value": 98, "feedback": { "en": "The 5 in the centre were taken away with each pair. Add them back once." } },
+          { "value": 135, "feedback": { "en": "$45 + 50 + 40$ counts students who visited two or three stalls more than once." } }
+        ],
+        "explanation": { "en": "$n(R \\cup Q \\cup S) = 45 + 50 + 40 - (15 + 12 + 10) + 5 = 135 - 37 + 5 = 103$." },
+        "hints": [ { "en": "Use the three-set formula: add the sets, take away the pairs, add the centre." } ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-sets-035-i2",
+        "type": "numeric-value@1",
+        "stem": { "en": "How many students visited no stall at all?" },
+        "expectedValue": 17,
+        "tolerance": 0,
+        "unit": "students",
+        "wrongValues": [
+          { "value": 22, "feedback": { "en": "This uses 98 for the union. The centre must be added back, which makes the union 103." } }
+        ],
+        "explanation": { "en": "No stall $= n(U) - n(R \\cup Q \\cup S) = 120 - 103 = 17$." },
+        "hints": [ { "en": "Take the union away from all the students." } ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-sets-035-i3",
+        "type": "mcq-single@2",
+        "stem": { "en": "How many students visited exactly one stall?" },
+        "options": [
+          { "id": "a", "text": { "en": "61" }, "isCorrect": false, "feedback": { "en": "Taking both pairs away removes the centre twice from each ring. Add the 5 back for each ring." } },
+          { "id": "b", "text": { "en": "76" }, "isCorrect": true },
+          { "id": "c", "text": { "en": "98" }, "isCorrect": false, "feedback": { "en": "98 is everyone in exactly one or exactly two stalls." } },
+          { "id": "d", "text": { "en": "103" }, "isCorrect": false, "feedback": { "en": "103 visited at least one stall. Some of them visited two or three." } }
+        ],
+        "correctOptionId": "b",
+        "explanation": { "en": "Fill from the centre out. Pairs only: R and Q $15 - 5 = 10$, Q and S $12 - 5 = 7$, R and S $10 - 5 = 5$. Only R: $45 - 10 - 5 - 5 = 25$. Only Q: $50 - 10 - 7 - 5 = 28$. Only S: $40 - 7 - 5 - 5 = 23$. Exactly one: $25 + 28 + 23 = 76$." },
+        "hints": [ { "en": "Fill the centre first, then the pair-only regions, then the one-ring regions." } ]
+      }
+    }
+  ],
+  "explanation": { "en": "At least one stall: $135 - 37 + 5 = 103$. No stall: $120 - 103 = 17$. Exactly one stall: $25 + 28 + 23 = 76$." },
+  "estimatedTimeSec": 270,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

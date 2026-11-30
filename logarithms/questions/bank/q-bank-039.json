@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-039",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "single-log-and-linear-combinations",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Given $\\log_2 3 = p$, express $\\log_2\\left(\\frac{8}{3}\\right)$ in terms of $p$."
+  },
+  "options": [
+    {
+      "id": "opt-1",
+      "text": {
+        "en": "$3 - p$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. $\\log_2(8/3) = \\log_2 8 - \\log_2 3 = 3 - p$ because $2^3 = 8$."
+      }
+    },
+    {
+      "id": "opt-2",
+      "text": {
+        "en": "$p - 3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The numerator comes first in the quotient rule: $\\log_2 8 - \\log_2 3 = 3 - p$."
+      }
+    },
+    {
+      "id": "opt-3",
+      "text": {
+        "en": "$\\frac{3}{p}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The quotient rule subtracts logarithms; it does not divide them."
+      }
+    },
+    {
+      "id": "opt-4",
+      "text": {
+        "en": "$3 + p$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A fraction inside the logarithm indicates division, so the logarithms subtract."
+      }
+    }
+  ],
+  "correctOptionId": "opt-1",
+  "explanation": {
+    "en": "Use the quotient rule: $\\log_2(8/3) = \\log_2 8 - \\log_2 3$. Since $2^3 = 8$, we have $\\log_2 8 = 3$. Substituting $\\log_2 3 = p$ gives $3 - p$."
+  },
+  "hints": [
+    {
+      "en": "Apply the quotient rule $\\log_2(8/3) = \\log_2 8 - \\log_2 3$ and evaluate $\\log_2 8$."
+    }
+  ],
+  "tags": [
+    "quotient-rule",
+    "substitution",
+    "power-of-base"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

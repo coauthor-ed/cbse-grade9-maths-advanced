@@ -1,0 +1,50 @@
+{
+  "_comment": "Easy daily numeric: 10C8 = 10C2 = 45 selections from a 10-player kabaddi squad.",
+  "id": "q-bank-043",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "combinations-and-selections",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "combination",
+    "symmetry"
+  ],
+  "stem": {
+    "en": "A coach selects 8 players from a 10-player kabaddi squad, with no roles assigned. How many different selections are possible?"
+  },
+  "expectedValue": 45,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 90,
+      "feedback": {
+        "en": "That is ${}^{10}\\text{P}_{2} = 10 \\times 9$. Divide by $2!$ because the order of picking players does not matter."
+      }
+    },
+    {
+      "value": 80,
+      "feedback": {
+        "en": "You multiplied $10$ by $8$. Choosing a squad of $8$ uses ${}^{10}\\text{C}_{8}$, not $10 \\times 8$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Picking 8 players to play is the same as choosing 2 players to leave out."
+    },
+    {
+      "en": "Use ${}^{10}\\text{C}_{8} = {}^{10}\\text{C}_{2}$ because order does not matter."
+    }
+  ],
+  "explanation": {
+    "en": "Choosing $8$ players from $10$ equals leaving $2$ out, so ${}^{10}\\text{C}_{8} = {}^{10}\\text{C}_{2} = \\frac{10 \\times 9}{2} = 45$ selections."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

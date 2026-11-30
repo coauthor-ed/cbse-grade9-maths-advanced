@@ -1,0 +1,40 @@
+{
+  "_comment": "Challenge for blk-l04-s02: multiply through by 4!, 12 + 4 = 16.",
+  "id": "qc-l04-02",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "challenge"
+  ],
+  "stem": {
+    "en": "Find $x$ if $\\frac{1}{2!} + \\frac{1}{3!} = \\frac{x}{4!}$."
+  },
+  "expectedValue": 16,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 2,
+      "mistakeId": "add-fractions-straight",
+      "feedback": {
+        "en": "Adding the tops and the bottoms is not how fractions add."
+      }
+    },
+    {
+      "value": 7,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "4!/2! is 4 x 3 = 12, not 3 + 4."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Multiplying through by $4!$ gives $x = 12 + 4 = 16$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

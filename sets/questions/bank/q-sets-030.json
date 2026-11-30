@@ -1,0 +1,26 @@
+{
+  "id": "q-sets-030",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "two-set-counting",
+  "stem": { "en": "A class has 80 students. 50 are in the maths club and 35 are in the science club. Some may be in both clubs, and some in neither. What is the largest possible number of students in exactly one club?" },
+  "expectedValue": 75,
+  "tolerance": 0,
+  "unit": "students",
+  "wrongValues": [
+    { "value": 85, "feedback": { "en": "85 needs no student in both clubs. But $50 + 35 = 85$ is more than the 80 in the class, so at least 5 are in both." } },
+    { "value": 15, "feedback": { "en": "15 is the smallest possible number, when all 35 science students are also in maths." } },
+    { "value": 80, "feedback": { "en": "Exactly one means one club only. The students in both clubs must be left out." } }
+  ],
+  "explanation": { "en": "Exactly one $= 50 + 35 - 2n(M \\cap S) = 85 - 2n(M \\cap S)$. This is largest when the overlap is smallest. The union is at most 80, so $85 - n(M \\cap S) \\le 80$, which gives $n(M \\cap S) \\ge 5$. With 5 in both: $85 - 10 = 75$ students." },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-sets-030.json" } ]
+  },
+  "hints": [
+    { "en": "Write exactly one using the overlap: $n(M) + n(S) - 2n(M \\cap S)$." },
+    { "en": "A small overlap gives a big answer. How small can the overlap be in a class of 80?" }
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

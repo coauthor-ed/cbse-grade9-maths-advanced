@@ -1,0 +1,79 @@
+{
+  "id": "q-bank-045",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "intercepts-and-general-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "In $Ax + By + C = 0$, $A > 0$, $B < 0$, and $C < 0$. Which quadrant does the line miss?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Quadrant I"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The x-intercept is positive and the line rises to the right, so it enters Quadrant I ($x > 0, y > 0$)."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Quadrant IV"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The line crosses the positive x-axis and the negative y-axis, so its segment between them lies in Quadrant IV."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Quadrant II"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Going uphill from $(0, -)$ to $(+, 0)$, the line passes through Quadrants III, IV, and I, skipping Quadrant II."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Quadrant III"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "With a negative y-intercept and positive slope, going left from $(0, -)$ takes the line into Quadrant III ($x < 0, y < 0$)."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Since $A > 0$, $B < 0$, and $C < 0$, the slope $m = -\\frac{A}{B} > 0$, the x-intercept $-\\frac{C}{A} > 0$, and the y-intercept $-\\frac{C}{B} < 0$. An uphill line cutting the positive x-axis and negative y-axis passes through Quadrants I, III, and IV, so it misses Quadrant II."
+  },
+  "hints": [
+    {
+      "en": "Find the signs of the x-intercept $-\\frac{C}{A}$ and the y-intercept $-\\frac{C}{B}$ first."
+    },
+    {
+      "en": "Check the slope $m = -\\frac{A}{B}$ and join the positive x-axis crossing to the negative y-axis crossing."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "quadrants",
+    "intercepts"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

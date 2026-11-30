@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-041",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "set-definition",
+  "stem": { "en": "N, W, Z and Q are the natural numbers, whole numbers, integers and rational numbers. Mark each statement true or false." },
+  "statements": [
+    { "id": "st1", "text": { "en": "$\\frac{1}{2} \\in Q$" }, "isTrue": true },
+    { "id": "st2", "text": { "en": "$-3 \\in W$" }, "isTrue": false },
+    { "id": "st3", "text": { "en": "$7 \\notin Z$" }, "isTrue": false },
+    { "id": "st4", "text": { "en": "$0 \\notin N$" }, "isTrue": true }
+  ],
+  "explanation": { "en": "$\\frac{1}{2}$ is a fraction of integers, so it is in Q. W = {0, 1, 2, ...} has no negative numbers, so $-3$ is not in W. 7 is an integer, so '$7 \\notin Z$' is false. N starts at 1, so 0 is not in N: '$0 \\notin N$' is true." },
+  "hints": [
+    { "en": "$\\in$ means 'is a member of'. $\\notin$ means 'is not a member of'." },
+    { "en": "N starts at 1. W starts at 0." }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

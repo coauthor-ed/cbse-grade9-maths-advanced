@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-040",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "set-definition",
+  "stem": { "en": "How many members does the set of letters in the word KANNADA have?" },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "unit": "members",
+  "wrongValues": [
+    { "value": 7, "feedback": { "en": "7 counts every letter of the word. In a set, a repeated letter is written only once." } },
+    { "value": 3, "feedback": { "en": "List them: K, A, N, D. Did you miss one?" } }
+  ],
+  "explanation": { "en": "The letters are K, A, N, N, A, D, A. Repeats add nothing to a set, so the set is {K, A, N, D}. It has 4 members." },
+  "hints": [
+    { "en": "Write each letter once." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

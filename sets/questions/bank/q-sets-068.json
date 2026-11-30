@@ -1,0 +1,26 @@
+{
+  "id": "q-sets-068",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "two-set-counting",
+  "stem": { "en": "Of 100 students, 72 play cricket and 65 play football. At least 10 students play neither game. How many different values can the number who play both games take?" },
+  "expectedValue": 19,
+  "tolerance": 0,
+  "unit": "values",
+  "wrongValues": [
+    { "value": 29, "feedback": { "en": "29 ignores the 10 who play neither. The union can be at most 90, not 100." } },
+    { "value": 18, "feedback": { "en": "From 47 to 65 there are $65 - 47 + 1$ whole numbers. Count both ends." } },
+    { "value": 28, "feedback": { "en": "Two slips: the union is at most 90, not 100, and both ends of the range count." } }
+  ],
+  "explanation": { "en": "Let $x$ play both. Then $n(C \\cup F) = 72 + 65 - x = 137 - x$. At least 10 play neither, so $137 - x \\le 90$, which gives $x \\ge 47$. The overlap is at most the smaller group, so $x \\le 65$. Every whole number from 47 to 65 works, which is $65 - 47 + 1 = 19$ values." },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [ { "blockRef": "explanations/bank/exp-q-sets-068.json" } ]
+  },
+  "hints": [
+    { "en": "Call the overlap $x$ and write $n(C \\cup F)$ using it." },
+    { "en": "Find the smallest and the largest possible $x$. Then count the whole numbers between, including both ends." }
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

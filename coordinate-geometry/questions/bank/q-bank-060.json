@@ -1,0 +1,188 @@
+{
+  "id": "q-bank-060",
+  "type": "semantic-descriptive@1",
+  "difficulty": "olympiad",
+  "topicId": "slope-intercept-and-intercept-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "mode": "full-answer",
+  "answerMode": "math",
+  "prompt": {
+    "en": "A moving straight line has non-zero intercepts $a$ and $b$. Its intercepts change, yet they always satisfy $\\frac{3}{a} - \\frac{4}{b} = 7$.\n\nUsing intercept form, prove that this line always passes through a single fixed point. Find that point and justify which quadrant it lies in."
+  },
+  "rubric": [
+    {
+      "id": "rewrite-relation",
+      "label": {
+        "en": "Divides 3/a - 4/b = 7 by 7 to rewrite it in intercept-form shape (3/7)/a + (-4/7)/b = 1"
+      },
+      "level1": {
+        "en": "Write the intercept form x/a + y/b = 1, and make the right-hand side of 3/a - 4/b = 7 equal to 1."
+      },
+      "clue": {
+        "en": "Divide both sides of 3/a - 4/b = 7 by 7 so that the right-hand side matches the 1 in x/a + y/b = 1."
+      },
+      "level2Template": {
+        "en": "Dividing the given relation by 7 gives ___."
+      },
+      "accepted": [
+        "(3/7)/a + (-4/7)/b = 1",
+        "(3/7)/a - (4/7)/b = 1",
+        "\\frac{3/7}{a} + \\frac{-4/7}{b} = 1",
+        "3/(7a) - 4/(7b) = 1"
+      ]
+    },
+    {
+      "id": "fixed-point",
+      "label": {
+        "en": "Matches with x/a + y/b = 1 to show the point (3/7, -4/7) lies on every such line"
+      },
+      "level1": {
+        "en": "Compare your rewritten equation with x/a + y/b = 1 to read off x and y."
+      },
+      "clue": {
+        "en": "Setting x = 3/7 and y = -4/7 satisfies x/a + y/b = 1 for every pair (a, b) obeying the relation."
+      },
+      "level2Template": {
+        "en": "Comparing with x/a + y/b = 1 shows that every such line passes through ___."
+      },
+      "accepted": [
+        "the fixed point (3/7, -4/7)",
+        "(3/7, -4/7) because x = 3/7 and y = -4/7 satisfy x/a + y/b = 1",
+        "x = 3/7 and y = -4/7"
+      ]
+    },
+    {
+      "id": "unique-point",
+      "label": {
+        "en": "Explains why no second fixed point can exist because two distinct lines intersect at most once"
+      },
+      "level1": {
+        "en": "Could all lines in this family share a second distinct point as well?"
+      },
+      "clue": {
+        "en": "Two distinct straight lines can intersect at only one point, so a family containing different lines cannot share two points."
+      },
+      "level2Template": {
+        "en": "This point is the only fixed point because ___."
+      },
+      "accepted": [
+        "two distinct lines in the family intersect at only one point",
+        "any two distinct lines can meet at most at one point",
+        "different lines from the family cross at a single point only"
+      ]
+    },
+    {
+      "id": "quadrant-four",
+      "label": {
+        "en": "Justifies that (3/7, -4/7) lies in Quadrant IV because x > 0 and y < 0"
+      },
+      "level1": {
+        "en": "Check the signs of the x-coordinate and y-coordinate of the fixed point."
+      },
+      "clue": {
+        "en": "A positive x-coordinate and a negative y-coordinate place a point in Quadrant IV."
+      },
+      "level2Template": {
+        "en": "Since x = 3/7 is positive and y = -4/7 is negative, the fixed point lies in ___."
+      },
+      "accepted": [
+        "quadrant IV",
+        "the fourth quadrant",
+        "quadrant IV, where signs are (+, -)"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Intercept form"
+      },
+      "text": {
+        "en": "The moving line has intercept form $x/a + y/b = 1$ with non-zero $a$ and $b$."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Rewrite the relation"
+      },
+      "text": {
+        "en": "Dividing the given relation by 7 gives ___."
+      },
+      "rubricId": "rewrite-relation"
+    },
+    {
+      "eyebrow": {
+        "en": "Find the fixed point"
+      },
+      "text": {
+        "en": "Comparing with $x/a + y/b = 1$ shows that every such line passes through ___."
+      },
+      "rubricId": "fixed-point"
+    },
+    {
+      "eyebrow": {
+        "en": "Show uniqueness"
+      },
+      "text": {
+        "en": "This point is the only fixed point because ___."
+      },
+      "rubricId": "unique-point"
+    },
+    {
+      "eyebrow": {
+        "en": "Identify the quadrant"
+      },
+      "text": {
+        "en": "Since $x = 3/7$ is positive and $y = -4/7$ is negative, the fixed point lies in ___."
+      },
+      "rubricId": "quadrant-four"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Dividing $\\frac{3}{a} - \\frac{4}{b} = 7$ by $7$ gives $\\frac{3/7}{a} + \\frac{-4/7}{b} = 1$, which matches $\\frac{x}{a} + \\frac{y}{b} = 1$ at $\\left(\\frac{3}{7}, -\\frac{4}{7}\\right)$. Two distinct lines in the family meet only once, so this fixed point is unique and lies in Quadrant IV ($x > 0, y < 0$)."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-060-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-060-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-060-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Divide both sides of $\\frac{3}{a} - \\frac{4}{b} = 7$ by $7$ so the right-hand side becomes $1$."
+    },
+    {
+      "en": "Match the numerators over $a$ and $b$ with $\\frac{x}{a} + \\frac{y}{b} = 1$, keeping the minus sign on $y$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "intercept-form",
+    "fixed-point",
+    "quadrants",
+    "olympiad"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 300,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

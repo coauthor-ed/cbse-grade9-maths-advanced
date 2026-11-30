@@ -1,0 +1,58 @@
+{
+  "id": "q-l01-s09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Which expression gives the sum of the first n terms of 4 + 44 + 444 + …?"
+  },
+  "options": [
+    {
+      "id": "b",
+      "text": {
+        "en": "(4/9) × 10(10ⁿ − 1)/9"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "4[10(10ⁿ − 1)/9 − n]"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "(4/9)[10(10ⁿ − 1)/9 − n]"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "4(10ⁿ − 1)/9"
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Each term is 4/9 of 9, 99, 999, …, and 9 + 99 + … + (10ⁿ − 1) = 10(10ⁿ − 1)/9 − n. Check n = 2: (4/9)(110 − 2) = 48 = 4 + 44."
+  },
+  "hints": [
+    {
+      "en": "Write 4 = (4/9) × 9, 44 = (4/9) × 99."
+    }
+  ],
+  "tags": [
+    "gp",
+    "sum-of-n-terms"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

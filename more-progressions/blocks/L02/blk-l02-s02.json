@@ -1,0 +1,32 @@
+{
+  "id": "blk-l02-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L02/blk-l02-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "Yes. Adding hops forever must pass any mark."
+    },
+    {
+      "id": "b",
+      "text": "No. The ant gets closer and closer to 6 cm and never passes it."
+    },
+    {
+      "id": "c",
+      "text": "It reaches 7 cm exactly, then stops."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L02/AntRulerScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

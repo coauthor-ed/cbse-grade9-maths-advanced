@@ -1,0 +1,181 @@
+{
+  "_comment": "Ex 10: multiply through by 6!, 30 + 6 = 36. x stays on the RIGHT until the last line, so a second and third step with moves exist (x alone on the left would finish the chain at once).",
+  "id": "q-l04-n03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "factorial-fraction"
+  ],
+  "stem": {
+    "en": "Find $x$ if $\\frac{1}{4!} + \\frac{1}{5!} = \\frac{x}{6!}$."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find x"
+      },
+      "start": "\\frac{1}{4!}+\\frac{1}{5!}=\\frac{x}{6!}",
+      "goal": {
+        "latex": "x=36"
+      },
+      "maxSteps": 5,
+      "modelSolution": [
+        "\\frac{6!}{4!}+\\frac{6!}{5!}=x",
+        "30+6=x",
+        "x=36"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Multiply every term by 6!"
+            },
+            "result": "\\frac{6!}{4!}+\\frac{6!}{5!}=x",
+            "correct": true,
+            "why": {
+              "en": "Then x is free of its 6!, and each fraction can cancel."
+            }
+          },
+          {
+            "label": {
+              "en": "Add the tops and the bottoms"
+            },
+            "result": "\\frac{2}{4!+5!}=\\frac{x}{6!}",
+            "correct": false,
+            "why": {
+              "en": "Fractions do not add that way. This line is not true."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply every term by 4!"
+            },
+            "result": "1+\\frac{4!}{5!}=\\frac{4!\\,x}{6!}",
+            "correct": false,
+            "why": {
+              "en": "That is true, but x still sits under a factorial. Multiply by 6! instead."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Cancel in each term"
+            },
+            "result": "30+6=x",
+            "correct": true,
+            "why": {
+              "en": "6!/4! = 6 x 5 = 30, and 6!/5! = 6."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract the numbers under the !"
+            },
+            "result": "x=2!+1!",
+            "correct": false,
+            "why": {
+              "en": "Dividing factorials does not subtract the numbers. 6!/4! = 6 x 5."
+            }
+          },
+          {
+            "label": {
+              "en": "Write 6! out"
+            },
+            "result": "\\frac{6\\times 5\\times 4!}{4!}+\\frac{6\\times 5!}{5!}=x",
+            "correct": false,
+            "why": {
+              "en": "That is true, but nothing is cancelled yet."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Add"
+            },
+            "result": "x=36",
+            "correct": true,
+            "why": {
+              "en": "30 + 6 = 36."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply"
+            },
+            "result": "x=180",
+            "correct": false,
+            "why": {
+              "en": "The two terms are added, not multiplied."
+            }
+          },
+          {
+            "label": {
+              "en": "Write 30 as 6 x 5"
+            },
+            "result": "6\\times 5+6=x",
+            "correct": false,
+            "why": {
+              "en": "That is true, but it goes back a step. Add instead."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "x=2",
+          "mistakeId": "add-fractions-straight",
+          "why": {
+            "en": "Adding the tops and the bottoms is not how fractions add. Multiply through by 6!."
+          }
+        },
+        {
+          "latex": "x=11",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "6!/4! is 6 x 5 = 30, not 5 + 6."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Multiply every term by 6!."
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Cancel in each term: 6!/4! and 6!/5!."
+          }
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Add the two results."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Multiplying through by $6!$ gives $x = \\frac{6!}{4!} + \\frac{6!}{5!} = 30 + 6 = 36$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "q-l06-s06a",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Use change of base with base 2 to find $\\log_{16}32$. Enter a decimal."
+  },
+  "expectedValue": 1.25,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 0.8,
+      "feedback": {
+        "en": "The log of the old base goes in the bottom: $\\frac{\\log_2 32}{\\log_2 16}=\\frac54$, not $\\frac45$."
+      }
+    },
+    {
+      "value": 2,
+      "feedback": {
+        "en": "Change of base divides the steps, not the numbers: $\\frac{\\log_2 32}{\\log_2 16}=\\frac54$, not $\\frac{32}{16}$."
+      }
+    },
+    {
+      "value": 1,
+      "feedback": {
+        "en": "Change of base divides the steps; it does not subtract them: $\\frac54$, not $5-4$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_{16}32=\\frac{\\log_2 32}{\\log_2 16}=\\frac54=1.25$. Check: one step of the times-16 ruler is 4 steps of the times-2 ruler, and 32 sits at step 5 there."
+  },
+  "hints": [
+    {
+      "en": "Find $\\log_2 32$ and $\\log_2 16$. Which one goes in the bottom?"
+    }
+  ],
+  "tags": [
+    "change-of-base"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

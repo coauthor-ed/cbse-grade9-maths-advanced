@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-054",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "solving-logarithmic-equations",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Equating arguments in $\\log_3(x - 2) = \\log_3(10 - x)$ gives which linear equation?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$x - 2 = 3^{10 - x}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Both sides already have $\\log_3$, so you equate the arguments directly without a power."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$(x - 2)(10 - x) = 3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Arguments are multiplied when logarithms are added, not when two logarithms are equated."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$(x - 2) + (10 - x) = 3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "When $\\log_b M = \\log_b N$, the rule states $M = N$, not $M + N = b$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$x - 2 = 10 - x$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. Since both logarithms have base $3$, their arguments must be equal."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "When two logarithms with the same base are equal, $\\log_b M = \\log_b N$ means $M = N$. Both sides have base $3$, so equating the arguments gives $x - 2 = 10 - x$."
+  },
+  "hints": [
+    {
+      "en": "If $\\log_b M = \\log_b N$, what relation must hold between $M$ and $N$?"
+    }
+  ],
+  "tags": [
+    "equating-arguments",
+    "same-base",
+    "linear-equation"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

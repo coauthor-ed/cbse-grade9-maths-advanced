@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-002",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "universal-set-venn",
+  "stem": { "en": "The drawing club in Kavya's building has 42 children. 15 of them are also in the chess club. How many are in the drawing club only?" },
+  "expectedValue": 27,
+  "tolerance": 0,
+  "unit": "children",
+  "wrongValues": [
+    { "value": 57, "feedback": { "en": "The 15 are already inside the 42. Take them away, do not add them." } },
+    { "value": 15, "feedback": { "en": "15 is the overlap, the children in both clubs. The question asks for drawing only." } }
+  ],
+  "explanation": { "en": "The drawing ring holds 42 children. 15 of them sit in the overlap with chess. So the drawing-only region holds $42 - 15 = 27$ children." },
+  "hints": [
+    { "en": "The 42 drawing children are split into two regions: drawing only, and both clubs." },
+    { "en": "Take the overlap away from 42." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

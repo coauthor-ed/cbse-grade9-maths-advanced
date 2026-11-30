@@ -1,0 +1,36 @@
+{
+  "id": "blk-l04-s03",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L04/blk-l04-s03.md",
+  "options": [
+    {
+      "id": "b",
+      "text": "70"
+    },
+    {
+      "id": "c",
+      "text": "82"
+    },
+    {
+      "id": "a",
+      "text": "94"
+    },
+    {
+      "id": "d",
+      "text": "106"
+    }
+  ],
+  "correctOptionId": "a",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L04/DiffTableScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

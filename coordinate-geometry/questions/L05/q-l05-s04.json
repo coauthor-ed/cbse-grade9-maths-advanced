@@ -1,0 +1,195 @@
+{
+  "id": "q-l05-s04",
+  "type": "math-workspace@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Line $l_1$ passes through $A(1, k)$ and $B(k, 7)$. Line $l_2$ passes through $C(-2, 4)$ and $D(1, 10)$. $l_1$ is parallel to $l_2$. Find $k$, then $k^2+5$. The first line sets the two slopes equal; continue."
+  },
+  "graph": {
+    "points": [
+      {
+        "x": -2,
+        "y": 4,
+        "label": "C"
+      },
+      {
+        "x": 1,
+        "y": 10,
+        "label": "D"
+      }
+    ],
+    "xDomain": [
+      -4,
+      3
+    ],
+    "yDomain": [
+      0,
+      12
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Point C at (-2, 4) and point D at (1, 10) on the coordinate plane. D is 3 units to the right of C and 6 units above it."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "k"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find $k$"
+      },
+      "start": "\\frac{7-k}{k-1}=\\frac{10-4}{1-(-2)}",
+      "goal": {
+        "latex": "k=3"
+      },
+      "modelSolution": [
+        "\\frac{7-k}{k-1}=2",
+        "7-k=2(k-1)",
+        "7-k=2k-2",
+        "9=3k",
+        "k=3"
+      ],
+      "milestones": [
+        "\\frac{7-k}{k-1}=2"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\frac{k-1}{7-k}=2",
+          "why": {
+            "en": "This is run over rise for $l_1$. The slope is rise over run: $\\frac{7-k}{k-1}$."
+          }
+        },
+        {
+          "latex": "\\frac{7-k}{k-1}=-\\frac{1}{2}",
+          "why": {
+            "en": "$-\\frac{1}{2}$ is the slope for a perpendicular line. Parallel lines have equal slopes, so the slope of $l_1$ is 2."
+          }
+        },
+        {
+          "latex": "7-k=2k-1",
+          "why": {
+            "en": "The 2 multiplies both terms in the bracket: $2(k-1)=2k-2$."
+          }
+        },
+        {
+          "latex": "k=1",
+          "why": {
+            "en": "At $k=1$ the run $k-1$ is 0: $A$ and $B$ both have $x=1$, so $l_1$ is vertical and has no slope. It cannot be parallel to $l_2$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Work out the slope of $l_2$: $\\frac{6}{3}$."
+          },
+          "template": "\\frac{7-k}{k-1}=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Multiply both sides by the run $k-1$. The run cannot be 0, so $k\\neq1$."
+          },
+          "template": "7-k=2(\\placeholder{})"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Open the bracket: the 2 multiplies both terms."
+          },
+          "template": "7-k=2k-\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Put the $k$ terms on one side and the numbers on the other."
+          },
+          "template": "9=\\placeholder{}k"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "Divide both sides by 3."
+          },
+          "template": "k=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    },
+    {
+      "id": "p2",
+      "shape": "slots",
+      "label": {
+        "en": "$k^2+5$"
+      },
+      "slots": [
+        {
+          "id": "v",
+          "label": "k^2+5",
+          "answer": "14",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "v",
+          "value": "11",
+          "why": {
+            "en": "$k^2$ means $k\\times k=9$, not $2\\times k$."
+          }
+        },
+        {
+          "slot": "v",
+          "value": "30",
+          "why": {
+            "en": "This uses $k=5$, from run over rise. With the slope as rise over run, $k=3$ and $3^2+5=14$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "v",
+          "strategy": {
+            "en": "Square $k$: multiply it by itself."
+          }
+        },
+        {
+          "slot": "v",
+          "strategy": {
+            "en": "$3^2=9$. Now add 5."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "$l_2$ has slope $\\frac{10-4}{1-(-2)}=\\frac{6}{3}=2$, so $l_1$ has slope 2 too: $\\frac{7-k}{k-1}=2$. Then $7-k=2k-2$, $9=3k$, $k=3$. ($k=1$ would make the run 0.) So $k^2+5=9+5=14$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L05/exp-q-l05-s04.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "parallel",
+    "challenge"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

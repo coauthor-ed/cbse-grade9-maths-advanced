@@ -1,0 +1,104 @@
+{
+  "_comment": "Method route: order, repeats, all or some, each with an ask (beats s1, a1, s2, a2, s3, a3, s4).",
+  "id": "blk-l07-s01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07/blk-l07-s01.md",
+  "simulation": {
+    "src": "simulations/L07/MethodRouteScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "s1",
+      "ask": {
+        "en": "You pick 2 of 5 sweets to eat. Swap the two you picked. Does the result change?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "No, so order does not matter"
+          },
+          "reply": {
+            "en": "Yes. It is a selection: 5C2."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "Yes, the names are in a new order"
+          },
+          "reply": {
+            "en": "You still eat the same two sweets. The result is the same."
+          },
+          "tag": "order-matters-confused"
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a2",
+      "after": "s2",
+      "ask": {
+        "en": "A 4-digit PIN may use a digit again. Which count fits?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "n to the power r: 10 options in each of 4 places"
+          },
+          "reply": {
+            "en": "Yes. 10 x 10 x 10 x 10 = 10,000 PINs."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "10P4"
+          },
+          "reply": {
+            "en": "10P4 = 5,040 bans repeats. This PIN allows them."
+          },
+          "tag": "repeats-confused"
+        }
+      ],
+      "then": "next"
+    },
+    {
+      "id": "a3",
+      "after": "s3",
+      "ask": {
+        "en": "All 6 books go on a shelf in a row. All or some?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "All, so 6!"
+          },
+          "reply": {
+            "en": "Yes. 6! = 720 orders."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "Some, so 6P2"
+          },
+          "reply": {
+            "en": "Every book goes on the shelf, so all 6 are arranged."
+          },
+          "tag": "formula-mixup"
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

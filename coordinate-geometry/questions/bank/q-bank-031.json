@@ -1,0 +1,115 @@
+{
+  "id": "q-bank-031",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "slope-of-a-line",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "understand",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Using rise and run, explain both facts in clear sentences:\n1. Why does a horizontal line have slope $0$?\n2. Why is the slope of a vertical line undefined?"
+  },
+  "rubric": [
+    {
+      "id": "horizontal-zero-rise",
+      "label": {
+        "en": "Every point on a horizontal line has the same y-coordinate, so the rise is 0 while the run is non-zero, giving slope 0"
+      },
+      "level1": {
+        "en": "Pick two points on a horizontal line. What happens to the y-coordinates, and what is the rise?"
+      },
+      "clue": {
+        "en": "On a horizontal line, y stays constant so the rise is 0, and dividing 0 by a non-zero run gives slope 0."
+      },
+      "level2Template": {
+        "en": "On a horizontal line, every point has the same y-coordinate, so ___."
+      },
+      "accepted": [
+        "the rise is 0 and dividing 0 by a non-zero run gives slope 0",
+        "the change in y is 0 while the run is non-zero, so the slope is 0",
+        "rise equals 0 over a non-zero run, which makes the slope equal to 0",
+        "there is no vertical change, so rise is 0 and rise over run is 0"
+      ]
+    },
+    {
+      "id": "vertical-zero-run",
+      "label": {
+        "en": "Every point on a vertical line has the same x-coordinate, so the run is 0, and division by 0 is undefined"
+      },
+      "level1": {
+        "en": "Pick two points on a vertical line. What is the change in x, and can you divide by it?"
+      },
+      "clue": {
+        "en": "On a vertical line, x stays constant so the run is 0, and rise divided by 0 is undefined."
+      },
+      "level2Template": {
+        "en": "On a vertical line, every point has the same x-coordinate, so ___."
+      },
+      "accepted": [
+        "the run is 0 and dividing rise by 0 is undefined",
+        "the change in x is 0, and division by 0 is undefined",
+        "run equals 0 in the denominator, which makes the slope undefined",
+        "there is no horizontal change so run is 0, and we cannot divide by 0"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Slope as rise over run"
+      },
+      "text": {
+        "en": "The slope of a line between two distinct points is its rise divided by its run."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Horizontal line"
+      },
+      "text": {
+        "en": "On a horizontal line, every point has the same y-coordinate, so ___."
+      },
+      "rubricId": "horizontal-zero-rise"
+    },
+    {
+      "eyebrow": {
+        "en": "Vertical line"
+      },
+      "text": {
+        "en": "On a vertical line, every point has the same x-coordinate, so ___."
+      },
+      "rubricId": "vertical-zero-run"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "Along a horizontal line, y does not change, so rise is $0$ and $0$ divided by a non-zero run gives slope $0$. Along a vertical line, x does not change, so run is $0$, and division by $0$ is undefined."
+  },
+  "hints": [
+    {
+      "en": "For a horizontal line, check which coordinate stays constant and what that makes the rise."
+    },
+    {
+      "en": "For a vertical line, check what the run equals and what happens when it sits in the denominator."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "horizontal-line",
+    "vertical-line"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

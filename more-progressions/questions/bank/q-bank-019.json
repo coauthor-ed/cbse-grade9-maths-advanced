@@ -1,0 +1,43 @@
+{
+  "id": "q-bank-019",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "sinfty-applications",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $0.363636\\ldots$ as a fraction in lowest terms."
+  },
+  "expectedValue": 0.36363636363636365,
+  "tolerance": 0.001,
+  "answerForm": "fraction",
+  "wrongValues": [
+    {
+      "value": 0.4,
+      "tol": 0.001,
+      "feedback": {
+        "en": "That is $\\frac{36}{90}$, the rule for one repeating digit. Here the block $36$ repeats, so divide by $99$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The block $36$ repeats every two digits, so the decimal is $\\frac{36}{100} + \\frac{36}{10000} + \\frac{36}{1000000} + \\ldots$, a GP with first term $\\frac{36}{100}$ and ratio $\\frac{1}{100}$. Its sum to infinity is $\\frac{\\frac{36}{100}}{1 - \\frac{1}{100}} = \\frac{36}{99} = \\frac{4}{11}$."
+  },
+  "hints": [
+    {
+      "en": "The repeating block has two digits, so each block is $\\frac{1}{100}$ of the one before."
+    }
+  ],
+  "tags": [
+    "recurring-decimal",
+    "sum-to-infinity",
+    "fraction"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

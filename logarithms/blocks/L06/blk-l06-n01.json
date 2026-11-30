@@ -1,0 +1,15 @@
+{
+  "id": "blk-l06-n01",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-n01.md",
+  "simulation": {
+    "src": "simulations/L06/BaseSwapScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

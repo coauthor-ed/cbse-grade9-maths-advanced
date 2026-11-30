@@ -1,0 +1,75 @@
+{
+  "id": "q-l02-s11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "R = {(1, 5), (2, 5), (3, 7)} is a relation from A = {1, 2, 3} to B = {5, 6, 7}. What is the range of R?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{5, 7}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The second elements are 5, 5 and 7, so the range is {5, 7}."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{5, 6, 7}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is all of B, the codomain. 6 is the image of no element, so it is not in the range."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{1, 2, 3}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Those are the first elements: {1, 2, 3} is the domain."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{5}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "7 is the image of 3, so 7 is in the range too."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The range is the set of second elements of the pairs: 5, 5 and 7. Each element is written once in a set, so the range is {5, 7}. The codomain is all of B, {5, 6, 7}."
+  },
+  "hints": [
+    {
+      "en": "Write down the second element of each pair."
+    },
+    {
+      "en": "Write each element once. Is 6 the second element of any pair?"
+    }
+  ],
+  "tags": [
+    "relations",
+    "range",
+    "codomain"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:51.550Z",
+    "reviewedBy": "review-bar"
+  }
+}

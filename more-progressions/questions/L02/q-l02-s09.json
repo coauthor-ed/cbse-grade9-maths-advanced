@@ -1,0 +1,58 @@
+{
+  "id": "q-l02-s09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "For which value of r does a GP have a sum to infinity?"
+  },
+  "options": [
+    {
+      "id": "b",
+      "text": {
+        "en": "r = 1"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "a",
+      "text": {
+        "en": "r = −0.9"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "r = −1"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "r = 1.1"
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "A sum to infinity needs −1 < r < 1. Only −0.9 is inside that range; 1 and −1 are on the edges and are not allowed."
+  },
+  "hints": [
+    {
+      "en": "The range is −1 < r < 1, with no equals sign."
+    }
+  ],
+  "tags": [
+    "gp",
+    "sum-to-infinity"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

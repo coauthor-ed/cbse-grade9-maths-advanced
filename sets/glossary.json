@@ -1,0 +1,291 @@
+{
+ "terms": [
+  {
+   "id": "set",
+   "term": "set",
+   "match": [
+    "sets"
+   ],
+   "plain": {
+    "en": "a group where you can always tell who is in"
+   },
+   "means": {
+    "en": "A collection with no confusion about what belongs to it. {2, 3, 5} is a set."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "element",
+   "term": "element",
+   "match": [
+    "elements",
+    "member",
+    "members"
+   ],
+   "plain": {
+    "en": "one thing in a set"
+   },
+   "means": {
+    "en": "An object that belongs to a set. In {2, 3, 5}, the number 3 is an element."
+   },
+   "lesson": 6,
+   "group": "concept"
+  },
+  {
+   "id": "universal-set",
+   "term": "universal set",
+   "match": [
+    "universal sets"
+   ],
+   "plain": {
+    "en": "everything we are talking about"
+   },
+   "means": {
+    "en": "The set that holds all the objects under discussion. In a Venn diagram it is the box, written U."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "venn-diagram",
+   "term": "Venn diagram",
+   "match": [
+    "Venn diagrams"
+   ],
+   "plain": {
+    "en": "a box with rings for sets"
+   },
+   "means": {
+    "en": "A picture of sets: rings for the sets inside a box for the universal set. Named after John Venn."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "region",
+   "term": "region",
+   "match": [
+    "regions"
+   ],
+   "plain": {
+    "en": "one part of a Venn diagram"
+   },
+   "means": {
+    "en": "One of the parts the rings cut the box into. Two rings give four regions, three rings give eight."
+   },
+   "lesson": 1,
+   "group": "concept"
+  },
+  {
+   "id": "union",
+   "term": "union",
+   "match": [
+    "unions"
+   ],
+   "plain": {
+    "en": "in either set, or in both"
+   },
+   "means": {
+    "en": "The set of everything in A or in B or in both, written A ∪ B."
+   },
+   "lesson": 2,
+   "group": "concept"
+  },
+  {
+   "id": "intersection",
+   "term": "intersection",
+   "match": [
+    "intersections"
+   ],
+   "plain": {
+    "en": "in both sets"
+   },
+   "means": {
+    "en": "The set of everything in both A and B, written A ∩ B."
+   },
+   "lesson": 2,
+   "group": "concept"
+  },
+  {
+   "id": "disjoint",
+   "term": "disjoint",
+   "match": [],
+   "plain": {
+    "en": "having nothing in common"
+   },
+   "means": {
+    "en": "Two sets are disjoint when they have no member in common, so n(A ∩ B) = 0."
+   },
+   "lesson": 2,
+   "group": "concept"
+  },
+  {
+   "id": "difference",
+   "term": "difference",
+   "match": [],
+   "plain": {
+    "en": "in the first set, not in the second"
+   },
+   "means": {
+    "en": "A - B is the set of members of A that are not in B. A - B and B - A are usually different."
+   },
+   "lesson": 3,
+   "group": "concept"
+  },
+  {
+   "id": "complement",
+   "term": "complement",
+   "match": [
+    "complements"
+   ],
+   "plain": {
+    "en": "everything else in the box"
+   },
+   "means": {
+    "en": "A' is everything in U that is not in A, so A' = U - A. It depends on what U is."
+   },
+   "lesson": 3,
+   "group": "concept"
+  },
+  {
+   "id": "well-defined",
+   "term": "well-defined",
+   "match": [],
+   "plain": {
+    "en": "clear who is in"
+   },
+   "means": {
+    "en": "A collection is well-defined if there is no confusion in deciding whether an object belongs to it."
+   },
+   "lesson": 6,
+   "group": "concept"
+  },
+  {
+   "id": "roster-form",
+   "term": "roster form",
+   "match": [],
+   "plain": {
+    "en": "a set written as a list"
+   },
+   "means": {
+    "en": "A set written by listing its members inside curly brackets, such as {a, e, i, o, u}. Also called tabular form."
+   },
+   "lesson": 6,
+   "group": "concept"
+  },
+  {
+   "id": "set-builder-form",
+   "term": "set-builder form",
+   "match": [],
+   "plain": {
+    "en": "a set written as a rule"
+   },
+   "means": {
+    "en": "A set written by a rule its members follow, such as {x | x is a vowel}."
+   },
+   "lesson": 6,
+   "group": "concept"
+  },
+  {
+   "id": "finite",
+   "term": "finite",
+   "match": [],
+   "plain": {
+    "en": "it has a last member when counted"
+   },
+   "means": {
+    "en": "A set is finite if counting its members comes to an end. The students in a school form a finite set."
+   },
+   "lesson": 7,
+   "group": "concept"
+  },
+  {
+   "id": "infinite",
+   "term": "infinite",
+   "match": [],
+   "plain": {
+    "en": "counting never ends"
+   },
+   "means": {
+    "en": "A set is infinite if counting its members never ends. The natural numbers form an infinite set."
+   },
+   "lesson": 7,
+   "group": "concept"
+  },
+  {
+   "id": "cardinality",
+   "term": "cardinality",
+   "match": [],
+   "plain": {
+    "en": "how many distinct members"
+   },
+   "means": {
+    "en": "The number of distinct members of a set, written n(A). For {1, 2, 2} it is 2."
+   },
+   "lesson": 7,
+   "group": "concept"
+  },
+  {
+   "id": "empty-set",
+   "term": "empty set",
+   "match": [
+    "empty sets",
+    "null set"
+   ],
+   "plain": {
+    "en": "the set with no members"
+   },
+   "means": {
+    "en": "The set with no members, written { } or ∅."
+   },
+   "lesson": 7,
+   "group": "concept"
+  },
+  {
+   "id": "subset",
+   "term": "subset",
+   "match": [
+    "subsets"
+   ],
+   "plain": {
+    "en": "every member is also in the other set"
+   },
+   "means": {
+    "en": "A is a subset of B if every member of A is also a member of B, written A ⊆ B."
+   },
+   "lesson": 8,
+   "group": "concept"
+  },
+  {
+   "id": "proper-subset",
+   "term": "proper subset",
+   "match": [
+    "proper subsets"
+   ],
+   "plain": {
+    "en": "a subset that is not the whole set"
+   },
+   "means": {
+    "en": "A is a proper subset of B if A is a subset of B and A is not equal to B."
+   },
+   "lesson": 8,
+   "group": "concept"
+  },
+  {
+   "id": "power-set",
+   "term": "power set",
+   "match": [
+    "power sets"
+   ],
+   "plain": {
+    "en": "the set of all subsets"
+   },
+   "means": {
+    "en": "The set of all subsets of A, written P(A). If n(A) = p then n[P(A)] = 2 to the power p."
+   },
+   "lesson": 8,
+   "group": "concept"
+  }
+ ]
+}

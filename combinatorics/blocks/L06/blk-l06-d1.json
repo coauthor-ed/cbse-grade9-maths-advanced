@@ -1,0 +1,46 @@
+{
+  "_comment": "Refutation of 1320, part 1: suppose it is right, then ABC and BAC are two committees. Ask d1a.",
+  "id": "blk-l06-d1",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-d1.md",
+  "simulation": {
+    "src": "simulations/L06/DetourOrderScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "d1a",
+      "after": "s1",
+      "ask": {
+        "en": "Are ABC and BAC different committees?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "Yes, the order is different"
+          },
+          "reply": {
+            "en": "The order is different, but there are no posts. The same three people do the same job, so it is one committee."
+          },
+          "tag": "order-matters-confused"
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "No, they are the same committee"
+          },
+          "reply": {
+            "en": "Yes. So your count has this committee more than once."
+          }
+        }
+      ],
+      "then": "next"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

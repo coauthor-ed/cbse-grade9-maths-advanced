@@ -1,0 +1,56 @@
+{
+  "id": "q-bank-052",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "solving-logarithmic-equations",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Solve for $x$ in the equation $\\log_5(4x + 5) = 2$."
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 0,
+      "tol": 0,
+      "feedback": {
+        "en": "Setting $4x + 5 = 5$ uses $5^1$ instead of $5^2 = 25$."
+      }
+    },
+    {
+      "value": 20,
+      "tol": 0,
+      "feedback": {
+        "en": "You found $4x = 20$, but forgot to divide by $4$ to find $x$."
+      }
+    },
+    {
+      "value": 7.5,
+      "tol": 0.01,
+      "feedback": {
+        "en": "You added 5 to 25: $4x = 30$ gives $7.5$. Take 5 away instead: $4x = 20$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Convert to exponential form: $4x + 5 = 5^2 = 25$. Subtract $5$ from both sides: $4x = 20$. Divide by $4$ to get $x = 5$. Check: $4(5) + 5 = 25 > 0$, so the solution is valid."
+  },
+  "hints": [
+    {
+      "en": "First convert to exponential form: $4x + 5 = 5^2$."
+    }
+  ],
+  "tags": [
+    "solving-logarithmic-equations",
+    "exponential-form",
+    "linear-argument"
+  ],
+  "estimatedTimeSec": 60,
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-022",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "axis-distances-and-translations",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Point $A(k, -5)$ is reflected across the y-axis, shifted $7$ units right and $13$ units up, and then reflected across the x-axis to land at $D$. Point $D$ lies in quadrant III, and its distance from the y-axis is $3$ times its distance from the x-axis. Find the unique integer $k$."
+  },
+  "expectedValue": 31,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": -17,
+      "feedback": {
+        "en": "At $k = -17$, the final point is $(24, -8)$, which lies in quadrant IV, not quadrant III."
+      }
+    },
+    {
+      "value": 17,
+      "feedback": {
+        "en": "Check the reflection across the y-axis and the quadrant III sign: $-k + 7 = -24$ gives $k = 31$."
+      }
+    },
+    {
+      "value": -31,
+      "feedback": {
+        "en": "Reflecting $A(k, -5)$ across the y-axis gives $(-k, -5)$, so $-k + 7 = -24$ gives $k = 31$, not $-31$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Tracking the moves gives $B(-k, -5)$, $C(-k + 7, 8)$, and $D(-k + 7, -8)$. Since $|-k + 7| = 3 \\times 8 = 24$ and $D$ is in quadrant III ($-k + 7 < 0$), we get $-k + 7 = -24$, so $k = 31$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-022-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-022-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-022-s03.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-022-s04.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Apply the three steps in order to write the coordinates of $D$ in terms of $k$."
+    },
+    {
+      "en": "Use $|x_D| = 3|y_D|$ to get two candidates for $k$, then reject the one that puts $D$ outside quadrant III."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "reflection",
+    "translation",
+    "distances-from-axes",
+    "olympiad"
+  ],
+  "practice": "test",
+  "estimatedTimeSec": 240,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

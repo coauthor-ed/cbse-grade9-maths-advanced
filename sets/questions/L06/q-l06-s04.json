@@ -1,0 +1,73 @@
+{
+  "id": "q-l06-s04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A = {−5, −√3, −1/2, 0, 2/5, π, 13.4, 1/3, 19/2}. Which elements of A are whole numbers?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{0, 13.4}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "13.4 ends, so it is rational, but whole numbers count in ones and 13.4 is not one of them."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{−5, 0}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Those are the integers of A, and integers also include the negative ones, which whole numbers do not."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{0}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: 0 is the only element of A that is a whole number."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{−1/2, 0, 2/5, 1/3, 19/2}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "These are rational numbers, and only 0 among them is a whole number."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Whole numbers are 0, 1, 2, 3, ... so a negative number, a fraction or a decimal such as 13.4 or 19/2 cannot be one."
+  },
+  "hints": [
+    {
+      "en": "The whole numbers are 0, 1, 2, 3, and so on."
+    },
+    {
+      "en": "Ask each element two separate questions: is it an integer, and is it at least 0?"
+    }
+  ],
+  "tags": [
+    "sets",
+    "whole-numbers"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l01-s11",
+  "type": "mini-game@1",
+  "src": "simulations/L01/MakeTotalGame.js",
+  "objective": {
+    "en": "Choose how many terms to add so that the sum of the GP hits the target exactly."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

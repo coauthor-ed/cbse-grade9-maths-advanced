@@ -1,0 +1,46 @@
+{
+  "_comment": "Ex 5.1 Q2: 5 doors in, 3 other doors out, 5 x 3 = 15.",
+  "id": "q-l01-c03",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "multiplication-rule",
+    "two-steps"
+  ],
+  "stem": {
+    "en": "A hall has 5 doors for entering and 3 other doors for leaving. In how many ways can a person enter and then leave?"
+  },
+  "expectedValue": 15,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 8,
+      "feedback": {
+        "en": "That counts doors. One visit uses a door to enter and a door to leave."
+      }
+    },
+    {
+      "value": 20,
+      "feedback": {
+        "en": "The doors for entering cannot be used to leave. Only 3 doors can."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "After entering by one door, how many doors are there to leave by?"
+    },
+    {
+      "en": "Does that number change with the door used to enter?"
+    }
+  ],
+  "explanation": {
+    "en": "Each of the 5 doors for entering goes with 3 doors for leaving, so there are $5 \\times 3 = 15$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

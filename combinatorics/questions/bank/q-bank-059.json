@@ -1,0 +1,72 @@
+{
+  "_comment": "Olympiad numeric: from 6 boys and 5 girls, choose 4 with >=1 boy and >=1 girl (310 teams), then assign 4 distinct stage roles (4! = 24), giving 310 x 24 = 7440.",
+  "id": "q-bank-059",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "tags": [
+    "combination",
+    "permutation",
+    "choose-then-arrange",
+    "complement-method"
+  ],
+  "stem": {
+    "en": "Pick $4$ students from $6$ boys and $5$ girls, including at least $1$ boy and $1$ girl. Assign them $4$ distinct stage roles: Host, Timer, Scorer and Coordinator. How many line-ups are possible?"
+  },
+  "expectedValue": 7440,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 310,
+      "feedback": {
+        "en": "That counts only the $310$ valid $4$-student groups. Multiply by $4! = 24$ to assign the $4$ distinct stage roles."
+      }
+    },
+    {
+      "value": 7920,
+      "feedback": {
+        "en": "That is ${}^{11}\\text{P}_{4}$, which includes all-boy (${}^{6}\\text{P}_{4} = 360$) and all-girl (${}^{5}\\text{P}_{4} = 120$) line-ups."
+      }
+    },
+    {
+      "value": 25920,
+      "feedback": {
+        "en": "Picking $1$ boy, $1$ girl and $2$ others overcounts groups with $2$ or $3$ boys or girls. Use complement or disjoint cases."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "First count valid $4$-student teams by subtracting all-boy and all-girl teams from ${}^{11}\\text{C}_{4}$."
+    },
+    {
+      "en": "Each chosen team of $4$ students can be assigned to the $4$ distinct roles in $4!$ ways."
+    }
+  ],
+  "explanation": {
+    "en": "Valid $4$-member teams are ${}^{11}\\text{C}_{4} - {}^{6}\\text{C}_{4} - {}^{5}\\text{C}_{4} = 330 - 15 - 5 = 310$. Assigning $4$ distinct roles to each team gives $310 \\times 4! = 310 \\times 24 = 7440$ line-ups."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059-s03.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

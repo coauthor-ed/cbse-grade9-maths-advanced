@@ -1,0 +1,47 @@
+{
+  "id": "q-l05-s14",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find [−3.6]."
+  },
+  "expectedValue": -4,
+  "tolerance": 0,
+  "explanation": {
+    "en": "On the number line −3.6 lies between −4 and −3. −3 is more than −3.6, so it does not count. The greatest integer not more than −3.6 is −4."
+  },
+  "hints": [
+    {
+      "en": "Find the two integers that −3.6 lies between."
+    },
+    {
+      "en": "Which of them is not more than −3.6?"
+    }
+  ],
+  "tags": [
+    "greatest-integer-function",
+    "evaluate"
+  ],
+  "wrongValues": [
+    {
+      "value": -3,
+      "feedback": {
+        "en": "−3 is more than −3.6, so it is too big. The greatest integer not more than −3.6 is −4."
+      }
+    },
+    {
+      "value": 3,
+      "feedback": {
+        "en": "[−3.6] must be −3.6 or less, so it cannot be positive. Look left of −3.6 on the number line."
+      }
+    }
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:05.542Z",
+    "reviewedBy": "review-bar"
+  }
+}

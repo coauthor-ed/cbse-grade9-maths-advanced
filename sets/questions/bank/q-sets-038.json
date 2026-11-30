@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-038",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "set-definition",
+  "stem": { "en": "Which collection is NOT a set?" },
+  "options": [
+    { "id": "a", "text": { "en": "States of India starting with M" }, "isCorrect": false, "feedback": { "en": "You can check any state against this rule. It is well-defined, so it is a set." } },
+    { "id": "b", "text": { "en": "Primes less than 30" }, "isCorrect": false, "feedback": { "en": "Every number either is or is not a prime less than 30. This is a set." } },
+    { "id": "c", "text": { "en": "Good singers in your school" }, "isCorrect": true },
+    { "id": "d", "text": { "en": "Months with 31 days" }, "isCorrect": false, "feedback": { "en": "Every month has a fixed number of days. This is a set." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "A set must be well-defined: there is no doubt about who is in it. 'Good' singer depends on who is judging, so the good singers in your school are not a set. The other three have clear rules." },
+  "hints": [
+    { "en": "Could two people disagree about who belongs?" }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

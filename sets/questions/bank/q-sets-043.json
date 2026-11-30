@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-043",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "set-definition",
+  "stem": { "en": "Which set is equal to $\\{x : x \\text{ is a prime factor of } 30\\}$?" },
+  "options": [
+    { "id": "a", "text": { "en": "{5, 3, 2}" }, "isCorrect": true },
+    { "id": "b", "text": { "en": "{1, 2, 3, 5}" }, "isCorrect": false, "feedback": { "en": "1 is a factor of 30, but 1 is not a prime." } },
+    { "id": "c", "text": { "en": "{2, 3, 5, 15}" }, "isCorrect": false, "feedback": { "en": "15 is a factor of 30, but $15 = 3 \\times 5$ is not a prime." } },
+    { "id": "d", "text": { "en": "{2, 3, 5, 6, 10, 15}" }, "isCorrect": false, "feedback": { "en": "6, 10 and 15 are factors of 30 but not primes." } }
+  ],
+  "correctOptionId": "a",
+  "explanation": { "en": "$30 = 2 \\times 3 \\times 5$, so the prime factors are 2, 3 and 5. The set {5, 3, 2} has the same members in a different order. Order does not matter, so the sets are equal." },
+  "hints": [
+    { "en": "Break 30 into primes." },
+    { "en": "Two sets are equal when they have exactly the same members, in any order." }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

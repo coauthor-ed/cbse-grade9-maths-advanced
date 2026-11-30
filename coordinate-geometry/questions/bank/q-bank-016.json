@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-016",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "axis-distances-and-translations",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On a Jaipur school map, a marker at $(6, -8)$ shifts $4$ units left and $5$ units up. Find its new y-coordinate."
+  },
+  "expectedValue": -3,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": -13,
+      "feedback": {
+        "en": "Moving up adds to the y-coordinate, not subtracts: $-8 + 5 = -3$."
+      }
+    },
+    {
+      "value": 2,
+      "feedback": {
+        "en": "$2$ is the new x-coordinate ($6 - 4 = 2$). The question asks for the new y-coordinate."
+      }
+    },
+    {
+      "value": -1,
+      "feedback": {
+        "en": "Left or right changes only $x$. Only the shift of $5$ units up changes $y$: $-8 + 5 = -3$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Moving $4$ units left changes $x$ to $6 - 4 = 2$. Moving $5$ units up adds $5$ to $y$: $-8 + 5 = -3$."
+  },
+  "hints": [
+    {
+      "en": "Shifting left or right changes $x$; shifting up or down changes $y$."
+    },
+    {
+      "en": "Start at $y = -8$ and add $5$ for the upward shift."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "translation"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

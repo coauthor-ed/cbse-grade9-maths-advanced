@@ -1,0 +1,15 @@
+{
+  "_comment": "The lesson's game: three rounds, the shortest password (last round: fewest kinds) that reaches the count asked. No prose file.",
+  "id": "blk-l07-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L07/PasswordRuleGameScene.js",
+  "objective": {
+    "en": "Three rounds. Find the shortest password, or in the last round the fewest kinds of character, that gives at least the number of passwords asked for."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

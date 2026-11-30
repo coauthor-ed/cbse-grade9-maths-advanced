@@ -1,0 +1,114 @@
+{
+  "_comment": "9C2 = 9 x 8 / 2! = 36. 72 counts ordered pairs, 81 is 9^2, 17 adds.",
+  "id": "q-l07-c01",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "combination",
+    "choose-method"
+  ],
+  "stem": {
+    "en": "A school has 9 debaters and sends 2 of them to a contest as one team. How many different teams of 2 are possible? Write your working as one expression, or just the number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "plan": {
+    "beltId": "counting",
+    "need": "select",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of teams"
+      },
+      "answer": "36",
+      "placeholder": "\\placeholder{}",
+      "mistakes": [
+        {
+          "value": "72",
+          "mistakeId": "order-matters-confused",
+          "why": {
+            "en": "That counts Aarav-Bhavna and Bhavna-Aarav as two teams. A team of 2 has no order."
+          }
+        },
+        {
+          "value": "81",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That is 9 to the power 2, which lets one debater be picked twice."
+          }
+        },
+        {
+          "value": "17",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "That adds 9 + 8. Count the ordered pairs, 9 x 8, then divide by 2!."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Is the team of Aarav and Bhavna the same as Bhavna and Aarav?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "Count ordered pairs, 9 x 8, then divide by 2!."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "A team has no order, so there are ${}^{9}C_{2} = \\frac{9 \\times 8}{2!} = 36$ teams."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

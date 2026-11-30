@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-020",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "difference-complement",
+  "stem": { "en": "A and B are any two sets in U. Which set is always the same as $A' \\cap B'$?" },
+  "options": [
+    { "id": "a", "text": { "en": "$(A \\cap B)'$" }, "isCorrect": false, "feedback": { "en": "$(A \\cap B)'$ equals $A' \\cup B'$. With a union inside the bracket you get an intersection outside." } },
+    { "id": "b", "text": { "en": "$A' \\cup B'$" }, "isCorrect": false, "feedback": { "en": "This has members in A only and in B only. $A' \\cap B'$ has none of those." } },
+    { "id": "c", "text": { "en": "$(A \\cup B)'$" }, "isCorrect": true },
+    { "id": "d", "text": { "en": "$A - B$" }, "isCorrect": false, "feedback": { "en": "$A - B$ is inside A. $A' \\cap B'$ is outside A." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "$A' \\cap B'$ holds the members that are not in A and not in B. Those are exactly the members outside $A \\cup B$. So $A' \\cap B' = (A \\cup B)'$. This is one of De Morgan's laws." },
+  "hints": [
+    { "en": "Describe $A' \\cap B'$ in words: not in A and not in B." },
+    { "en": "Which region of the two-ring picture is that?" }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

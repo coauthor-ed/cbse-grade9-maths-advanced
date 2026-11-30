@@ -1,0 +1,15 @@
+{
+  "id": "blk-l06-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L06/RuleDetectiveGameScene.js",
+  "objective": {
+    "en": "Build a rule that picks out exactly the lit target set, in four rounds."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

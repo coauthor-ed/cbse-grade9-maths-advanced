@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-037",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "standard-function-families",
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "For $f(x) = |x|$ and $g(x) = x^3$, find the value of $f(-9) + g(-2)$."
+  },
+  "expectedValue": 1,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": -17,
+      "feedback": {
+        "en": "The modulus $|-9|$ is $9$, not $-9$. Add $9 + (-8)$ to get $1$."
+      }
+    },
+    {
+      "value": 17,
+      "feedback": {
+        "en": "Cubing $-2$ keeps the minus sign: $(-2)^3 = -8$, not $8$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Find $f(-9) = |-9|$ and $g(-2) = (-2)^3$ separately before adding."
+    },
+    {
+      "en": "Remember that $|x|$ is never negative, while the cube of a negative number is negative."
+    }
+  ],
+  "explanation": {
+    "en": "Here $f(-9) = |-9| = 9$ and $g(-2) = (-2)^3 = -8$. Adding both values gives $9 + (-8) = 1$."
+  },
+  "tags": [
+    "modulus-function",
+    "cubic-function",
+    "evaluate"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

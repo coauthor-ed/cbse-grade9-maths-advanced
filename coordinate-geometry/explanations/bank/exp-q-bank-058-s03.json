@@ -1,0 +1,65 @@
+{
+  "id": "exp-q-bank-058-s03",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-058-s03.md",
+  "graph": {
+    "points": [
+      {
+        "x": 2,
+        "y": 6,
+        "label": "(2, 6)"
+      },
+      {
+        "x": 5,
+        "y": 0,
+        "label": "(5, 0)"
+      },
+      {
+        "x": 0,
+        "y": 10,
+        "label": "(0, 10)"
+      },
+      {
+        "x": 6,
+        "y": 0,
+        "label": "(6, 0)"
+      },
+      {
+        "x": 0,
+        "y": 9,
+        "label": "(0, 9)"
+      }
+    ],
+    "functions": [
+      {
+        "expression": "10 - 2*x",
+        "label": "x/5 + y/10 = 1",
+        "color": "series-1"
+      },
+      {
+        "expression": "9 - 1.5*x",
+        "label": "x/6 + y/9 = 1",
+        "color": "series-2"
+      }
+    ],
+    "xDomain": [
+      -1,
+      8
+    ],
+    "yDomain": [
+      -1,
+      11
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Two straight lines crossing at (2, 6): one cuts the axes at (5, 0) and (0, 10), and the other cuts the axes at (6, 0) and (0, 9)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "blk-l02-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L02/blk-l02-s02.md",
+  "poeRole": "observe",
+  "poeRecapStep": 0,
+  "simulation": {
+    "src": "simulations/L02/CaveLevelScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

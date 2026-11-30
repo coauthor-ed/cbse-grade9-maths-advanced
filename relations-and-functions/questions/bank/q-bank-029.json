@@ -1,0 +1,104 @@
+{
+  "id": "q-bank-029",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graphs-vertical-line-test",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The graph shows $R = \\{(x, y) : x = |y|,\\ x \\in \\{0, 1, 2, 3, 4\\}\\}$. How many points lie on $x = 3$?"
+  },
+  "graph": {
+    "points": [
+      {
+        "x": 0,
+        "y": 0
+      },
+      {
+        "x": 1,
+        "y": 1
+      },
+      {
+        "x": 1,
+        "y": -1
+      },
+      {
+        "x": 2,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": -2
+      },
+      {
+        "x": 3,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": -3
+      },
+      {
+        "x": 4,
+        "y": 4
+      },
+      {
+        "x": 4,
+        "y": -4
+      }
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "xDomain": [
+      -1,
+      5
+    ],
+    "yDomain": [
+      -5,
+      5
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "a11yCaption": "Nine plotted points satisfying x = |y| for integer x from 0 to 4."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 1,
+      "feedback": {
+        "en": "Both $y = 3$ and $y = -3$ satisfy $|y| = 3$, so two points lie on $x = 3$."
+      }
+    },
+    {
+      "value": 9,
+      "feedback": {
+        "en": "$9$ is the total number of plotted points in $R$, not only the points on $x = 3$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Find all integers $y$ that satisfy $|y| = 3$."
+    },
+    {
+      "en": "Look along the vertical line through $x = 3$ on the graph."
+    }
+  ],
+  "explanation": {
+    "en": "When $x = 3$, the condition $|y| = 3$ gives $y = 3$ and $y = -3$. Both $(3, 3)$ and $(3, -3)$ lie on the vertical line $x = 3$, making $2$ points."
+  },
+  "tags": [
+    "graphs",
+    "vertical-line-test",
+    "relations"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

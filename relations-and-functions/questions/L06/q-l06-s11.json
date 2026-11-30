@@ -1,0 +1,75 @@
+{
+  "id": "q-l06-s11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The graph of y = x² is drawn. Which describes the graph of y = x² − 2?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The graph of y = x² moved 2 units right"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The 2 is taken away after squaring, not from x. So the graph does not move sideways."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The graph of y = x² moved 2 units down"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Every value of x² becomes 2 less, so every point moves 2 units down."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The graph of y = x² moved 2 units up"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Taking away 2 makes every value smaller, so the graph moves down, not up."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A narrower graph with the same lowest point"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The shape stays the same. At x = 0 the value is 0 − 2 = −2, so the lowest point moves to (0, −2)."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "y = x² − 2 is y = f(x) + c with f(x) = x² and c = −2. Every value is 2 less, so the graph of y = x² moves 2 units down. Its lowest point moves from (0, 0) to (0, −2)."
+  },
+  "hints": [
+    {
+      "en": "Is the 2 taken away from x, or from x²?"
+    },
+    {
+      "en": "Find the value at x = 0 for both graphs."
+    }
+  ],
+  "tags": [
+    "transformations",
+    "vertical-shift",
+    "quadratic-function"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:10.390Z",
+    "reviewedBy": "review-bar"
+  }
+}

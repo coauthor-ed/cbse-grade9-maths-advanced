@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-041",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "standard-function-families",
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "stem": {
+    "en": "Decide whether each statement about standard real-valued functions is true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "The range of the cubic function $f(x) = x^3$ is all real numbers $\\mathbb{R}$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The number $0$ belongs to the domain of $f(x) = \\sqrt{x}$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "Using the greatest integer function, $[-0.5] = 0$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "On the number line, $-0.5$ lies between $-1$ and $0$, so $[-0.5] = -1$."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "The number $0$ belongs to the range of $f(x) = \\frac{1}{x}$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "There is no real number $x$ such that $\\frac{1}{x} = 0$, so $0$ is not in the range."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Recall the range of $x^3$ and check whether $\\sqrt{0}$ is a defined real number."
+    },
+    {
+      "en": "Check $[-0.5]$ on the number line and test if $\\frac{1}{x} = 0$ has any solution."
+    }
+  ],
+  "explanation": {
+    "en": "Every real number is the cube of some real number, and $\\sqrt{0} = 0$ is defined. However, $[-0.5] = -1$ (not $0$), and $\\frac{1}{x}$ can never equal $0$."
+  },
+  "tags": [
+    "standard-functions",
+    "domain",
+    "range",
+    "greatest-integer-function"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

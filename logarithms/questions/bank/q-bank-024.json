@@ -1,0 +1,100 @@
+{
+  "id": "q-bank-024",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "logarithm-definition-and-domain",
+  "bloomLevel": "understand",
+  "prompt": {
+    "en": "Explain why the base $b$ of a logarithm $\\log_b a$ must be positive and not equal to $1$."
+  },
+  "rubric": [
+    {
+      "id": "base-positive",
+      "label": {
+        "en": "The base must be positive because some powers of a negative base, such as the power 1/2, are not real numbers"
+      },
+      "level1": {
+        "en": "Consider what happens when a negative base is raised to a fractional exponent like $1/2$."
+      },
+      "clue": {
+        "en": "Some powers of a negative base are not real numbers. For example, $(-4)^{1/2} = \\sqrt{-4}$ is not a real number."
+      },
+      "level2Template": {
+        "en": "The base must be positive because a negative base raised to the power $\\frac{1}{2}$ does not give a ___."
+      },
+      "accepted": [
+        "real number",
+        "real numbers",
+        "real value"
+      ]
+    },
+    {
+      "id": "base-not-one",
+      "label": {
+        "en": "The base cannot be 1 because any power of 1 is always 1"
+      },
+      "level1": {
+        "en": "Consider what value $1^x$ takes for any exponent $x$."
+      },
+      "clue": {
+        "en": "Because $1^x = 1$ for all real exponents $x$, the base $1$ cannot produce other numbers."
+      },
+      "level2Template": {
+        "en": "The base cannot be $1$ because any power of $1$ is always ___."
+      },
+      "accepted": [
+        "1",
+        "one",
+        "equal to 1"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Positive base condition"
+      },
+      "text": {
+        "en": "The base must be positive because a negative base raised to the power $\\frac{1}{2}$ does not give a ___."
+      },
+      "rubricId": "base-positive"
+    },
+    {
+      "eyebrow": {
+        "en": "Base not equal to one"
+      },
+      "text": {
+        "en": "The base cannot be $1$ because any power of $1$ is always ___."
+      },
+      "rubricId": "base-not-one"
+    }
+  ],
+  "explanation": {
+    "en": "First, if $b < 0$, fractional powers such as $(-2)^{1/2} = \\sqrt{-2}$ are not real numbers, so the base must be positive ($b > 0$). Second, if $b = 1$, then $1^x = 1$ for every real number $x$, which means $1^x$ cannot equal any number other than $1$. Therefore, we must have $b > 0$ and $b \\neq 1$."
+  },
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Think about fractional powers of negative numbers."
+    },
+    {
+      "en": "Think about what $1^x$ equals for different values of $x$."
+    }
+  ],
+  "tags": [
+    "logarithms",
+    "base-conditions",
+    "domain"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

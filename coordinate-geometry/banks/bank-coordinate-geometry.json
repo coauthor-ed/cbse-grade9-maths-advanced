@@ -1,0 +1,617 @@
+{
+  "id": "bank-coordinate-geometry",
+  "type": "question-bank@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "title": {
+    "en": "Coordinate Geometry - Practice Question Bank"
+  },
+  "questions": [
+    {
+      "ref": "questions/bank/q-bank-001.json",
+      "type": "mcq-single@2",
+      "topicId": "cartesian-plane-ordered-pairs",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-002.json",
+      "type": "mcq-single@2",
+      "topicId": "cartesian-plane-ordered-pairs",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-003.json",
+      "type": "numeric-value@1",
+      "topicId": "cartesian-plane-ordered-pairs",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-004.json",
+      "type": "numeric-value@1",
+      "topicId": "cartesian-plane-ordered-pairs",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-005.json",
+      "type": "match-categorize@1",
+      "topicId": "cartesian-plane-ordered-pairs",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-006.json",
+      "type": "plot-function@1",
+      "topicId": "cartesian-plane-ordered-pairs",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-007.json",
+      "type": "semantic-descriptive@1",
+      "topicId": "cartesian-plane-ordered-pairs",
+      "difficulty": "medium",
+      "weight": 2,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-01.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-008.json",
+      "type": "numeric-value@1",
+      "topicId": "quadrants-and-reflections",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-009.json",
+      "type": "numeric-value@1",
+      "topicId": "quadrants-and-reflections",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-010.json",
+      "type": "mcq-single@2",
+      "topicId": "quadrants-and-reflections",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-011.json",
+      "type": "match-categorize@1",
+      "topicId": "quadrants-and-reflections",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-012.json",
+      "type": "statement-judgment@1",
+      "topicId": "quadrants-and-reflections",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-013.json",
+      "type": "math-workspace@1",
+      "topicId": "quadrants-and-reflections",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-014.json",
+      "type": "semantic-descriptive@1",
+      "topicId": "quadrants-and-reflections",
+      "difficulty": "medium",
+      "weight": 2,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-02.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-015.json",
+      "type": "numeric-value@1",
+      "topicId": "axis-distances-and-translations",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-016.json",
+      "type": "numeric-value@1",
+      "topicId": "axis-distances-and-translations",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-017.json",
+      "type": "numeric-value@1",
+      "topicId": "axis-distances-and-translations",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-018.json",
+      "type": "mcq-single@2",
+      "topicId": "axis-distances-and-translations",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-019.json",
+      "type": "plot-function@1",
+      "topicId": "axis-distances-and-translations",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-020.json",
+      "type": "assertion-reason@1",
+      "topicId": "axis-distances-and-translations",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-021.json",
+      "type": "math-workspace@1",
+      "topicId": "axis-distances-and-translations",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 180,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-022.json",
+      "type": "numeric-value@1",
+      "topicId": "axis-distances-and-translations",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 240,
+      "practice": "test",
+      "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-023.json",
+      "type": "numeric-value@1",
+      "topicId": "slope-of-a-line",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-024.json",
+      "type": "numeric-value@1",
+      "topicId": "slope-of-a-line",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-025.json",
+      "type": "numeric-value@1",
+      "topicId": "slope-of-a-line",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-026.json",
+      "type": "mcq-single@2",
+      "topicId": "slope-of-a-line",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-027.json",
+      "type": "mcq-single@2",
+      "topicId": "slope-of-a-line",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-028.json",
+      "type": "match-categorize@1",
+      "topicId": "slope-of-a-line",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-029.json",
+      "type": "assertion-reason@1",
+      "topicId": "slope-of-a-line",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-030.json",
+      "type": "math-workspace@1",
+      "topicId": "slope-of-a-line",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 180,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-031.json",
+      "type": "semantic-descriptive@1",
+      "topicId": "slope-of-a-line",
+      "difficulty": "medium",
+      "weight": 2,
+      "estimatedTimeSec": 120,
+      "practice": "test",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-032.json",
+      "type": "mcq-single@2",
+      "topicId": "slope-of-a-line",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 240,
+      "practice": "test",
+      "afterLesson": "lessons/les-04.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-033.json",
+      "type": "numeric-value@1",
+      "topicId": "parallel-and-perpendicular-lines",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-034.json",
+      "type": "numeric-value@1",
+      "topicId": "parallel-and-perpendicular-lines",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-035.json",
+      "type": "mcq-single@2",
+      "topicId": "parallel-and-perpendicular-lines",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-036.json",
+      "type": "mcq-single@2",
+      "topicId": "parallel-and-perpendicular-lines",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-037.json",
+      "type": "statement-judgment@1",
+      "topicId": "parallel-and-perpendicular-lines",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-038.json",
+      "type": "assertion-reason@1",
+      "topicId": "parallel-and-perpendicular-lines",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-039.json",
+      "type": "math-workspace@1",
+      "topicId": "parallel-and-perpendicular-lines",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 180,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-040.json",
+      "type": "math-workspace@1",
+      "topicId": "parallel-and-perpendicular-lines",
+      "difficulty": "olympiad",
+      "weight": 1,
+      "estimatedTimeSec": 240,
+      "practice": "test",
+      "afterLesson": "lessons/les-05.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-041.json",
+      "type": "numeric-value@1",
+      "topicId": "intercepts-and-general-form",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-042.json",
+      "type": "numeric-value@1",
+      "topicId": "intercepts-and-general-form",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-043.json",
+      "type": "numeric-value@1",
+      "topicId": "intercepts-and-general-form",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-044.json",
+      "type": "mcq-single@2",
+      "topicId": "intercepts-and-general-form",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-045.json",
+      "type": "mcq-single@2",
+      "topicId": "intercepts-and-general-form",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-046.json",
+      "type": "match-categorize@1",
+      "topicId": "intercepts-and-general-form",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-047.json",
+      "type": "assertion-reason@1",
+      "topicId": "intercepts-and-general-form",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-048.json",
+      "type": "sequence-order@1",
+      "topicId": "intercepts-and-general-form",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 90,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-049.json",
+      "type": "math-workspace@1",
+      "topicId": "intercepts-and-general-form",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 240,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-050.json",
+      "type": "semantic-descriptive@1",
+      "topicId": "intercepts-and-general-form",
+      "difficulty": "olympiad",
+      "weight": 5,
+      "estimatedTimeSec": 300,
+      "practice": "test",
+      "afterLesson": "lessons/les-06.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-051.json",
+      "type": "numeric-value@1",
+      "topicId": "slope-intercept-and-intercept-form",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-052.json",
+      "type": "numeric-value@1",
+      "topicId": "slope-intercept-and-intercept-form",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-053.json",
+      "type": "mcq-single@2",
+      "topicId": "slope-intercept-and-intercept-form",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-054.json",
+      "type": "mcq-single@2",
+      "topicId": "slope-intercept-and-intercept-form",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-055.json",
+      "type": "mcq-single@2",
+      "topicId": "slope-intercept-and-intercept-form",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-056.json",
+      "type": "plot-function@1",
+      "topicId": "slope-intercept-and-intercept-form",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-057.json",
+      "type": "statement-judgment@1",
+      "topicId": "slope-intercept-and-intercept-form",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 75,
+      "practice": "daily",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-058.json",
+      "type": "math-workspace@1",
+      "topicId": "slope-intercept-and-intercept-form",
+      "difficulty": "hard",
+      "weight": 1,
+      "estimatedTimeSec": 210,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-059.json",
+      "type": "comprehension-set@1",
+      "topicId": "slope-intercept-and-intercept-form",
+      "difficulty": "medium",
+      "weight": 4,
+      "estimatedTimeSec": 240,
+      "practice": "weekly",
+      "afterLesson": "lessons/les-07.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-060.json",
+      "type": "semantic-descriptive@1",
+      "topicId": "slope-intercept-and-intercept-form",
+      "difficulty": "olympiad",
+      "weight": 5,
+      "estimatedTimeSec": 300,
+      "practice": "test",
+      "afterLesson": "lessons/les-07.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

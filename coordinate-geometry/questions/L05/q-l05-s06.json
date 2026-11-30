@@ -1,0 +1,75 @@
+{
+  "id": "q-l05-s06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Line $l_1$ has slope $\\frac{1}{2}$ and cuts the y-axis at $(0, 2)$. Line $l_2$ is the same line moved up, so it cuts the y-axis at $(0, 5)$. Which statement is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$l_2$ is steeper, because it cuts the y-axis higher"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Higher is not steeper. Moving a line up does not tilt it: $l_2$ still rises 1 for every 2 across, so its slope is $\\frac{1}{2}$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$l_2$ has slope $\\frac{5}{2}$, because it cuts the y-axis at 5"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The 5 tells where the line cuts the y-axis, not its slope. The slope is rise over run, and moving the line up changes neither: it stays $\\frac{1}{2}$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$l_2$ has slope $\\frac{1}{2}$ and meets $l_1$ at one point"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The slope is right, but lines with equal slopes never meet. The gap between them is 3 units everywhere."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$l_2$ has slope $\\frac{1}{2}$ and is parallel to $l_1$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Moving a line up does not change its slope. Equal slopes: the lines are parallel and never meet."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Slope is rise over run. Moving the line up 3 units changes where it cuts the y-axis, from $(0, 2)$ to $(0, 5)$, but not its rise or run. Both lines have slope $\\frac{1}{2}$, so they are parallel, 3 units apart at every x."
+  },
+  "hints": [
+    {
+      "en": "Moving a line up shifts every point of it by the same amount. Does that change the rise or the run?"
+    },
+    {
+      "en": "Two lines with equal slopes are parallel. Do parallel lines meet?"
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "parallel",
+    "intercept"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

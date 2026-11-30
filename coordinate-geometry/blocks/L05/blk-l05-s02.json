@@ -1,0 +1,16 @@
+{
+  "id": "blk-l05-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s02.md",
+  "poeRole": "observe",
+  "poeRecapStep": 0,
+  "simulation": {
+    "src": "simulations/L05/RailCrashScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

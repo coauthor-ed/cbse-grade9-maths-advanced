@@ -1,0 +1,71 @@
+{
+  "_comment": "Factorial division myth: 6!/2! != 3!; true value is 360. Key at d.",
+  "id": "q-bank-022",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorials-and-simplification",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 40,
+  "tags": [
+    "factorial",
+    "factorial-myth"
+  ],
+  "stem": {
+    "en": "Does $\\frac{6!}{2!}$ equal $3!$, and what is its true value?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Yes, it equals $6$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You cannot divide the numbers inside the factorial signs: $6! = 720$ and $2! = 2$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No, it equals $24$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is $(6 - 2)! = 4!$. Expand $6!$ down to $2!$ and cancel $2!$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No, it equals $120$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$120$ is $5!$, which leaves out the factor $3$ from $6 \\times 5 \\times 4 \\times 3$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "No, it equals $360$"
+      },
+      "isCorrect": true
+    }
+  ],
+  "correctOptionId": "d",
+  "hints": [
+    {
+      "en": "Write $6! = 6 \\times 5 \\times 4 \\times 3 \\times 2!$ and cancel $2!$."
+    }
+  ],
+  "explanation": {
+    "en": "Since $6! = 6 \\times 5 \\times 4 \\times 3 \\times 2!$, cancelling $2!$ gives $6 \\times 5 \\times 4 \\times 3 = 360$, not $3! = 6$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

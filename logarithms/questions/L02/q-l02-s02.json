@@ -1,0 +1,52 @@
+{
+  "id": "q-l02-s02",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "One star is 100 times brighter than another. Astronomers find the difference in their magnitudes as $2.5\\times\\log(\\text{brightness ratio})$, where log means base 10. Find the difference in magnitudes."
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 2,
+      "feedback": {
+        "en": "That is $\\log 100$. Now multiply it by 2.5."
+      }
+    },
+    {
+      "value": 250,
+      "feedback": {
+        "en": "Take the log first: $\\log 100=2$. Then $2.5\\times2=5$."
+      }
+    },
+    {
+      "value": 4.5,
+      "feedback": {
+        "en": "The formula multiplies: $2.5\\times2=5$, not $2.5+2$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "The brightness ratio is 100, and 100 sits at step 2 of the times-10 ruler: $\\log 100=2$. So the difference in magnitudes is $2.5\\times2=5$."
+  },
+  "hints": [
+    {
+      "en": "First find $\\log 100$, the step of 100 on the times-10 ruler. Then multiply by 2.5."
+    }
+  ],
+  "tags": [
+    "magnitude",
+    "common-logarithm",
+    "astronomy"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

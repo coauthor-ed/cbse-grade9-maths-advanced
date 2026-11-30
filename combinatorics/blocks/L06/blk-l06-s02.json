@@ -1,0 +1,122 @@
+{
+  "_comment": "Names combination and nCr. Three asks on the piles (beats s1, a1, a2, a3, s3) lead to nPr = r! x nCr and the formula.",
+  "id": "blk-l06-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L06/blk-l06-s02.md",
+  "simulation": {
+    "src": "simulations/L06/CombinationNameScene.js",
+    "position": "right"
+  },
+  "asks": [
+    {
+      "id": "a1",
+      "after": "s1",
+      "ask": {
+        "en": "To find these 4 groups, what did we count first?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "The arrangements, where order counts"
+          },
+          "reply": {
+            "en": "Yes. There were 24 of them, which is the permutation count 4P3."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "The piles"
+          },
+          "reply": {
+            "en": "The piles came later. We could make them only after we had the 24 cards."
+          },
+          "tag": "order-matters-confused"
+        }
+      ],
+      "then": "same"
+    },
+    {
+      "id": "a2",
+      "after": "s1",
+      "ask": {
+        "en": "How many times was each group of r counted?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "r times"
+          },
+          "reply": {
+            "en": "For r = 3 that would be 3 times, but each pile has 6 cards. The r things can be arranged in r! ways."
+          },
+          "tag": "divide-r-not-factorial"
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "n times"
+          },
+          "reply": {
+            "en": "Here n is 4, and no pile has 4 cards. Only the r chosen things change places."
+          }
+        },
+        {
+          "id": "z",
+          "text": {
+            "en": "r! times"
+          },
+          "reply": {
+            "en": "Yes. The r chosen things can stand in r! orders."
+          }
+        }
+      ],
+      "then": "same"
+    },
+    {
+      "id": "a3",
+      "after": "s1",
+      "ask": {
+        "en": "So how do we get nCr from nPr?"
+      },
+      "options": [
+        {
+          "id": "x",
+          "text": {
+            "en": "Subtract r!"
+          },
+          "reply": {
+            "en": "Subtracting would give 24 - 6 = 18, but there are only 4 piles."
+          }
+        },
+        {
+          "id": "y",
+          "text": {
+            "en": "Divide nPr by r!"
+          },
+          "reply": {
+            "en": "Yes. Every group was counted r! times, so dividing counts it once."
+          }
+        },
+        {
+          "id": "z",
+          "text": {
+            "en": "Divide nPr by r"
+          },
+          "reply": {
+            "en": "That gives 24 / 3 = 8, but there are only 4 piles."
+          },
+          "tag": "divide-r-not-factorial"
+        }
+      ],
+      "then": "same"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

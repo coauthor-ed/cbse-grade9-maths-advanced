@@ -1,0 +1,93 @@
+{
+  "_comment": "4 x 6 + 5 = 29, then Prove it: multiply inside a case, add across cases.",
+  "id": "q-l01-c04",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "multiplication-rule",
+    "addition-rule",
+    "steps-and-cases"
+  ],
+  "stem": {
+    "en": "A shop sells two kinds of gift. A hamper has one of 4 sweet boxes and one of 6 fruit packets. The other kind is one of 5 ready-made packs. You buy one gift. How many choices do you have?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "15"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That adds all the options. A hamper needs both a box and a packet."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "29"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Count the hampers, then add the ready-made packs."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "44"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That pairs a sweet box with a ready-made pack as well. A pack is bought on its own."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "120"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That multiplies all three. You never buy a hamper and a pack together."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "correctReasonId": "r2",
+  "reasons": [
+    {
+      "id": "r1",
+      "text": {
+        "en": "Multiply, because there are three lists"
+      },
+      "feedback": {
+        "en": "The number of lists does not decide. Ask whether the steps happen together."
+      }
+    },
+    {
+      "id": "r2",
+      "text": {
+        "en": "Multiply inside a case, add across cases"
+      }
+    },
+    {
+      "id": "r3",
+      "text": {
+        "en": "Add, because you buy only one gift"
+      },
+      "feedback": {
+        "en": "That joins the two cases, but a hamper is made in two steps."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "There are $4 \\times 6 = 24$ hampers and 5 packs. No gift is both, so there are $24 + 5 = 29$ choices."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

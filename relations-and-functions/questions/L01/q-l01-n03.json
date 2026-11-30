@@ -1,0 +1,81 @@
+{
+  "id": "q-l01-n03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$n(A) = 3$ and $n(B) = 4$. Find $n(A \\times B)$ and the number of subsets of $A \\times B$. Each slot takes one number; a power such as $2^5$ is fine."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Count the pairs, then the subsets"
+      },
+      "slots": [
+        {
+          "id": "nAB",
+          "label": "n(A × B)",
+          "answer": "12",
+          "check": "equivalent"
+        },
+        {
+          "id": "subsets",
+          "label": "number of subsets",
+          "answer": "4096",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "nAB",
+          "value": "7",
+          "why": {
+            "en": "This adds the counts. The counts multiply: $3 \\times 4 = 12$."
+          }
+        },
+        {
+          "slot": "subsets",
+          "value": "128",
+          "why": {
+            "en": "This is $2^7$. The subsets are of $A \\times B$, which has 12 elements: $2^{12}$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "nAB",
+          "strategy": {
+            "en": "Each element of A pairs with each element of B: $n(A \\times B) = n(A) \\times n(B)$."
+          }
+        },
+        {
+          "slot": "subsets",
+          "strategy": {
+            "en": "A set with $m$ elements has $2^m$ subsets. Use the number of pairs in $A \\times B$ for $m$."
+          },
+          "template": "2^{\\placeholder{}}"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Each of the 3 elements of A pairs with each of the 4 elements of B, so $n(A \\times B) = 3 \\times 4 = 12$. A set with 12 elements has $2^{12} = 4096$ subsets: each pair is in a subset or not, 2 choices, 12 times."
+  },
+  "tags": [
+    "cartesian-product",
+    "counting",
+    "subsets"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-20T16:38:39.219Z"
+  }
+}

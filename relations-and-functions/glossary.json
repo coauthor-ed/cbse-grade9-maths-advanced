@@ -1,0 +1,498 @@
+{
+  "terms": [
+    {
+      "id": "ordered-pair",
+      "term": "ordered pair",
+      "match": [
+        "ordered pairs"
+      ],
+      "plain": {
+        "en": "two things written in a fixed order"
+      },
+      "means": {
+        "en": "Two objects written as (a, b), with a first and b second. Order matters: (2, 5) and (5, 2) are different pairs."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "first-element",
+      "term": "first element",
+      "match": [
+        "first elements"
+      ],
+      "plain": {
+        "en": "the first part of a pair"
+      },
+      "means": {
+        "en": "In the ordered pair (a, b), a is the first element. On a graph it is the x-coordinate."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "second-element",
+      "term": "second element",
+      "match": [
+        "second elements"
+      ],
+      "plain": {
+        "en": "the second part of a pair"
+      },
+      "means": {
+        "en": "In the ordered pair (a, b), b is the second element. On a graph it is the y-coordinate."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "cartesian-product",
+      "term": "cartesian product",
+      "match": [
+        "cartesian products"
+      ],
+      "plain": {
+        "en": "all pairs from two sets"
+      },
+      "means": {
+        "en": "A × B, read \"A cross B\": the set of all ordered pairs (a, b) with a from A and b from B. Named after the mathematician Descartes."
+      },
+      "lesson": 1,
+      "group": "concept"
+    },
+    {
+      "id": "relation",
+      "term": "relation",
+      "match": [
+        "relations"
+      ],
+      "plain": {
+        "en": "a chosen set of pairs"
+      },
+      "means": {
+        "en": "A relation R from A to B is a subset of A × B: some of the pairs, picked by a condition. aRb means (a, b) is in R."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "roster-form",
+      "term": "roster form",
+      "match": [],
+      "plain": {
+        "en": "a set written as a list"
+      },
+      "means": {
+        "en": "A set written by listing its elements inside { }, such as R = {(1, 2), (2, 4)}."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "set-builder-form",
+      "term": "set-builder form",
+      "match": [],
+      "plain": {
+        "en": "a set written by its condition"
+      },
+      "means": {
+        "en": "A set written by the condition its elements meet, such as {(x, y) : y = 2x}."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "arrow-diagram",
+      "term": "arrow diagram",
+      "match": [
+        "arrow diagrams"
+      ],
+      "plain": {
+        "en": "two sets joined by arrows"
+      },
+      "means": {
+        "en": "A picture of a relation: set A as an oval on the left, set B on the right, and an arrow from a to b for each pair (a, b)."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "domain",
+      "term": "domain",
+      "match": [
+        "domains"
+      ],
+      "plain": {
+        "en": "the first elements used"
+      },
+      "means": {
+        "en": "The set of first elements of the pairs of a relation. For a function f : A → B it is all of A. On a graph: the projection on the x-axis."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "range",
+      "term": "range",
+      "match": [
+        "ranges"
+      ],
+      "plain": {
+        "en": "the second elements used"
+      },
+      "means": {
+        "en": "The set of second elements of the pairs of a relation: the images that are actually reached. On a graph: the projection on the y-axis."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "codomain",
+      "term": "codomain",
+      "match": [
+        "codomains"
+      ],
+      "plain": {
+        "en": "the whole second set"
+      },
+      "means": {
+        "en": "The whole set B of a relation from A to B. The range is part of it; some elements of B may get no arrow."
+      },
+      "lesson": 2,
+      "group": "concept",
+      "roots": [
+        {
+          "part": "co",
+          "means": {
+            "en": "together with"
+          }
+        },
+        {
+          "part": "domain",
+          "means": {
+            "en": "set of first elements"
+          }
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "term": "image",
+      "match": [
+        "images"
+      ],
+      "plain": {
+        "en": "where an arrow ends"
+      },
+      "means": {
+        "en": "If (a, b) is in a relation, b is an image of a. For a function, f(a) is the image of a."
+      },
+      "lesson": 2,
+      "group": "concept"
+    },
+    {
+      "id": "pre-image",
+      "term": "pre-image",
+      "match": [
+        "pre-images",
+        "preimage"
+      ],
+      "plain": {
+        "en": "where an arrow starts"
+      },
+      "means": {
+        "en": "If b is an image of a, then a is a pre-image of b. An element may have many pre-images."
+      },
+      "lesson": 2,
+      "group": "concept",
+      "roots": [
+        {
+          "part": "pre",
+          "means": {
+            "en": "before"
+          }
+        },
+        {
+          "part": "image",
+          "means": {
+            "en": "where an arrow ends"
+          }
+        }
+      ]
+    },
+    {
+      "id": "function",
+      "term": "function",
+      "match": [
+        "functions"
+      ],
+      "plain": {
+        "en": "one image for each element"
+      },
+      "means": {
+        "en": "A relation from A to B in which every element of A has exactly one image in B. Written f : A → B, and f(x) is read \"f of x\"."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "graph",
+      "term": "graph",
+      "match": [
+        "graphs"
+      ],
+      "plain": {
+        "en": "pairs drawn as points"
+      },
+      "means": {
+        "en": "The points (x, y) of a relation or function drawn on the coordinate plane, x across and y up."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "abscissa",
+      "term": "abscissa",
+      "match": [],
+      "plain": {
+        "en": "the x-coordinate"
+      },
+      "means": {
+        "en": "The first element of a point (x, y): how far across it is. The book uses this word once."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "ordinate",
+      "term": "ordinate",
+      "match": [],
+      "plain": {
+        "en": "the y-coordinate"
+      },
+      "means": {
+        "en": "The second element of a point (x, y): how far up it is."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "projection",
+      "term": "projection",
+      "match": [
+        "projections"
+      ],
+      "plain": {
+        "en": "where points land on an axis"
+      },
+      "means": {
+        "en": "Drop a straight line from each point of a graph to an axis. The feet on the x-axis make the domain; the feet on the y-axis make the range."
+      },
+      "lesson": 4,
+      "group": "concept",
+      "roots": [
+        {
+          "part": "pro",
+          "means": {
+            "en": "forward"
+          }
+        },
+        {
+          "part": "ject",
+          "means": {
+            "en": "throw"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vertical-line-test",
+      "term": "vertical line test",
+      "match": [],
+      "plain": {
+        "en": "the up-down line check"
+      },
+      "means": {
+        "en": "A graph is the graph of a function if no vertical line meets it more than once."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "identity-function",
+      "term": "identity function",
+      "match": [],
+      "plain": {
+        "en": "f(x) = x"
+      },
+      "means": {
+        "en": "The function that gives back each number unchanged: f(x) = x. Its graph is the line y = x."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "constant-function",
+      "term": "constant function",
+      "match": [
+        "constant functions"
+      ],
+      "plain": {
+        "en": "the same value every time"
+      },
+      "means": {
+        "en": "A function f(x) = c that gives the same number c for every x. Its graph is a horizontal line; its range is {c}."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "modulus-function",
+      "term": "modulus function",
+      "match": [
+        "modulus"
+      ],
+      "plain": {
+        "en": "the distance from 0"
+      },
+      "means": {
+        "en": "f(x) = |x|: x without its minus sign. |−3| = 3 and |3| = 3. Its graph is a V with its corner at O."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "greatest-integer-function",
+      "term": "greatest integer function",
+      "match": [
+        "greatest integer"
+      ],
+      "plain": {
+        "en": "the integer at x or just left of it"
+      },
+      "means": {
+        "en": "f(x) = [x]: the greatest integer not more than x. [1.8] = 1 and [−1.2] = −2. Its graph is made of steps."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "reciprocal-function",
+      "term": "reciprocal function",
+      "match": [
+        "reciprocal"
+      ],
+      "plain": {
+        "en": "f(x) = 1/x"
+      },
+      "means": {
+        "en": "The function f(x) = 1/x for every real x except 0. Its graph has two parts, one on each side of the y-axis."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "square-root-function",
+      "term": "square root function",
+      "match": [],
+      "plain": {
+        "en": "f(x) = the square root of x"
+      },
+      "means": {
+        "en": "The function f(x) = √x, defined for x ≥ 0. Its domain and range are both [0, ∞)."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "square-function",
+      "term": "square function",
+      "match": [
+        "quadratic function"
+      ],
+      "plain": {
+        "en": "f(x) = x²"
+      },
+      "means": {
+        "en": "The function f(x) = x². Its graph is a U-shaped curve with its lowest point at O; its range is [0, ∞)."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "cube-function",
+      "term": "cube function",
+      "match": [
+        "cubic function"
+      ],
+      "plain": {
+        "en": "f(x) = x³"
+      },
+      "means": {
+        "en": "The function f(x) = x³. Its graph rises from left to right; its range is all real numbers."
+      },
+      "lesson": 5,
+      "group": "concept"
+    },
+    {
+      "id": "interval",
+      "term": "interval",
+      "match": [
+        "intervals"
+      ],
+      "plain": {
+        "en": "all numbers between two ends"
+      },
+      "means": {
+        "en": "All real numbers between two ends, such as [0, 5]. A square bracket means the end is included, a round bracket that it is not; ∞ always takes a round bracket."
+      },
+      "lesson": 4,
+      "group": "concept"
+    },
+    {
+      "id": "identity-relation",
+      "term": "identity relation",
+      "match": [
+        "identity relations"
+      ],
+      "plain": {
+        "en": "each element joined to itself"
+      },
+      "means": {
+        "en": "On a set A, the relation {(a, a) : a in A}: every element is paired with itself. It is a function."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "universal-relation",
+      "term": "universal relation",
+      "match": [
+        "universal relations"
+      ],
+      "plain": {
+        "en": "every pair"
+      },
+      "means": {
+        "en": "On a set A, the relation that is all of A × A: every element is paired with every element."
+      },
+      "lesson": 3,
+      "group": "concept"
+    },
+    {
+      "id": "empty-relation",
+      "term": "empty relation",
+      "match": [
+        "empty relations"
+      ],
+      "plain": {
+        "en": "no pairs at all"
+      },
+      "means": {
+        "en": "A relation with no pairs: the empty set, a subset of every A × B."
+      },
+      "lesson": 3,
+      "group": "concept"
+    }
+  ]
+}

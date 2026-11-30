@@ -1,0 +1,15 @@
+{
+  "id": "blk-l05-s09",
+  "type": "mini-game@1",
+  "src": "simulations/L05/StackCountGame.js",
+  "objective": {
+    "en": "Find how many laddoos each stack holds, using the sum formula."
+  },
+  "xp": 15,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

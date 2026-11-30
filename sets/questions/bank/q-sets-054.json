@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-054",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "subsets-power-set",
+  "stem": { "en": "A = {red, green, blue, white}. How many members does the power set P(A) have?" },
+  "expectedValue": 16,
+  "tolerance": 0,
+  "unit": "members",
+  "wrongValues": [
+    { "value": 8, "feedback": { "en": "8 is $2 \\times 4$. The rule is $2^n$, two multiplied by itself 4 times." } },
+    { "value": 15, "feedback": { "en": "15 leaves out one subset. P(A) holds all subsets, including $\\emptyset$ and A itself." } }
+  ],
+  "explanation": { "en": "A has 4 members. Each member is either in a subset or not, so there are $2^4 = 16$ subsets. P(A) has 16 members." },
+  "hints": [
+    { "en": "$n(P(A)) = 2^n$, where $n$ is the number of members of A." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

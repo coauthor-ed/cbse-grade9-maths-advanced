@@ -1,0 +1,193 @@
+{
+  "id": "q-bank-058",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "solving-logarithmic-equations",
+  "passageTitle": {
+    "en": "Rohan checks his roots"
+  },
+  "passage": {
+    "en": "Rohan solved four log equations. For each candidate root he worked out the numbers inside the logs, then kept or rejected the root. One root is still missing, marked $v$.\n\n| Equation | Candidate $x$ | Numbers inside the logs | Keep or reject |\n| :--- | :---: | :---: | :---: |\n| $\\log_2(2x - 4) = 4$ | 10 | 16 | Keep |\n| $\\log_2(x - 3) + \\log_2(x + 4) = 3$ | $-5$ | $-8$ and $-1$ | Reject |\n| $\\log_5(x^2 - 11) = 2$ | $-6$ | 25 | Keep |\n| $\\log_4(3x + 1) = 3$ | $v$ | not worked out | Keep |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-058-i1",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "The second equation has one more candidate root, and Rohan keeps it. Find it."
+        },
+        "expectedValue": 4,
+        "tolerance": 0,
+        "wrongValues": [
+          {
+            "value": 5,
+            "tol": 0,
+            "feedback": {
+              "en": "The signs in the brackets are swapped. $x^2 + x - 20 = (x + 5)(x - 4)$, so the roots are $-5$ and $4$."
+            }
+          },
+          {
+            "value": -5,
+            "tol": 0,
+            "feedback": {
+              "en": "$-5$ is the root Rohan rejected. The other root of $(x + 5)(x - 4) = 0$ is the one he keeps."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "The product rule gives $\\log_2((x - 3)(x + 4)) = 3$, so $(x - 3)(x + 4) = 2^3 = 8$. Then $x^2 + x - 20 = 0$, which is $(x + 5)(x - 4) = 0$. The roots are $-5$ and $4$. At $x = 4$ the numbers inside are $1$ and $8$, both positive, so Rohan keeps $x = 4$."
+        },
+        "hints": [
+          {
+            "en": "Join the two logs, then write $(x - 3)(x + 4) = 2^3$."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-058-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find the missing root $v$ of $\\log_4(3x + 1) = 3$."
+        },
+        "expectedValue": 21,
+        "tolerance": 0,
+        "wrongValues": [
+          {
+            "value": 63,
+            "tol": 0,
+            "feedback": {
+              "en": "$3x = 63$, so divide by 3 to find $x$."
+            }
+          },
+          {
+            "value": 3.667,
+            "tol": 0.01,
+            "feedback": {
+              "en": "You used $4 \\times 3 = 12$. The log means a power: $3x + 1 = 4^3 = 64$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "$\\log_4(3x + 1) = 3$ means $3x + 1 = 4^3 = 64$. So $3x = 63$ and $x = 21$. Check: $3(21) + 1 = 64$ is positive, so the root is kept."
+        },
+        "hints": [
+          {
+            "en": "Read it as a power: $3x + 1 = 4^3$."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-058-i3",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "How many values of $x$ work for $\\log_5(x^2 - 11) = 2$?"
+        },
+        "expectedValue": 2,
+        "tolerance": 0,
+        "wrongValues": [
+          {
+            "value": 1,
+            "tol": 0,
+            "feedback": {
+              "en": "$x^2 = 36$ gives $x = 6$ and $x = -6$. Both give $36 - 11 = 25$ inside the log, so both work."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "$x^2 - 11 = 5^2 = 25$, so $x^2 = 36$ and $x = 6$ or $x = -6$. For both, the number inside is $36 - 11 = 25$, which is positive. So 2 values work."
+        },
+        "hints": [
+          {
+            "en": "Solve $x^2 - 11 = 5^2$ for every $x$, then check the number inside the log for each."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-058-i4",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Why does Rohan reject $x = -5$ in the second equation?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "The candidate $x$ is negative."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "A negative $x$ is fine if the numbers inside stay positive. The third row keeps $x = -6$."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "The base of the logarithm is 2."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "A base of 2 is positive and not 1, so it is allowed."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "A number inside a log is negative."
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Right. At $x = -5$, $x - 3 = -8$, and the log of a negative number is not defined."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "The right-hand side is 3."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The number on the right does not decide whether a root is kept."
+            }
+          }
+        ],
+        "correctOptionId": "c",
+        "explanation": {
+          "en": "The number inside every log must be positive. At $x = -5$, $x - 3 = -8$ and $x + 4 = -1$, so $\\log_2(-8)$ is not defined and Rohan rejects the root."
+        },
+        "hints": [
+          {
+            "en": "Look at the numbers inside the logs when $x = -5$."
+          }
+        ]
+      }
+    }
+  ],
+  "tags": [
+    "comprehension-set",
+    "domain-restrictions",
+    "extraneous-roots",
+    "verification-table"
+  ],
+  "estimatedTimeSec": 270,
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

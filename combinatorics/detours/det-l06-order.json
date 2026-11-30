@@ -1,0 +1,18 @@
+{
+  "id": "det-l06-order",
+  "type": "detour@1",
+  "kind": "refute",
+  "blocks": [
+    {
+      "blockRef": "blocks/L06/blk-l06-d1.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-d2.json"
+    }
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

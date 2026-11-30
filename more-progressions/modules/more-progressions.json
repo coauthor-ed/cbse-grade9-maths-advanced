@@ -1,0 +1,51 @@
+{
+  "id": "more-progressions",
+  "moduleId": "more-progressions",
+  "type": "module",
+  "authorId": "more-progressions",
+  "title": {
+    "en": "More Progressions"
+  },
+  "curriculumAlignment": "core",
+  "chapterId": "kemh1-ch8",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "geometric-progression",
+      "sum-to-infinity",
+      "finite-gp-sum",
+      "sequences-and-differences"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "The Sum of a GP"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "Sum to Infinity"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "Sum to Infinity at Work"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "Differences Find the Terms"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "Differences Find the Sums"
+      }
+    }
+  ]
+}

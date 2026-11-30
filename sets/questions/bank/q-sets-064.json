@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-064",
+  "type": "sequence-order@1",
+  "difficulty": "medium",
+  "topicId": "set-rules",
+  "stem": { "en": "Put the steps in order. They show that every member of $A \\cap (B \\cup C)$ is also a member of $(A \\cap B) \\cup (A \\cap C)$." },
+  "items": [
+    { "id": "step-take", "text": { "en": "Take any $x$ in $A \\cap (B \\cup C)$." } },
+    { "id": "step-split", "text": { "en": "Then $x \\in A$, and $x \\in B$ or $x \\in C$." } },
+    { "id": "step-cases", "text": { "en": "If $x \\in B$, then $x \\in A \\cap B$. If $x \\in C$, then $x \\in A \\cap C$." } },
+    { "id": "step-end", "text": { "en": "Either way, $x \\in (A \\cap B) \\cup (A \\cap C)$." } }
+  ],
+  "correctOrder": [ "step-take", "step-split", "step-cases", "step-end" ],
+  "explanation": { "en": "Start with a member of the left side. Read its rule: in A, and in B or C. Look at the two cases, B or C; each puts $x$ in one of the two pieces. A member of either piece is in their union." },
+  "hints": [
+    { "en": "A rule proof starts by taking one member of the first set." },
+    { "en": "'Or' gives two cases. Deal with them before the last line." }
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

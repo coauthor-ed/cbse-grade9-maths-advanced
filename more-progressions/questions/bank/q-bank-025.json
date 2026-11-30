@@ -1,0 +1,104 @@
+{
+  "id": "q-bank-025",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "topicId": "sinfty-applications",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$0.189189\\ldots$ repeats the block $189$ every three digits, so it is a GP with first term $\\frac{189}{1000}$ and ratio $\\frac{1}{1000}$. Work down from the given line and write it as a fraction in lowest terms."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "progressions",
+  "vars": [
+    "S"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "From the sum to infinity to the reduced fraction"
+      },
+      "weight": 1,
+      "start": "S=\\frac{\\frac{189}{1000}}{1-\\frac{1}{1000}}",
+      "goal": {
+        "latex": "S=\\frac{7}{37}"
+      },
+      "milestones": [
+        {
+          "latex": "S=\\frac{189}{999}",
+          "label": {
+            "en": "GP summed"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "S=\\frac{189}{1000}\\times\\frac{1000}{999}",
+        "S=\\frac{189}{999}",
+        "S=\\frac{7}{37}"
+      ],
+      "mistakes": [
+        {
+          "latex": "S=\\frac{378}{1001000}",
+          "mistakeId": "add-fractions-straight",
+          "why": {
+            "en": "That adds the blocks by adding tops and bottoms separately. Sum the GP with $\\frac{a}{1-r}$ instead."
+          }
+        },
+        {
+          "latex": "S=\\frac{189}{333}",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "You divided only the bottom by 3. Reduce top and bottom by the same factor: $\\frac{189}{999} = \\frac{63}{333} = \\frac{21}{111} = \\frac{7}{37}$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Dividing by a fraction: flip the bottom fraction and multiply."
+          },
+          "template": "S=\\frac{189}{1000}\\times\\frac{\\placeholder{}}{\\placeholder{}}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Cancel the 1000s first, then write the result as one fraction."
+          },
+          "template": "S=\\frac{\\placeholder{}}{\\placeholder{}}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Divide top and bottom by their common factors until no factor is shared."
+          }
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "The decimal is $\\frac{189}{1000} + \\frac{189}{1000000} + \\ldots$, a GP with $a = \\frac{189}{1000}$ and $r = \\frac{1}{1000}$. Its sum to infinity is $\\frac{\\frac{189}{1000}}{1 - \\frac{1}{1000}} = \\frac{189}{1000} \\times \\frac{1000}{999} = \\frac{189}{999} = \\frac{7}{37}$."
+  },
+  "hints": [
+    {
+      "en": "First turn the division into a multiplication, then cancel before reducing."
+    }
+  ],
+  "tags": [
+    "recurring-decimal",
+    "sum-to-infinity",
+    "step-chain"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

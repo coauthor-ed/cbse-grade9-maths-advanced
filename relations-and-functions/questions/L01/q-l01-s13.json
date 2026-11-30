@@ -1,0 +1,74 @@
+{
+  "id": "q-l01-s13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A = {2, 4, 6} and B = {3, 5}. Which set holds every pair of A × B whose first element is less than its second element?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "{(3, 2), (5, 2), (5, 4)}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "These pairs start with elements of B. In A × B the first element comes from A."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "{(2, 3), (4, 5)}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "2 is also less than 5, so (2, 5) belongs too."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "{(2, 3), (2, 5), (4, 5)}"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Of the 6 pairs of A × B, these 3 have the first element less than the second."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "{(2, 3), (2, 5), (4, 5), (6, 5)}"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "6 is not less than 5, so (6, 5) is left out."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A × B = {(2, 3), (2, 5), (4, 3), (4, 5), (6, 3), (6, 5)}. Keep the pairs whose first element is less than the second: (2, 3), (2, 5) and (4, 5)."
+  },
+  "hints": [
+    {
+      "en": "First list all 6 pairs of A × B."
+    },
+    {
+      "en": "For each pair, ask: is the first element less than the second?"
+    }
+  ],
+  "tags": [
+    "cartesian-product",
+    "ordered-pairs"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:46.541Z",
+    "reviewedBy": "review-bar"
+  }
+}

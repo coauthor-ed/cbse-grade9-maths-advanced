@@ -1,0 +1,57 @@
+{
+  "id": "q-l03-s05",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write 0.454545… as a fraction."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "5/11"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "45/100"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "4/9"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "9/20"
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "0.4545… = 0.45 + 0.0045 + … with a = 45/100 and r = 1/100, so it equals (45/100)/(99/100) = 45/99 = 5/11."
+  },
+  "hints": [
+    {
+      "en": "Two digits repeat, so r = 1/100."
+    }
+  ],
+  "tags": [
+    "recurring-decimals"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

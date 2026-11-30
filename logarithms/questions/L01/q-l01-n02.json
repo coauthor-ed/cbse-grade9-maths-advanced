@@ -1,0 +1,72 @@
+{
+  "id": "q-l01-n02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Between which two steps of the times-10 ruler does 3500 sit? In other words, $\\log_{10}3500$ lies between which two whole numbers?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$2$ and $3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Step 3 is 1000, and 3500 is bigger than 1000, so it sits to the right of step 3."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$3$ and $4$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $1000<3500<10000$, so 3500 sits between step 3 and step 4."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$4$ and $5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "3500 has four digits, but it is smaller than $10000=10^4$. It sits before step 4."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$35$ and $36$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The steps count powers of 10, not the number itself. The neighbours of 3500 are $10^3=1000$ and $10^4=10000$."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Look at the powers of 10 around 3500: $10^3=1000$ and $10^4=10000$, and 3500 lies between them. So 3500 sits between step 3 and step 4, and $\\log_{10}3500$ is between 3 and 4."
+  },
+  "hints": [
+    {
+      "en": "Find the powers of 10 just below and just above 3500."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-10",
+    "estimate"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

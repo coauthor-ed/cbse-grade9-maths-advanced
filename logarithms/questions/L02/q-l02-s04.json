@@ -1,0 +1,97 @@
+{
+  "id": "q-l02-s04",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "One solution has pH 3 and another has pH 6. Since $\\text{pH}=-\\log[H^+]$, their $[H^+]$ are $10^{-3}$ and $10^{-6}$. How many times as many hydrogen ions does the pH 3 solution hold? Divide, one move a line."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Your working"
+      },
+      "start": "\\frac{10^{-3}}{10^{-6}}",
+      "goal": {
+        "latex": "1000"
+      },
+      "modelSolution": [
+        "10^{-3-(-6)}",
+        "10^{3}",
+        "1000"
+      ],
+      "mistakes": [
+        {
+          "latex": "10^{-9}",
+          "why": {
+            "en": "To divide powers of 10, subtract the powers: $-3-(-6)=-3+6=3$."
+          }
+        },
+        {
+          "latex": "3",
+          "why": {
+            "en": "3 is the number of pH steps. Each step is a factor of 10, so the answer is $10^3$."
+          }
+        },
+        {
+          "latex": "0.001",
+          "why": {
+            "en": "That compares the pH 6 solution with the pH 3 one. The smaller pH has more hydrogen ions, so the answer is bigger than 1."
+          }
+        },
+        {
+          "latex": "2",
+          "why": {
+            "en": "Dividing the pH values does not compare the hydrogen ions. Divide the powers of 10."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "To divide powers of 10, subtract the powers: top power minus bottom power."
+          },
+          "template": "10^{\\placeholder{}-(\\placeholder{})}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Work out $-3-(-6)$. Taking away $-6$ is the same as adding 6."
+          },
+          "template": "10^{\\placeholder{}}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Write $10^3$ as an ordinary number."
+          }
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "$\\frac{10^{-3}}{10^{-6}}=10^{-3-(-6)}=10^3=1000$. The pH 3 solution is 3 steps lower, so it holds 1000 times as many hydrogen ions: it is 1000 times more acidic."
+  },
+  "tags": [
+    "pH-scale",
+    "common-logarithm",
+    "powers-of-10"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "_comment": "Formula choice: 10 distinct paintings in 4 distinct frames = 10P4 = 10!/6!.",
+  "id": "q-bank-036",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 40,
+  "tags": [
+    "permutation",
+    "formula"
+  ],
+  "stem": {
+    "en": "Ten distinct paintings hang in 4 distinct gallery frames, one per frame. Which expression gives the total ways?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\frac{10!}{4!}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The denominator in ${}^{n}\\text{P}_{r}$ is $(n - r)!$, not $r!$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$10^4$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That allows the same painting to hang in more than one frame at once."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\frac{10!}{6!}$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$10!$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That arranges all $10$ paintings in $10$ frames instead of filling $4$ frames."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "The frames are distinct and no painting repeats, so use ${}^{n}\\text{P}_{r}$ with $n = 10$ and $r = 4$."
+    },
+    {
+      "en": "Substitute into ${}^{n}\\text{P}_{r} = \\frac{n!}{(n - r)!}$."
+    }
+  ],
+  "explanation": {
+    "en": "Arranging $4$ out of $10$ distinct paintings in order without repetition gives ${}^{10}\\text{P}_{4} = \\frac{10!}{(10 - 4)!} = \\frac{10!}{6!}$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

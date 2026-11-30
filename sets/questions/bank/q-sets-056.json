@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-056",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "subsets-power-set",
+  "stem": { "en": "A set has 63 proper subsets. How many members does the set have?" },
+  "expectedValue": 6,
+  "tolerance": 0,
+  "unit": "members",
+  "wrongValues": [
+    { "value": 64, "feedback": { "en": "64 is the number of all subsets. The question asks for the number of members." } },
+    { "value": 5, "feedback": { "en": "A set of 5 members has $2^5 - 1 = 31$ proper subsets. Try one more member." } }
+  ],
+  "explanation": { "en": "A set with $n$ members has $2^n$ subsets. All but one of them (the set itself) are proper, so it has $2^n - 1$ proper subsets. $2^n - 1 = 63$ gives $2^n = 64$, so $n = 6$." },
+  "hints": [
+    { "en": "Proper subsets $= 2^n - 1$." },
+    { "en": "Which power of 2 is 64?" }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

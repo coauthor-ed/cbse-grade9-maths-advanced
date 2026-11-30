@@ -1,0 +1,74 @@
+{
+  "id": "q-l01-s02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "A point lies on the x-axis, 4 units to the right of $O$. What are its coordinates?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$(0, 4)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$(0, 4)$ is 4 units up, on the y-axis. On the x-axis the point has not gone up at all, so y is 0: $(4, 0)$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$(4, 4)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The point is 4 units across but 0 units up, because it sits on the x-axis itself."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$(4, 0)$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. 4 units across and 0 units up. On the x-axis, y = 0."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$(0, 0)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$(0, 0)$ is the origin $O$ itself. This point is 4 units to the right of $O$, so x is 4."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "A point on the x-axis has not gone up from $O$, so its y-coordinate is 0. It is 4 units across, so x = 4. The point is $(4, 0)$."
+  },
+  "hints": [
+    {
+      "en": "How many units up from the x-axis is a point that lies on the x-axis?"
+    },
+    {
+      "en": "x counts the units across from $O$, and y counts the units up. Write x first."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "ordered-pair",
+    "axis-point"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

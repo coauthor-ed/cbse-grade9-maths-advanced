@@ -1,0 +1,111 @@
+{
+  "_comment": "2-mark descriptive item explaining 0! = 1 by step-back division from 4! to 0! and showing a! - b! != (a - b)!.",
+  "id": "q-bank-025",
+  "type": "semantic-descriptive@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorials-and-simplification",
+  "difficulty": "medium",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 120,
+  "mode": "full-answer",
+  "tags": [
+    "zero-factorial",
+    "factorial-myth"
+  ],
+  "prompt": {
+    "en": "Explain why $0! = 1$ using the step-back division pattern from $4!$ down to $0!$. Then give a short numerical check (such as $a = 5$ and $b = 3$) showing why $a! - b! \\neq (a - b)!$."
+  },
+  "rubric": [
+    {
+      "id": "zero-factorial-pattern",
+      "label": {
+        "en": "Shows stepping down from $4! = 24$ divides by $4, 3, 2,$ and $1$, giving $0! = 1! \\div 1 = 1$"
+      },
+      "level1": {
+        "en": "Write $4!, 3!, 2!, 1!$ and look at what you divide by at each step down."
+      },
+      "clue": {
+        "en": "Each step down divides by the number just left behind: $3! = 4! \\div 4 = 6$, $2! = 6 \\div 3 = 2$, $1! = 2 \\div 2 = 1$, so $0! = 1 \\div 1 = 1$."
+      },
+      "level2Template": {
+        "en": "Stepping down from $4! = 24$ by dividing gives $3! = 6$, $2! = 2$, $1! = 1$, and finally ___."
+      },
+      "accepted": [
+        "dividing 1! by 1 gives 0! = 1",
+        "0! = 1! / 1 = 1",
+        "dividing 1 by 1 at the last step gives 0! = 1"
+      ]
+    },
+    {
+      "id": "subtraction-check",
+      "label": {
+        "en": "Computes both $a! - b!$ and $(a - b)!$ for specific numbers to show they are not equal"
+      },
+      "level1": {
+        "en": "Pick $a = 5$ and $b = 3$, then compute $a! - b!$ and $(a - b)!$ separately."
+      },
+      "clue": {
+        "en": "With $a = 5$ and $b = 3$, $5! - 3! = 120 - 6 = 114$, whereas $(5 - 3)! = 2! = 2$."
+      },
+      "level2Template": {
+        "en": "Taking $a = 5$ and $b = 3$ shows $a! - b! \\neq (a - b)!$ because ___."
+      },
+      "accepted": [
+        "5! - 3! equals 120 - 6 = 114 while (5 - 3)! equals 2! = 2",
+        "the difference of two factorials does not equal the factorial of their difference",
+        "computing both sides separately gives two unequal values"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Step-back pattern"
+      },
+      "text": {
+        "en": "Each factorial comes from dividing the next larger factorial by its leading number."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Why 0! = 1"
+      },
+      "text": {
+        "en": "Stepping down from $4! = 24$ by dividing gives $3! = 6$, $2! = 2$, $1! = 1$, and finally ___."
+      },
+      "rubricId": "zero-factorial-pattern"
+    },
+    {
+      "eyebrow": {
+        "en": "Numerical check"
+      },
+      "text": {
+        "en": "Taking $a = 5$ and $b = 3$ shows $a! - b! \\neq (a - b)!$ because ___."
+      },
+      "rubricId": "subtraction-check"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "hints": [
+    {
+      "en": "Look at $4! \\div 4 = 3!$, $3! \\div 3 = 2!$, $2! \\div 2 = 1!$, and continue one more step."
+    },
+    {
+      "en": "Compute $5! - 3!$ and $(5 - 3)!$ separately to compare them."
+    }
+  ],
+  "explanation": {
+    "en": "Dividing at each step from $4! = 24$ gives $3! = 6$, $2! = 2$, $1! = 1$, and $0! = 1! \\div 1 = 1$. For $a = 5$ and $b = 3$, $5! - 3! = 114$ while $(5 - 3)! = 2$, so $a! - b! \\neq (a - b)!$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

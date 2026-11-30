@@ -1,0 +1,15 @@
+{
+  "_comment": "Close: the club's 1320 ways to fill three posts; with the posts gone (a committee of 3), is it still 1320? Lesson 6 answers.",
+  "id": "blk-l05-s07",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L05/blk-l05-s07.md",
+  "simulation": {
+    "src": "simulations/L05/PostsCloseScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "blk-l01-s06",
+  "type": "mini-game@1",
+  "src": "simulations/L01/CrowdSorterGameScene.js",
+  "objective": {
+    "en": "Place the tokens in the four regions until every count is true."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

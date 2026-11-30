@@ -1,0 +1,82 @@
+{
+  "id": "q-l04-s07",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A newspaper reports a survey of 900 people in a town: 600 like cricket, 500 like football, and 150 like both. Everyone surveyed likes at least one of the two games. Which statement about the report is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The report cannot be right: even the smallest possible overlap is 600 + 500 - 900 = 200."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. The two sets must fit inside 900 people, so the overlap cannot drop below 200."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The report can be right: 150 is less than 500, so 150 is a legal overlap."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Being under the smaller count is only half the test. The two sets must still fit inside 900 people, and 600 + 500 - 150 = 950 would not."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The report can be right: 1,100 names for 900 people only means some people are counted twice, and 150 of them is enough."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "1,100 names for 900 people means 1,100 - 900 = 200 people are counted twice, not 150."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The report cannot be right: the overlap would have to be 500, the size of the smaller group."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "500 is the largest possible overlap, not the only one. The report fails at the other end: the smallest possible overlap is 600 + 500 - 900 = 200."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The overlap cannot fall below n(A) + n(B) - n(U) = 600 + 500 - 900 = 200, so a reported 150 is impossible."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L04/exp-q-l04-s07.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "The two sets cannot hold more people than the whole survey."
+    },
+    {
+      "en": "Work out the smallest overlap the two counts and the total allow, then compare it with the reported 150."
+    }
+  ],
+  "tags": [
+    "sets",
+    "counting",
+    "limits"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-038",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "single-log-and-linear-combinations",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "$1 + \\log 7 = \\log 8$ (log alone means base 10)."
+  },
+  "reason": {
+    "en": "$\\log 10 = 1$, because $10^1 = 10$."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "The Assertion is false. Write 1 as $\\log 10$; then the logs add, so the numbers multiply: $\\log 70$."
+    },
+    "b": {
+      "en": "The Assertion is false. $1 + \\log 7 = \\log 10 + \\log 7 = \\log 70$, not $\\log 8$."
+    },
+    "c": {
+      "en": "The Reason is true: $10^1 = 10$, so $\\log 10 = 1$. It is the Assertion that is false."
+    }
+  },
+  "explanation": {
+    "en": "The Reason is true: $10^1 = 10$, so $\\log 10 = 1$. Using it, $1 + \\log 7 = \\log 10 + \\log 7 = \\log(10 \\times 7) = \\log 70$. The Assertion added 1 to the number inside, which is wrong, so it is false. The answer is (d)."
+  },
+  "hints": [
+    {
+      "en": "Write 1 as a log first. Then use the product rule."
+    }
+  ],
+  "tags": [
+    "assertion-reason",
+    "log-misconceptions",
+    "single-log"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

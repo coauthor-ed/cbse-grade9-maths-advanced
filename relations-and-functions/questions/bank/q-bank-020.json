@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-020",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "functions-and-rules",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Let $f(x) = 6x - 5$. Find the pre-image of $31$ under $f$."
+  },
+  "expectedValue": 6,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 181,
+      "feedback": {
+        "en": "You found the image $f(31)$ instead of the pre-image. Solve $6x - 5 = 31$ for $x$."
+      }
+    },
+    {
+      "value": 36,
+      "feedback": {
+        "en": "$36$ is $6x$, not $x$. Divide $36$ by $6$ to get $x = 6$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "The pre-image of $31$ is the value of $x$ such that $f(x) = 31$."
+    },
+    {
+      "en": "Set $6x - 5 = 31$ and add $5$ to both sides."
+    }
+  ],
+  "explanation": {
+    "en": "Set $f(x) = 31$, so $6x - 5 = 31$. Adding $5$ gives $6x = 36$, so $x = 6$."
+  },
+  "tags": [
+    "functions",
+    "pre-image",
+    "linear-equation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

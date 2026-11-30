@@ -1,0 +1,74 @@
+{
+  "id": "q-l04-s13",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "Which of these graphs does some vertical line meet more than once?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "The line y = x"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Each vertical line x = k meets y = x once, at (k, k)."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "The graph of x = y²"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The line x = 4 meets it at (4, 2) and (4, −2)."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "The horizontal line y = 7"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A vertical line meets y = 7 once. Many elements share the image 7, and that is allowed."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "The graph of y = x²"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A horizontal line meets it twice, but each vertical line meets it once."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "For x = y², the line x = 4 meets the graph at (4, 2) and (4, −2): 4 has two images. So x = y² is not a function of x. The other three graphs pass the vertical line test."
+  },
+  "hints": [
+    {
+      "en": "Use vertical lines, not horizontal ones."
+    },
+    {
+      "en": "For x = y², which values of y give x = 4?"
+    }
+  ],
+  "tags": [
+    "graphs",
+    "vertical-line-test"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:17:00.870Z",
+    "reviewedBy": "review-bar"
+  }
+}

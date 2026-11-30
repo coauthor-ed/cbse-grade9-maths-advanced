@@ -1,0 +1,71 @@
+{
+  "id": "q-bank-042",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "power-rule-and-change-of-base",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Which expression is equivalent to $\\log_b(x^5)$ for $x > 0$?"
+  },
+  "options": [
+    {
+      "id": "opt-1",
+      "text": {
+        "en": "$(\\log_b x)^5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That raises the entire logarithm to the power 5. The power rule brings 5 in front: $5\\log_b x$."
+      }
+    },
+    {
+      "id": "opt-2",
+      "text": {
+        "en": "$5\\log_b x$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "The exponent 5 of the argument comes in front as a multiplier: $\\log_b(x^5) = 5\\log_b x$."
+      }
+    },
+    {
+      "id": "opt-3",
+      "text": {
+        "en": "$\\log_b(5x)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That multiplies $x$ by 5 inside the log. The power rule moves 5 in front: $5\\log_b x$."
+      }
+    },
+    {
+      "id": "opt-4",
+      "text": {
+        "en": "$5 + \\log_b x$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The exponent becomes a multiplier in front of the log, not an added term."
+      }
+    }
+  ],
+  "correctOptionId": "opt-2",
+  "explanation": {
+    "en": "By the power rule of logarithms, the exponent of the argument becomes a multiplier in front: $\\log_b(x^5) = 5\\log_b x$."
+  },
+  "hints": [
+    {
+      "en": "Recall the power rule: $\\log_b(M^k) = k\\log_b M$."
+    }
+  ],
+  "tags": [
+    "power-rule",
+    "algebraic-form"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

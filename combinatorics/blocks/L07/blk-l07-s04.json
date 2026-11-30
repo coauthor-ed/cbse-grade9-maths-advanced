@@ -1,0 +1,16 @@
+{
+  "_comment": "Explain slide for s03's deferred verdict: bars for 10^12 and 26^8; here the longer password wins.",
+  "id": "blk-l07-s04",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07/blk-l07-s04.md",
+  "poeRole": "explain",
+  "simulation": {
+    "src": "simulations/L07/PasswordBarsScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

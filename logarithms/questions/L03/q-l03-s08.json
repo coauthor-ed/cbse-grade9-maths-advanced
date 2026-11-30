@@ -1,0 +1,46 @@
+{
+  "id": "q-l03-s08",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the value of $\\log_6 36$."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 6,
+      "feedback": {
+        "en": "$36=6\\times6$ uses two sixes. The log counts the steps of $\\times6$, so it is 2."
+      }
+    },
+    {
+      "value": 18,
+      "feedback": {
+        "en": "$36\\div2=18$ halves the number. The log counts the steps of $\\times6$ from 1 to 36."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Two steps of $\\times6$ take 1 to 36, because $6^2=36$. So $\\log_6 36=2$."
+  },
+  "hints": [
+    {
+      "en": "Ask: 6 to what power gives 36?"
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "evaluate-log",
+    "base-6"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

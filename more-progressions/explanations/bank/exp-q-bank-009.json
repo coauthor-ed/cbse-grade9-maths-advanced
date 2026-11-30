@@ -1,0 +1,12 @@
+{
+  "id": "exp-q-bank-009",
+  "type": "content-block@1",
+  "markdown": {
+    "en": "**Step 1 - the common ratio.** From $t_2$ to $t_5$ there are three jumps of the ratio, so $\\frac{t_5}{t_2} = r^3$. Here $r^3 = \\frac{324}{12} = 27$. Since $3^3 = 27$, the ratio is $r = 3$.\n\n**Step 2 - the first term.** $t_2 = ar = 12$, so $a = \\frac{12}{3} = 4$. The six terms are $4, 12, 36, 108, 324, 972$.\n\n**Step 3 - the sum.** $S_6 = \\frac{a(r^6 - 1)}{r - 1} = \\frac{4(729 - 1)}{2} = \\frac{4 \\times 728}{2} = 1456$.\n\n**Check.** $4 + 12 + 36 + 108 + 324 + 972 = 1456$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

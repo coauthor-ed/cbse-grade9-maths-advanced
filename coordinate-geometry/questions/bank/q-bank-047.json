@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-047",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "intercepts-and-general-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "A vertical line such as $x = 5$ cannot be written in the general form $Ax + By + C = 0$."
+  },
+  "reason": {
+    "en": "In the general form $Ax + By + C = 0$, the constants $A$ and $B$ cannot both be zero at the same time."
+  },
+  "correctOptionId": "d",
+  "optionFeedback": {
+    "a": {
+      "en": "Check the Assertion again: $x = 5$ can be written as $1x + 0y - 5 = 0$, with $A = 1$ and $B = 0$."
+    },
+    "b": {
+      "en": "The Assertion is false, not true: setting $B = 0$ gives $1x + 0y - 5 = 0$, which fits the general form."
+    },
+    "c": {
+      "en": "Both truth values are reversed: $x = 5$ does fit general form, while $R$ correctly states that $A$ and $B$ are not both zero."
+    }
+  },
+  "explanation": {
+    "en": "Assertion $A$ is false because $x = 5$ can be written as $1x + 0y - 5 = 0$, where $A = 1$, $B = 0$, and $C = -5$. Reason $R$ is true because the general form requires only that $A$ and $B$ are not both zero at the same time."
+  },
+  "hints": [
+    {
+      "en": "Test whether $x = 5$ fits $Ax + By + C = 0$ when $B = 0$."
+    },
+    {
+      "en": "Check if the rule forbids $B = 0$ alone, or only forbids $A = 0$ and $B = 0$ together."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "vertical-line",
+    "assertion-reason"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

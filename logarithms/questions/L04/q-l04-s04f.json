@@ -1,0 +1,46 @@
+{
+  "id": "q-l04-s04f",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $\\log 1000$. (A log with no base written has base 10.)"
+  },
+  "expectedValue": 3,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 4,
+      "feedback": {
+        "en": "1000 has four digits but three zeros: $10^3=1000$."
+      }
+    },
+    {
+      "value": -3,
+      "feedback": {
+        "en": "$10^{-3}=0.001$. 1000 is more than 1, so its step is positive: 3."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$1000=10^3$, so on the times-10 ruler 1000 sits at step 3: $\\log 1000=3$."
+  },
+  "hints": [
+    {
+      "en": "Count the zeros in 1000."
+    }
+  ],
+  "tags": [
+    "common-logarithm",
+    "logarithm",
+    "base-10"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

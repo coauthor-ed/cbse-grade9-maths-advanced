@@ -1,0 +1,71 @@
+{
+  "id": "q-l04-s06",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In a set of 50 people, 35 speak English and 25 speak Hindi. Every person speaks at least one of the two languages. How many speak only English?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "10"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the number who speak both. Everyone is in the set, so 35 + 25 - 50 fixes the overlap at 10."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "25"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes: 10 speak both, so 35 - 10 = 25 speak English only."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "15"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the number who speak Hindi only."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "35"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is everyone who speaks English, including the 10 who speak both."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Since everybody speaks at least one language, 35 + 25 - 50 = 10 speak both, and the English-only group is 35 - 10 = 25."
+  },
+  "hints": [
+    {
+      "en": "Every person is in the set, so the two counts must add to 50 plus the number counted twice."
+    }
+  ],
+  "tags": [
+    "sets",
+    "counting",
+    "exactly-one"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

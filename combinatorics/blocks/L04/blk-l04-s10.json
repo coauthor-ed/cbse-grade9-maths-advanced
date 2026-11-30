@@ -1,0 +1,16 @@
+{
+  "_comment": "The lesson's mini-game: four balance rounds, the learner cancels the hidden factorial fraction, sets the unknown and weighs; pans rest level only when the cancelled product equals the target (tie level L2).",
+  "id": "blk-l04-s10",
+  "type": "mini-game@1",
+  "src": "simulations/L04/TowerBalanceGameScene.js",
+  "objective": {
+    "en": "For each round, cancel the factorial fraction to a small product, set the unknown, and weigh: the pans rest level only when your product truly equals the target."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

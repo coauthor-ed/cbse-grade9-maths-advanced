@@ -1,0 +1,67 @@
+{
+  "id": "q-l01-s09",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "In a class of 15, 6 students are only in the drama club, 2 are in both drama and band, and 4 are only in the band. How many are in neither?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "1"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That subtracts the 2 in both twice."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "5"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That forgets the 2 students who are in both."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "3"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "9"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That only removes the drama-only students."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The three groups named hold 6 + 2 + 4 = 12 students, so 15 - 12 = 3 are in neither club."
+  },
+  "hints": [
+    {
+      "en": "Add the three groups named, then compare with the class of 15."
+    }
+  ],
+  "tags": [
+    "sets",
+    "venn"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

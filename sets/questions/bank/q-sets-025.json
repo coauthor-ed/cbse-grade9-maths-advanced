@@ -1,0 +1,21 @@
+{
+  "id": "q-sets-025",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "two-set-counting",
+  "stem": { "en": "Of 50 students, 26 take music and 10 take both music and art. 8 take neither. How many take art but not music?" },
+  "expectedValue": 16,
+  "tolerance": 0,
+  "unit": "students",
+  "wrongValues": [
+    { "value": 26, "feedback": { "en": "26 is everyone who takes art, with the 10 who also take music. Take those 10 away." } },
+    { "value": 6, "feedback": { "en": "The 10 who take both are already inside the 26 music students. Do not take them away again." } }
+  ],
+  "explanation": { "en": "At least one subject: $50 - 8 = 42$. Of these 42, 26 take music. The rest take art but not music: $42 - 26 = 16$. Check: art has $16 + 10 = 26$ students, and $26 + 26 - 10 = 42$." },
+  "hints": [
+    { "en": "First find how many take at least one subject." },
+    { "en": "Everyone in the union who is not in music takes art only." }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

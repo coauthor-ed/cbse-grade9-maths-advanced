@@ -1,0 +1,57 @@
+{
+  "_comment": "Non-empty blends from 5 distinct spice flavours: 5C1 + 5C2 + 5C3 + 5C4 + 5C5 = 31.",
+  "id": "q-bank-052",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "combination",
+    "addition-rule",
+    "choose-method"
+  ],
+  "stem": {
+    "en": "A chef has $5$ distinct spice flavours. How many different non-empty blends can be made using $1$ or more flavours?"
+  },
+  "expectedValue": 31,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 32,
+      "feedback": {
+        "en": "That includes the empty choice with $0$ flavours. A non-empty blend needs at least $1$ flavour."
+      }
+    },
+    {
+      "value": 120,
+      "feedback": {
+        "en": "That is $5!$, which arranges all $5$ flavours in order instead of picking $1$ to $5$ flavours."
+      }
+    },
+    {
+      "value": 20,
+      "feedback": {
+        "en": "Check each case separately: ${}^{5}\\text{C}_{1} + {}^{5}\\text{C}_{2} + {}^{5}\\text{C}_{3} + {}^{5}\\text{C}_{4} + {}^{5}\\text{C}_{5}$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Order of mixing does not matter, so count blends with $1$, $2$, $3$, $4$ and $5$ flavours separately."
+    },
+    {
+      "en": "Add the five disjoint counts: ${}^{5}\\text{C}_{1} + {}^{5}\\text{C}_{2} + {}^{5}\\text{C}_{3} + {}^{5}\\text{C}_{4} + {}^{5}\\text{C}_{5}$."
+    }
+  ],
+  "explanation": {
+    "en": "Mixing order does not matter, and a blend can use $1, 2, 3, 4,$ or $5$ flavours. Adding the disjoint cases gives ${}^{5}\\text{C}_{1} + {}^{5}\\text{C}_{2} + {}^{5}\\text{C}_{3} + {}^{5}\\text{C}_{4} + {}^{5}\\text{C}_{5} = 5 + 10 + 10 + 5 + 1 = 31$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

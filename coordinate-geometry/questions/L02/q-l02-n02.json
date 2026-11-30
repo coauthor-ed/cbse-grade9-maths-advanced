@@ -1,0 +1,77 @@
+{
+  "id": "q-l02-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$A(a, b)$ is reflected in the x-axis to give $B$. $B$ is exactly 8 units below $A$. Find $b$, the y-coordinate of $A$. In the x-axis y changes sign, so $B$ is $(a, -b)$. The first line is the gap from $A$ down to $B$; continue."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "b"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Finish the working"
+      },
+      "start": "b-(-b)=8",
+      "goal": {
+        "latex": "b=4"
+      },
+      "modelSolution": [
+        "2b=8",
+        "b=4"
+      ],
+      "mistakes": [
+        {
+          "latex": "b=8",
+          "why": {
+            "en": "8 is the whole gap from $A$ to $B$. That gap is $b$ above the x-axis plus $b$ below it, $2b$, so b is half of 8."
+          }
+        },
+        {
+          "latex": "b=-4",
+          "why": {
+            "en": "$-4$ is the y-coordinate of $B$, which is $-b$. $A$ is above $B$, so b is positive: $2b=8$ gives $b=4$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Taking away $-b$ adds $b$. Write the left side as one term."
+          },
+          "template": "\\placeholder{}b=8"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Divide both sides by 2."
+          },
+          "template": "b=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 4
+    }
+  ],
+  "explanation": {
+    "en": "$B$ is $(a, -b)$. $A$ is above $B$, so the gap is $b-(-b)=2b=8$, and $b=4$. Check: $A(a, 4)$ and $B(a, -4)$ are $4-(-4)=8$ units apart."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "reflection",
+    "missing-coordinate"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

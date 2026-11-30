@@ -1,0 +1,15 @@
+{
+  "id": "blk-l06-s05b",
+  "type": "mini-game@1",
+  "src": "simulations/L06/StorageLadderGame.js",
+  "objective": {
+    "en": "Set the smallest number of doublings from 1 byte that passes each size: 1 thousand, 1 lakh, 10 lakh, 1 crore and 100 crore bytes."
+  },
+  "xp": 50,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

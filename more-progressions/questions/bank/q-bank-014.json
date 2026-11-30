@@ -1,0 +1,52 @@
+{
+  "id": "q-bank-014",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "sum-to-infinity",
+  "chapterId": "kemh1-ch8",
+  "practice": "daily",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "$r^n$ comes closer and closer to $0$ only when $-1 < r < 1$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "The series $7 + 7 + 7 + \\ldots$ has a sum to infinity."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "A GP with $r = -\\frac{2}{3}$ has a sum to infinity."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "A positive first term alone gives a GP a sum to infinity."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Statement 1 is true: if $-1 < r < 1$, the powers $r, r^2, r^3, \\ldots$ shrink towards $0$. Statement 2 is false: here $r = 1$, so the running total $7, 14, 21, \\ldots$ grows forever. Statement 3 is true: $-\\frac{2}{3}$ lies between $-1$ and $1$, so $S = \\frac{a}{1 + \\frac{2}{3}}$ exists. Statement 4 is false: with $a = 3$ but $r = 2$, the terms $3, 6, 12, \\ldots$ grow without bound."
+  },
+  "hints": [
+    {
+      "en": "For each statement, find the ratio first and ask whether it sits between $-1$ and $1$."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

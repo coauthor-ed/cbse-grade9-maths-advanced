@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-041",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "topicId": "single-log-and-linear-combinations",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the value of $3 + \\log_2 5 - \\log_2 10$. First write 3 as a log to base 2."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 4,
+      "feedback": {
+        "en": "You divided the wrong way: $\\log_2 5 - \\log_2 10 = \\log_2 \\frac{5}{10}$, not $\\log_2 \\frac{10}{5}$."
+      }
+    },
+    {
+      "value": -1,
+      "feedback": {
+        "en": "$-1$ is $\\log_2 5 - \\log_2 10$ alone. Do not drop the 3: write it as $\\log_2 8$ and join it in."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$3 = \\log_2 8$, because $2^3 = 8$. So the expression is $\\log_2 8 + \\log_2 5 - \\log_2 10 = \\log_2 \\frac{8 \\times 5}{10} = \\log_2 4 = 2$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-041.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "$2^3 = 8$, so $3 = \\log_2 8$."
+    },
+    {
+      "en": "Join the three logs: adding multiplies, subtracting divides."
+    }
+  ],
+  "tags": [
+    "single-log",
+    "product-rule",
+    "quotient-rule",
+    "integer-as-log"
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

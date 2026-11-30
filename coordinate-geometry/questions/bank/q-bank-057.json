@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-057",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "topicId": "slope-intercept-and-intercept-form",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Decide whether each statement about forms of a straight line is true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "Every straight line can be written in intercept form $\\frac{x}{a} + \\frac{y}{b} = 1$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Lines through the origin, horizontal lines, and vertical lines cannot use intercept form because $a$ or $b$ is zero or missing."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "A vertical line $x = 5$ can be written in slope-intercept form $y = mx + c$."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "A vertical line has undefined slope and no $y$ term, so it cannot be written as $y = mx + c$."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "A non-vertical line through the origin has $c = 0$ in $y = mx + c$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "In $\\frac{x}{a} + \\frac{y}{b} = 1$, the line meets the x-axis at $(a, 0)$ and the y-axis at $(0, b)$."
+      },
+      "isTrue": true
+    }
+  ],
+  "explanation": {
+    "en": "Only general form $Ax + By + C = 0$ fits every line. Vertical lines fail $y = mx + c$, and lines through $(0, 0)$ or parallel to an axis fail $\\frac{x}{a} + \\frac{y}{b} = 1$."
+  },
+  "hints": [
+    {
+      "en": "Test whether a line through $(0, 0)$ or a vertical line has non-zero $a$, $b$, and a defined slope $m$."
+    },
+    {
+      "en": "Check what $y = mx + c$ gives at $x = 0$ when a line passes through $(0, 0)$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope-intercept-form",
+    "intercept-form",
+    "general-form"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

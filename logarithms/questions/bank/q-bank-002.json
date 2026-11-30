@@ -1,0 +1,53 @@
+{
+  "id": "q-bank-002",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "powers-of-ten-and-scale",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the value of $x$ that satisfies the equation $10^x = 10{,}000$."
+  },
+  "expectedValue": 4,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 5,
+      "feedback": {
+        "en": "$10{,}000$ has five digits, but only four zeros. Four factors of $10$ give $10{,}000$, so $x = 4$."
+      }
+    },
+    {
+      "value": 40,
+      "feedback": {
+        "en": "$10 \\times 4 = 40$. In $10^x$, $x$ is the exponent, not a multiplier."
+      }
+    },
+    {
+      "value": 1000,
+      "feedback": {
+        "en": "$10 \\times 1000 = 10{,}000$, but $10^x$ means multiplying $10$ by itself $x$ times."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Write $10{,}000$ as a product of tens: $10 \\times 10 \\times 10 \\times 10 = 10^4$. Comparing $10^x$ with $10^4$ gives $x = 4$."
+  },
+  "hints": [
+    {
+      "en": "Count how many times $10$ multiplies by itself to reach $10{,}000$."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-10",
+    "powers-of-10"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

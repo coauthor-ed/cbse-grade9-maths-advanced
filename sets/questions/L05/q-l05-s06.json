@@ -1,0 +1,79 @@
+{
+  "id": "q-l05-s06",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A survey of 100 students found that 60 speak English, 50 speak German and 35 speak Spanish; 40 speak both English and German, 30 both German and Spanish, 25 both English and Spanish, and 25 speak all three. How many students speak at least two languages?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "45"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes: the three pair totals come to 95, and the 25 who speak all three sit in all three of them, so 95 - 2 × 25 = 45."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "70"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "They sit in all three pair totals, so they are counted 3 times and must come off twice, not once."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "50"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "50 is the German count, not a count of people in two or more pairs."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "95"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That adds the three pair totals as they stand. Every student who speaks all three languages is inside all three of them, so this counts them three times."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The three pair totals add to 95, but each of the 25 who speak all three is counted in all three of them, so 95 - 2 × 25 = 45 students speak at least two languages."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L05/exp-q-l05-s06.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "Add the three pair totals first, then look at how many times the all-three students were counted inside that sum."
+    }
+  ],
+  "tags": [
+    "sets",
+    "three-sets",
+    "at-least-two"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

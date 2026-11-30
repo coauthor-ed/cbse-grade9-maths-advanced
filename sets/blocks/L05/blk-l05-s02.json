@@ -1,0 +1,31 @@
+{
+  "id": "blk-l05-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L05/blk-l05-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "14"
+    },
+    {
+      "id": "b",
+      "text": "10"
+    },
+    {
+      "id": "c",
+      "text": "6"
+    },
+    {
+      "id": "d",
+      "text": "You cannot tell without the number in each pair"
+    }
+  ],
+  "correctOptionId": "c",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

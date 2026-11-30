@@ -1,0 +1,90 @@
+{
+  "id": "les-07",
+  "lessonId": "les-07",
+  "type": "lesson",
+  "title": {
+    "en": "Find the hidden x"
+  },
+  "chapterId": "logarithms/ch1",
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  },
+  "blocks": [
+    {
+      "blockRef": "blocks/L07/blk-l07-a01.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s01.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s01a.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s02.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s03.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-n01.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s03a.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s03c.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s04.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s04a.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s05.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s04b.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s01b.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s05d.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-n01.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s05b.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s05c.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-n02.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-n02.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s05a.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s06a.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s06b.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s07.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s08.json"
+    }
+  ]
+}

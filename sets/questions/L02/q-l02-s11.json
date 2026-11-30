@@ -1,0 +1,67 @@
+{
+  "id": "q-l02-s11",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Are the set of multiples of 2 and the set of multiples of 3 disjoint?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "No. 6 is a multiple of 2 and also of 3, so the two sets have members in common."
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Yes. 2 and 3 are different numbers, so nothing can be in both sets."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Disjoint asks about shared members, not about the two numbers that name the sets."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Yes, but only 6 is in both, and a single shared member is not enough."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One shared member is already enough: disjoint sets have no member in common. Here 12 is shared as well."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "It cannot be decided without writing out both sets."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "One example settles it: 12 and 18 are multiples of both 2 and 3, so the sets share members."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Two sets are disjoint when nothing is in both of them. Here 6, 12 and 18 are multiples of 2 and of 3, so the two sets share members and are not disjoint."
+  },
+  "hints": [
+    {
+      "en": "Look for a number that 2 divides and 3 divides as well."
+    }
+  ],
+  "tags": [
+    "sets",
+    "disjoint"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

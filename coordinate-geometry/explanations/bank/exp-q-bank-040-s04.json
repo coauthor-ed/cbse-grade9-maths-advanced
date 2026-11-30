@@ -1,0 +1,75 @@
+{
+  "id": "exp-q-bank-040-s04",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-040-s04.md",
+  "graph": {
+    "points": [
+      {
+        "x": 3,
+        "y": 3,
+        "label": "A(3, 3)"
+      },
+      {
+        "x": 6,
+        "y": 1,
+        "label": "B(6, 1)"
+      },
+      {
+        "x": 8,
+        "y": 4,
+        "label": "C(8, 4)"
+      },
+      {
+        "x": 5,
+        "y": 6,
+        "label": "D(5, 6)"
+      }
+    ],
+    "functions": [
+      {
+        "points": [
+          [
+            3,
+            3
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "label": "Rectangle ABCD"
+      }
+    ],
+    "xDomain": [
+      0,
+      10
+    ],
+    "yDomain": [
+      0,
+      8
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Tilted rectangle ABCD with vertices A(3, 3), B(6, 1), C(8, 4), and D(5, 6)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

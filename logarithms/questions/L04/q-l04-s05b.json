@@ -1,0 +1,95 @@
+{
+  "id": "q-l04-s05b",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $1+\\log_3 5$ as a single log $\\log_3 x$: find $x$ when $1+\\log_3 5=\\log_3 x$. Write one move on each line."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "1+\\log_3 5=\\log_3 x",
+      "goal": {
+        "latex": "x=15"
+      },
+      "modelSolution": [
+        "\\log_3 3+\\log_3 5=\\log_3 x",
+        "\\log_3(3\\times 5)=\\log_3 x",
+        "\\log_3 15=\\log_3 x",
+        "x=15"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log_3 6=\\log_3 x",
+          "why": {
+            "en": "Write 1 as $\\log_3 3$ first, then multiply: $3\\times5=15$."
+          }
+        },
+        {
+          "latex": "\\log_3 1+\\log_3 5=\\log_3 x",
+          "why": {
+            "en": "$\\log_3 1=0$, not 1. The log that equals 1 is $\\log_3 3$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Write the plain number 1 as a log with base 3."
+          },
+          "template": "\\log_3 \\placeholder{}+\\log_3 5=\\log_3 x"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Adding logs multiplies the numbers inside."
+          },
+          "template": "\\log_3(\\placeholder{})=\\log_3 x"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Work out the product."
+          },
+          "template": "\\log_3 \\placeholder{}=\\log_3 x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "The same step on the same ruler is the same number."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "$1=\\log_3 3$, so $1+\\log_3 5=\\log_3 3+\\log_3 5=\\log_3(3\\times5)=\\log_3 15$, and $x=15$."
+  },
+  "tags": [
+    "product-rule",
+    "log-of-base",
+    "single-log",
+    "base-3"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

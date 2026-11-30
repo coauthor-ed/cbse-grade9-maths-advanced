@@ -1,0 +1,52 @@
+{
+  "id": "q-l02-n03",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A sound is 10,00,000 times as intense as the faintest sound you can hear. What is its level in decibels (dB)?"
+  },
+  "expectedValue": 60,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 6,
+      "feedback": {
+        "en": "6 is the level in bels. One bel is 10 dB, so 6 bels is 60 dB."
+      }
+    },
+    {
+      "value": 7,
+      "feedback": {
+        "en": "10,00,000 has seven digits but six zeros: $10^6$. That is 6 bels, and the answer is in decibels."
+      }
+    },
+    {
+      "value": 70,
+      "feedback": {
+        "en": "10,00,000 has six zeros, not seven: $10^6$, so 6 bels, which is 60 dB."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "10,00,000 is $10^6$, so the sound is 6 steps of $\\times10$ above the faintest sound: 6 bels. Ten decibels make one bel, so the level is 60 dB."
+  },
+  "hints": [
+    {
+      "en": "Count the steps of $\\times10$ from the faintest sound. Each step is one bel, and one bel is 10 dB."
+    }
+  ],
+  "tags": [
+    "decibel",
+    "common-logarithm",
+    "sound"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

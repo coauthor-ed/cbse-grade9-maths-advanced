@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-026",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "product-and-quotient-rules",
+  "bloomLevel": "remember",
+  "stem": {
+    "en": "According to the product rule of logarithms, which expression is equal to $\\log_b(xy)$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\log_b x \\times \\log_b y$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The logarithms add; they do not multiply."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\log_b x - \\log_b y$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Subtracting logarithms gives the quotient $\\log_b(x/y)$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\log_b x + \\log_b y$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Correct. The logarithm of a product equals the sum of the logarithms."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\log_b(x + y)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "A product $xy$ inside does not turn into a sum $x + y$ inside."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "The product rule states that $\\log_b(xy) = \\log_b x + \\log_b y$. Taking the logarithm of a product gives the sum of the separate logarithms."
+  },
+  "hints": [
+    {
+      "en": "Recall the property that turns multiplication inside a logarithm into an operation outside."
+    },
+    {
+      "en": "Multiplying the numbers inside means adding their logarithms."
+    }
+  ],
+  "tags": [
+    "product-rule",
+    "algebraic-identity",
+    "logarithm-properties"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

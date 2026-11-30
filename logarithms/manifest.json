@@ -1,0 +1,93 @@
+{
+  "bundleId": "logarithms",
+  "title": {
+    "en": "Logarithms: steps instead of amounts"
+  },
+  "subject": "mathematics",
+  "grade": 9,
+  "modules": [
+    "modules/logarithms.json"
+  ],
+  "lessons": [
+    "lessons/les-01.json",
+    "lessons/les-02.json",
+    "lessons/les-03.json",
+    "lessons/les-04.json",
+    "lessons/les-05.json",
+    "lessons/les-06.json",
+    "lessons/les-07.json"
+  ],
+  "tests": [],
+  "banks": [
+    "banks/bank-logarithms.json"
+  ],
+  "generatedAt": "2026-10-24T13:34:06.279Z",
+  "glossary": "glossary.json",
+  "schemaVersion": 1,
+  "audience": "school",
+  "board": "CBSE",
+  "subjects": [
+    "mathematics"
+  ],
+  "languages": [
+    "en"
+  ],
+  "repository": {
+    "url": "https://github.com/coauthor-ed/cbse-grade9-maths-advanced",
+    "issues": "https://github.com/coauthor-ed/cbse-grade9-maths-advanced/issues"
+  },
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-30",
+  "features": {
+    "story": false,
+    "games": true,
+    "practice": true
+  },
+  "digest": {
+    "v": 1,
+    "modules": [
+      {
+        "id": "logarithms",
+        "title": "Logarithms: steps instead of amounts",
+        "lessons": [
+          {
+            "ref": "lessons/les-01.json",
+            "title": "Too big for one ruler"
+          },
+          {
+            "ref": "lessons/les-02.json",
+            "title": "Real scales: earthquakes, sound, acids"
+          },
+          {
+            "ref": "lessons/les-03.json",
+            "title": "The times-2 ruler: logs in any base"
+          },
+          {
+            "ref": "lessons/les-04.json",
+            "title": "Multiply by adding"
+          },
+          {
+            "ref": "lessons/les-05.json",
+            "title": "Build the slide rule"
+          },
+          {
+            "ref": "lessons/les-06.json",
+            "title": "A ×10 table from a ×2 table"
+          },
+          {
+            "ref": "lessons/les-07.json",
+            "title": "Find the hidden x"
+          }
+        ]
+      }
+    ],
+    "lessonCount": 7,
+    "narrated": false,
+    "chapterIds": [
+      "logarithms/ch1"
+    ]
+  },
+  "sizeMB": 0.9,
+  "estHours": 4
+}

@@ -1,0 +1,137 @@
+{
+  "id": "q-l05-n02",
+  "type": "math-workspace@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "$P(2, 3)$, $Q(5, 7)$ and $R(13, k)$ are three vertices of a rectangle, one after the other. Find $k$. Sides $PQ$ and $QR$ meet at a right angle at $Q$, so the first line multiplies their slopes; continue."
+  },
+  "graph": {
+    "points": [
+      {
+        "x": 2,
+        "y": 3,
+        "label": "P"
+      },
+      {
+        "x": 5,
+        "y": 7,
+        "label": "Q"
+      }
+    ],
+    "xDomain": [
+      0,
+      14
+    ],
+    "yDomain": [
+      -1,
+      9
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Point P at (2, 3) and point Q at (5, 7) on the coordinate plane. Q is 3 units to the right of P and 4 units above it."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [
+    "k"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Find $k$"
+      },
+      "start": "\\frac{7-3}{5-2}\\times\\frac{k-7}{13-5}=-1",
+      "goal": {
+        "latex": "k=1"
+      },
+      "modelSolution": [
+        "\\frac{4}{3}\\times\\frac{k-7}{8}=-1",
+        "\\frac{k-7}{8}=-\\frac{3}{4}",
+        "k-7=-6",
+        "k=1"
+      ],
+      "milestones": [
+        "\\frac{k-7}{8}=-\\frac{3}{4}"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\frac{4}{3}\\times\\frac{k-7}{8}=1",
+          "why": {
+            "en": "For a right angle the slopes multiply to $-1$, not 1. The slope of $QR$ is $-\\frac{3}{4}$: flip $\\frac{4}{3}$ and change the sign."
+          }
+        },
+        {
+          "latex": "\\frac{k-7}{8}=\\frac{4}{3}",
+          "why": {
+            "en": "Equal slopes belong to opposite sides, $PQ$ and $SR$. $PQ$ and $QR$ are next to each other, so they are perpendicular."
+          }
+        },
+        {
+          "latex": "\\frac{k-7}{8}=-\\frac{4}{3}",
+          "why": {
+            "en": "Only the sign is changed. Do both: flip $\\frac{4}{3}$ and change the sign, $-\\frac{3}{4}$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Work out the rise and run of $PQ$, and the run of $QR$."
+          },
+          "template": "\\frac{4}{3}\\times\\frac{k-7}{\\placeholder{}}=-1"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Divide both sides by $\\frac{4}{3}$: flip it and change the sign."
+          },
+          "template": "\\frac{k-7}{8}=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Multiply both sides by 8."
+          },
+          "template": "k-7=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Add 7 to both sides."
+          },
+          "template": "k=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "$PQ$ has slope $\\frac{7-3}{5-2}=\\frac{4}{3}$. $PQ$ and $QR$ are perpendicular, so the slope of $QR$ is $-\\frac{3}{4}$: $\\frac{k-7}{13-5}=-\\frac{3}{4}$. Then $k-7=-6$ and $k=1$. Check: $\\frac{4}{3}\\times\\frac{1-7}{8}=\\frac{4}{3}\\times\\left(-\\frac{3}{4}\\right)=-1$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L05/exp-q-l05-n02.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "perpendicular",
+    "rectangle",
+    "challenge"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

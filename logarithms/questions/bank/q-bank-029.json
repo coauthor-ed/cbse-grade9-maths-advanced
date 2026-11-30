@@ -1,0 +1,77 @@
+{
+  "id": "q-bank-029",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "product-and-quotient-rules",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Sort each logarithmic expression by the rule used to expand it."
+  },
+  "categories": [
+    {
+      "id": "product-rule",
+      "label": {
+        "en": "Product Rule"
+      }
+    },
+    {
+      "id": "quotient-rule",
+      "label": {
+        "en": "Quotient Rule"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-prod-alg",
+      "text": {
+        "en": "$\\log_b(xy)$"
+      },
+      "correctCategoryId": "product-rule"
+    },
+    {
+      "id": "chip-prod-num",
+      "text": {
+        "en": "$\\log_2(8 \\times 4)$"
+      },
+      "correctCategoryId": "product-rule"
+    },
+    {
+      "id": "chip-quot-alg",
+      "text": {
+        "en": "$\\log_b(x / y)$"
+      },
+      "correctCategoryId": "quotient-rule"
+    },
+    {
+      "id": "chip-quot-num",
+      "text": {
+        "en": "$\\log_3(9 / 3)$"
+      },
+      "correctCategoryId": "quotient-rule"
+    }
+  ],
+  "explanation": {
+    "en": "The product rule expands the logarithm of a product into a sum: $\\log_b(xy) = \\log_b x + \\log_b y$. The quotient rule expands the logarithm of a quotient into a difference: $\\log_b(x / y) = \\log_b x - \\log_b y$."
+  },
+  "hints": [
+    {
+      "en": "Look at whether the numbers or variables inside are multiplied or divided."
+    },
+    {
+      "en": "Multiplication inside uses the product rule; division inside uses the quotient rule."
+    }
+  ],
+  "tags": [
+    "product-rule",
+    "quotient-rule",
+    "logarithm-properties"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

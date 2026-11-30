@@ -1,0 +1,1 @@
+Match each symbol or filter word to its plain meaning, one round after another.

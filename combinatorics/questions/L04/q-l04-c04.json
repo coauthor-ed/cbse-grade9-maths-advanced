@@ -1,0 +1,66 @@
+{
+  "_comment": "Ex 12 (D6: y = 1): k x k! = (k+1)! - k!, the sum telescopes to 2026! - 1!, sqrt(2025) = 45. Worked slide: the existing exp-q-l04-s11 (Ex 12).",
+  "id": "q-l04-c04",
+  "type": "numeric-value@1",
+  "difficulty": "hard",
+  "bloomLevel": "analyse",
+  "tags": [
+    "factorial",
+    "telescoping"
+  ],
+  "stem": {
+    "en": "Add $k \\times k!$ for every $k$ from 1 to 2025. The total is $x! - y!$. Take $y = 1$. Find $\\sqrt{x - y}$."
+  },
+  "expectedValue": 45,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 2025,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "That is x - y. Take its square root."
+      }
+    },
+    {
+      "value": 2026,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "That is x. The question asks for the square root of x - y."
+      }
+    },
+    {
+      "value": 44,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "45 x 45 = 2025."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Write $2 \\times 2!$ as $3! - 2!$."
+    },
+    {
+      "en": "Write every term that way. Which terms cancel?"
+    },
+    {
+      "en": "The sum is $2026! - 1!$."
+    }
+  ],
+  "explanation": {
+    "en": "Each term $k \\times k! = (k+1)! - k!$, so the middle terms cancel and the sum is $2026! - 1!$. So $x = 2026$, $y = 1$ and $\\sqrt{2025} = 45$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L04/exp-q-l04-s11.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

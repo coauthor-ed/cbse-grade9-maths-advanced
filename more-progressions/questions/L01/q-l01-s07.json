@@ -1,0 +1,58 @@
+{
+  "id": "q-l01-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find the sum 1 + 3 + 9 + 27 + 81."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "121"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "162"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "242"
+      },
+      "isCorrect": false
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "243"
+      },
+      "isCorrect": false
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "a = 1, r = 3, n = 5, so the sum = (3⁵ − 1)/(3 − 1) = 242/2 = 121. Note that 162 is twice the last term, not the sum."
+  },
+  "hints": [
+    {
+      "en": "Use S = a(rⁿ − 1)/(r − 1) with a = 1 and r = 3."
+    }
+  ],
+  "tags": [
+    "gp",
+    "sum-of-n-terms"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

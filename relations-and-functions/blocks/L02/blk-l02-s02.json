@@ -1,0 +1,40 @@
+{
+  "id": "blk-l02-s02",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L02/blk-l02-s02.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "{1, 2, 3, 4}, all of A",
+      "feedback": "3 and 4 send no arrow. The domain holds only the first elements of the pairs: {1, 2}."
+    },
+    {
+      "id": "b",
+      "text": "{1, 2}, the first elements",
+      "feedback": "Yes. The domain is the set of first elements of the pairs: 1 and 2."
+    },
+    {
+      "id": "c",
+      "text": "{3, 6}, the second elements",
+      "feedback": "{3, 6} is the set of second elements: that is the range."
+    },
+    {
+      "id": "d",
+      "text": "{3, 6, 8}, all of B",
+      "feedback": "All of B is the codomain. The domain comes from the first elements."
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L02/ArrowMapScene.js",
+    "position": "right",
+    "role": "setup"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:51.550Z",
+    "reviewedBy": "review-bar"
+  }
+}

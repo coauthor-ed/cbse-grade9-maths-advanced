@@ -1,0 +1,114 @@
+{
+  "_comment": "Ex 15: 12P3 = 12 x 11 x 10 = 1320, with a stake first. 1728 lets one member hold two posts, 220 is 12C3, 33 adds.",
+  "id": "q-l05-n02",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation"
+  ],
+  "stem": {
+    "en": "In how many ways can a club of 12 members elect a President, a Vice-President and a Secretary, if each member can hold only one post? Write your working as one expression, or just the number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "plan": {
+    "beltId": "counting",
+    "need": "arrange",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of ways"
+      },
+      "answer": "1320",
+      "placeholder": "\\placeholder{}",
+      "mistakes": [
+        {
+          "value": "1728",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That is 12 to the power 3, which lets one member hold two posts."
+          }
+        },
+        {
+          "value": "220",
+          "mistakeId": "order-matters-confused",
+          "why": {
+            "en": "That ignores which post is which. Here the three posts are different."
+          }
+        },
+        {
+          "value": "33",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "That adds 12 + 11 + 10. All three posts are filled, so multiply."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Is Aarav as President and Bhavna as Secretary the same as the other way round?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "Fill the posts one at a time: 12, then 11, then 10."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The posts are different, so order matters: ${}^{12}P_{3} = 12 \\times 11 \\times 10 = 1320$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

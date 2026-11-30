@@ -1,0 +1,190 @@
+{
+  "_comment": "Ex 21: 6C3 x 4C2 = 120, first line worked (prefill 1), find the first wrong line on a miss. Start N / 4C2 = 6C3 so no model line before the last has N alone (the engine ends the chain on any N line equal to the goal): work out 6C3, then multiply by 6.",
+  "id": "q-l06-n03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "combination",
+    "two-groups",
+    "faded-example"
+  ],
+  "stem": {
+    "en": "A team of 3 boys and 2 girls is formed from 6 boys and 4 girls. How many teams $N$ are possible? The first line is worked for you: each of the ${}^{4}C_{2}$ pairs of girls goes with ${}^{6}C_{3}$ groups of boys."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [
+    "N"
+  ],
+  "plan": {
+    "beltId": "counting",
+    "need": "select",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "findError": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Each pair of girls goes with every group of boys"
+      },
+      "start": "\\frac{N}{ {}^{4}C_{2}}={}^{6}C_{3}",
+      "prefill": 1,
+      "goal": {
+        "latex": "N=120"
+      },
+      "maxSteps": 5,
+      "modelSolution": [
+        "\\frac{N}{6}={}^{6}C_{3}",
+        "\\frac{N}{6}=20",
+        "N=120"
+      ],
+      "moves": [
+        [],
+        [
+          {
+            "label": {
+              "en": "Work out 6C3"
+            },
+            "result": "\\frac{N}{6}=20",
+            "correct": true,
+            "why": {
+              "en": "Three boys from six: $(6 \\times 5 \\times 4) / 3! = 20$."
+            }
+          },
+          {
+            "label": {
+              "en": "Work out 6C3 as 6 x 5 x 4"
+            },
+            "result": "\\frac{N}{6}=120",
+            "correct": false,
+            "why": {
+              "en": "That counts the boys in order. A group has no order, so divide by $3!$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Multiply both sides by 6"
+            },
+            "result": "N=120",
+            "correct": true,
+            "why": {
+              "en": "Each of the 6 pairs of girls goes with 20 groups of boys."
+            }
+          },
+          {
+            "label": {
+              "en": "Add the two counts"
+            },
+            "result": "N=26",
+            "correct": false,
+            "why": {
+              "en": "A team needs the boys and the girls together, so the counts multiply."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "\\frac{N}{6}=120",
+          "mistakeId": "divide-r-not-factorial",
+          "why": {
+            "en": "That counts the boys in order. A group of 3 has $3! = 6$ orders, so divide $6 \\times 5 \\times 4$ by 6."
+          }
+        },
+        {
+          "latex": "N=26",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "You added. A team needs boys and girls together, so multiply the two counts."
+          }
+        },
+        {
+          "latex": "N=240",
+          "mistakeId": "divide-r-not-factorial",
+          "why": {
+            "en": "One count was divided by $r$. Three boys have $3! = 6$ orders, so divide by 6."
+          }
+        },
+        {
+          "latex": "N=1440",
+          "mistakeId": "order-matters-confused",
+          "why": {
+            "en": "That counts the team in order. Divide by the orders of the boys and the orders of the girls."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Work out ${}^{6}C_{3}$: choose 3 boys from 6, with no order."
+          }
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Remember that $3! = 6$."
+          },
+          "template": "\\frac{N}{6}=\\frac{6\\times 5\\times 4}{\\placeholder{}}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Both selections happen in one team. Which rule joins steps that all happen?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "There are ${}^{6}C_{3} = 20$ ways for the boys and ${}^{4}C_{2} = 6$ for the girls. Both happen, so there are $20 \\times 6 = 120$ teams."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

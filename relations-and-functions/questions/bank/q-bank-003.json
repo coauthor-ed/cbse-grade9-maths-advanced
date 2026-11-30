@@ -1,0 +1,50 @@
+{
+  "id": "q-bank-003",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "ordered-pairs-cartesian-product",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The Cartesian product $A \\times B$ has $42$ ordered pairs, and set $B$ has $7$ elements. Find $n(A)$."
+  },
+  "expectedValue": 6,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 35,
+      "feedback": {
+        "en": "You subtracted $42 - 7$. Because $n(A \\times B) = n(A) \\times n(B)$, divide $42$ by $7$."
+      }
+    },
+    {
+      "value": 294,
+      "feedback": {
+        "en": "You multiplied $42 \\times 7$. Since $n(A) \\times 7 = 42$, divide $42$ by $7$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Use the formula $n(A \\times B) = n(A) \\times n(B)$."
+    },
+    {
+      "en": "Substitute $42$ and $7$ into $n(A) \\times 7 = 42$."
+    }
+  ],
+  "explanation": {
+    "en": "Since $n(A \\times B) = n(A) \\times n(B)$, we get $42 = n(A) \\times 7$. Dividing both sides by $7$ gives $n(A) = 6$."
+  },
+  "tags": [
+    "cartesian-product",
+    "counting"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

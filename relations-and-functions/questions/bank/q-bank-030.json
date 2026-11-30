@@ -1,0 +1,49 @@
+{
+  "id": "q-bank-030",
+  "type": "plot-function@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graphs-vertical-line-test",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "Plot three points of the identity function $f(x) = x$ at $x = -2$, $x = 0$, and $x = 3$."
+  },
+  "targetFunction": "x",
+  "xLabel": "x",
+  "yLabel": "y",
+  "xDomain": [
+    -5,
+    5
+  ],
+  "yDomain": [
+    -5,
+    5
+  ],
+  "minPoints": 3,
+  "snapStep": 1,
+  "tolerance": 0.5,
+  "hints": [
+    {
+      "en": "The identity function keeps every input unchanged: $y = f(x) = x$."
+    },
+    {
+      "en": "At $x = -2$, the $y$-coordinate is also $-2$, giving $(-2, -2)$."
+    }
+  ],
+  "explanation": {
+    "en": "Since $f(x) = x$, each point has equal $x$- and $y$-coordinates: $(-2, -2)$, $(0, 0)$, and $(3, 3)$."
+  },
+  "tags": [
+    "graphs",
+    "identity-function",
+    "plotting"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

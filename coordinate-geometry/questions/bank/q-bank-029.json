@@ -1,0 +1,51 @@
+{
+  "id": "q-bank-029",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "slope-of-a-line",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "A line with slope $-4$ is steeper than a line with slope $1$."
+  },
+  "reason": {
+    "en": "A line with a positive slope rises from left to right."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true, but $R$ only describes the direction of a positive-slope line. Steepness depends on $|m|$, not the sign."
+    },
+    "c": {
+      "en": "$R$ is true: any line with a positive slope goes uphill from left to right."
+    },
+    "d": {
+      "en": "$A$ is true: steepness depends on $|m|$, and $|-4| = 4 > |1| = 1$."
+    }
+  },
+  "explanation": {
+    "en": "Both $A$ and $R$ are true, but $R$ does not explain $A$. Steepness depends on the size $|m|$ ($|-4| = 4 > |1| = 1$), whereas $R$ only states the direction of a positive-slope line."
+  },
+  "hints": [
+    {
+      "en": "Test whether $A$ and $R$ are each true on their own using $|m|$ and line direction."
+    },
+    {
+      "en": "Does knowing that a positive-slope line rises left to right explain why slope $-4$ is steeper than slope $1$?"
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "steepness",
+    "assertion-reason"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

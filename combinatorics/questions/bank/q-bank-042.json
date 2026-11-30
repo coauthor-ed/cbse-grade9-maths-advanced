@@ -1,0 +1,71 @@
+{
+  "_comment": "Olympiad numeric: 4 girls (including Meera and Kavya) + 3 boys in 7 chairs, boys together and Meera/Kavya apart = (5! - 4!*2!) * 3! = 432.",
+  "id": "q-bank-042",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "tags": [
+    "permutation",
+    "kept-together",
+    "complement-method"
+  ],
+  "stem": {
+    "en": "Four girls, including Meera and Kavya, and 3 boys sit in a row of 7 distinct chairs. How many arrangements keep all 3 boys together and Meera and Kavya not next to each other?"
+  },
+  "expectedValue": 432,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 720,
+      "feedback": {
+        "en": "That keeps all $3$ boys together ($5! \\times 3!$) without removing the orders where Meera and Kavya sit next to each other."
+      }
+    },
+    {
+      "value": 576,
+      "feedback": {
+        "en": "That subtracts $4! \\times 3!$ instead of $4! \\times 2! \\times 3!$, forgetting that Meera and Kavya can swap seats when together."
+      }
+    },
+    {
+      "value": 72,
+      "feedback": {
+        "en": "That counts the $72$ orders of the $5$ units with Meera and Kavya apart, forgetting to multiply by $3! = 6$ for the boys inside their block."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "First treat the 3 boys as 1 block, leaving 5 units: the boy block, Meera, Kavya and the other 2 girls."
+    },
+    {
+      "en": "Count the arrangements of those 5 units where Meera and Kavya are not adjacent, then multiply by $3!$ for the boys."
+    }
+  ],
+  "explanation": {
+    "en": "Treat the $3$ boys as $1$ block, giving $5$ units. Of their $5! = 120$ orders, $4! \\times 2! = 48$ place Meera and Kavya next to each other, leaving $72$ orders; multiplying by $3! = 6$ for the boys gives $72 \\times 6 = 432$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-042-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-042-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-042-s03.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

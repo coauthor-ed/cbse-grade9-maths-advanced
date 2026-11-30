@@ -1,0 +1,15 @@
+{
+  "id": "blk-l04-s10",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L04/blk-l04-s10.md",
+  "simulation": {
+    "src": "simulations/L04/DiffThirdScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedBy": "owner (auto-approve)",
+    "reviewedAt": "2026-11-12",
+    "flags": []
+  }
+}

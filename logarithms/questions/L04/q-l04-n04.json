@@ -1,0 +1,101 @@
+{
+  "id": "q-l04-n04",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $\\log_3 8+\\log_3 5-\\log_3 4$ as a single log $\\log_3 x$, and find $x$. Write one move on each line."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "\\log_3 8+\\log_3 5-\\log_3 4=\\log_3 x",
+      "goal": {
+        "latex": "x=10"
+      },
+      "modelSolution": [
+        "\\log_3(8\\times 5)-\\log_3 4=\\log_3 x",
+        "\\log_3 40-\\log_3 4=\\log_3 x",
+        "\\log_3\\frac{40}{4}=\\log_3 x",
+        "x=10"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log_3 9=\\log_3 x",
+          "why": {
+            "en": "Adding logs multiplies and subtracting divides: $\\frac{8\\times5}{4}$, not $8+5-4$."
+          }
+        },
+        {
+          "latex": "\\log_3 36=\\log_3 x",
+          "why": {
+            "en": "Subtracting $\\log_3 4$ divides by 4: $\\frac{40}{4}$, not $40-4$."
+          }
+        },
+        {
+          "latex": "x=160",
+          "why": {
+            "en": "Subtracting $\\log_3 4$ divides by 4: $\\frac{8\\times5}{4}=10$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Join the first two logs: adding logs multiplies the numbers inside."
+          },
+          "template": "\\log_3(\\placeholder{})-\\log_3 4=\\log_3 x"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Work out the product."
+          },
+          "template": "\\log_3 \\placeholder{}-\\log_3 4=\\log_3 x"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Subtracting logs divides the numbers inside."
+          },
+          "template": "\\log_3\\frac{\\placeholder{}}{\\placeholder{}}=\\log_3 x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "The same step on the same ruler is the same number."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_3 8+\\log_3 5=\\log_3 40$, and $\\log_3 40-\\log_3 4=\\log_3\\frac{40}{4}=\\log_3 10$. So $x=10$."
+  },
+  "tags": [
+    "product-rule",
+    "quotient-rule",
+    "single-log",
+    "base-3"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

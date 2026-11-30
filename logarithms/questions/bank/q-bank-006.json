@@ -1,0 +1,53 @@
+{
+  "id": "q-bank-006",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "powers-of-ten-and-scale",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Express $0.0001$ as $10^n$. Find the integer exponent $n$."
+  },
+  "expectedValue": -4,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 4,
+      "feedback": {
+        "en": "$0.0001$ is less than $1$, so its power of $10$ must be negative: $n = -4$."
+      }
+    },
+    {
+      "value": -3,
+      "feedback": {
+        "en": "$0.0001$ has three zeros after the decimal point, but the digit $1$ is in the fourth place: $\\frac{1}{10{,}000} = 10^{-4}$."
+      }
+    },
+    {
+      "value": -5,
+      "feedback": {
+        "en": "Count the decimal places: $0.0001$ has four decimal places, so $0.0001 = 10^{-4}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Write $0.0001$ as a fraction: $0.0001 = \\frac{1}{10{,}000} = \\frac{1}{10^4} = 10^{-4}$. Therefore, the exponent $n$ is $-4$."
+  },
+  "hints": [
+    {
+      "en": "Count how many decimal places $1$ has moved to the right of the decimal point."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-10",
+    "negative-powers"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

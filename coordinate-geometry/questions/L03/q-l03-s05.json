@@ -1,0 +1,122 @@
+{
+  "id": "q-l03-s05",
+  "type": "math-workspace@1",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "$A(p, -3)$ is reflected in the y-axis to give $B$. Then $B$ moves 6 units right and 2 units up to reach $C(4, q)$. Find $p$ and $q$, then $p^2+q$. Do the moves in the order given."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "$p$, $q$, then $p^2+q$"
+      },
+      "slots": [
+        {
+          "id": "p",
+          "label": "p",
+          "answer": "2",
+          "check": "equivalent"
+        },
+        {
+          "id": "q",
+          "label": "q",
+          "answer": "-1",
+          "check": "equivalent"
+        },
+        {
+          "id": "v",
+          "label": "p^2+q",
+          "answer": "3",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "p",
+          "value": "-10",
+          "why": {
+            "en": "The move was done before the reflection. Reflect first, $B(-p, -3)$, then move: $C(-p+6, -1)$."
+          }
+        },
+        {
+          "slot": "p",
+          "value": "-2",
+          "why": {
+            "en": "This solves for $-p$. From $-p+6=4$, $-p=-2$, so $p=2$."
+          }
+        },
+        {
+          "slot": "q",
+          "value": "-5",
+          "why": {
+            "en": "Up adds to y: $-3+2=-1$."
+          }
+        },
+        {
+          "slot": "v",
+          "value": "99",
+          "why": {
+            "en": "This comes from moving before reflecting. Reflect first: $p=2$, and $p^2+q=4+(-1)=3$."
+          }
+        },
+        {
+          "slot": "v",
+          "value": "5",
+          "why": {
+            "en": "Keep $q$ in brackets: $4+(-1)=3$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "p",
+          "strategy": {
+            "en": "Reflect first: the y-axis changes the sign of x, so $B$ is $(-p, -3)$."
+          }
+        },
+        {
+          "slot": "p",
+          "strategy": {
+            "en": "Then move: right 6 adds 6 to x, up 2 adds 2 to y. Match $C(-p+6, -1)$ with $C(4, q)$."
+          }
+        },
+        {
+          "slot": "v",
+          "strategy": {
+            "en": "Put $p=2$ and $q=-1$ into $p^2+q$."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "The y-axis changes the sign of x: $B(-p, -3)$. Right 6 and up 2: $C(-p+6, -1)$. So $-p+6=4$, $p=2$, and $q=-1$. Then $p^2+q=4-1=3$. Check: $A(2, -3)$ to $(-2, -3)$ to $(4, -1)$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/L03/exp-q-l03-s05.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "reflection",
+    "translation",
+    "multi-step"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

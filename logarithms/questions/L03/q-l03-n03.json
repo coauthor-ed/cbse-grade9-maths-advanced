@@ -1,0 +1,93 @@
+{
+  "id": "q-l03-n03",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $\\log_2\\frac{1}{16}$. Call it $x$, so $\\log_2\\frac{1}{16}=x$, and write one move on each line."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "\\log_2 \\frac{1}{16}=x",
+      "goal": {
+        "latex": "x=-4"
+      },
+      "modelSolution": [
+        "2^x=\\frac{1}{16}",
+        "2^x=2^{-4}",
+        "x=-4"
+      ],
+      "mistakes": [
+        {
+          "latex": "x=4",
+          "why": {
+            "en": "$\\frac1{16}$ is less than 1, so it sits left of 1 on the ruler: the step is negative, $-4$."
+          }
+        },
+        {
+          "latex": "2^x=16",
+          "why": {
+            "en": "The number is $\\frac1{16}$, not 16: $2^x=\\frac1{16}=2^{-4}$."
+          }
+        },
+        {
+          "latex": "x=-8",
+          "why": {
+            "en": "$-8$ comes from halving 16. Count the steps instead: $2^4=16$, so $\\frac1{16}=2^{-4}$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Rewrite the log in exponential form."
+          },
+          "template": "2^x=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "$16=2^4$, so $\\frac1{16}$ is 2 to a negative power."
+          },
+          "template": "2^x=2^{\\placeholder{}}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Same base, so the powers are equal."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_2\\frac1{16}=x$ means $2^x=\\frac1{16}$. Since $16=2^4$, $\\frac1{16}=2^{-4}$, so $x=-4$: $\\frac1{16}$ sits four steps left of 1 on the times-2 ruler."
+  },
+  "tags": [
+    "logarithm",
+    "evaluate-log",
+    "negative-powers",
+    "base-2"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

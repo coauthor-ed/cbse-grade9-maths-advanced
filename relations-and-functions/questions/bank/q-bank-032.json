@@ -1,0 +1,73 @@
+{
+  "id": "q-bank-032",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graphs-vertical-line-test",
+  "practice": "daily",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Mark each statement about graphs of relations and functions as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "If a vertical line meets a graph at two points, the graph is a function."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "If any vertical line meets a graph at more than one point, it is not a function."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "The projection of a graph on the $x$-axis gives its domain."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "The range of the constant function $f(x) = -2$ is $\\{-2\\}$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "The graph of $x = y^2$ passes the vertical line test."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "For $x = 9$, the vertical line meets $x = y^2$ at $(9, 3)$ and $(9, -3)$, so it fails."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Check whether each $x$-value has at most one $y$-value when a vertical line crosses the graph."
+    },
+    {
+      "en": "Remember that the $x$-axis projection gives the domain and the $y$-axis projection gives the range."
+    }
+  ],
+  "explanation": {
+    "en": "A graph represents a function only if no vertical line meets it twice, so $x = y^2$ fails at any $x > 0$. Domain is the $x$-axis projection, and $f(x) = -2$ projects onto $\\{-2\\}$ on the $y$-axis."
+  },
+  "tags": [
+    "graphs",
+    "vertical-line-test",
+    "projection",
+    "constant-function"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

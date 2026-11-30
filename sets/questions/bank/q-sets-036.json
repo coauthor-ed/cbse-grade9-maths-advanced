@@ -1,0 +1,36 @@
+{
+  "id": "q-sets-036",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "topicId": "three-set-counting",
+  "stem": { "en": "70 children were asked about fruit. 36 like mango, 30 like guava and 24 like banana. 12 like mango and guava, 9 like guava and banana, 8 like mango and banana, and 4 like all three. Fill in the regions, centre out." },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "sets",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": { "en": "Children in three regions of the three-ring picture" },
+      "slots": [
+        { "id": "mg-only", "label": "\\text{mango and guava, not banana}", "answer": "8", "check": "equivalent" },
+        { "id": "mango-only", "label": "\\text{mango only}", "answer": "20", "check": "equivalent" },
+        { "id": "none", "label": "\\text{none of the three}", "answer": "5", "check": "equivalent" }
+      ],
+      "mistakes": [
+        { "value": "12", "slot": "mg-only", "why": { "en": "The 12 include the 4 who like all three. Take the centre away." } },
+        { "value": "16", "slot": "mango-only", "why": { "en": "$36 - 12 - 8$ takes the centre away twice. Use the pair-only regions: $36 - 8 - 4 - 4$." } },
+        { "value": "9", "slot": "none", "why": { "en": "The union is $90 - 29 + 4 = 65$, not 61. Add the centre back." } }
+      ],
+      "hints": [
+        { "slot": "mg-only", "strategy": { "en": "The 12 who like mango and guava include the centre." }, "template": "12-\\placeholder{}" },
+        { "slot": "mango-only", "strategy": { "en": "Mango only is the mango ring minus its two pair-only regions and the centre." } },
+        { "slot": "none", "strategy": { "en": "Find $n(M \\cup G \\cup B)$ with the three-set formula, then take it from 70." }, "template": "70-(36+30+24-(12+9+8)+\\placeholder{})" }
+      ]
+    }
+  ],
+  "explanation": { "en": "Centre: 4. Mango and guava only: $12 - 4 = 8$. Mango and banana only: $8 - 4 = 4$. Mango only: $36 - 8 - 4 - 4 = 20$. Union: $36 + 30 + 24 - (12 + 9 + 8) + 4 = 65$. None: $70 - 65 = 5$." },
+  "estimatedTimeSec": 180,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

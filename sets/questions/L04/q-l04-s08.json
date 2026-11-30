@@ -1,0 +1,34 @@
+{
+  "id": "q-l04-s08",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "For a competitive exam, 85% of the students opted for a Mathematics mock test and 75% opted for a Science mock test, and 10% opted for neither test. What percentage of the students opted for both tests?"
+  },
+  "expectedValue": 70,
+  "tolerance": 0.5,
+  "unit": "%",
+  "explanation": {
+    "en": "The 10% who opted for neither are in neither set, so the two sets hold 100 - 10 = 90%. The overlap is then 85 + 75 - 90 = 70%."
+  },
+  "hints": [
+    {
+      "en": "Take the 10% who opted for neither off the 100% first."
+    },
+    {
+      "en": "Then use n(M ∪ S) = n(M) + n(S) - n(M ∩ S) with the part that opted for at least one test."
+    }
+  ],
+  "tags": [
+    "sets",
+    "counting",
+    "limits"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

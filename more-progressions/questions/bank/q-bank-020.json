@@ -1,0 +1,48 @@
+{
+  "id": "q-bank-020",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "sinfty-applications",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A ball falls 45 m and each rise reaches $\\frac{2}{5}$ of its previous height. Counting all falls and rises, find the total distance, in m."
+  },
+  "expectedValue": 105,
+  "tolerance": 0,
+  "unit": "m",
+  "wrongValues": [
+    {
+      "value": 75,
+      "feedback": {
+        "en": "That is the falls only ($45 + 18 + 7.2 + \\ldots$). Each rebound also goes up the same height it falls back down."
+      }
+    },
+    {
+      "value": 150,
+      "feedback": {
+        "en": "You counted the first $45$ m twice. The ball falls once at the start; only later heights are travelled up and then down."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Falls: $45 + 18 + 7.2 + \\ldots = \\frac{45}{1 - \\frac{2}{5}} = 75$ m. Rises: $18 + 7.2 + \\ldots = \\frac{18}{1 - \\frac{2}{5}} = 30$ m. Total $= 75 + 30 = 105$ m."
+  },
+  "hints": [
+    {
+      "en": "Add the falls as one GP and the rises as another. The first fall has no rise before it."
+    }
+  ],
+  "tags": [
+    "bouncing-ball",
+    "sum-to-infinity",
+    "total-distance"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

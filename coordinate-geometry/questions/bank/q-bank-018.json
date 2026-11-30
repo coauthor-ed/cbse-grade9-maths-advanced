@@ -1,0 +1,78 @@
+{
+  "id": "q-bank-018",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "axis-distances-and-translations",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A village well in quadrant III is $9$ units from the x-axis and $6$ units from the y-axis. What are its coordinates?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$(-9, -6)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The distances are swapped. Distance from the y-axis ($6$) gives $x$, and distance from the x-axis ($9$) gives $y$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$(-6, 9)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$(-6, 9)$ lies in quadrant II. In quadrant III, both $x$ and $y$ are negative."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$(-6, -9)$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Distance $6$ from the y-axis gives $|x| = 6$, distance $9$ from the x-axis gives $|y| = 9$, and quadrant III is $(-, -)$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$(6, -9)$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$(6, -9)$ lies in quadrant IV. In quadrant III, both $x$ and $y$ are negative."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Distance from the y-axis gives $|x| = 6$, and distance from the x-axis gives $|y| = 9$. Because quadrant III has signs $(-, -)$, the point is $(-6, -9)$."
+  },
+  "hints": [
+    {
+      "en": "Match each axis distance carefully: $|x|$ is the distance from the y-axis, and $|y|$ is from the x-axis."
+    },
+    {
+      "en": "In quadrant III, both coordinates are negative."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "distances-from-axes",
+    "quadrants"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

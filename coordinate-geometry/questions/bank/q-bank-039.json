@@ -1,0 +1,306 @@
+{
+  "id": "q-bank-039",
+  "type": "math-workspace@1",
+  "_comment": "Hard single-part step-chain using perpendicular slopes of rectangle sides DE and EF to find k.",
+  "difficulty": "hard",
+  "topicId": "parallel-and-perpendicular-lines",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "Three consecutive corners of a rectangular solar panel on a grid sit at $D(-1, 6)$, $E(4, 4)$, and $F(8, k)$. Sides $DE$ and $EF$ meet at a right angle at $E$. Find $k$."
+  },
+  "graph": {
+    "points": [
+      {
+        "x": -1,
+        "y": 6,
+        "label": "D"
+      },
+      {
+        "x": 4,
+        "y": 4,
+        "label": "E"
+      }
+    ],
+    "functions": [
+      {
+        "points": [
+          [
+            -1,
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "label": "DE"
+      }
+    ],
+    "xDomain": [
+      -3,
+      10
+    ],
+    "yDomain": [
+      0,
+      10
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Segment DE from D(-1, 6) to E(4, 4) on the coordinate plane, falling 2 units for a run of 5."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "confidence": true,
+  "topic": "coordinate",
+  "vars": [
+    "k"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "_comment": "Start from m_DE * m_EF = -1 and solve step by step for k.",
+      "label": {
+        "en": "Solve for $k$"
+      },
+      "start": "\\frac{4-6}{4-(-1)}\\times\\frac{k-4}{8-4}=-1",
+      "goal": {
+        "latex": "k=14"
+      },
+      "milestones": [
+        {
+          "latex": "\\frac{k-4}{4}=\\frac{5}{2}",
+          "label": {
+            "en": "Slope of EF"
+          },
+          "weight": 1
+        }
+      ],
+      "modelSolution": [
+        "-\\frac{2}{5}\\times\\frac{k-4}{4}=-1",
+        "\\frac{k-4}{4}=\\frac{5}{2}",
+        "k-4=10",
+        "k=14"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Work out the slope of $DE$ and the run of $EF$"
+            },
+            "result": "-\\frac{2}{5}\\times\\frac{k-4}{4}=-1",
+            "correct": true,
+            "why": {
+              "en": "From $D(-1, 6)$ to $E(4, 4)$, the slope is $\\frac{-2}{5}$, and the run of $EF$ is $8 - 4 = 4$."
+            }
+          },
+          {
+            "label": {
+              "en": "Put run over rise for $DE$"
+            },
+            "result": "-\\frac{5}{2}\\times\\frac{k-4}{4}=-1",
+            "correct": false,
+            "why": {
+              "en": "Slope is rise over run: $\\frac{4 - 6}{4 - (-1)} = -\\frac{2}{5}$, not $-\\frac{5}{2}$."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract $4 - 1$ for the run of $DE$"
+            },
+            "result": "-\\frac{2}{3}\\times\\frac{k-4}{4}=-1",
+            "correct": false,
+            "why": {
+              "en": "Subtracting a negative adds: $4 - (-1) = 4 + 1 = 5$, not $3$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Isolate the slope of $EF$"
+            },
+            "result": "\\frac{k-4}{4}=\\frac{5}{2}",
+            "correct": true,
+            "why": {
+              "en": "Since $m_{DE} = -\\frac{2}{5}$ and $m_{DE} m_{EF} = -1$, flip $-\\frac{2}{5}$ and change the sign to get $\\frac{5}{2}$."
+            }
+          },
+          {
+            "label": {
+              "en": "Flip the fraction without changing the sign"
+            },
+            "result": "\\frac{k-4}{4}=-\\frac{5}{2}",
+            "correct": false,
+            "why": {
+              "en": "Two perpendicular slopes multiply to $-1$, so the opposite sign is needed: $+\\frac{5}{2}$."
+            }
+          },
+          {
+            "label": {
+              "en": "Set the slope of $EF$ equal to $DE$"
+            },
+            "result": "\\frac{k-4}{4}=-\\frac{2}{5}",
+            "correct": false,
+            "why": {
+              "en": "Equal slopes belong to parallel lines. Adjacent sides $DE$ and $EF$ are perpendicular."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Multiply both sides by $4$"
+            },
+            "result": "k-4=10",
+            "correct": true,
+            "why": {
+              "en": "Multiplying $\\frac{5}{2}$ by $4$ clears the denominator and gives $10$."
+            }
+          },
+          {
+            "label": {
+              "en": "Cross-multiply before simplifying"
+            },
+            "result": "2(k-4)=20",
+            "correct": false,
+            "why": {
+              "en": "This is true, though multiplying both sides by $4$ straight away keeps smaller numbers: $k - 4 = 10$."
+            }
+          },
+          {
+            "label": {
+              "en": "Divide $\\frac{5}{2}$ by $4$"
+            },
+            "result": "k-4=\\frac{5}{8}",
+            "correct": false,
+            "why": {
+              "en": "To clear the denominator $4$, multiply both sides by $4$, not divide: $\\frac{5}{2} \\times 4 = 10$."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Add $4$ to both sides"
+            },
+            "result": "k=14",
+            "correct": true,
+            "why": {
+              "en": "Adding $4$ to $10$ gives $k = 14$."
+            }
+          },
+          {
+            "label": {
+              "en": "Subtract $4$ from $10$"
+            },
+            "result": "k=6",
+            "correct": false,
+            "why": {
+              "en": "Moving $-4$ across the equals sign changes it to $+4$, giving $10 + 4 = 14$."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "-\\frac{2}{5}\\times\\frac{k-4}{4}=1",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "For perpendicular sides, the slopes multiply to $-1$, not $1$, so $m_{EF}$ must be positive $\\frac{5}{2}$ rather than $-\\frac{5}{2}$."
+          }
+        },
+        {
+          "latex": "-\\frac{5}{2}\\times\\frac{k-4}{4}=-1",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Slope is rise over run: $m_{DE} = \\frac{4 - 6}{4 - (-1)} = -\\frac{2}{5}$, not $-\\frac{5}{2}$."
+          }
+        },
+        {
+          "latex": "\\frac{k-4}{4}=-\\frac{2}{5}",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Equal slopes belong to parallel lines, whereas consecutive sides $DE$ and $EF$ are perpendicular."
+          }
+        },
+        {
+          "latex": "k-4=\\frac{5}{8}",
+          "mistakeId": "cross-multiply-slip",
+          "why": {
+            "en": "Multiply both sides by $4$ to clear the denominator: $\\frac{5}{2} \\times 4 = 10$."
+          }
+        },
+        {
+          "latex": "k=6",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "Moving $-4$ to the other side makes it $+4$, so $k = 10 + 4 = 14$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Find the slope of $DE$ and simplify the run $8 - 4$ of $EF$."
+          },
+          "template": "-\\frac{2}{\\placeholder{}}\\times\\frac{k-4}{\\placeholder{}}=-1"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Divide both sides by $-\\frac{2}{5}$ (flip the fraction and change its sign)."
+          },
+          "template": "\\frac{k-4}{4}=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Multiply both sides by $4$."
+          },
+          "template": "k-4=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Add $4$ to both sides to find $k$."
+          },
+          "template": "k=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "Sides $DE$ and $EF$ are perpendicular, and $m_{DE} = \\frac{4 - 6}{4 - (-1)} = -\\frac{2}{5}$. Thus $m_{EF} = \\frac{5}{2}$, so $\\frac{k - 4}{4} = \\frac{5}{2}$, $k - 4 = 10$, and $k = 14$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-039-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-039-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-039-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "perpendicular"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

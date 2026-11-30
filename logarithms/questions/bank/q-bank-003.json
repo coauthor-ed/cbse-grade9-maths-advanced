@@ -1,0 +1,53 @@
+{
+  "id": "q-bank-003",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "powers-of-ten-and-scale",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A city library has $1{,}00{,}000$ books (1 lakh). Find the value of $\\log_{10}(1{,}00{,}000)$."
+  },
+  "expectedValue": 5,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 6,
+      "feedback": {
+        "en": "$1{,}00{,}000$ has six digits, but only five zeros. Since $10^5 = 1{,}00{,}000$, the logarithm is $5$."
+      }
+    },
+    {
+      "value": 10,
+      "feedback": {
+        "en": "$10$ is the base. The logarithm is the exponent: $10^5 = 1{,}00{,}000$."
+      }
+    },
+    {
+      "value": 1,
+      "feedback": {
+        "en": "$1$ lakh is $1{,}00{,}000$. The logarithm counts the powers of $10$, which is $5$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "One lakh is $1{,}00{,}000 = 10^5$. Since the logarithm to base $10$ gives the power of $10$, $\\log_{10}(1{,}00{,}000) = 5$."
+  },
+  "hints": [
+    {
+      "en": "Write $1{,}00{,}000$ as a power of $10$ by counting the zeros."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-10",
+    "lakh"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

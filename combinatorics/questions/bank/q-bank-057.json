@@ -1,0 +1,100 @@
+{
+  "_comment": "Categorise 6 short real-life tasks (<= 16 chars each) into n^r (repeats), nPr (order), or nCr (group).",
+  "id": "q-bank-057",
+  "type": "match-categorize@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "choosing-counting-method-and-applications",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "choose-method",
+    "power",
+    "permutation",
+    "combination"
+  ],
+  "stem": {
+    "en": "Sort each counting task into the matching method."
+  },
+  "categories": [
+    {
+      "id": "power",
+      "label": {
+        "en": "$n^r$ (repeats)"
+      }
+    },
+    {
+      "id": "perm",
+      "label": {
+        "en": "${}^{n}\\text{P}_{r}$ (order)"
+      }
+    },
+    {
+      "id": "comb",
+      "label": {
+        "en": "${}^{n}\\text{C}_{r}$ (group)"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-lock-code",
+      "text": {
+        "en": "3-dial lock code"
+      },
+      "correctCategoryId": "power"
+    },
+    {
+      "id": "chip-mcq-answers",
+      "text": {
+        "en": "4-Q MCQ answers"
+      },
+      "correctCategoryId": "power"
+    },
+    {
+      "id": "chip-race-prizes",
+      "text": {
+        "en": "1st & 2nd prizes"
+      },
+      "correctCategoryId": "perm"
+    },
+    {
+      "id": "chip-club-posts",
+      "text": {
+        "en": "Head & Co-Head"
+      },
+      "correctCategoryId": "perm"
+    },
+    {
+      "id": "chip-team-pick",
+      "text": {
+        "en": "3-person team"
+      },
+      "correctCategoryId": "comb"
+    },
+    {
+      "id": "chip-quiz-qs",
+      "text": {
+        "en": "Pick 4 quiz Qs"
+      },
+      "correctCategoryId": "comb"
+    }
+  ],
+  "hints": [
+    {
+      "en": "First check if items can repeat across places; if yes, use $n^r$."
+    },
+    {
+      "en": "When repeats are not allowed, check if swapping two chosen items gives a different result."
+    }
+  ],
+  "explanation": {
+    "en": "Lock dials and MCQ choices allow repeats ($n^r$). Ranked prizes and distinct posts depend on order without repeats (${}^{n}\\text{P}_{r}$). A plain team or set of chosen questions ignores order (${}^{n}\\text{C}_{r}$)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

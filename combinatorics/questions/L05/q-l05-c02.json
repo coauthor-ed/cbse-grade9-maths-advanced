@@ -1,0 +1,113 @@
+{
+  "_comment": "Ex 16: 6P6 = 6! = 720. 46656 is 6^6, 21 adds, 120 is 5!.",
+  "id": "q-l05-c02",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "permutation"
+  ],
+  "stem": {
+    "en": "In how many ways can 6 students stand in a straight line for a photograph? Write your working as one expression, or just the number."
+  },
+  "marks": 1,
+  "mode": "practice",
+  "topic": "binomial",
+  "vars": [],
+  "plan": {
+    "beltId": "counting",
+    "need": "shuffle",
+    "tools": [
+      {
+        "id": "power",
+        "label": {
+          "en": "Order, with repeats"
+        },
+        "asks": {
+          "en": "Does order matter, and may things repeat?"
+        }
+      },
+      {
+        "id": "shuffle",
+        "label": {
+          "en": "Arrange all"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and all used?"
+        }
+      },
+      {
+        "id": "arrange",
+        "label": {
+          "en": "Arrange some"
+        },
+        "asks": {
+          "en": "Does order matter, with no repeats and only some used?"
+        }
+      },
+      {
+        "id": "select",
+        "label": {
+          "en": "Select"
+        },
+        "asks": {
+          "en": "Does the order make no difference?"
+        }
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "expression",
+      "label": {
+        "en": "Number of ways"
+      },
+      "answer": "720",
+      "placeholder": "\\placeholder{}",
+      "mistakes": [
+        {
+          "value": "46656",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "That is 6 to the power 6, which puts one student in two places."
+          }
+        },
+        {
+          "value": "21",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "That adds 6 + 5 + ... + 1. A line-up multiplies: 6!."
+          }
+        },
+        {
+          "value": "120",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "That is 5!. All 6 students stand in the line."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "strategy": {
+            "en": "Are all 6 students in the photograph?"
+          }
+        },
+        {
+          "strategy": {
+            "en": "The first place has 6 choices, the next 5, and so on."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "All 6 students are arranged, so ${}^{6}P_{6} = 6! = 720$ ways."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

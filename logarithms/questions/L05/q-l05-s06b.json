@@ -1,0 +1,131 @@
+{
+  "id": "q-l05-s06b",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Here $\\log_2 3=a$ and $\\log_2 5=b$ (base 2). Write each in terms of $a$ and $b$: (a) $\\log_2 45$, (b) $\\log_2\\frac{5}{3}$, (c) $\\log_2 10$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "a",
+    "b"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Write each in terms of $a$ and $b$"
+      },
+      "slots": [
+        {
+          "id": "s1",
+          "label": "\\text{(a)}",
+          "answer": "2a+b",
+          "check": "equivalent"
+        },
+        {
+          "id": "s2",
+          "label": "\\text{(b)}",
+          "answer": "b-a",
+          "check": "equivalent"
+        },
+        {
+          "id": "s3",
+          "label": "\\text{(c)}",
+          "answer": "1+b",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "s1",
+          "value": "a+2b",
+          "why": {
+            "en": "That builds $3\\times5\\times5=75$. Here $45=3\\times3\\times5$: two 3s and one 5, so $2a+b$."
+          }
+        },
+        {
+          "slot": "s1",
+          "value": "2ab",
+          "why": {
+            "en": "Steps add when numbers multiply; the letters are not multiplied: $a+a+b=2a+b$."
+          }
+        },
+        {
+          "slot": "s1",
+          "value": "a+b",
+          "why": {
+            "en": "That is $\\log_2 15$. $45=3\\times3\\times5$ has two 3s, so $a$ appears twice."
+          }
+        },
+        {
+          "slot": "s2",
+          "value": "a-b",
+          "why": {
+            "en": "The 5 is on top, so its step comes first: $b-a$. $a-b$ is $\\log_2\\frac35$."
+          }
+        },
+        {
+          "slot": "s2",
+          "value": "\\frac{b}{a}",
+          "why": {
+            "en": "Dividing numbers subtracts their steps; the letters are not divided: $b-a$."
+          }
+        },
+        {
+          "slot": "s3",
+          "value": "a+b",
+          "why": {
+            "en": "That is $\\log_2 15$. Here $10=2\\times5$, and 2 is the base, at step 1: $1+b$."
+          }
+        },
+        {
+          "slot": "s3",
+          "value": "b",
+          "why": {
+            "en": "The 2 in $10=2\\times5$ still adds a step: $\\log_2 2=1$, so the answer is $1+b$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "s1",
+          "strategy": {
+            "en": "Split 45 into 3s and 5s first: $45=3\\times3\\times5$."
+          }
+        },
+        {
+          "slot": "s2",
+          "strategy": {
+            "en": "The number on top keeps its step; the number below is taken away."
+          }
+        },
+        {
+          "slot": "s3",
+          "strategy": {
+            "en": "Split 10 as $2\\times5$. 2 is the base: at which step does it sit?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "(a) $45=3\\times3\\times5$, so $\\log_2 45=a+a+b=2a+b$. (b) $\\log_2\\frac53=\\log_2 5-\\log_2 3=b-a$. (c) $10=2\\times5$ and $\\log_2 2=1$, so $\\log_2 10=1+b$."
+  },
+  "tags": [
+    "in-terms-of",
+    "product-rule",
+    "quotient-rule"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

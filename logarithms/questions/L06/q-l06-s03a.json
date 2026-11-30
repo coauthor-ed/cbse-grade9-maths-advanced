@@ -1,0 +1,102 @@
+{
+  "id": "q-l06-s03a",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "The first two lines are worked for you; carry on. Write $\\log_4 3+\\log_4 6-3\\log_4 2$ as a single log $\\log_4 x$ (base 4), and find $x$."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Write the working"
+      },
+      "start": "\\log_4 3+\\log_4 6-3\\log_4 2=\\log_4 x",
+      "goal": {
+        "latex": "x=\\frac{9}{4}"
+      },
+      "prefill": 2,
+      "modelSolution": [
+        "\\log_4 18-3\\log_4 2=\\log_4 x",
+        "\\log_4 18-\\log_4 2^3=\\log_4 x",
+        "\\log_4 18-\\log_4 8=\\log_4 x",
+        "\\log_4\\frac{18}{8}=\\log_4 x",
+        "x=\\frac{9}{4}"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log_4 18-\\log_4 6=\\log_4 x",
+          "why": {
+            "en": "$3\\log_4 2$ is $\\log_4 2^3=\\log_4 8$, not $\\log_4(3\\times2)$."
+          }
+        },
+        {
+          "latex": "x=9",
+          "why": {
+            "en": "The 3 in front was left out. Move it up first: $3\\log_4 2=\\log_4 8$, so $\\frac{18}{8}$."
+          }
+        },
+        {
+          "latex": "x=10",
+          "why": {
+            "en": "Subtracting logs divides the numbers: $\\frac{18}{8}$, not $18-8$."
+          }
+        },
+        {
+          "latex": "x=144",
+          "why": {
+            "en": "The minus sign divides: $18\\div8$. Multiplying is for a plus sign."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Work out $2^3$."
+          },
+          "template": "\\log_4 18-\\log_4\\placeholder{}=\\log_4 x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Subtracting logs divides the numbers inside."
+          },
+          "template": "\\log_4\\frac{\\placeholder{}}{\\placeholder{}}=\\log_4 x"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "The same step on the same ruler is the same number. Write the fraction in lowest terms."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 8
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_4 3+\\log_4 6=\\log_4 18$ and $3\\log_4 2=\\log_4 2^3=\\log_4 8$. So the expression is $\\log_4 18-\\log_4 8=\\log_4\\frac{18}{8}=\\log_4\\frac94$, and $x=\\frac94$."
+  },
+  "tags": [
+    "single-log",
+    "power-rule",
+    "coefficient",
+    "faded-example"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

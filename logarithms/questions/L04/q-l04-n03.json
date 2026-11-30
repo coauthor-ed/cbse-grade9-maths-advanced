@@ -1,0 +1,91 @@
+{
+  "id": "q-l04-n03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $\\log_2 3+\\log_2 10-\\log_2 5$ as a single log $\\log_2 x$. The first two lines are worked for you; carry on until you find $x$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Finish the working"
+      },
+      "start": "\\log_2 3+\\log_2 10-\\log_2 5=\\log_2 x",
+      "goal": {
+        "latex": "x=6"
+      },
+      "prefill": 2,
+      "modelSolution": [
+        "\\log_2(3\\times 10)-\\log_2 5=\\log_2 x",
+        "\\log_2 30-\\log_2 5=\\log_2 x",
+        "\\log_2\\frac{30}{5}=\\log_2 x",
+        "\\log_2 6=\\log_2 x",
+        "x=6"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log_2 25=\\log_2 x",
+          "why": {
+            "en": "Subtracting logs divides the numbers: $\\log_2\\frac{30}{5}$, not $\\log_2(30-5)$."
+          }
+        },
+        {
+          "latex": "x=150",
+          "why": {
+            "en": "Subtracting $\\log_2 5$ divides by 5: $30\\div5=6$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Subtracting logs with the same base divides the numbers inside."
+          },
+          "template": "\\log_2\\frac{\\placeholder{}}{\\placeholder{}}=\\log_2 x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Work out the quotient inside the log."
+          },
+          "template": "\\log_2 \\placeholder{}=\\log_2 x"
+        },
+        {
+          "step": 4,
+          "strategy": {
+            "en": "The same step on the same ruler is the same number."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 8
+    }
+  ],
+  "explanation": {
+    "en": "Join from left to right: $\\log_2(3\\times10)=\\log_2 30$, then $\\log_2\\frac{30}{5}=\\log_2 6$. So $\\log_2 3+\\log_2 10-\\log_2 5=\\log_2 6$, and $x=6$."
+  },
+  "tags": [
+    "product-rule",
+    "quotient-rule",
+    "single-log",
+    "faded-example",
+    "base-2"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

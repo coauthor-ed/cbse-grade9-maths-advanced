@@ -1,0 +1,54 @@
+{
+  "_comment": "Ex 6: 6! = 720. 21 adds, 120 stops at 5!, 36 is 6 x 6.",
+  "id": "q-l03-c02",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial"
+  ],
+  "stem": {
+    "en": "Evaluate $6!$."
+  },
+  "expectedValue": 720,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 21,
+      "mistakeId": "add-for-multiply",
+      "feedback": {
+        "en": "That adds 6 + 5 + 4 + 3 + 2 + 1. A factorial multiplies."
+      }
+    },
+    {
+      "value": 120,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "That is 5!. Multiply it by 6."
+      }
+    },
+    {
+      "value": 36,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "That is 6 times 6. A factorial multiplies 6 by every whole number below it."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Write 6! as a product of six numbers."
+    },
+    {
+      "en": "You know 5! = 120. What is 6 times 5!?"
+    }
+  ],
+  "explanation": {
+    "en": "By definition, $6! = 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 720$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

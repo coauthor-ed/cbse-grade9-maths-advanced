@@ -1,0 +1,28 @@
+{
+  "id": "q-sets-004",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "topicId": "universal-set-venn",
+  "stem": { "en": "U is the numbers 1 to 12. Ring A holds the even numbers. Ring B holds the multiples of 3. Put each number in its region." },
+  "categories": [
+    { "id": "only-a", "label": { "en": "In A only" }, "tone": 1 },
+    { "id": "both", "label": { "en": "In both rings" }, "tone": 2 },
+    { "id": "only-b", "label": { "en": "In B only" }, "tone": 3 },
+    { "id": "neither", "label": { "en": "Outside both rings" }, "tone": 4 }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "4" }, "correctCategoryId": "only-a" },
+    { "id": "chip-2", "text": { "en": "9" }, "correctCategoryId": "only-b" },
+    { "id": "chip-3", "text": { "en": "6" }, "correctCategoryId": "both" },
+    { "id": "chip-4", "text": { "en": "7" }, "correctCategoryId": "neither" },
+    { "id": "chip-5", "text": { "en": "12" }, "correctCategoryId": "both" },
+    { "id": "chip-6", "text": { "en": "10" }, "correctCategoryId": "only-a" }
+  ],
+  "explanation": { "en": "4 and 10 are even but not multiples of 3, so they are in A only. 9 is a multiple of 3 but odd, so it is in B only. 6 and 12 are even and multiples of 3, so they are in both rings. 7 is neither, so it sits in the box outside both rings." },
+  "hints": [
+    { "en": "For each number ask: is it even? Is it a multiple of 3?" },
+    { "en": "Two yes answers put a number in the overlap. Two no answers put it outside both rings." }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

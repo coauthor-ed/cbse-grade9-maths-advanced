@@ -1,0 +1,85 @@
+{
+  "id": "combinatorics",
+  "moduleId": "combinatorics",
+  "type": "module",
+  "authorId": "combinatorics",
+  "title": {
+    "en": "Counting the Ways"
+  },
+  "curriculumAlignment": "core",
+  "chapterId": "kemh1-ch6",
+  "pedagogicalProfile": {
+    "themeTags": [
+      "slots-and-overcounting",
+      "fundamental-principle-of-counting",
+      "tree-diagram",
+      "factorial",
+      "permutations",
+      "combinations"
+    ]
+  },
+  "lessons": [
+    {
+      "lessonRef": "lessons/les-01.json",
+      "title": {
+        "en": "Is the canteen board lying?"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-02.json",
+      "title": {
+        "en": "Crack the passcode"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-03.json",
+      "title": {
+        "en": "Shuffle!"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-04.json",
+      "title": {
+        "en": "Factorial puzzles"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-05.json",
+      "title": {
+        "en": "Podiums and posts"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-06.json",
+      "title": {
+        "en": "Picking the team"
+      }
+    },
+    {
+      "lessonRef": "lessons/les-07.json",
+      "title": {
+        "en": "Order or not?"
+      }
+    }
+  ],
+  "entryCheck": {
+    "questions": [
+      "questions/L01/q-l01-n02.json",
+      "questions/L03/q-l03-n02.json",
+      "questions/L06/q-l06-n01.json"
+    ],
+    "compress": {
+      "lessons/les-04.json": [
+        "blocks/L04/blk-l04-s01.json",
+        "blocks/L04/blk-l04-s02.json",
+        "blocks/L04/blk-l04-s03.json",
+        "blocks/L04/blk-l04-s04.json",
+        "blocks/L04/blk-l04-s05.json"
+      ]
+    }
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

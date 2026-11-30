@@ -1,0 +1,121 @@
+{
+  "id": "q-bank-031",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graphs-vertical-line-test",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The graph shows a closed line segment from $(-3, 2)$ to $(4, -1)$. What is the domain of this function?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "points": [
+          [
+            -3,
+            2
+          ],
+          [
+            4,
+            -1
+          ]
+        ],
+        "label": "f"
+      }
+    ],
+    "points": [
+      {
+        "x": -3,
+        "y": 2,
+        "label": "(-3, 2)"
+      },
+      {
+        "x": 4,
+        "y": -1,
+        "label": "(4, -1)"
+      }
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "xDomain": [
+      -5,
+      6
+    ],
+    "yDomain": [
+      -3,
+      4
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "a11yCaption": "A straight closed line segment joining (-3, 2) to (4, -1)."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$[-1, 2]$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That is the projection on the $y$-axis, which gives the range instead of the domain."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\{-3, 4\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The segment includes every $x$-value between $-3$ and $4$, not only the two endpoints."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$[-3, 4]$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Projecting the segment onto the $x$-axis covers every number from $-3$ to $4$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$[-3, 2]$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Use the $x$-coordinates of both endpoints: $-3$ on the left and $4$ on the right, not $2$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "The domain of a graph is its projection on the $x$-axis."
+    },
+    {
+      "en": "Read the $x$-coordinates of both closed endpoints."
+    }
+  ],
+  "explanation": {
+    "en": "Projecting the closed segment onto the $x$-axis covers all real numbers from $-3$ to $4$, so the domain is $[-3, 4]$."
+  },
+  "tags": [
+    "graphs",
+    "domain",
+    "projection",
+    "interval"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

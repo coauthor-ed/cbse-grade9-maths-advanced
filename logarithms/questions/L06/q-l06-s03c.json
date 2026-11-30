@@ -1,0 +1,107 @@
+{
+  "id": "q-l06-s03c",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $2+2\\log_5 3$ as a single log $\\log_5 x$ (base 5), and find $x$. Write one move on each line."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Write the working"
+      },
+      "start": "2+2\\log_5 3=\\log_5 x",
+      "goal": {
+        "latex": "x=225"
+      },
+      "modelSolution": [
+        "\\log_5 25+2\\log_5 3=\\log_5 x",
+        "\\log_5 25+\\log_5 9=\\log_5 x",
+        "\\log_5 225=\\log_5 x",
+        "x=225"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log_5 2+2\\log_5 3=\\log_5 x",
+          "why": {
+            "en": "The plain 2 is two steps of the times-5 ruler: $2=\\log_5 25$, because $5^2=25$."
+          }
+        },
+        {
+          "latex": "x=18",
+          "why": {
+            "en": "The plain 2 became $\\log_5 2$. Two steps of the times-5 ruler is $5^2=25$, so $25\\times9$."
+          }
+        },
+        {
+          "latex": "x=45",
+          "why": {
+            "en": "$\\log_5 5=1$, so the plain 2 is $\\log_5 25$, not $\\log_5 5$."
+          }
+        },
+        {
+          "latex": "x=150",
+          "why": {
+            "en": "$2\\log_5 3=\\log_5 3^2=\\log_5 9$, not $\\log_5 6$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Write the plain number 2 as a log with base 5. Which number sits at step 2?"
+          },
+          "template": "\\log_5\\placeholder{}+2\\log_5 3=\\log_5 x"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Move the coefficient 2 up into a power of 3."
+          },
+          "template": "\\log_5 25+\\log_5\\placeholder{}=\\log_5 x"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Adding logs multiplies the numbers inside."
+          },
+          "template": "\\log_5\\placeholder{}=\\log_5 x"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "The same step on the same ruler is the same number."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "$2=\\log_5 25$ and $2\\log_5 3=\\log_5 9$, so $2+2\\log_5 3=\\log_5 25+\\log_5 9=\\log_5 225$, and $x=225$."
+  },
+  "tags": [
+    "single-log",
+    "power-rule",
+    "plain-number-as-log",
+    "base-5"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

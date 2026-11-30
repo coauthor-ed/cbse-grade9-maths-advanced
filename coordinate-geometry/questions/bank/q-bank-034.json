@@ -1,0 +1,63 @@
+{
+  "id": "q-bank-034",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "parallel-and-perpendicular-lines",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A line through $A(-1, 5)$ and $B(3, k)$ is parallel to a line of slope $-2$. Find the value of $k$."
+  },
+  "expectedValue": -3,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 3,
+      "feedback": {
+        "en": "This comes from using run over rise, $\\frac{3 - (-1)}{k - 5} = -2$. Slope is rise over run: $\\frac{k - 5}{4} = -2$, giving $k = -3$."
+      }
+    },
+    {
+      "value": 7,
+      "feedback": {
+        "en": "This uses the perpendicular slope $\\frac{1}{2}$ instead of the parallel slope $-2$. Parallel lines have equal slopes."
+      }
+    },
+    {
+      "value": -13,
+      "feedback": {
+        "en": "From $k - 5 = -8$, moving $-5$ across the equals sign changes it to $+5$, so $k = -8 + 5 = -3$."
+      }
+    },
+    {
+      "value": 1,
+      "feedback": {
+        "en": "Check the run: $3 - (-1) = 3 + 1 = 4$, not $2$. Then $\\frac{k - 5}{4} = -2$ gives $k = -3$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Parallel lines have equal slopes, so $\\frac{k - 5}{3 - (-1)} = -2$. Then $\\frac{k - 5}{4} = -2$, so $k - 5 = -8$ and $k = -3$."
+  },
+  "hints": [
+    {
+      "en": "Parallel lines have equal slopes, so set the slope of $AB$ equal to $-2$."
+    },
+    {
+      "en": "First find the run $3 - (-1)$, then solve $\\frac{k - 5}{4} = -2$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "parallel"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

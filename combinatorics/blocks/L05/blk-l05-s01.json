@@ -1,0 +1,36 @@
+{
+  "_comment": "Predict: medal orders for 3 places from 10 runners. 30 adds, 1,000 is 10^3, 36,28,800 is 10!; 720 = 10 x 9 x 8 is right. Deferred to s02.",
+  "id": "blk-l05-s01",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L05/blk-l05-s01.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "30"
+    },
+    {
+      "id": "b",
+      "text": "720"
+    },
+    {
+      "id": "c",
+      "text": "1,000"
+    },
+    {
+      "id": "d",
+      "text": "36,28,800"
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "simulation": {
+    "src": "simulations/L05/MedalsPredictScene.js",
+    "role": "setup",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

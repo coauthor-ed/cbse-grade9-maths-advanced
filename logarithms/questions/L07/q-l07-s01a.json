@@ -1,0 +1,97 @@
+{
+  "id": "q-l07-s01a",
+  "type": "math-workspace@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $x$ when $\\log_3(2x-5)=2$. Write one move on each line."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "\\log_3(2x-5)=2",
+      "goal": {
+        "latex": "x=7"
+      },
+      "modelSolution": [
+        "2x-5=9",
+        "2x=14",
+        "x=7"
+      ],
+      "mistakes": [
+        {
+          "latex": "2x-5=2",
+          "why": {
+            "en": "$\\log_3 N=2$ means $N=3^2=9$. The 2 is the step on the times-3 ruler, not the number inside."
+          }
+        },
+        {
+          "latex": "2x-5=6",
+          "why": {
+            "en": "$3^2$ is $3\\times3=9$, not $3\\times2$."
+          }
+        },
+        {
+          "latex": "2x=4",
+          "why": {
+            "en": "Adding 5 to both sides gives $2x=9+5=14$; the 5 was taken away instead."
+          }
+        },
+        {
+          "latex": "x=14",
+          "why": {
+            "en": "$2x$ means 2 times $x$, so divide both sides by 2."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Read the equation backwards: $\\log_3 N=2$ means $N$ sits at step 2 of the times-3 ruler, so $N=3^2$."
+          },
+          "template": "2x-5=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Add 5 to both sides."
+          },
+          "template": "2x=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Divide both sides by 2. Then check in the first line: $2x-5$ must be positive."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_3(2x-5)=2$ means $2x-5=3^2=9$. So $2x=14$ and $x=7$. Check in the first line: $2(7)-5=9$, which is positive, and $\\log_3 9=2$."
+  },
+  "tags": [
+    "log-equation",
+    "power-form",
+    "base-3"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

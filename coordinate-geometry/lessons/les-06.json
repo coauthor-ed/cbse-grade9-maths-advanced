@@ -1,0 +1,69 @@
+{
+  "id": "les-06",
+  "lessonId": "les-06",
+  "type": "lesson",
+  "title": {
+    "en": "Intercepts and the general form of a line"
+  },
+  "chapterId": "kemh1-ch9",
+  "topicIds": [
+    "line-equation",
+    "slope-definition"
+  ],
+  "blocks": [
+    {
+      "blockRef": "blocks/L06/blk-l06-s05.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-s03.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n01.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s02.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s03.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s04.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s01.json"
+    },
+    {
+      "blockRef": "questions/L06/q-l06-n02.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s05.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s02.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s03.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s04.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s09.json"
+    },
+    {
+      "blockRef": "questions/L07/q-l07-s08.json"
+    },
+    {
+      "blockRef": "blocks/L07/blk-l07-s08.json"
+    },
+    {
+      "blockRef": "blocks/L06/blk-l06-a01.json"
+    }
+  ],
+  "flow": {},
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

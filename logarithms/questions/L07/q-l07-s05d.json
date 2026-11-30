@@ -1,0 +1,41 @@
+{
+  "id": "q-l07-s05d",
+  "type": "statement-judgment@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "If $2^{x+1} = 3^{x+2}$, then it follows that $x + 1 = x + 2$."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "For positive x, $\\log(x + 1) = \\log x$."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Both claims are false. In the first, the bases 2 and 3 are different, so equal powers do not mean equal exponents; and $x+1=x+2$ would need $1=2$. In the second, two logs in the same base are equal only when the numbers inside are equal: $x+1=x$, which never happens. There is no rule that splits the log of a sum."
+  },
+  "hints": [
+    {
+      "en": "Ask what each equality would need. Equal logs in the same base need equal numbers inside, and equal exponents need the same base."
+    }
+  ],
+  "tags": [
+    "equal-arguments",
+    "same-base",
+    "misconception"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  },
+  "practice": "daily"
+}

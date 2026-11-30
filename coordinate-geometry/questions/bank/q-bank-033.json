@@ -1,0 +1,58 @@
+{
+  "id": "q-bank-033",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "parallel-and-perpendicular-lines",
+  "chapterId": "kemh1-ch9",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A straight ramp line has slope $-\\frac{5}{8}$. What is the slope of a line perpendicular to it?"
+  },
+  "expectedValue": 1.6,
+  "tolerance": 0.001,
+  "answerForm": "fraction",
+  "wrongValues": [
+    {
+      "value": -1.6,
+      "feedback": {
+        "en": "You flipped $\\frac{5}{8}$ to $\\frac{8}{5}$, but kept the minus sign. Perpendicular slopes have opposite signs, so the answer is $\\frac{8}{5}$."
+      }
+    },
+    {
+      "value": 0.625,
+      "feedback": {
+        "en": "You changed the sign to plus, but did not flip the fraction. Flip $-\\frac{5}{8}$ and change its sign to get $\\frac{8}{5}$."
+      }
+    },
+    {
+      "value": -0.625,
+      "feedback": {
+        "en": "Equal slopes give parallel lines, not perpendicular lines. For a right angle, $m_1 m_2 = -1$, so $m_2 = \\frac{8}{5}$."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Two non-vertical perpendicular lines satisfy $m_1 m_2 = -1$. With $m_1 = -\\frac{5}{8}$, we get $m_2 = \\frac{8}{5}$."
+  },
+  "hints": [
+    {
+      "en": "For two non-vertical perpendicular lines, the product of their slopes is $-1$."
+    },
+    {
+      "en": "Flip the fraction $-\\frac{5}{8}$ and change its sign."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "perpendicular"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

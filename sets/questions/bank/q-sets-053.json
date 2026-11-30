@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-053",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "subsets-power-set",
+  "stem": { "en": "For which set S is $S \\subseteq \\{2, 3, 5, 7\\}$ true?" },
+  "options": [
+    { "id": "a", "text": { "en": "{1, 2}" }, "isCorrect": false, "feedback": { "en": "1 is not in {2, 3, 5, 7}. Every member must be." } },
+    { "id": "b", "text": { "en": "{3, 9}" }, "isCorrect": false, "feedback": { "en": "9 is not in {2, 3, 5, 7}. Every member must be." } },
+    { "id": "c", "text": { "en": "{2, 5}" }, "isCorrect": true },
+    { "id": "d", "text": { "en": "{2, 4}" }, "isCorrect": false, "feedback": { "en": "4 is not in {2, 3, 5, 7}. Every member must be." } }
+  ],
+  "correctOptionId": "c",
+  "explanation": { "en": "A is a subset of B when every member of A is also in B. 2 and 5 are both in {2, 3, 5, 7}, so {2, 5} is a subset. Each other option has a member that is not." },
+  "hints": [
+    { "en": "Check every member, not just one." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

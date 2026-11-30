@@ -1,0 +1,143 @@
+{
+  "_comment": "Hard math-workspace slots: 3-digit multiples of 5 from {0,2,3,5,8} without repetition, split by units digit 0 vs 5.",
+  "id": "q-bank-016",
+  "type": "math-workspace@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "repetition-and-restricted-slots",
+  "difficulty": "hard",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 120,
+  "tags": [
+    "restricted-first",
+    "zero-cannot-lead",
+    "without-repetition"
+  ],
+  "stem": {
+    "en": "Make 3-digit multiples of 5 from 0, 2, 3, 5 and 8 without repetition. Find the count ending in 0, the count ending in 5, and the total."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "confidence": true,
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "_comment": "Three slots for the two disjoint cases (units digit 0 and units digit 5) and their sum.",
+      "label": {
+        "en": "Counts by units digit and total"
+      },
+      "slots": [
+        {
+          "id": "ends0",
+          "label": "\\text{units digit } 0",
+          "answer": "12"
+        },
+        {
+          "id": "ends5",
+          "label": "\\text{units digit } 5",
+          "answer": "9"
+        },
+        {
+          "id": "total",
+          "label": "\\text{total numbers}",
+          "answer": "21"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "ends0",
+          "value": "16",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "Without repetition, once the hundreds digit is chosen, only 3 digits remain for the tens place, not 4."
+          }
+        },
+        {
+          "slot": "ends0",
+          "value": "20",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "That gives 5 choices to the hundreds place, forgetting that 0 is already used in the units place."
+          }
+        },
+        {
+          "slot": "ends5",
+          "value": "12",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "When 5 is in the units place, 0 cannot go in the hundreds place, so the hundreds place has 3 choices, not 4."
+          }
+        },
+        {
+          "slot": "ends5",
+          "value": "16",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "With 5 in the units place and no repeats, 0 cannot lead, giving $3 \\times 3 \\times 1$, not $4 \\times 4 \\times 1$."
+          }
+        },
+        {
+          "slot": "total",
+          "value": "108",
+          "mistakeId": "multiply-for-add",
+          "why": {
+            "en": "A number ends in 0 or 5, never both. Add the two disjoint cases ($12 + 9$) instead of multiplying."
+          }
+        },
+        {
+          "slot": "total",
+          "value": "24",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "That adds $12 + 12$, forgetting that ending in 5 removes 0 from the hundreds place."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "ends0",
+          "strategy": {
+            "en": "If 0 is fixed in the units place, how many digits remain for the hundreds place?"
+          }
+        },
+        {
+          "slot": "ends5",
+          "strategy": {
+            "en": "If 5 is fixed in the units place, can 0 go in the hundreds place?"
+          }
+        },
+        {
+          "slot": "total",
+          "strategy": {
+            "en": "The two cases share no numbers. Which rule combines disjoint cases?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "When the units digit is 0, there are $4 \\times 3 \\times 1 = 12$ numbers. When it is 5, 0 cannot lead, giving $3 \\times 3 \\times 1 = 9$ numbers, so there are $12 + 9 = 21$ numbers in total."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-016-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-016-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-016-s03.json"
+      }
+    ]
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

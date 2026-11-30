@@ -1,0 +1,99 @@
+{
+  "id": "q-bank-015",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "topicId": "logarithmic-scales-applications",
+  "prompt": {
+    "en": "An earthquake of magnitude 6 has 1,000 times the shaking amplitude of magnitude 3, not twice. Explain why in terms of scale steps."
+  },
+  "rubric": [
+    {
+      "id": "logarithmic-scale",
+      "label": {
+        "en": "The Richter scale is logarithmic, so each 1-unit increase multiplies shaking by 10"
+      },
+      "level1": {
+        "en": "Think about how step numbers on the Richter scale change amplitude."
+      },
+      "clue": {
+        "en": "The scale multiplies shaking amplitude by 10 for each unit increase, rather than adding."
+      },
+      "level2Template": {
+        "en": "The Richter scale is a ___ scale where each 1-unit increase multiplies shaking amplitude by 10."
+      },
+      "accepted": [
+        "logarithmic",
+        "log",
+        "base-10",
+        "power of 10",
+        "powers of 10"
+      ]
+    },
+    {
+      "id": "three-steps-power",
+      "label": {
+        "en": "A 3-unit difference represents 10 cubed, which equals 1,000 times"
+      },
+      "level1": {
+        "en": "Find the gap in magnitude, then the power of 10 for that many steps."
+      },
+      "clue": {
+        "en": "Subtract the magnitudes to get 3 steps, which gives 10 raised to the power 3."
+      },
+      "level2Template": {
+        "en": "The difference of 3 units means the amplitude multiplies by 10 raised to the power 3, which is ___."
+      },
+      "accepted": [
+        "1000",
+        "1,000",
+        "10^3",
+        "$10^3$"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Scale type"
+      },
+      "text": {
+        "en": "The Richter scale is a ___ scale where each 1-unit increase multiplies shaking amplitude by 10."
+      },
+      "rubricId": "logarithmic-scale"
+    },
+    {
+      "eyebrow": {
+        "en": "Step calculation"
+      },
+      "text": {
+        "en": "A difference of $6 - 3 = 3$ units means the shaking amplitude multiplies by $10^3$, which is ___ times."
+      },
+      "rubricId": "three-steps-power"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "The Richter scale is logarithmic: each 1-unit increase multiplies ground shaking amplitude by 10. A jump of 3 units ($6 - 3 = 3$) multiplies amplitude by $10^3 = 1000$, not by 2."
+  },
+  "hints": [
+    {
+      "en": "State how each 1-unit increase affects amplitude, then calculate $10^{6-3}$."
+    }
+  ],
+  "tags": [
+    "richter-scale",
+    "logarithmic-scale",
+    "conceptual-reasoning"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "q-bank-009",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "logarithmic-scales-applications",
+  "stem": {
+    "en": "Which scientific scale measures acidity as the negative logarithm of hydrogen ion concentration?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "pH scale"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The pH scale defines $\\text{pH} = -\\log_{10}[\\text{H}^+]$ to measure acidity."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Richter scale"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Richter scale measures earthquake shaking amplitude, not hydrogen ion concentration."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Decibel scale"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The decibel scale measures sound level, not acidity."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Kelvin scale"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The Kelvin scale measures temperature, not hydrogen ion concentration."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "The pH scale is defined as $\\text{pH} = -\\log_{10}[\\text{H}^+]$. A negative logarithm is used because hydrogen ion concentrations are very small numbers."
+  },
+  "hints": [
+    {
+      "en": "Think of the scale used in chemistry for acids and bases."
+    }
+  ],
+  "tags": [
+    "ph-scale",
+    "logarithmic-scale",
+    "chemistry"
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "_comment": "Ex 5.1 Q6: 9 in units, tens, hundreds gives 90, 90, 100.",
+  "id": "q-l02-n03",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "restricted-first",
+    "zero-cannot-lead"
+  ],
+  "stem": {
+    "en": "Among the numbers between 100 and 1000, how many have 9 in the units place? How many have it in the tens place? How many in the hundreds place? The other digits may be any that are allowed."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "9 in each place"
+      },
+      "slots": [
+        {
+          "id": "units",
+          "label": "\\text{units}",
+          "answer": "90"
+        },
+        {
+          "id": "tens",
+          "label": "\\text{tens}",
+          "answer": "90"
+        },
+        {
+          "id": "hundreds",
+          "label": "\\text{hundreds}",
+          "answer": "100"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "units",
+          "value": "100",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "0 cannot go in the hundreds place, so that place has 9 options."
+          }
+        },
+        {
+          "slot": "units",
+          "value": "81",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "The tens place may be 0 or 9. It has all 10 digits."
+          }
+        },
+        {
+          "slot": "tens",
+          "value": "100",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "The hundreds place is still free here, and it cannot be 0."
+          }
+        },
+        {
+          "slot": "tens",
+          "value": "81",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "The units place may be 0 or 9. It has all 10 digits."
+          }
+        },
+        {
+          "slot": "hundreds",
+          "value": "90",
+          "mistakeId": "restricted-last",
+          "why": {
+            "en": "Once 9 is in the hundreds place, 0 may go in both of the others."
+          }
+        },
+        {
+          "slot": "hundreds",
+          "value": "81",
+          "mistakeId": "repeats-confused",
+          "why": {
+            "en": "Both other places may be 0 or 9, so each has 10 options."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "units",
+          "strategy": {
+            "en": "The units place is fixed. Which of the other two places cannot be 0?"
+          }
+        },
+        {
+          "slot": "units",
+          "strategy": {
+            "en": "Give each of the three places its number of options."
+          }
+        },
+        {
+          "slot": "tens",
+          "strategy": {
+            "en": "Which place is restricted now, apart from the tens?"
+          }
+        },
+        {
+          "slot": "hundreds",
+          "strategy": {
+            "en": "With the first place fixed, can 0 be in the other two?"
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "With 9 in the units or the tens place, the hundreds place has 9 options and the free place 10, giving 90 each. With 9 in the hundreds place, both free places have 10, giving 100."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "q-l03-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A point $P$ lies in quadrant III. It is reflected in the y-axis to give $P'$. Then $P'$ is reflected in the x-axis to give $P''$. In which quadrants do $P'$ and $P''$ lie?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$P'$ in II, $P''$ in I"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The two rules are swapped. The y-axis mirror changes x, not y: $(-, -)$ goes to $(+, -)$, which is quadrant IV."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$P'$ in IV, $P''$ in III"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$P'$ is right. The x-axis mirror then changes the sign of y: $(+, -)$ goes to $(+, +)$, not back to $(-, -)$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$P'$ in IV, $P''$ in II"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$P''$ was found from $P$, not from $P'$. Reflect $P'(+, -)$ in the x-axis: $(+, +)$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$P'$ in IV, $P''$ in I"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $(-, -)$ becomes $(+, -)$ in the y-axis, quadrant IV. Then $(+, +)$ in the x-axis, quadrant I."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "In quadrant III both coordinates are negative, $(-, -)$. The y-axis mirror changes the sign of x, so $P'$ is $(+, -)$ and lies in quadrant IV. The x-axis mirror then changes the sign of y, so $P''$ is $(+, +)$ and lies in quadrant I."
+  },
+  "hints": [
+    {
+      "en": "Write the signs of a point in quadrant III, then use one rule at a time."
+    },
+    {
+      "en": "The y-axis mirror changes only x. So $P'$ still has y negative. Which quadrant is $(+, -)$?"
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "reflection",
+    "quadrants"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

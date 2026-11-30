@@ -1,0 +1,50 @@
+{
+  "id": "exp-q-bank-050-s04",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-050-s04.md",
+  "graph": {
+    "functions": [
+      {
+        "expression": "4*x/3",
+        "label": "4x - 3y = 0",
+        "color": "series-1"
+      },
+      {
+        "expression": "-x - 7",
+        "label": "x + y + 7 = 0",
+        "color": "series-2"
+      }
+    ],
+    "points": [
+      {
+        "x": -3,
+        "y": -4,
+        "label": "(-3, -4)"
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "label": "(0, 0)"
+      }
+    ],
+    "xDomain": [
+      -8,
+      3
+    ],
+    "yDomain": [
+      -8,
+      3
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "xLabel": "x",
+    "yLabel": "y",
+    "a11yCaption": "Lines 4x - 3y = 0 and x + y + 7 = 0 intersecting at the fixed point (-3, -4), with 4x - 3y = 0 also passing through the origin (0, 0)."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

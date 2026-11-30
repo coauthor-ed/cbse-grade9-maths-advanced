@@ -1,0 +1,203 @@
+{
+  "id": "q-bank-017",
+  "type": "comprehension-set@1",
+  "difficulty": "medium",
+  "topicId": "logarithmic-scales-applications",
+  "passageTitle": {
+    "en": "Sounds on school sports day"
+  },
+  "passage": {
+    "en": "Students measured three sounds on sports day (illustrative numbers). The last column says how many times as intense each sound is as the whisper. Two values are missing, marked $a$ and $b$.\n\n| Sound | Level (dB) | Times as intense as the whisper |\n| :--- | :---: | :---: |\n| Whisper | 30 | 1 |\n| Classroom chatter | 60 | $a$ |\n| Drum band | $b$ | $1{,}00{,}00{,}000$ |"
+  },
+  "items": [
+    {
+      "id": "i1",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-017-i1",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find $a$, the number of times the classroom chatter is as intense as the whisper."
+        },
+        "expectedValue": 1000,
+        "tolerance": 0,
+        "wrongValues": [
+          {
+            "value": 2,
+            "feedback": {
+              "en": "60 dB is twice 30 dB, but decibels count steps. The gap is 30 dB, which is 3 steps of $\\times 10$."
+            }
+          },
+          {
+            "value": 30,
+            "feedback": {
+              "en": "30 is the gap in dB. Each 10 dB is one step of $\\times 10$, so 30 dB is $10^3$."
+            }
+          },
+          {
+            "value": 3,
+            "feedback": {
+              "en": "3 is the number of steps. Each step multiplies by 10, so $a = 10^3$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "The gap is $60 - 30 = 30$ dB. Each 10 dB is one step of $\\times 10$, so 30 dB is 3 steps and $a = 10^3 = 1000$."
+        },
+        "hints": [
+          {
+            "en": "Find the gap in dB. How many steps of 10 dB is that?"
+          },
+          {
+            "en": "Each step is one factor of 10."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i2",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-017-i2",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "Find $b$, the level of the drum band in decibels."
+        },
+        "expectedValue": 100,
+        "tolerance": 0,
+        "unit": "dB",
+        "wrongValues": [
+          {
+            "value": 70,
+            "feedback": {
+              "en": "70 dB is how much louder the band is than the whisper. Add the whisper's 30 dB."
+            }
+          },
+          {
+            "value": 37,
+            "feedback": {
+              "en": "$1{,}00{,}00{,}000$ is $10^7$, which is 7 steps. Each step is 10 dB, not 1 dB."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "$1{,}00{,}00{,}000$ has seven zeros, so it is $10^7$: 7 steps of $\\times 10$ above the whisper. Each step is 10 dB, so the band is 70 dB louder: $b = 30 + 70 = 100$ dB."
+        },
+        "hints": [
+          {
+            "en": "First find how many steps of $\\times 10$ the band is above the whisper."
+          },
+          {
+            "en": "Each step is 10 dB. Remember to start from the whisper's level."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i3",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-017-i3",
+        "type": "numeric-value@1",
+        "stem": {
+          "en": "How many times as intense as the classroom chatter is the drum band?"
+        },
+        "expectedValue": 10000,
+        "tolerance": 0,
+        "wrongValues": [
+          {
+            "value": 40,
+            "feedback": {
+              "en": "40 is the gap in dB. That is 4 steps of $\\times 10$, so $10^4$."
+            }
+          },
+          {
+            "value": 4,
+            "feedback": {
+              "en": "4 is the number of steps. Each step multiplies by 10, so the answer is $10^4$."
+            }
+          }
+        ],
+        "explanation": {
+          "en": "The band is at 100 dB and the chatter at 60 dB. The gap is 40 dB, which is 4 steps of $\\times 10$, so $10^4 = 10000$ times. Check with the last column: $10^7 \\div 10^3 = 10^4$."
+        },
+        "hints": [
+          {
+            "en": "Use the dB gap between the two sounds, not the dB values themselves."
+          },
+          {
+            "en": "Each 10 dB of gap is one factor of 10."
+          }
+        ]
+      }
+    },
+    {
+      "id": "i4",
+      "weight": 1,
+      "question": {
+        "id": "q-bank-017-i4",
+        "type": "mcq-single@2",
+        "stem": {
+          "en": "Which statement does the table show?"
+        },
+        "options": [
+          {
+            "id": "a",
+            "text": {
+              "en": "Doubling the dB doubles the intensity."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "Chatter is at twice the whisper's dB, but it is 1000 times as intense, not 2 times."
+            }
+          },
+          {
+            "id": "b",
+            "text": {
+              "en": "Each 10 dB more is 10 times as intense."
+            },
+            "isCorrect": true,
+            "feedback": {
+              "en": "Right. Each 10 dB is one step of $\\times 10$ in intensity."
+            }
+          },
+          {
+            "id": "c",
+            "text": {
+              "en": "Each 10 dB more adds 10 to the intensity."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "The last column grows by $\\times 10$ for each 10 dB, not by $+10$."
+            }
+          },
+          {
+            "id": "d",
+            "text": {
+              "en": "Each 10 dB more is 2 times as intense."
+            },
+            "isCorrect": false,
+            "feedback": {
+              "en": "30 dB more gave 1000 times, which is $10 \\times 10 \\times 10$, not $2 \\times 2 \\times 2$."
+            }
+          }
+        ],
+        "correctOptionId": "b",
+        "explanation": {
+          "en": "From whisper to chatter is 30 dB and 1000 times, which is $10 \\times 10 \\times 10$. So every 10 dB more is one more factor of 10 in intensity."
+        },
+        "hints": [
+          {
+            "en": "Compare how the dB column and the last column change from row to row."
+          }
+        ]
+      }
+    }
+  ],
+  "estimatedTimeSec": 240,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

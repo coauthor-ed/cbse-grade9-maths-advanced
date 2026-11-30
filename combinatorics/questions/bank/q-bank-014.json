@@ -1,0 +1,62 @@
+{
+  "_comment": "Statement judgment TFT: with vs without repetition, and 0 allowed first in PINs vs numbers.",
+  "id": "q-bank-014",
+  "type": "statement-judgment@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "repetition-and-restricted-slots",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "with-repetition",
+    "without-repetition",
+    "zero-cannot-lead"
+  ],
+  "stem": {
+    "en": "Mark each statement about counting numbers and passcodes as true or false."
+  },
+  "shuffle": false,
+  "statements": [
+    {
+      "id": "s1",
+      "text": {
+        "en": "A 3-digit PIN using digits 0 to 9 can start with 0."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Without repetition, every slot keeps the same number of choices."
+      },
+      "isTrue": false,
+      "modelCorrection": {
+        "en": "Without repetition, each used option is removed, so the next slot has one choice fewer."
+      }
+    },
+    {
+      "id": "s3",
+      "text": {
+        "en": "A 3-digit whole number cannot start with 0, so its hundreds place has 9 choices."
+      },
+      "isTrue": true
+    }
+  ],
+  "hints": [
+    {
+      "en": "Compare a passcode such as 042 with a whole number."
+    },
+    {
+      "en": "Does a used digit stay available when repetition is not allowed?"
+    }
+  ],
+  "explanation": {
+    "en": "A PIN allows a leading 0, whereas a 3-digit whole number cannot start with 0. Without repetition, each filled slot leaves one fewer choice for the next slot."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

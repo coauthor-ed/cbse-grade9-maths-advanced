@@ -1,0 +1,100 @@
+{
+  "id": "q-l04-s05e",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Find $x$ when $\\log_2 16+\\log_2 4=x$. Join the logs first, and write one move on each line."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "label": {
+        "en": "Working"
+      },
+      "start": "\\log_2 16+\\log_2 4=x",
+      "goal": {
+        "latex": "x=6"
+      },
+      "modelSolution": [
+        "\\log_2(16\\times 4)=x",
+        "\\log_2 64=x",
+        "2^x=64",
+        "x=6"
+      ],
+      "mistakes": [
+        {
+          "latex": "\\log_2 20=x",
+          "why": {
+            "en": "Adding logs multiplies the numbers inside: $16\\times4=64$, not $16+4$."
+          }
+        },
+        {
+          "latex": "x=64",
+          "why": {
+            "en": "64 is the product. Its step is 6, because $2^6=64$."
+          }
+        },
+        {
+          "latex": "x=8",
+          "why": {
+            "en": "The steps add, they do not multiply: $4+2=6$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Adding logs with the same base multiplies the numbers inside."
+          },
+          "template": "\\log_2(\\placeholder{})=x"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Work out the product inside the log."
+          },
+          "template": "\\log_2 \\placeholder{}=x"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Rewrite the log in exponential form."
+          },
+          "template": "2^x=\\placeholder{}"
+        },
+        {
+          "step": 3,
+          "strategy": {
+            "en": "Which power of 2 gives 64?"
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 7
+    }
+  ],
+  "explanation": {
+    "en": "$\\log_2 16+\\log_2 4=\\log_2(16\\times4)=\\log_2 64$, and $2^6=64$, so $x=6$. Check: $\\log_2 16=4$ and $\\log_2 4=2$, and $4+2=6$."
+  },
+  "tags": [
+    "product-rule",
+    "evaluate-log",
+    "base-2"
+  ],
+  "practice": "weekly",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

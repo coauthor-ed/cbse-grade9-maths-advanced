@@ -1,0 +1,15 @@
+{
+  "_comment": "Pairs and piles: ordered pairs AB, BA against unordered piles {A, B}, so nCr = nPr / r!.",
+  "id": "blk-l07-s02",
+  "type": "content-block@1",
+  "markdownRef": "blocks/L07/blk-l07-s02.md",
+  "simulation": {
+    "src": "simulations/L07/PairsPilesScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-23T10:07:18.423Z"
+  }
+}

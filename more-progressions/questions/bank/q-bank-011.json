@@ -1,0 +1,44 @@
+{
+  "id": "q-bank-011",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "topicId": "sum-to-infinity",
+  "chapterId": "kemh1-ch8",
+  "practice": "daily",
+  "stem": {
+    "en": "Find the sum to infinity of $0.5 + 0.05 + 0.005 + \\ldots$ as a fraction."
+  },
+  "expectedValue": 0.5555555555555556,
+  "tolerance": 0.001,
+  "answerForm": "fraction",
+  "explanation": {
+    "en": "$a = 0.5$ and $r = 0.1$. $S = \\frac{a}{1 - r} = \\frac{0.5}{0.9} = \\frac{5}{9}$. Check: $\\frac{5}{9} = 0.5555\\ldots$"
+  },
+  "wrongValues": [
+    {
+      "value": 0.5,
+      "tol": 0.001,
+      "feedback": {
+        "en": "That is only the first term. Divide it by $1 - r = 0.9$."
+      }
+    },
+    {
+      "value": 0.45,
+      "tol": 0.001,
+      "feedback": {
+        "en": "You multiplied by $1 - r$. The sum divides by it: $\\frac{0.5}{0.9} = \\frac{5}{9}$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Find $r$ from the first two terms. Then divide $a$ by $1 - r$."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "q-sets-015",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "difference-complement",
+  "stem": { "en": "A = {Anu, Bala, Chitra, Dev} is the dance team. B = {Bala, Dev, Esha} is the students absent today. Which set is $A - B$?" },
+  "options": [
+    { "id": "a", "text": { "en": "{Bala, Dev}" }, "isCorrect": false, "feedback": { "en": "These are in both sets, $A \\cap B$. $A - B$ removes them from A." } },
+    { "id": "b", "text": { "en": "{Anu, Chitra}" }, "isCorrect": true },
+    { "id": "c", "text": { "en": "{Esha}" }, "isCorrect": false, "feedback": { "en": "Esha is in B but not in A. That is $B - A$." } },
+    { "id": "d", "text": { "en": "{Anu, Bala, Chitra, Dev}" }, "isCorrect": false, "feedback": { "en": "This is all of A. The members of A that are also in B must be removed." } }
+  ],
+  "correctOptionId": "b",
+  "explanation": { "en": "$A - B$ is the members of A that are not in B: the dancers who are present. Bala and Dev are in B, so they go. $A - B$ = {Anu, Chitra}." },
+  "hints": [
+    { "en": "$A - B$: start with A, then remove anyone who is also in B." }
+  ],
+  "estimatedTimeSec": 45,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

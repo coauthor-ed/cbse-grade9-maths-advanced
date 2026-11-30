@@ -1,0 +1,72 @@
+{
+  "id": "q-l03-s02",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $5^3=125$ in logarithmic form."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\log_{125}5=3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The base and the number inside have swapped. In $5^3=125$ the base is 5, so the log is $\\log_5$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\log_5 125=3$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Base 5, power 3, number 125."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\log_3 125=5$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The power 3 has been used as the base. The base stays 5: $\\log_5 125=3$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\log_5 3=125$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The number inside the log is 125, the number that the base builds. The value of the log is the power, 3."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "In $5^3=125$ the base is 5, the power is 3 and the number is 125. So 125 sits at step 3 of the times-5 ruler: $\\log_5 125=3$."
+  },
+  "hints": [
+    {
+      "en": "The base stays the base. The power becomes the value of the log, and the result goes inside the log."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "logarithmic-form",
+    "base-5"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

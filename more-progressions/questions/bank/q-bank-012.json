@@ -1,0 +1,65 @@
+{
+  "id": "q-bank-012",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "sum-to-infinity",
+  "chapterId": "kemh1-ch8",
+  "practice": "daily",
+  "stem": {
+    "en": "Which GP has no sum to infinity?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$4 - 2 + 1 - \\ldots$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Here $r = -\\frac{1}{2}$, which sits between $-1$ and $1$, so a sum exists."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$2 + 10 + 50 + \\ldots$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$9 + 0.9 + 0.09 + \\ldots$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Here $r = 0.1$, which sits between $-1$ and $1$, so a sum exists."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$6 + 3 + 1.5 + \\ldots$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Here $r = \\frac{1}{2}$, which sits between $-1$ and $1$, so a sum exists."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A GP has a sum to infinity only when $-1 < r < 1$. In $2 + 10 + 50 + \\ldots$ the ratio is $5$: the terms grow, so their sum never settles on a number."
+  },
+  "hints": [
+    {
+      "en": "A sum to infinity needs the ratio to lie between $-1$ and $1$. Find $r$ for each option."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

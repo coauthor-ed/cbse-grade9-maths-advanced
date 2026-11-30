@@ -1,0 +1,159 @@
+{
+  "id": "q-bank-061",
+  "type": "math-workspace@1",
+  "difficulty": "olympiad",
+  "topicId": "product-and-quotient-rules",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "$S = \\log_2\\left(1+\\frac{1}{1}\\right) + \\log_2\\left(1+\\frac{1}{2}\\right) + \\log_2\\left(1+\\frac{1}{3}\\right) + \\dots + \\log_2\\left(1+\\frac{1}{n}\\right)$. The sum has $n$ terms. For which whole number $n$ is $S = 6$? First write $S$ as one log, then find $n$."
+  },
+  "marks": 3,
+  "mode": "practice",
+  "topic": "logarithms",
+  "vars": [
+    "n"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Write $S$ as one log, $S = \\log_2 P$. Find $P$ in terms of $n$"
+      },
+      "weight": 1,
+      "slots": [
+        {
+          "id": "P",
+          "label": "P",
+          "answer": "n+1",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "value": "n",
+          "slot": "P",
+          "why": {
+            "en": "The last bracket is $\\frac{n+1}{n}$. Its top, $n + 1$, has nothing left to cancel with, so it stays."
+          }
+        },
+        {
+          "value": "\\frac{n+1}{n}",
+          "slot": "P",
+          "why": {
+            "en": "That is only the last bracket. Adding the logs multiplies all $n$ brackets: $\\frac{2}{1} \\times \\frac{3}{2} \\times \\frac{4}{3} \\times \\dots \\times \\frac{n+1}{n}$."
+          }
+        },
+        {
+          "value": "2^{n}",
+          "slot": "P",
+          "why": {
+            "en": "You took every bracket as $2$. Only the first one is $2$; the others are $\\frac{3}{2}, \\frac{4}{3}, \\dots$ Multiply them and cancel each top with the next bottom."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "P",
+          "strategy": {
+            "en": "Write each bracket as one fraction: $1 + \\frac{1}{k} = \\frac{k+1}{k}$. Adding logs multiplies the numbers inside. What cancels?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "shape": "step-chain",
+      "label": {
+        "en": "Solve $\\log_2(n+1) = 6$ for $n$"
+      },
+      "weight": 2,
+      "start": "\\log_2(n+1)=6",
+      "goal": {
+        "form": "solved-for",
+        "var": "n",
+        "solutions": [
+          "63"
+        ]
+      },
+      "modelSolution": [
+        "n+1=2^{6}",
+        "n+1=64",
+        "n=63"
+      ],
+      "mistakes": [
+        {
+          "latex": "n+1=12",
+          "why": {
+            "en": "$\\log_2(n+1) = 6$ means $n + 1 = 2^6$, which is $2$ multiplied six times, not $2 \\times 6$."
+          }
+        },
+        {
+          "latex": "n+1=36",
+          "why": {
+            "en": "That is $6^2$. The base is $2$ and the log $6$ is the power: $n + 1 = 2^6$."
+          }
+        },
+        {
+          "latex": "n=64",
+          "why": {
+            "en": "$64$ is $n + 1$. Take $1$ away to get $n$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Undo the log with a power: $\\log_2 N = 6$ means $N = 2^6$."
+          },
+          "template": "n+1=2^{\\placeholder{}}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Work out the power of $2$."
+          },
+          "template": "n+1=\\placeholder{}"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Take $1$ from both sides."
+          },
+          "template": "n=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 6
+    }
+  ],
+  "explanation": {
+    "en": "Each bracket is one fraction: $1 + \\frac{1}{k} = \\frac{k+1}{k}$. Adding logs multiplies the numbers inside, so $S = \\log_2\\left(\\frac{2}{1} \\times \\frac{3}{2} \\times \\frac{4}{3} \\times \\dots \\times \\frac{n+1}{n}\\right)$. Each top cancels the next bottom, and only $n + 1$ is left. So $S = \\log_2(n+1) = 6$, which gives $n + 1 = 2^6 = 64$ and $n = 63$."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-061-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-061-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-061-s03.json"
+      }
+    ]
+  },
+  "tags": [
+    "product-rule",
+    "product-cancels",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 300,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

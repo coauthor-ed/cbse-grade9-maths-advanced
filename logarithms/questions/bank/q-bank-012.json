@@ -1,0 +1,93 @@
+{
+  "id": "q-bank-012",
+  "type": "match-categorize@1",
+  "difficulty": "easy",
+  "topicId": "logarithmic-scales-applications",
+  "stem": {
+    "en": "Each pair is on a times-10 scale. Sort each pair by how many times bigger the first amount is than the second."
+  },
+  "categories": [
+    {
+      "id": "x10",
+      "label": {
+        "en": "10 times"
+      }
+    },
+    {
+      "id": "x100",
+      "label": {
+        "en": "100 times"
+      }
+    },
+    {
+      "id": "x1000",
+      "label": {
+        "en": "1000 times"
+      }
+    }
+  ],
+  "chips": [
+    {
+      "id": "chip-1",
+      "text": {
+        "en": "Mag 7 vs mag 5"
+      },
+      "correctCategoryId": "x100"
+    },
+    {
+      "id": "chip-2",
+      "text": {
+        "en": "70 dB vs 60 dB"
+      },
+      "correctCategoryId": "x10"
+    },
+    {
+      "id": "chip-3",
+      "text": {
+        "en": "pH 2 vs pH 5"
+      },
+      "correctCategoryId": "x1000"
+    },
+    {
+      "id": "chip-4",
+      "text": {
+        "en": "pH 4 vs pH 5"
+      },
+      "correctCategoryId": "x10"
+    },
+    {
+      "id": "chip-5",
+      "text": {
+        "en": "40 dB vs 10 dB"
+      },
+      "correctCategoryId": "x1000"
+    },
+    {
+      "id": "chip-6",
+      "text": {
+        "en": "Mag 3 vs mag 1"
+      },
+      "correctCategoryId": "x100"
+    }
+  ],
+  "explanation": {
+    "en": "Count the steps, then multiply by 10 for each step. Quake magnitude: 7 vs 5 and 3 vs 1 are 2 steps, so 100 times the shaking. Decibels: each 10 dB is one step, so 70 vs 60 dB is 10 times and 40 vs 10 dB is 1000 times the intensity. pH: a lower pH has more hydrogen ions, so pH 4 has 10 times and pH 2 has 1000 times as many as pH 5."
+  },
+  "hints": [
+    {
+      "en": "For magnitude and pH, the gap between the numbers is the number of steps. For decibels, each 10 dB is one step."
+    }
+  ],
+  "tags": [
+    "decibel",
+    "richter-scale",
+    "ph-scale",
+    "step-count"
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

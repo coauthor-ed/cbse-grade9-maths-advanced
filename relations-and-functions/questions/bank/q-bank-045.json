@@ -1,0 +1,57 @@
+{
+  "id": "q-bank-045",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graph-transformations",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The point $(3, 9)$ lies on $y = x^2$. After shifting the graph to $y = x^2 + 4$, find its new $y$-coordinate."
+  },
+  "expectedValue": 13,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 5,
+      "feedback": {
+        "en": "Subtracting $4$ moves the graph down to $y = x^2 - 4$. Adding $4$ moves it up: $9 + 4 = 13$."
+      }
+    },
+    {
+      "value": 9,
+      "feedback": {
+        "en": "Every point moves $4$ units up with the graph, so add $4$ to the $y$-coordinate $9$."
+      }
+    },
+    {
+      "value": 4,
+      "feedback": {
+        "en": "$4$ is how far the graph moves up, not the new $y$-coordinate. Add $4$ to $9$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "Adding $4$ outside $x^2$ moves the whole graph vertically."
+    },
+    {
+      "en": "Keep $x = 3$ and add $4$ to the original $y$-coordinate."
+    }
+  ],
+  "explanation": {
+    "en": "The graph of $y = x^2 + 4$ shifts $y = x^2$ up by $4$ units. Every point $(x, y)$ moves to $(x, y + 4)$, so $(3, 9)$ moves to $(3, 13)$."
+  },
+  "tags": [
+    "transformations",
+    "vertical-shift",
+    "quadratic-function"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

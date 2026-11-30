@@ -1,0 +1,40 @@
+{
+  "_comment": "Challenge for blk-l04-s04: 7! = 7 x 6!, so LCM 7! = 5040.",
+  "id": "qc-l04-04",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "challenge"
+  ],
+  "stem": {
+    "en": "What is the LCM of $6!$ and $7!$?"
+  },
+  "expectedValue": 5040,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 720,
+      "mistakeId": "formula-mixup",
+      "feedback": {
+        "en": "That is the HCF."
+      }
+    },
+    {
+      "value": 3628800,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "That is a common multiple, but not the least."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Since $7! = 7 \\times 6!$, the LCM is $7! = 5040$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

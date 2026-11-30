@@ -1,0 +1,94 @@
+{
+  "id": "q-bank-052",
+  "type": "mcq-single@2",
+  "difficulty": "olympiad",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graph-transformations",
+  "practice": "test",
+  "estimatedTimeSec": 120,
+  "stem": {
+    "en": "What are the domain and range of the real-valued function $f(x) = \\sqrt{4 - |x - 1|}$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Domain $[-4, 4]$, range $[0, 2]$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$[-4, 4]$ is the domain for $\\sqrt{4 - |x|}$. The shift $x - 1$ moves the interval $1$ unit right to $[-3, 5]$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Domain $[-3, 5]$, range $[0, 4]$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$[0, 4]$ is the range of $4 - |x - 1|$ before taking the square root. Taking $\\sqrt{\\phantom{x}}$ gives $[0, 2]$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Domain $[-3, 5]$, range $[0, 2]$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. $4 - |x - 1| \\ge 0$ gives $-3 \\le x \\le 5$, and $0 \\le 4 - |x - 1| \\le 4$ gives outputs in $[0, 2]$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Domain $[-5, 3]$, range $[0, 2]$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This shifts the interval left instead of right: $-4 \\le x - 1 \\le 4$ adds $1$ to give $-3 \\le x \\le 5$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "First require the expression under the square root to satisfy $4 - |x - 1| \\ge 0$."
+    },
+    {
+      "en": "Once you know the extreme values of $4 - |x - 1|$ on the domain, take their square roots for the range."
+    }
+  ],
+  "explanation": {
+    "en": "For a real output, $4 - |x - 1| \\ge 0$, so $|x - 1| \\le 4$ and $x \\in [-3, 5]$. On this domain, $4 - |x - 1|$ runs from $0$ to $4$, so $\\sqrt{4 - |x - 1|}$ has range $[0, 2]$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-052-03.json"
+      }
+    ]
+  },
+  "tags": [
+    "transformations",
+    "domain",
+    "range",
+    "modulus-function",
+    "square-root-function"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "q-bank-013",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "topicId": "quadrants-and-reflections",
+  "chapterId": "iemh1-ch1",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "On a school-ground map, a flag $F(9, 2)$ stands in quadrant I. A mirror wall along the y-axis shows its image $F'$. A second mirror wall along the x-axis then shows the image of $F'$ as $F''$. Fill each slot with the coordinate of $F'$ and $F''$."
+  },
+  "marks": 4,
+  "mode": "practice",
+  "topic": "coordinate",
+  "vars": [],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "slots",
+      "label": {
+        "en": "Coordinates of $F'(x, y)$ and $F''(x, y)$"
+      },
+      "slots": [
+        {
+          "id": "P1x",
+          "label": "F':\\ x",
+          "answer": "-9",
+          "check": "equivalent"
+        },
+        {
+          "id": "P1y",
+          "label": "F':\\ y",
+          "answer": "2",
+          "check": "equivalent"
+        },
+        {
+          "id": "P2x",
+          "label": "F'':\\ x",
+          "answer": "-9",
+          "check": "equivalent"
+        },
+        {
+          "id": "P2y",
+          "label": "F'':\\ y",
+          "answer": "-2",
+          "check": "equivalent"
+        }
+      ],
+      "mistakes": [
+        {
+          "slot": "P1x",
+          "value": "9",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "The y-axis mirror changes only x. The x-coordinate $9$ becomes $-9$, so $F'$ is $(-9, 2)$."
+          }
+        },
+        {
+          "slot": "P1y",
+          "value": "-2",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Reflecting across the y-axis keeps y fixed: it stays $2$."
+          }
+        },
+        {
+          "slot": "P2x",
+          "value": "9",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Reflecting $F'(-9, 2)$ across the x-axis keeps x fixed: it stays $-9$."
+          }
+        },
+        {
+          "slot": "P2y",
+          "value": "2",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Reflecting $F'(-9, 2)$ across the x-axis flips y: $2$ becomes $-2$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "slot": "P1x",
+          "strategy": {
+            "en": "Across the y-axis, y stays fixed and only x changes sign."
+          }
+        },
+        {
+          "slot": "P1y",
+          "strategy": {
+            "en": "Which coordinate does the y-axis mirror leave unchanged?"
+          }
+        },
+        {
+          "slot": "P2x",
+          "strategy": {
+            "en": "Now reflect $F'$ across the x-axis: keep x fixed and change the sign of y."
+          }
+        },
+        {
+          "slot": "P2y",
+          "strategy": {
+            "en": "Use the y-coordinate of $F'$ and flip its sign."
+          }
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "Reflecting $F(9, 2)$ across the y-axis flips x to give $F'(-9, 2)$ in quadrant II. Reflecting $F'(-9, 2)$ across the x-axis flips y to give $F''(-9, -2)$ in quadrant III."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "reflection",
+    "two-reflections"
+  ],
+  "practice": "weekly",
+  "estimatedTimeSec": 90,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T10:24:37.166Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

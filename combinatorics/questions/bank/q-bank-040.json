@@ -1,0 +1,66 @@
+{
+  "_comment": "Sequence order, one valid order: block (5 units) -> 5! = 120 -> x 2! = 240 together -> 720 - 240 = 480. Each step uses the one before; the total 6! sits in the last step so no two steps can swap.",
+  "id": "q-bank-040",
+  "type": "sequence-order@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 90,
+  "tags": [
+    "permutation",
+    "complement-method"
+  ],
+  "stem": {
+    "en": "Order the four steps to count arrangements of 6 distinct books in a row when 2 specific books must not sit together. Each step uses the result of the step before it."
+  },
+  "items": [
+    {
+      "id": "s3",
+      "text": {
+        "en": "Multiply by $2! = 2$ for the $2$ books swapping inside the block, giving $120 \\times 2 = 240$ together-ways."
+      }
+    },
+    {
+      "id": "s1",
+      "text": {
+        "en": "Tie the $2$ specific books into $1$ block, so there are $5$ units: the block and the $4$ other books."
+      }
+    },
+    {
+      "id": "s4",
+      "text": {
+        "en": "All $6$ books with no restriction can be arranged in $6! = 720$ ways. Subtract the together-ways: $720 - 240 = 480$."
+      }
+    },
+    {
+      "id": "s2",
+      "text": {
+        "en": "Arrange the $5$ units in a row in $5! = 120$ ways."
+      }
+    }
+  ],
+  "correctOrder": [
+    "s1",
+    "s2",
+    "s3",
+    "s4"
+  ],
+  "hints": [
+    {
+      "en": "Count the unwanted case first: the two books together. Start by tying them into one block."
+    },
+    {
+      "en": "Arrange the 5 units before multiplying by the $2!$ swaps inside the block. Subtract from $6!$ at the end."
+    }
+  ],
+  "explanation": {
+    "en": "First tie the $2$ books into $1$ block, leaving $5$ units. Arrange them in $5! = 120$ ways, then multiply by $2! = 2$ internal swaps to get $240$ together-ways. Finally subtract from all $6! = 720$ arrangements: $720 - 240 = 480$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

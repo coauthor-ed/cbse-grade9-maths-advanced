@@ -1,0 +1,75 @@
+{
+  "_comment": "Solve (x!)^2 - 7x! + 6 = 0 for x >= 0 -> x! = 1 or 6 -> x = 0, 1, 3. Key at a.",
+  "id": "q-bank-029",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "factorial-equations-and-identities",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 75,
+  "tags": [
+    "factorial",
+    "undo-factorial",
+    "zero-factorial"
+  ],
+  "stem": {
+    "en": "Find all whole numbers $x \\ge 0$ satisfying $(x!)^2 - 7\\,x! + 6 = 0$."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$0, 1, 3$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$1, 3$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "You missed $x = 0$: remember that $0! = 1$ also solves $x! = 1$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$1, 6$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$1$ and $6$ are the values of $x!$, not $x$. Solve $x! = 1$ and $x! = 6$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$0, 1, 6$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$6$ is the value of $x!$, not $x$. Since $3! = 6$, the third value is $x = 3$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [
+    {
+      "en": "Factorise $(x!)^2 - 7\\,x! + 6 = 0$ as $(x! - 1)(x! - 6) = 0$."
+    },
+    {
+      "en": "Remember that both $0! = 1$ and $1! = 1$."
+    }
+  ],
+  "explanation": {
+    "en": "Factorising gives $(x! - 1)(x! - 6) = 0$, so $x! = 1$ or $x! = 6$. Since $0! = 1$, $1! = 1$, and $3! = 6$, the solutions are $0, 1,$ and $3$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

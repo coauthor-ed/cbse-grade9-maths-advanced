@@ -1,0 +1,74 @@
+{
+  "id": "q-l03-s11",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "R is a relation from A to B. What must be true for R to be a function?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Every element of B must be the image of some element of A"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Some elements of B may get no arrow. B is the codomain; it need not all be used."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Every element of A must have exactly one image in B"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Each element of A needs one image: never none, never two."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No two elements of A may have the same image"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Two elements of A may share an image. The squaring function does this: −2 and 2 both go to 4."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A and B must have the same number of elements"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The sizes of A and B do not decide it. The arrows leaving A do."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "A function is a relation in which every element of A has an image and that image is exactly one. Nothing is demanded of the elements of B: some may get no arrow, and several elements of A may share one image."
+  },
+  "hints": [
+    {
+      "en": "The condition is about the elements of A only: what each one must have."
+    },
+    {
+      "en": "Count the arrows leaving one element of A. How many may there be?"
+    }
+  ],
+  "tags": [
+    "functions",
+    "definition"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-21T18:16:56.424Z",
+    "reviewedBy": "review-bar"
+  },
+  "practice": "daily"
+}

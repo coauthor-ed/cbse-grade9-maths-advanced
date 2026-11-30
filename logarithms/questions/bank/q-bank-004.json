@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-004",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "topicId": "powers-of-ten-and-scale",
+  "bloomLevel": "understand",
+  "stem": {
+    "en": "Decide whether each statement about base-10 logarithms is true or false."
+  },
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "$\\log_{10}(10{,}000) = 4$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "$\\log_{10} 500$ lies between 2 and 3."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "$\\log_{10}(0.01)$ is negative because $0.01$ is a negative number."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "$\\log_{10} 1 = 1$."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "Statement 1 is true: $10^4 = 10{,}000$. Statement 2 is true: 500 is more than $100 = 10^2$ and less than $1000 = 10^3$, so it sits between steps 2 and 3. Statement 3 is false: $0.01$ is a positive number. Its log is $-2$ because $0.01 = 10^{-2}$ is less than 1. Statement 4 is false: $10^0 = 1$, so 1 sits at step 0 and $\\log_{10} 1 = 0$."
+  },
+  "hints": [
+    {
+      "en": "Write each number as a power of 10, or find the two powers of 10 it sits between."
+    },
+    {
+      "en": "Check whether $0.01$ is greater than zero, and recall which step 1 sits at."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-10",
+    "negative-powers",
+    "between-steps"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

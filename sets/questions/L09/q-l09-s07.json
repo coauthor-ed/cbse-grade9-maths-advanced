@@ -1,0 +1,71 @@
+{
+  "id": "q-l09-s07",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "A = {2, 4} and B = {2, 4, 6}. Which statement is correct?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "A = B, because every member of A is also a member of B."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That makes A a subset of B. For equality, every member of B would also have to be in A, and 6 is not."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "A is not a subset of B, because 6 is a member of B and not of A."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The test only asks about the members of A. 2 and 4 are both in B, so A is a subset of B."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "A ⊆ B, and the power set of B has 4 members in it."
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "The first half is right, but B has three members, so its power set holds 2³ = 8 subsets, not 4."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "A ⊆ B, and the power set of A has 4 members in it."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: A has two members, so its power set holds 2² = 4 subsets: ∅, {2}, {4} and {2, 4}."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "explanation": {
+    "en": "Every member of A is in B, so A ⊆ B but A ≠ B, and the power set of A holds 2² = 4 subsets because A has two members."
+  },
+  "hints": [
+    {
+      "en": "For the power set, list every subset you can build from A, including the empty one."
+    }
+  ],
+  "tags": [
+    "sets",
+    "subset",
+    "power-set"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

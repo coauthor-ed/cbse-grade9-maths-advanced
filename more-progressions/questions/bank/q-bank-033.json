@@ -1,0 +1,46 @@
+{
+  "id": "q-bank-033",
+  "type": "assertion-reason@1",
+  "difficulty": "medium",
+  "topicId": "differences-find-terms",
+  "chapterId": "kemh1-ch8",
+  "bloomLevel": "analyze",
+  "assertion": {
+    "en": "$3, 7, 13, 21, 31$ is not a GP."
+  },
+  "reason": {
+    "en": "The difference method finds the nth term of a list whose second differences are constant."
+  },
+  "correctOptionId": "b",
+  "optionFeedback": {
+    "a": {
+      "en": "Both statements are true here, but constant second differences say nothing about equal ratios - so the Reason does not explain the Assertion."
+    },
+    "c": {
+      "en": "The Reason is true: $3, 7, 13, 21, 31$ has second differences $2, 2, 2$, all constant."
+    },
+    "d": {
+      "en": "The Assertion is true: the ratios $\\frac{7}{3}, \\frac{13}{7}, \\frac{21}{13}$ are all different, so this list is not a GP."
+    }
+  },
+  "explanation": {
+    "en": "The Assertion is true: a GP needs a constant ratio, but $\\frac{7}{3}$, $\\frac{13}{7}$ and $\\frac{21}{13}$ are all different. The Reason is also a true fact from this chapter - this very list has constant second differences $2, 2, 2$, which is why the difference method handles it. But equal ratios, not constant second differences, are what make a GP, so the Reason does not explain the Assertion. Both are true; the Reason is not the explanation."
+  },
+  "hints": [
+    {
+      "en": "First ask what makes a list a GP. Then check whether the Reason talks about ratios at all."
+    }
+  ],
+  "tags": [
+    "geometric-progression",
+    "method-of-differences",
+    "assertion-reason"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_comment": "Step 3 of q-bank-042 worked solution: multiply by 3! internal orders of the 3 boys to get 432.",
+  "id": "exp-q-bank-042-s03",
+  "type": "content-block@1",
+  "markdownRef": "explanations/bank/exp-q-bank-042-s03.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

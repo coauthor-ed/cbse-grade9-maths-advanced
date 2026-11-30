@@ -1,0 +1,40 @@
+{
+  "_comment": "Challenge for blk-l04-s01 (compressed slide): n(n-1) = 56 = 8 x 7.",
+  "id": "qc-l04-01",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "tags": [
+    "factorial",
+    "challenge"
+  ],
+  "stem": {
+    "en": "Find $n$ if $\\frac{n!}{(n-2)!} = 56$."
+  },
+  "expectedValue": 8,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 7,
+      "mistakeId": "arithmetic-slip",
+      "feedback": {
+        "en": "7 x 6 = 42. Try the next pair."
+      }
+    },
+    {
+      "value": 28,
+      "mistakeId": "factorial-split",
+      "feedback": {
+        "en": "56 is n(n - 1), not 2n."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Here $n(n-1) = 56 = 8 \\times 7$, so $n = 8$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-27T11:59:51.785Z"
+  }
+}

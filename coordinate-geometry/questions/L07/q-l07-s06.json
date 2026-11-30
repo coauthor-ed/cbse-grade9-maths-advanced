@@ -1,0 +1,54 @@
+{
+  "id": "q-l07-s06",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "A line passes through $(2, 2)$. It cuts the x-axis at $(a, 0)$ and the y-axis at $(0, b)$, and $a+b=9$. What is $ab$?"
+  },
+  "expectedValue": 18,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 9,
+      "feedback": {
+        "en": "9 is $a+b$, the sum. The question asks for the product $ab$."
+      }
+    },
+    {
+      "value": 4.5,
+      "feedback": {
+        "en": "$2b+2a=ab$ gives $ab=2(a+b)$, not $\\frac{a+b}{2}$. So $ab=2\\times9=18$."
+      }
+    },
+    {
+      "value": 20.25,
+      "feedback": {
+        "en": "This takes $a=b=4.5$, but then $(2, 2)$ is not on the line: $\\frac{2}{4.5}+\\frac{2}{4.5}$ is not 1. Use the point first."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$(2, 2)$ is on $\\frac{x}{a}+\\frac{y}{b}=1$, so $\\frac{2}{a}+\\frac{2}{b}=1$. Multiply by $ab$: $2b+2a=ab$, so $ab=2(a+b)=2\\times9=18$. (The intercepts are 3 and 6.)"
+  },
+  "hints": [
+    {
+      "en": "Put the point into the intercept form: $\\frac{2}{a}+\\frac{2}{b}=1$."
+    },
+    {
+      "en": "Multiply every term by $ab$. Then use $a+b=9$."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "intercept-form",
+    "intercepts"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

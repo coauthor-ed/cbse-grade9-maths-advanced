@@ -1,0 +1,74 @@
+{
+  "_comment": "Fixed zone vs block glue: 3 yellow flags in first 3 poles and 4 blue flags in last 4 poles = 3! x 4!.",
+  "id": "q-bank-037",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-arrangements",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "tags": [
+    "permutation",
+    "restricted-place"
+  ],
+  "stem": {
+    "en": "Four distinct blue flags and 3 distinct yellow flags line 7 poles. The yellow flags take the first 3 poles. How many ways?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$5! \\times 3!$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That lets the yellow block move anywhere in the row instead of staying on the first $3$ poles."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$3! \\times 4!$"
+      },
+      "isCorrect": true
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$7!$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That arranges all $7$ flags freely and ignores the fixed positions for the yellow flags."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$4!$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "That arranges only the $4$ blue flags and forgets the $3!$ orders of the yellow flags."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "hints": [
+    {
+      "en": "Do the yellow flags move to later poles, or are their 3 poles fixed?"
+    },
+    {
+      "en": "Arrange the 3 yellow flags in the first 3 poles and the 4 blue flags in the last 4 poles."
+    }
+  ],
+  "explanation": {
+    "en": "The $3$ yellow flags can be arranged on the first $3$ poles in $3!$ ways, and the $4$ blue flags on the remaining $4$ poles in $4!$ ways. By multiplication, there are $3! \\times 4!$ arrangements."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

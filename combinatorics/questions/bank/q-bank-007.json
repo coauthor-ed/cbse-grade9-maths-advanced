@@ -1,0 +1,204 @@
+{
+  "_comment": "Combined AND and OR procedure: thali (4 x 3 x 2 = 24) + snack (5 + 4 = 9) = 33. N stays on the right until the last line so intermediate lines do not trigger goal early.",
+  "id": "q-bank-007",
+  "type": "math-workspace@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fpc-and-or-rules",
+  "estimatedTimeSec": 90,
+  "tags": [
+    "multiplication-rule",
+    "addition-rule",
+    "steps-and-cases"
+  ],
+  "stem": {
+    "en": "At a tiffin stall, pick one lunch: a thali (4 sabzis, 3 rotis, 2 raitas) or one snack (5 chaats or 4 sandwiches). Find total choices $N$."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "N"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "_comment": "step-chain with moves and mistakes covering add-for-multiply and multiply-for-add.",
+      "shape": "step-chain",
+      "label": {
+        "en": "Count the thalis, then the snacks, then add"
+      },
+      "start": "4\\times 3\\times 2+(5+4)=N",
+      "goal": {
+        "latex": "N=33"
+      },
+      "maxSteps": 5,
+      "modelSolution": [
+        "24+(5+4)=N",
+        "24+9=N",
+        "N=33"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Multiply the thali choices"
+            },
+            "result": "24+(5+4)=N",
+            "correct": true,
+            "why": {
+              "en": "A thali uses 1 sabzi, 1 roti and 1 raita, giving $4 \\times 3 \\times 2 = 24$ thalis."
+            }
+          },
+          {
+            "label": {
+              "en": "Add the thali choices"
+            },
+            "result": "9+(5+4)=N",
+            "correct": false,
+            "why": {
+              "en": "A thali needs all three parts together, so multiply instead of adding."
+            }
+          },
+          {
+            "label": {
+              "en": "Reorder the thali factors"
+            },
+            "result": "3\\times 4\\times 2+(5+4)=N",
+            "correct": false,
+            "why": {
+              "en": "That is true, but it does not simplify the thali count yet."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Add the snack choices"
+            },
+            "result": "24+9=N",
+            "correct": true,
+            "why": {
+              "en": "You pick either 1 chaat or 1 sandwich, giving $5 + 4 = 9$ snacks."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply the snack choices"
+            },
+            "result": "24+20=N",
+            "correct": false,
+            "why": {
+              "en": "A single snack is a chaat or a sandwich, never both, so add."
+            }
+          },
+          {
+            "label": {
+              "en": "Move the snack bracket first"
+            },
+            "result": "(5+4)+24=N",
+            "correct": false,
+            "why": {
+              "en": "That is true, but the snack choices are still not combined."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Add the two cases"
+            },
+            "result": "N=33",
+            "correct": true,
+            "why": {
+              "en": "A lunch is either a thali or a snack, so add $24 + 9 = 33$."
+            }
+          },
+          {
+            "label": {
+              "en": "Multiply the two cases"
+            },
+            "result": "N=216",
+            "correct": false,
+            "why": {
+              "en": "You pick one lunch option, not a thali and a snack together, so add."
+            }
+          },
+          {
+            "label": {
+              "en": "Swap 24 and 9"
+            },
+            "result": "9+24=N",
+            "correct": false,
+            "why": {
+              "en": "That is true, but it still does not state the total $N$."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "9+(5+4)=N",
+          "mistakeId": "add-for-multiply",
+          "why": {
+            "en": "You added the thali options. One thali includes a sabzi, a roti and a raita, so multiply."
+          }
+        },
+        {
+          "latex": "24+20=N",
+          "mistakeId": "multiply-for-add",
+          "why": {
+            "en": "You multiplied the snack options. You choose one chaat or one sandwich, not both."
+          }
+        },
+        {
+          "latex": "N=81",
+          "mistakeId": "multiply-for-add",
+          "why": {
+            "en": "You added inside the thali case ($4+3+2=9$) and multiplied by the 9 snacks. Multiply inside a case and add across cases."
+          }
+        },
+        {
+          "latex": "N=216",
+          "mistakeId": "multiply-for-add",
+          "why": {
+            "en": "You multiplied the thali count by the snack count. Those two cases are disjoint, so add them."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "First count the thalis: all three dishes go into one thali."
+          },
+          "template": "\\placeholder{}+(5+4)=N"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Next count the single snacks: a chaat or a sandwich."
+          },
+          "template": "24+\\placeholder{}=N"
+        },
+        {
+          "step": 2,
+          "strategy": {
+            "en": "Combine the two disjoint lunch cases to find $N$."
+          },
+          "template": "N=\\placeholder{}"
+        }
+      ]
+    }
+  ],
+  "explanation": {
+    "en": "There are $4 \\times 3 \\times 2 = 24$ thalis and $5 + 4 = 9$ snacks. Because you pick one or the other, total choices are $24 + 9 = 33$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:37:45.659Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "q-l06-n02",
+  "type": "numeric-value@1",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Use $\\log 2\\approx0.3$ to find $\\log 8$. (Log alone means base 10.)"
+  },
+  "expectedValue": 0.9,
+  "tolerance": 0.005,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 0.027,
+      "feedback": {
+        "en": "That is $(\\log 2)^3$. The power rule gives $\\log 2^3=3\\log 2$: the 3 multiplies the log."
+      },
+      "tol": 0.001
+    },
+    {
+      "value": 2.4,
+      "feedback": {
+        "en": "That multiplies the number 8 by 0.3. Write $8=2^3$, then $\\log 8=3\\log 2$."
+      }
+    },
+    {
+      "value": 0.6,
+      "feedback": {
+        "en": "$8=2\\times2\\times2$, three 2s, so three lots of 0.3."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$8=2^3$, so the power rule gives $\\log 8=3\\log 2\\approx3\\times0.3=0.9$. (More exactly, $\\log 8=0.903$.)"
+  },
+  "hints": [
+    {
+      "en": "Write 8 as a power of 2, then let the exponent come down."
+    }
+  ],
+  "tags": [
+    "power-rule",
+    "common-logarithm"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_comment": "Worked solution block for the hard question q-l03-s05b; reached only through that question's explanationSlide, never part of the lesson flow.",
+  "id": "exp-q-l03-s05b",
+  "type": "content-block@1",
+  "markdownRef": "explanations/L03/exp-q-l03-s05b.md",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-30",
+    "reviewedBy": "owner (auto-approve)"
+  }
+}

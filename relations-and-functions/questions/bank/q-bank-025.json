@@ -1,0 +1,164 @@
+{
+  "id": "q-bank-025",
+  "type": "math-workspace@1",
+  "_comment": "Step-chain linear solve for the pre-image of -15 under f(x) = 4x + 9.",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "functions-and-rules",
+  "practice": "weekly",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Let $f(x) = 4x + 9$. Find the pre-image of $-15$ by solving $4x + 9 = -15$ step by step."
+  },
+  "marks": 2,
+  "mode": "practice",
+  "topic": "algebra",
+  "vars": [
+    "x"
+  ],
+  "parts": [
+    {
+      "id": "p1",
+      "shape": "step-chain",
+      "_comment": "Two-step linear solve with transpose-sign, missing-division, and sign-on-division mistakes tagged.",
+      "label": {
+        "en": "Solve $4x + 9 = -15$"
+      },
+      "start": "4x+9=-15",
+      "goal": {
+        "latex": "x=-6"
+      },
+      "modelSolution": [
+        "4x=-24",
+        "x=-6"
+      ],
+      "moves": [
+        [
+          {
+            "label": {
+              "en": "Subtract $9$ from both sides"
+            },
+            "result": "4x=-24",
+            "correct": true,
+            "why": {
+              "en": "Subtracting $9$ gives $-15 - 9 = -24$."
+            }
+          },
+          {
+            "label": {
+              "en": "Add $9$ to $-15$"
+            },
+            "result": "4x=-6",
+            "correct": false,
+            "why": {
+              "en": "Moving $+9$ across $=$ changes its sign to $-9$."
+            }
+          },
+          {
+            "label": {
+              "en": "Divide both sides by $4$ first"
+            },
+            "result": "x+\\frac{9}{4}=-\\frac{15}{4}",
+            "correct": false,
+            "why": {
+              "en": "This is true, but subtracting $9$ first avoids fractions."
+            }
+          }
+        ],
+        [
+          {
+            "label": {
+              "en": "Divide both sides by $4$"
+            },
+            "result": "x=-6",
+            "correct": true,
+            "why": {
+              "en": "Dividing $-24$ by $4$ gives $x = -6$."
+            }
+          },
+          {
+            "label": {
+              "en": "Drop the minus sign"
+            },
+            "result": "x=6",
+            "correct": false,
+            "why": {
+              "en": "Check $f(6) = 4(6) + 9 = 33$, not $-15$. Keep the minus sign."
+            }
+          },
+          {
+            "label": {
+              "en": "Add $4$ to both sides"
+            },
+            "result": "4x+4=-20",
+            "correct": false,
+            "why": {
+              "en": "This is true, but adding $4$ does not isolate $x$; divide by $4$ instead."
+            }
+          }
+        ]
+      ],
+      "mistakes": [
+        {
+          "latex": "4x=-6",
+          "mistakeId": "sign-on-transpose",
+          "why": {
+            "en": "Moving $+9$ to the other side makes it $-9$: $-15 - 9 = -24$."
+          }
+        },
+        {
+          "latex": "x=-24",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Here $4x = -24$, so divide both sides by $4$ to find $x$."
+          }
+        },
+        {
+          "latex": "x=6",
+          "mistakeId": "arithmetic-slip",
+          "why": {
+            "en": "Dividing a negative number by a positive number gives a negative result: $-24 \\div 4 = -6$."
+          }
+        }
+      ],
+      "hints": [
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Subtract $9$ from both sides to isolate $4x$."
+          }
+        },
+        {
+          "step": 0,
+          "strategy": {
+            "en": "Write what $4x$ equals after subtracting $9$."
+          },
+          "template": "4x=\\placeholder{}"
+        },
+        {
+          "step": 1,
+          "strategy": {
+            "en": "Now divide both sides by $4$."
+          },
+          "template": "x=\\placeholder{}"
+        }
+      ],
+      "maxSteps": 5
+    }
+  ],
+  "explanation": {
+    "en": "Subtract $9$ from both sides of $4x + 9 = -15$ to get $4x = -24$, then divide by $4$ to find $x = -6$. Check: $f(-6) = 4(-6) + 9 = -15$."
+  },
+  "tags": [
+    "functions",
+    "pre-image",
+    "linear-equation"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

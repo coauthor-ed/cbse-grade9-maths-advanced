@@ -1,0 +1,15 @@
+{
+  "id": "blk-l08-s07",
+  "type": "mini-game@1",
+  "src": "simulations/L08/SquadBuilderGameScene.js",
+  "objective": {
+    "en": "Field every squad a three-player list can make, then clear a four-player list the same way."
+  },
+  "xp": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}

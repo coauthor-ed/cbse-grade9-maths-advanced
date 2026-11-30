@@ -1,0 +1,75 @@
+{
+  "id": "q-bank-059",
+  "type": "numeric-value@1",
+  "difficulty": "olympiad",
+  "topicId": "logarithmic-scales-applications",
+  "bloomLevel": "analyze",
+  "stem": {
+    "en": "A wedding hall has some ceiling fans running, all the same kind. The sound level is $50$ dB. Every fan makes the same sound, so $k$ fans together are $k$ times as intense as one fan. Then $90$ more fans are switched on, and the level rises to $60$ dB. How many fans were running at first?"
+  },
+  "expectedValue": 10,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 9,
+      "feedback": {
+        "en": "You made the $90$ new fans alone $10$ times as intense as the first fans. But the first fans keep running. All the fans together are $10$ times the first fans: $n + 90 = 10n$."
+      }
+    },
+    {
+      "value": 90,
+      "feedback": {
+        "en": "You took $10$ dB more to mean twice as intense. One step of $10$ dB is $10$ times as intense, so $n + 90 = 10n$, not $2n$."
+      }
+    },
+    {
+      "value": 450,
+      "feedback": {
+        "en": "You divided the levels, $60 \\div 50 = 1.2$. The dB levels are step numbers, so compare them by subtracting: $60 - 50 = 10$ dB, which is $10$ times as intense."
+      }
+    },
+    {
+      "value": 100,
+      "feedback": {
+        "en": "That is the number of fans running at the end. The question asks for the fans at first, before the $90$ were switched on."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "Let $n$ fans run at first. The level goes from $50$ dB to $60$ dB, which is $10$ dB, one step, so the sound is $10$ times as intense. The sound of $n + 90$ fans is $10$ times the sound of $n$ fans, so $n + 90 = 10n$. Then $9n = 90$ and $n = 10$. Check: $10$ fans become $100$ fans, which is $10$ times as many."
+  },
+  "explanationSlide": {
+    "presentation": "inline",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059-s01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059-s02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-059-s03.json"
+      }
+    ]
+  },
+  "hints": [
+    {
+      "en": "How many times as intense is a sound that is $10$ dB louder?"
+    },
+    {
+      "en": "Call the first number of fans $n$. Compare the sound of $n + 90$ fans with the sound of $n$ fans."
+    }
+  ],
+  "tags": [
+    "decibel",
+    "adding-sources",
+    "olympiad"
+  ],
+  "estimatedTimeSec": 180,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-19",
+    "reviewedBy": "owner"
+  }
+}

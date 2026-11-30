@@ -1,0 +1,46 @@
+{
+  "id": "q-l06-s06b",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "stem": {
+    "en": "Write $3-\\frac12\\log_3 9$ as a single log, then give its value."
+  },
+  "expectedValue": 2,
+  "tolerance": 0,
+  "answerForm": "decimal",
+  "wrongValues": [
+    {
+      "value": 1,
+      "feedback": {
+        "en": "The $\\frac12$ in front was dropped. It halves the log: $\\frac12\\log_3 9=\\log_3 9^{\\frac12}=\\log_3 3=1$, so $3-1=2$."
+      }
+    },
+    {
+      "value": 9,
+      "feedback": {
+        "en": "9 is the number inside the single log $\\log_3 9$. Its value is the step of 9 on the times-3 ruler: 2."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "$\\frac12\\log_3 9=\\log_3 9^{\\frac12}=\\log_3 3$, and $3=\\log_3 27$. So $3-\\frac12\\log_3 9=\\log_3 27-\\log_3 3=\\log_3 9$, and its value is 2, because $3^2=9$."
+  },
+  "hints": [
+    {
+      "en": "$\\frac12\\log_3 9=\\log_3 3$, and the plain 3 is $\\log_3 27$."
+    }
+  ],
+  "tags": [
+    "single-log",
+    "power-rule",
+    "plain-number-as-log"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  }
+}

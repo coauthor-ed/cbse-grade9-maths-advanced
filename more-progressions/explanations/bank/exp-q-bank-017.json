@@ -1,0 +1,12 @@
+{
+  "id": "exp-q-bank-017",
+  "type": "content-block@1",
+  "markdown": {
+    "en": "**Step 1 - write the squares.** The GP is $3, \\frac{3}{2}, \\frac{3}{4}, \\ldots$. Squaring every term gives $9, \\frac{9}{4}, \\frac{9}{16}, \\ldots$ - and this new list is itself a GP, because each term is a fixed multiple of the one before.\n\n**Step 2 - its first term and ratio.** First term $9$. Ratio $= \\frac{9/4}{9} = \\frac{1}{4}$: squaring squares the ratio too, $r^2 = \\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$.\n\n**Step 3 - the endless sum.** Since $\\frac{1}{4}$ lies between $-1$ and $1$, $S = \\frac{a}{1 - r} = \\frac{9}{1 - \\frac{1}{4}} = \\frac{9}{\\frac{3}{4}} = 12$.\n\n**Check.** $9 + 2.25 + 0.5625 + \\ldots$ closes in on $12$ - what is still missing after each term shrinks by a factor of $4$."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "reviewedAt": "2026-11-23T13:07:13.995Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

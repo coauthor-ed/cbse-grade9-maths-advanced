@@ -1,0 +1,117 @@
+{
+  "id": "q-bank-048",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graph-transformations",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "stem": {
+    "en": "The graph shows a U-shaped curve shifted from $y = x^2$, with lowest point $(4, 0)$. Which equation matches this graph?"
+  },
+  "graph": {
+    "functions": [
+      {
+        "expression": "(x - 4)^2",
+        "label": "g"
+      }
+    ],
+    "points": [
+      {
+        "x": 2,
+        "y": 4,
+        "label": "(2, 4)"
+      },
+      {
+        "x": 4,
+        "y": 0,
+        "label": "(4, 0)"
+      },
+      {
+        "x": 6,
+        "y": 4,
+        "label": "(6, 4)"
+      }
+    ],
+    "xLabel": "x",
+    "yLabel": "y",
+    "xDomain": [
+      0,
+      8
+    ],
+    "yDomain": [
+      -2,
+      8
+    ],
+    "xStep": 1,
+    "yStep": 1,
+    "a11yCaption": "An upward U-shaped curve with lowest point at (4, 0), passing through (2, 4) and (6, 4)."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$y = (x + 4)^2$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "At $x = 4$, $(4 + 4)^2 = 64$, not $0$. Adding $4$ inside shifts $y = x^2$ left by $4$ units."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$y = x^2 + 4$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This shifts $y = x^2$ up $4$ units to lowest point $(0, 4)$, not right to $(4, 0)$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$y = (x - 4)^2$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. Replacing $x$ by $x - 4$ shifts $y = x^2$ right by $4$ units to $(4, 0)$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$y = x^2 - 4$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "This shifts $y = x^2$ down $4$ units to lowest point $(0, -4)$, not right to $(4, 0)$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "Compare the lowest point $(4, 0)$ with $(0, 0)$ on $y = x^2$ to see the shift direction."
+    },
+    {
+      "en": "Check which equation gives $y = 0$ at $x = 4$ and $y = 4$ at $x = 2$."
+    }
+  ],
+  "explanation": {
+    "en": "Shifting $y = x^2$ right by $4$ units gives $y = (x - 4)^2$. At $x = 4$, $y = (4 - 4)^2 = 0$, and at $x = 2$ or $6$, $y = 4$."
+  },
+  "tags": [
+    "transformations",
+    "horizontal-shift",
+    "quadratic-function",
+    "graphs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

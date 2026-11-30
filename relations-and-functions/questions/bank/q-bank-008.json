@@ -1,0 +1,92 @@
+{
+  "id": "q-bank-008",
+  "type": "mcq-single@2",
+  "difficulty": "hard",
+  "bloomLevel": "analyze",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "ordered-pairs-cartesian-product",
+  "practice": "weekly",
+  "estimatedTimeSec": 90,
+  "stem": {
+    "en": "Let $P = \\{2, 5, 9\\}$ and $Q = \\{4, 5, 9\\}$. Find $(P \\times Q) \\cap (Q \\times P)$."
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\{(5, 5), (9, 9)\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$(5, 9)$ and $(9, 5)$ also belong to both $P \\times Q$ and $Q \\times P$ because $5$ and $9$ are in both sets."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\{(5, 9), (9, 5)\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Pairs with equal elements, $(5, 5)$ and $(9, 9)$, belong to both $P \\times Q$ and $Q \\times P$ too."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\{(5, 5), (5, 9), (9, 5), (9, 9)\\}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. An ordered pair is in both products exactly when both coordinates belong to $P \\cap Q = \\{5, 9\\}$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$\\{(4, 5), (5, 4), (5, 5), (9, 9)\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$4$ is not in $P$, so $(4, 5)$ cannot be in $P \\times Q$ and $(5, 4)$ cannot be in $Q \\times P$."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "An ordered pair $(a, b)$ lies in $(P \\times Q) \\cap (Q \\times P)$ only if $a$ and $b$ both belong to $P$ and to $Q$."
+    },
+    {
+      "en": "Find $P \\cap Q$ first, then form $(P \\cap Q) \\times (P \\cap Q)$."
+    }
+  ],
+  "explanation": {
+    "en": "For $(a, b)$ to lie in both $P \\times Q$ and $Q \\times P$, both $a$ and $b$ must belong to $P \\cap Q = \\{5, 9\\}$. Forming $\\{5, 9\\} \\times \\{5, 9\\}$ gives $\\{(5, 5), (5, 9), (9, 5), (9, 9)\\}$."
+  },
+  "explanationSlide": {
+    "presentation": "slide",
+    "blocks": [
+      {
+        "blockRef": "explanations/bank/exp-q-bank-008-01.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-008-02.json"
+      },
+      {
+        "blockRef": "explanations/bank/exp-q-bank-008-03.json"
+      }
+    ]
+  },
+  "tags": [
+    "cartesian-product",
+    "intersection",
+    "ordered-pairs"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

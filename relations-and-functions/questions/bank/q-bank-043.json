@@ -1,0 +1,114 @@
+{
+  "id": "q-bank-043",
+  "type": "semantic-descriptive@1",
+  "difficulty": "medium",
+  "bloomLevel": "evaluate",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "standard-function-families",
+  "practice": "test",
+  "mode": "full-answer",
+  "prompt": {
+    "en": "Explain why $0$ is excluded from the domain of $f(x) = \\frac{1}{x}$ and why negative real numbers are excluded from the domain of $g(x) = \\sqrt{x}$ for real-valued functions."
+  },
+  "rubric": [
+    {
+      "id": "reciprocal-zero-excluded",
+      "label": {
+        "en": "Division by $0$ is not defined, so $f(0) = \\frac{1}{0}$ has no real value"
+      },
+      "level1": {
+        "en": "What happens when you substitute $x = 0$ into $f(x) = \\frac{1}{x}$?"
+      },
+      "clue": {
+        "en": "A fraction with denominator $0$ is undefined, so $x = 0$ produces no real output."
+      },
+      "level2Template": {
+        "en": "For $f(x) = \\frac{1}{x}$, substituting $x = 0$ gives $\\frac{1}{0}$, and $0$ is excluded because ___."
+      },
+      "accepted": [
+        "division by zero is not defined in real numbers",
+        "division by 0 is undefined",
+        "we cannot divide by 0, so f(0) has no real value",
+        "1/0 is undefined in real numbers"
+      ]
+    },
+    {
+      "id": "sqrt-negative-excluded",
+      "label": {
+        "en": "No real number has a negative square, so $\\sqrt{x}$ is not real for $x < 0$"
+      },
+      "level1": {
+        "en": "Can the square of any real number be negative?"
+      },
+      "clue": {
+        "en": "Since $y^2 \\ge 0$ for every real number $y$, no real number squares to a negative input $x$."
+      },
+      "level2Template": {
+        "en": "For $g(x) = \\sqrt{x}$, negative real numbers are excluded because ___."
+      },
+      "accepted": [
+        "the square of any real number is never negative, so negative numbers have no real square root",
+        "a negative real number has no real square root",
+        "no real number has a negative square",
+        "the square root of a negative number is not a real number"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "eyebrow": {
+        "en": "Real-valued outputs"
+      },
+      "text": {
+        "en": "A real-valued function can only take inputs $x$ that give a defined real number as output."
+      },
+      "rubricId": null
+    },
+    {
+      "eyebrow": {
+        "en": "Reciprocal function"
+      },
+      "text": {
+        "en": "For $f(x) = \\frac{1}{x}$, substituting $x = 0$ gives $\\frac{1}{0}$, and $0$ is excluded because ___."
+      },
+      "rubricId": "reciprocal-zero-excluded"
+    },
+    {
+      "eyebrow": {
+        "en": "Square root function"
+      },
+      "text": {
+        "en": "For $g(x) = \\sqrt{x}$, negative real numbers are excluded because ___."
+      },
+      "rubricId": "sqrt-negative-excluded"
+    }
+  ],
+  "thresholds": {
+    "high": 0.6,
+    "low": 0.4,
+    "blank": 0.78
+  },
+  "explanation": {
+    "en": "At $x = 0$, $f(0) = \\frac{1}{0}$ is undefined because division by zero has no real value. For $g(x) = \\sqrt{x}$, no real number has a negative square, so negative inputs have no real square root."
+  },
+  "hints": [
+    {
+      "en": "Test $x = 0$ in $f(x) = \\frac{1}{x}$ and recall the rule on division by zero."
+    },
+    {
+      "en": "Think about whether a negative number can be the square of any real number."
+    }
+  ],
+  "tags": [
+    "reciprocal-function",
+    "square-root-function",
+    "domain"
+  ],
+  "estimatedTimeSec": 120,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-26T12:40:55.970Z",
+    "reviewedBy": "owner auto-approve (Q-134)"
+  }
+}

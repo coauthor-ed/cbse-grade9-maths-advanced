@@ -1,0 +1,28 @@
+{
+  "id": "q-sets-034",
+  "type": "match-categorize@1",
+  "difficulty": "medium",
+  "topicId": "three-set-counting",
+  "stem": { "en": "A, B and C are three rings in a box U. In how many rings is each region?" },
+  "categories": [
+    { "id": "one", "label": { "en": "Exactly one ring" }, "tone": 1 },
+    { "id": "two", "label": { "en": "Exactly two rings" }, "tone": 2 },
+    { "id": "three", "label": { "en": "All three rings" }, "tone": 3 },
+    { "id": "none", "label": { "en": "No ring" }, "tone": 4 }
+  ],
+  "chips": [
+    { "id": "chip-1", "text": { "en": "$A \\cap B \\cap C$" }, "correctCategoryId": "three" },
+    { "id": "chip-2", "text": { "en": "$(A \\cup B \\cup C)'$" }, "correctCategoryId": "none" },
+    { "id": "chip-3", "text": { "en": "$A - (B \\cup C)$" }, "correctCategoryId": "one" },
+    { "id": "chip-4", "text": { "en": "$(A \\cap B) - C$" }, "correctCategoryId": "two" },
+    { "id": "chip-5", "text": { "en": "$(B \\cap C) - A$" }, "correctCategoryId": "two" },
+    { "id": "chip-6", "text": { "en": "$C - (A \\cup B)$" }, "correctCategoryId": "one" }
+  ],
+  "explanation": { "en": "$A \\cap B \\cap C$ is the centre, in all three rings. $(A \\cup B \\cup C)'$ is outside every ring. $A - (B \\cup C)$ is in A but in neither B nor C, so in one ring; the same for $C - (A \\cup B)$. $(A \\cap B) - C$ is in A and B but not C, so in two rings; the same for $(B \\cap C) - A$." },
+  "hints": [
+    { "en": "Read each expression as: in which sets, and not in which sets?" },
+    { "en": "Taking away a set removes that ring from the region." }
+  ],
+  "estimatedTimeSec": 90,
+  "authoring": { "status": "human-approved", "flags": [], "reviewedAt": "2026-11-19", "reviewedBy": "owner" }
+}

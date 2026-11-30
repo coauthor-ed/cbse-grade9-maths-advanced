@@ -1,0 +1,58 @@
+{
+  "id": "q-l06-s06d",
+  "type": "statement-judgment@1",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "statements": [
+    {
+      "id": "st1",
+      "text": {
+        "en": "For every allowed base $b$ and every $x > 0$, $\\frac{1}{3}\\log_b x = \\log_b (x^{1/3})$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st2",
+      "text": {
+        "en": "The equality holds only when $x$ is a power of 3."
+      },
+      "isTrue": false
+    },
+    {
+      "id": "st3",
+      "text": {
+        "en": "Reading the power rule from left to right turns $\\log_b (x^{1/3})$ into $\\frac{1}{3}\\log_b x$."
+      },
+      "isTrue": true
+    },
+    {
+      "id": "st4",
+      "text": {
+        "en": "The left side stays defined even when $x = 0$."
+      },
+      "isTrue": false
+    }
+  ],
+  "explanation": {
+    "en": "The power rule is an equality, so it reads in both directions: $\\log_b (x^{1/3}) = \\frac{1}{3} \\log_b x$ for every allowed base and every positive x, and nothing in it needs x to be a power of 3. At $x = 0$ neither side is defined, because a logarithm needs a positive number inside."
+  },
+  "hints": [
+    {
+      "en": "The power rule is an equality between two expressions, so it can be read from either side."
+    },
+    {
+      "en": "Check what $x = 0$ would put inside the logarithm."
+    }
+  ],
+  "tags": [
+    "power-rule",
+    "domain"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-17T15:36:02.774Z",
+    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+  },
+  "practice": "daily"
+}

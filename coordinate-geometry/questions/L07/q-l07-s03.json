@@ -1,0 +1,75 @@
+{
+  "id": "q-l07-s03",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "analyse",
+  "stem": {
+    "en": "The line $px+qy+r=0$, with $p$, $q$ and $r$ not 0, makes an isosceles right-angled triangle with the x-axis and the y-axis in quadrant I. What must be true of $p$ and $q$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$p=-q$: the intercepts have opposite signs"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "In quadrant I both intercepts are positive. Equal legs mean equal intercepts: $-\\frac{r}{p}=-\\frac{r}{q}$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$p=2q$: one intercept is twice the other"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Isosceles means the two legs are equal, not one twice the other."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$p=q$: the two intercepts are equal"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right. The legs are the intercepts $-\\frac{r}{p}$ and $-\\frac{r}{q}$. Equal legs give $p=q$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$p=q=r$: all three numbers are equal"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "$r$ can be any number that is not 0. With $p=q=r$ both intercepts are $-1$, which is not in quadrant I."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Put $y=0$: the x-intercept is $-\\frac{r}{p}$. Put $x=0$: the y-intercept is $-\\frac{r}{q}$. These are the two legs of the triangle. Isosceles means the legs are equal, so $-\\frac{r}{p}=-\\frac{r}{q}$, which gives $p=q$."
+  },
+  "hints": [
+    {
+      "en": "Find the two intercepts: put $y=0$, then put $x=0$."
+    },
+    {
+      "en": "The legs of the triangle are the two intercepts. Isosceles means the legs are equal."
+    }
+  ],
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "intercepts",
+    "challenge"
+  ],
+  "practice": "daily",
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-11-18T11:45:34.812Z"
+  }
+}

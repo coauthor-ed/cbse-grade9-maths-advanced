@@ -1,0 +1,31 @@
+{
+  "id": "blk-l08-s03",
+  "type": "poe-predict@1",
+  "promptRef": "blocks/L08/blk-l08-s03.md",
+  "options": [
+    {
+      "id": "a",
+      "text": "No, it has nothing in it, so it cannot be part of anything"
+    },
+    {
+      "id": "b",
+      "text": "Yes, it has no member that is missing from the three songs"
+    },
+    {
+      "id": "c",
+      "text": "It is a subset only of an empty song list, and there is no such list here"
+    },
+    {
+      "id": "d",
+      "text": "It is an element of the song list, not a subset of it"
+    }
+  ],
+  "correctOptionId": "b",
+  "deferVerdict": true,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "reviewedAt": "2026-10-31",
+    "reviewedBy": "owner"
+  }
+}
