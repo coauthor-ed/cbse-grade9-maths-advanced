@@ -1,0 +1,146 @@
+{
+  "version": "2026-12-15",
+  "note": "Misconception ids tagged in combinatorics Socratic episodes and delayed practice bank items.",
+  "ids": [
+    {
+      "id": "comb-repeats-feel-rare",
+      "topic": "combinatorics",
+      "en": "Thought repeated digits in a 4-digit passcode are rare so banning repeats throws out hardly any of the 10,000 codes",
+      "example": "Only codes like 1111 or 7777 repeat, so almost all 10,000 codes still work",
+      "card": {
+        "title": "Repeated digits feel rare",
+        "killedBy": "Any two matching digits (like 1123 or 4047) break the rule, leaving 10 x 9 x 8 x 7 = 5,040 codes and throwing out 4,960 \u2014 nearly half."
+      }
+    },
+    {
+      "id": "comb-one-tenth-lost",
+      "topic": "combinatorics",
+      "en": "Thought banning one digit out of ten removes only one tenth (10%) of all 4-digit codes, missing the further drops in slots 3 and 4",
+      "example": "Slot 2 loses 1 of 10 digits, so only 1,000 of 10,000 codes are thrown out",
+      "card": {
+        "title": "Only a tenth of codes are lost",
+        "killedBy": "Slot 2 drops 10% (to 9/10), then slot 3 drops 20% of the rest (8/10), and slot 4 drops 30% (7/10), leaving 50.4%."
+      }
+    },
+    {
+      "id": "comb-overestimate-ban",
+      "topic": "combinatorics",
+      "en": "Thought banning repeated digits eliminates around three quarters of all 4-digit codes",
+      "example": "No repeats is so strict that only about 2,500 of 10,000 codes survive",
+      "card": {
+        "title": "No-repeat ban kills three quarters",
+        "killedBy": "10 x 9 x 8 x 7 = 5,040 codes still work \u2014 just over half (50.4%) of all 10,000 codes."
+      }
+    },
+    {
+      "id": "comb-add-slots-not-multiply",
+      "topic": "combinatorics",
+      "en": "Added the remaining choices across slots instead of multiplying them when counting multi-slot codes",
+      "example": "10 + 9 + 8 + 7 = 34 codes instead of 10 x 9 x 8 x 7 = 5,040",
+      "card": {
+        "title": "Add slot choices instead of multiplying",
+        "killedBy": "Each choice in slot 1 branches into all remaining choices for the later slots, so total codes multiply (5 x 4 x 3 = 60, not 5 + 4 + 3 = 12)."
+      }
+    },
+    {
+      "id": "comb-podium-allow-repeats-two",
+      "topic": "combinatorics",
+      "en": "Multiplied n by n for two distinct medal places without removing the runner who already won Gold",
+      "example": "8 x 8 = 64 ways for Gold and Silver instead of 8 x 7 = 56",
+      "card": {
+        "title": "Allow repeats across two podium places",
+        "killedBy": "Once Gold is awarded, that runner cannot also win Silver, leaving n - 1 choices (8 x 7 = 56, not 8 x 8 = 64)."
+      }
+    },
+    {
+      "id": "comb-podium-allow-repeats-three",
+      "topic": "combinatorics",
+      "en": "Used n^3 for a 3-place podium even though no runner can win more than one medal",
+      "example": "8 x 8 x 8 = 512 ways for Gold, Silver, and Bronze instead of 8 x 7 x 6 = 336",
+      "card": {
+        "title": "Use n^3 when repeats are banned",
+        "killedBy": "Each medal uses up one runner, so the choices shrink: 8 x 7 x 6 = 336, not 8^3 = 512."
+      }
+    },
+    {
+      "id": "comb-podium-add-third-slot",
+      "topic": "combinatorics",
+      "en": "Added the remaining Bronze choices to the top-2 permutation count instead of multiplying",
+      "example": "56 + 6 = 62 podiums instead of 56 x 6 = 336",
+      "card": {
+        "title": "Add the third podium slot instead of multiplying",
+        "killedBy": "Every Gold-Silver pair can be completed by any of the n - 2 remaining runners for Bronze, so multiply (56 x 6 = 336)."
+      }
+    },
+    {
+      "id": "comb-podium-fixed-allow-repeats",
+      "topic": "combinatorics",
+      "en": "After fixing Gold, squared the remaining n - 1 runners for Silver and Bronze instead of using (n - 1)(n - 2)",
+      "example": "7 x 7 = 49 ways instead of 7 x 6 = 42",
+      "card": {
+        "title": "Allow Silver and Bronze to repeat after fixing Gold",
+        "killedBy": "Once Silver is chosen from the n - 1 remaining runners, only n - 2 remain for Bronze (7 x 6 = 42, not 7 x 7 = 49)."
+      }
+    },
+    {
+      "id": "comb-podium-subtract-one-fixed",
+      "topic": "combinatorics",
+      "en": "Subtracted 1 from the total number of 3-place podiums when fixing one runner in 1st place",
+      "example": "336 - 1 = 335 podiums with the champion in Gold instead of 7 x 6 = 42",
+      "card": {
+        "title": "Subtract 1 when a slot is fixed",
+        "killedBy": "Fixing 1st place cuts the n choices for Gold down to 1, leaving only 1/n of all podiums (7 x 6 = 42, not 336 - 1 = 335)."
+      }
+    },
+    {
+      "id": "comb-team-allow-repeats-three",
+      "topic": "combinatorics",
+      "en": "Used n^3 for ordered 3-player lists even though no player can be selected more than once",
+      "example": "8 x 8 x 8 = 512 ordered lists instead of 8 x 7 x 6 = 336",
+      "card": {
+        "title": "Use n^3 when repeats are banned",
+        "killedBy": "Each pick removes one player from the pool, so ordered 3-player lists are 8 x 7 x 6 = 336, not 8^3 = 512."
+      }
+    },
+    {
+      "id": "comb-divide-r-not-factorial",
+      "topic": "combinatorics",
+      "en": "Divided the ordered permutation count nPr by r instead of r! when converting to unordered combinations",
+      "example": "336 / 3 = 112 teams instead of 336 / 6 = 56 teams",
+      "card": {
+        "title": "Divide by r instead of r!",
+        "killedBy": "Three chosen players have 3! = 6 orderings (ABC, ACB, BAC, BCA, CAB, CBA), not 3, so dividing by 3 still counts every team twice."
+      }
+    },
+    {
+      "id": "comb-order-matters-confused",
+      "topic": "combinatorics",
+      "en": "Used the ordered permutation count nPr directly when team order does not matter",
+      "example": "336 teams instead of 336 / 6 = 56 teams",
+      "card": {
+        "title": "Treat unordered teams as ordered lists",
+        "killedBy": "ABC and CBA are the same team, so each 3-player team is counted 3! = 6 times in nP3; divide by 6 to get 56 teams."
+      }
+    },
+    {
+      "id": "comb-constrained-pair-ordered",
+      "topic": "combinatorics",
+      "en": "After locking the captain into one spot, multiplied (n - 1)(n - 2) for the other two teammates without dividing by 2!",
+      "example": "7 x 6 = 42 teams with captain instead of (7 x 6) / 2 = 21",
+      "card": {
+        "title": "Forget to divide by 2! for the remaining pair",
+        "killedBy": "Picking teammate B then C makes the same team as C then B, so divide (n - 1)(n - 2) by 2! = 2 to get 21 teams."
+      }
+    },
+    {
+      "id": "comb-constrained-subtract-one",
+      "topic": "combinatorics",
+      "en": "Subtracted 1 from the total number of unordered teams nC3 when requiring one specific player to be on the team",
+      "example": "56 - 1 = 55 teams with captain instead of 7C2 = 21",
+      "card": {
+        "title": "Subtract 1 when a member is required",
+        "killedBy": "Subtracting 1 leaves almost all teams without the captain; locking the captain leaves 2 spots from n - 1 players: (7 x 6) / 2 = 21."
+      }
+    }
+  ]
+}

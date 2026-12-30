@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "sets.venn-overlap",
+      "title": {
+        "en": "Explain double-counting with a Venn diagram"
+      },
+      "description": {
+        "en": "Explain why adding two overlapping groups exceeds the total headcount, and identify the universal set U and Venn regions."
+      },
+      "chapterId": "kemh1-ch1",
+      "topicId": "universal-set-venn"
+    },
+    {
+      "id": "sets.find-overlap",
+      "title": {
+        "en": "Find the overlap of two groups"
+      },
+      "description": {
+        "en": "Compute how many members belong to both groups when every member is in at least one group."
+      },
+      "chapterId": "kemh1-ch1",
+      "topicId": "universal-set-venn"
+    },
+    {
+      "id": "sets.only-region",
+      "title": {
+        "en": "Tell a whole ring from an only-region"
+      },
+      "description": {
+        "en": "Distinguish the total count inside a ring from the count in its only-region on a two-ring Venn diagram."
+      },
+      "chapterId": "kemh1-ch1",
+      "topicId": "universal-set-venn"
+    }
+  ]
+}

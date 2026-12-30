@@ -11,7 +11,7 @@
       "blockRef": "blocks/L01/blk-l01-s01.json"
     },
     {
-      "blockRef": "blocks/L01/blk-l01-s02.json"
+      "blockRef": "blocks/L01/blk-l01-s02-socratic.json"
     },
     {
       "blockRef": "blocks/L01/blk-l01-s03.json"
@@ -51,7 +51,9 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-11-17T15:36:02.774Z",
-    "reviewedBy": "owner auto-approve at PM acceptance 2026-11-17"
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
   }
 }

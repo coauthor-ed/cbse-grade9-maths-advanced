@@ -1,0 +1,83 @@
+{
+  "id": "q-bank-064",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "powers-of-ten-and-scale",
+  "bloomLevel": "understand",
+  "skills": [
+    "logarithms.multiplicative-vs-linear-scale",
+    "logarithms.times-ten-step-location"
+  ],
+  "stem": {
+    "en": "On a times-10 ruler running from $1$ (step 0) to $10{,}00{,}000$ (step 6), which number sits at the exact middle mark (step 3)?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$1{,}000$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: three steps of $\\times 10$ from $1$ give $10$, $100$, and $1{,}000$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$5{,}00{,}000$"
+      },
+      "isCorrect": false,
+      "misconception": "log-midpoint-is-half",
+      "feedback": {
+        "en": "$5{,}00{,}000$ is halfway on an equal-addition ruler. On a times-10 ruler, step 3 is $10^3 = 1{,}000$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$30$"
+      },
+      "isCorrect": false,
+      "misconception": "log-step-is-amount",
+      "feedback": {
+        "en": "Each step multiplies by $10$, not adds $10$. Three steps give $10 \\times 10 \\times 10 = 1{,}000$."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$100$"
+      },
+      "isCorrect": false,
+      "misconception": "log-count-digits-not-steps",
+      "feedback": {
+        "en": "$100$ has 3 digits, but it only takes 2 steps of $\\times 10$ from $1$. Step 3 holds $1{,}000$."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "explanation": {
+    "en": "Each step to the right multiplies by $10$. Starting from $1$ at step 0, step 1 is $10$, step 2 is $100$, and step 3 is $1{,}000$."
+  },
+  "hints": [
+    {
+      "en": "Start at 1 on step 0 and multiply by 10 three times."
+    }
+  ],
+  "tags": [
+    "logarithm",
+    "base-10",
+    "times-10-ruler"
+  ],
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

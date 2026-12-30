@@ -1,0 +1,201 @@
+{
+  "type": "socratic-workbenches@1",
+  "workbenches": [
+    {
+      "id": "CartesianPlaneBench",
+      "title": {
+        "en": "Coordinate Plane, Line & Area Model Lab"
+      },
+      "kitModule": "SimPlaneSvg.js",
+      "modelBoundaries": {
+        "en": "Models ordered pairs (x, y), straight-line equations, binomial area squares, and polynomial zeroes on a flat coordinate grid."
+      },
+      "controls": {
+        "locusAction": {
+          "type": "enum",
+          "values": [
+            "grid-ready",
+            "plot-locus",
+            "sweep-halfplane"
+          ],
+          "default": "grid-ready"
+        }
+      },
+      "presets": {
+        "axis-points": {
+          "params": {
+            "locusAction": "grid-ready",
+            "scenarioMode": "axis-points",
+            "px": 4,
+            "py": 0,
+            "gridMax": 6,
+            "showLine": false,
+            "scenarioTitle": "Axis Points: (4, 0) on x-axis vs (0, 4) on y-axis"
+          },
+          "interactiveControls": [
+            "locusAction"
+          ],
+          "observations": {
+            "locusAction": {
+              "grid-ready": {
+                "en": "Inspect (4, 0) on the x-axis versus (0, 4) on the y-axis."
+              },
+              "plot-locus": {
+                "en": "Points on the x-axis have y = 0 -> (4, 0); points on the y-axis have x = 0 -> (0, 4). Neither sits inside a quadrant."
+              },
+              "sweep-halfplane": {
+                "en": "Drag P along either axis to verify which coordinate stays zero."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L01/CoinReadScene-axes.js",
+          "onInteractObserve": {
+            "control": "locusAction",
+            "value": "plot-locus"
+          }
+        },
+        "compare": {
+          "params": {
+            "locusAction": "plot-locus"
+          },
+          "interactiveControls": [
+            "locusAction"
+          ],
+          "observations": {
+            "locusAction": {
+              "grid-ready": {
+                "en": "Empty four-quadrant Cartesian plane with signed X and Y axes."
+              },
+              "plot-locus": {
+                "en": "Ordered solution pairs trace the exact algebraic locus and axis intercepts."
+              },
+              "sweep-halfplane": {
+                "en": "Half-plane shading and corner-point objective sweep isolate the optimal feasible vertex."
+              }
+            }
+          }
+        },
+        "explore": {
+          "params": {
+            "locusAction": "grid-ready"
+          },
+          "interactiveControls": [
+            "locusAction"
+          ],
+          "observations": {
+            "locusAction": {
+              "grid-ready": {
+                "en": "Drag point P(x, y) anywhere on the grid to inspect coordinates."
+              },
+              "plot-locus": {
+                "en": "Every point along the straight line satisfies the equation."
+              },
+              "sweep-halfplane": {
+                "en": "Highlighted points verify the geometric invariant."
+              }
+            }
+          }
+        },
+        "ordered-pair": {
+          "params": {
+            "locusAction": "grid-ready",
+            "scenarioMode": "ordered-pair",
+            "px": 3,
+            "py": -2,
+            "gridMax": 6,
+            "scenarioTitle": "Ordered Pairs: (3, -2) vs (-2, 3)"
+          },
+          "interactiveControls": [
+            "locusAction"
+          ],
+          "observations": {
+            "locusAction": {
+              "grid-ready": {
+                "en": "Drag point P(x, y) on the grid to compare (3, -2) and (-2, 3)."
+              },
+              "plot-locus": {
+                "en": "(3, -2) lands in Quadrant IV while (-2, 3) lands in Quadrant II — swapping x and y moves the point!"
+              },
+              "sweep-halfplane": {
+                "en": "Only points along y = x stay unchanged when coordinates are swapped."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L02/QuadrantDragScene.js",
+          "onInteractObserve": {
+            "control": "locusAction",
+            "value": "plot-locus"
+          }
+        },
+        "parallel-line": {
+          "params": {
+            "locusAction": "grid-ready",
+            "scenarioMode": "axis-line",
+            "lineKind": "vertical",
+            "kLine": 3,
+            "gridMax": 6,
+            "px": 3,
+            "py": 0,
+            "scenarioTitle": "Equation x + 0y = 3 (x = 3) in 2D"
+          },
+          "interactiveControls": [
+            "locusAction"
+          ],
+          "observations": {
+            "locusAction": {
+              "grid-ready": {
+                "en": "Click 'Plot & inspect' to plot (3, -2), (3, 0), and (3, 4) for x = 3."
+              },
+              "plot-locus": {
+                "en": "All points with x = 3 stack vertically, forming a vertical line parallel to the y-axis (NOT the x-axis)!"
+              },
+              "sweep-halfplane": {
+                "en": "Drag the vertical line x = k left or right — it always stays parallel to the y-axis."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L05/ParallelRailsScene.js",
+          "onInteractObserve": {
+            "control": "locusAction",
+            "value": "plot-locus"
+          }
+        },
+        "two-var-locus": {
+          "params": {
+            "locusAction": "grid-ready",
+            "scenarioMode": "linear-locus",
+            "eqA": 1,
+            "eqB": 1,
+            "eqC": 6,
+            "eqText": "x + y = 6",
+            "gridMax": 8,
+            "px": 2,
+            "py": 4,
+            "scenarioTitle": "Linear Equation Locus: x + y = 6"
+          },
+          "interactiveControls": [
+            "locusAction"
+          ],
+          "observations": {
+            "locusAction": {
+              "grid-ready": {
+                "en": "Click 'Plot & inspect' to plot solutions of x + y = 6 on the coordinate plane."
+              },
+              "plot-locus": {
+                "en": "Every point along the straight line x + y = 6 satisfies the equation — infinitely many solutions!"
+              },
+              "sweep-halfplane": {
+                "en": "Drag P along the line to test any pair (x, y)."
+              }
+            }
+          },
+          "sceneSrc": "simulations/L04/SlopeTriangleScene.js",
+          "onInteractObserve": {
+            "control": "locusAction",
+            "value": "plot-locus"
+          }
+        }
+      }
+    }
+  ]
+}

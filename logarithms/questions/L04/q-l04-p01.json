@@ -1,0 +1,474 @@
+{
+  "id": "q-l04-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "logarithms/ch1",
+  "topicId": "log-product-quotient-rules",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Signal gain through an amplifier chain"
+  },
+  "stem": {
+    "en": "An audio signal passes through three stages on a logarithmic gain bench.\n\n- Scale rule: each single step up multiplies signal power by ${{p.base}}$\n- Pre-amp multiplies power by $A$, with $\\log_{ {{p.base}} } A = {{p.a}}$\n- Main amp multiplies power by $B$, with $\\log_{ {{p.base}} } B = {{p.b}}$\n- Attenuator divides power by $C$, with $\\log_{ {{p.base}} } C = {{p.c}}$\n\n> **Symbols:** $s_{\\text{amp}} = \\log_{ {{p.base}} }(AB)$, $s_{\\text{net}} = \\log_{ {{p.base}} }(AB/C)$, and $G = AB/C$."
+  },
+  "hero": {
+    "en": "signal gain bench"
+  },
+  "params": {
+    "a": 4,
+    "b": 5,
+    "c": 3,
+    "base": 2
+  },
+  "simulation": {
+    "src": "simulations/L04/SignalGainBenchScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "First, the signal passes through the pre-amp (factor $A$) and then the main amp (factor $B$), multiplying its power by $A \\times B$."
+      },
+      "ask": {
+        "en": "How do you find the combined amplifier log steps $s_{\\text{amp}} = \\log_{ {{p.base}} }(AB)$?"
+      },
+      "options": [
+        {
+          "id": "mulLogSteps",
+          "method": "mulLogSteps",
+          "kind": "trap",
+          "misconception": "log-product-multiply-logs",
+          "label": {
+            "en": "Multiply the two log step ratings: $\\log_{ {{p.base}} } A \\times \\log_{ {{p.base}} } B$"
+          },
+          "work": [
+            {
+              "en": "Multiply the two step values: $s_{\\text{amp}} = \\log_{ {{p.base}} } A \\times \\log_{ {{p.base}} } B$"
+            },
+            {
+              "en": "Substitute ${{p.a}}$ and ${{p.b}}$: $s_{\\text{amp}} = {{p.a}} \\times {{p.b}}$"
+            },
+            {
+              "en": "Result: $s_{\\text{amp}} = {{claim.sAmp}}$ steps"
+            }
+          ],
+          "result": {
+            "en": "It says the two amplifiers combine to ${{claim.sAmp}}$ steps."
+          },
+          "contradiction": {
+            "en": "Multiplying powers $A \\times B = {{p.base}}^{ {{p.a}} } \\times {{p.base}}^{ {{p.b}} } = {{p.base}}^{ {{p.a}} + {{p.b}} }$ adds the exponents, not multiplies them. So $\\log_{ {{p.base}} }(AB) = {{p.a}} + {{p.b}} = {{truth.sAmp}}$ steps, not ${{claim.sAmp}}$."
+          }
+        },
+        {
+          "id": "addLogSteps",
+          "method": "addLogSteps",
+          "kind": "right",
+          "label": {
+            "en": "Add the two log step ratings: $\\log_{ {{p.base}} } A + \\log_{ {{p.base}} } B$"
+          },
+          "work": [
+            {
+              "en": "Apply the product rule: $s_{\\text{amp}} = \\log_{ {{p.base}} } A + \\log_{ {{p.base}} } B$"
+            },
+            {
+              "en": "Substitute ${{p.a}}$ and ${{p.b}}$: $s_{\\text{amp}} = {{p.a}} + {{p.b}}$"
+            },
+            {
+              "en": "Result: $s_{\\text{amp}} = {{truth.sAmp}}$ steps"
+            }
+          ],
+          "result": {
+            "en": "Multiplying by $A$ then $B$ adds their steps on the ruler: $s_{\\text{amp}} = {{truth.sAmp}}$ steps."
+          }
+        },
+        {
+          "id": "subLogSteps",
+          "method": "subLogSteps",
+          "kind": "trap",
+          "misconception": "log-product-subtract-logs",
+          "label": {
+            "en": "Subtract the smaller log step rating from the larger: $\\log_{ {{p.base}} } B - \\log_{ {{p.base}} } A$"
+          },
+          "work": [
+            {
+              "en": "Take the difference of the two step ratings: $s_{\\text{amp}} = \\log_{ {{p.base}} } B - \\log_{ {{p.base}} } A$"
+            },
+            {
+              "en": "Substitute ${{p.b}}$ and ${{p.a}}$: $s_{\\text{amp}} = {{p.b}} - {{p.a}}$"
+            },
+            {
+              "en": "Result: $s_{\\text{amp}} = {{claim.sAmp}}$ steps"
+            }
+          ],
+          "result": {
+            "en": "It says the two amplifiers combine to ${{claim.sAmp}}$ steps."
+          },
+          "contradiction": {
+            "en": "Subtracting logs corresponds to dividing ($B / A$), which moves backwards on the ruler. Both stages boost the signal ($A \\times B$), so their steps add: ${{p.a}} + {{p.b}} = {{truth.sAmp}}$ steps, not ${{claim.sAmp}}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Next, the boosted signal passes through the attenuator, which divides the signal power by $C$ (rated at $\\log_{ {{p.base}} } C = {{p.c}}$)."
+      },
+      "ask": {
+        "en": "How do you find the net output steps $s_{\\text{net}} = \\log_{ {{p.base}} }(AB/C)$?"
+      },
+      "options": [
+        {
+          "id": "divAttenSteps",
+          "method": "divAttenSteps",
+          "kind": "trap",
+          "misconception": "log-quotient-divide-logs",
+          "label": {
+            "en": "Divide the combined amp steps by the attenuator steps: $s_{\\text{amp}} \\div \\log_{ {{p.base}} } C$"
+          },
+          "work": [
+            {
+              "en": "Divide the two step counts: $s_{\\text{net}} = s_{\\text{amp}} \\div \\log_{ {{p.base}} } C$"
+            },
+            {
+              "en": "Substitute $s_{\\text{amp}} = {{truth.sAmp}}$ and $\\log_{ {{p.base}} } C = {{p.c}}$: $s_{\\text{net}} = {{truth.sAmp}} \\div {{p.c}}$"
+            },
+            {
+              "en": "Result: $s_{\\text{net}} = {{claim.sNet}}$ steps"
+            }
+          ],
+          "result": {
+            "en": "It says the net output sits at ${{claim.sNet}}$ steps."
+          },
+          "contradiction": {
+            "en": "Dividing powers ${{p.base}}^{ {{truth.sAmp}} } / {{p.base}}^{ {{p.c}} } = {{p.base}}^{ {{truth.sAmp}} - {{p.c}} }$ subtracts the exponents, not divides them. So $s_{\\text{net}} = {{truth.sAmp}} - {{p.c}} = {{truth.sNet}}$ steps, not ${{claim.sNet}}$."
+          }
+        },
+        {
+          "id": "addAttenSteps",
+          "method": "addAttenSteps",
+          "kind": "trap",
+          "misconception": "log-quotient-add-logs",
+          "label": {
+            "en": "Add the attenuator steps onto the combined amp steps: $s_{\\text{amp}} + \\log_{ {{p.base}} } C$"
+          },
+          "work": [
+            {
+              "en": "Add the attenuator steps: $s_{\\text{net}} = s_{\\text{amp}} + \\log_{ {{p.base}} } C$"
+            },
+            {
+              "en": "Substitute $s_{\\text{amp}} = {{truth.sAmp}}$ and $\\log_{ {{p.base}} } C = {{p.c}}$: $s_{\\text{net}} = {{truth.sAmp}} + {{p.c}}$"
+            },
+            {
+              "en": "Result: $s_{\\text{net}} = {{claim.sNet}}$ steps"
+            }
+          ],
+          "result": {
+            "en": "It says the net output sits at ${{claim.sNet}}$ steps."
+          },
+          "contradiction": {
+            "en": "Adding ${{p.c}}$ steps would multiply by $C$ again instead of dividing. Because the attenuator divides power by $C$, it steps backwards on the ruler: ${{truth.sAmp}} - {{p.c}} = {{truth.sNet}}$ steps, not ${{claim.sNet}}$."
+          }
+        },
+        {
+          "id": "subAttenSteps",
+          "method": "subAttenSteps",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the attenuator steps from the combined amp steps: $s_{\\text{amp}} - \\log_{ {{p.base}} } C$"
+          },
+          "work": [
+            {
+              "en": "Apply the quotient rule: $s_{\\text{net}} = s_{\\text{amp}} - \\log_{ {{p.base}} } C$"
+            },
+            {
+              "en": "Substitute $s_{\\text{amp}} = {{truth.sAmp}}$ and $\\log_{ {{p.base}} } C = {{p.c}}$: $s_{\\text{net}} = {{truth.sAmp}} - {{p.c}}$"
+            },
+            {
+              "en": "Result: $s_{\\text{net}} = {{truth.sNet}}$ steps"
+            }
+          ],
+          "result": {
+            "en": "Dividing by $C$ steps back ${{p.c}}$ steps on the ruler, landing at $s_{\\text{net}} = {{truth.sNet}}$ steps."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The signal finishes at step $s_{\\text{net}}$ on the base-${{p.base}}$ ruler, where each single step multiplies power by ${{p.base}}$."
+      },
+      "ask": {
+        "en": "How do you find the overall power factor $G = AB/C$?"
+      },
+      "options": [
+        {
+          "id": "powerOfBase",
+          "method": "powerOfBase",
+          "kind": "right",
+          "label": {
+            "en": "Raise the base ${{p.base}}$ to the net steps: ${{p.base}}^{s_{\\text{net}}}$"
+          },
+          "work": [
+            {
+              "en": "Convert log steps back to a power factor: $G = {{p.base}}^{s_{\\text{net}}}$"
+            },
+            {
+              "en": "Substitute $s_{\\text{net}} = {{truth.sNet}}$: $G = {{p.base}}^{ {{truth.sNet}} }$"
+            },
+            {
+              "en": "Result: $G = {{truth.factor}}$ times"
+            }
+          ],
+          "result": {
+            "en": "Stepping ${{truth.sNet}}$ times on a base-${{p.base}}$ ruler gives an overall power factor of $G = {{truth.factor}}$ times."
+          }
+        },
+        {
+          "id": "linearBaseTimesSteps",
+          "method": "linearBaseTimesSteps",
+          "kind": "trap",
+          "misconception": "log-factor-linear-double",
+          "label": {
+            "en": "Multiply the base ${{p.base}}$ by the net steps: ${{p.base}} \\times s_{\\text{net}}$"
+          },
+          "work": [
+            {
+              "en": "Multiply base by step count: $G = {{p.base}} \\times s_{\\text{net}}$"
+            },
+            {
+              "en": "Substitute $s_{\\text{net}} = {{truth.sNet}}$: $G = {{p.base}} \\times {{truth.sNet}}$"
+            },
+            {
+              "en": "Result: $G = {{claim.factor}}$ times"
+            }
+          ],
+          "result": {
+            "en": "It says the overall power factor is ${{claim.factor}}$ times."
+          },
+          "contradiction": {
+            "en": "Multiplying ${{p.base}} \\times {{truth.sNet}} = {{claim.factor}}$ adds ${{p.base}}$ for each step instead of doubling. On a base-${{p.base}}$ ruler, ${{truth.sNet}}$ steps multiply by ${{p.base}}$ repeatedly: ${{p.base}}^{ {{truth.sNet}} } = {{truth.factor}}$, not ${{claim.factor}}$."
+          }
+        },
+        {
+          "id": "justNetSteps",
+          "method": "justNetSteps",
+          "kind": "trap",
+          "misconception": "log-factor-steps-as-gain",
+          "label": {
+            "en": "Read the net step count directly as the power factor: $s_{\\text{net}}$"
+          },
+          "work": [
+            {
+              "en": "Set the power factor equal to the log step: $G = s_{\\text{net}}$"
+            },
+            {
+              "en": "Substitute $s_{\\text{net}} = {{truth.sNet}}$: $G = {{claim.factor}}$"
+            },
+            {
+              "en": "Result: $G = {{claim.factor}}$ times"
+            }
+          ],
+          "result": {
+            "en": "It says the overall power factor is ${{claim.factor}}$ times."
+          },
+          "contradiction": {
+            "en": "$s_{\\text{net}} = {{truth.sNet}}$ is the logarithm (the count of $\\times {{p.base}}$ hops), not the power factor itself. Converting back gives $G = {{p.base}}^{ {{truth.sNet}} } = {{truth.factor}}$ times, not ${{claim.factor}}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "a": 3,
+      "b": 7,
+      "c": 5,
+      "base": 2
+    },
+    "stem": {
+      "en": "A second audio signal passes through a new three-stage logarithmic gain bench.\n\n- Scale rule: each single step up multiplies signal power by ${{p.base}}$\n- Pre-amp multiplies power by $A$, with $\\log_{ {{p.base}} } A = {{p.a}}$\n- Main amp multiplies power by $B$, with $\\log_{ {{p.base}} } B = {{p.b}}$\n- Attenuator divides power by $C$, with $\\log_{ {{p.base}} } C = {{p.c}}$\n\n> **Symbols:** $s_{\\text{amp}} = \\log_{ {{p.base}} }(AB)$, $s_{\\text{net}} = \\log_{ {{p.base}} }(AB/C)$, and $G = AB/C$."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "sAmp",
+        "unit": "steps",
+        "units": [
+          "steps"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) combined amplifier steps, $s_{\\text{amp}}$"
+        },
+        "hints": [
+          {
+            "en": "Multiplying two factors $A \\times B$ adds their log steps on the ruler."
+          },
+          {
+            "en": "Compute $s_{\\text{amp}} = \\log_{ {{p.base}} } A + \\log_{ {{p.base}} } B = {{p.a}} + {{p.b}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Product rule: $s_{\\text{amp}} = \\log_{ {{p.base}} } A + \\log_{ {{p.base}} } B$"
+          },
+          {
+            "en": "Substitute ${{p.a}}$ and ${{p.b}}$: $s_{\\text{amp}} = {{p.a}} + {{p.b}}$"
+          },
+          {
+            "en": "$s_{\\text{amp}} = {{truth.sAmp}}$ steps"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "sNet",
+        "unit": "steps",
+        "units": [
+          "steps"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) net output steps after the attenuator, $s_{\\text{net}}$"
+        },
+        "hints": [
+          {
+            "en": "Dividing by $C$ steps backwards on the log ruler."
+          },
+          {
+            "en": "Subtract the attenuator steps: $s_{\\text{net}} = s_{\\text{amp}} - {{p.c}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Quotient rule: $s_{\\text{net}} = s_{\\text{amp}} - \\log_{ {{p.base}} } C$"
+          },
+          {
+            "en": "Substitute $s_{\\text{amp}} = {{truth.sAmp}}$ and ${{p.c}}$: $s_{\\text{net}} = {{truth.sAmp}} - {{p.c}}$"
+          },
+          {
+            "en": "$s_{\\text{net}} = {{truth.sNet}}$ steps"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "factor",
+        "unit": "times",
+        "units": [
+          "times"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) overall power factor, $G$"
+        },
+        "hints": [
+          {
+            "en": "Each step on the base-${{p.base}}$ ruler multiplies power by ${{p.base}}$."
+          },
+          {
+            "en": "Raise ${{p.base}}$ to your net step count: $G = {{p.base}}^{s_{\\text{net}}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Convert net log steps to power factor: $G = {{p.base}}^{s_{\\text{net}}}$"
+          },
+          {
+            "en": "Substitute $s_{\\text{net}} = {{truth.sNet}}$: $G = {{p.base}}^{ {{truth.sNet}} }$"
+          },
+          {
+            "en": "$G = {{truth.factor}}$ times"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "steps",
+      "times"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "a",
+        "param": "a",
+        "values": [
+          2,
+          3,
+          4
+        ],
+        "unit": "steps",
+        "label": {
+          "en": "Pre-amp log steps"
+        }
+      },
+      {
+        "id": "b",
+        "param": "b",
+        "values": [
+          5,
+          6,
+          7
+        ],
+        "unit": "steps",
+        "label": {
+          "en": "Main amp log steps"
+        }
+      },
+      {
+        "id": "c",
+        "param": "c",
+        "values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "unit": "steps",
+        "label": {
+          "en": "Attenuator log steps"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "linFactor"
+    ],
+    "rows": [
+      "sAmp",
+      "sNet",
+      "factor"
+    ]
+  },
+  "method": {
+    "en": "Add the two amplifier log steps by the product rule ($s_{\\text{amp}} = \\log_{ {{p.base}} } A + \\log_{ {{p.base}} } B$). Subtract the attenuator log steps by the quotient rule ($s_{\\text{net}} = s_{\\text{amp}} - \\log_{ {{p.base}} } C$). Raise the base ${{p.base}}$ to $s_{\\text{net}}$ to get the overall power factor ($G = {{p.base}}^{s_{\\text{net}}}$)."
+  },
+  "explanation": {
+    "en": "(a) Product rule: $s_{\\text{amp}} = {{p.a}} + {{p.b}}$. (b) Quotient rule: $s_{\\text{net}} = s_{\\text{amp}} - {{p.c}}$. (c) Exponential form: $G = {{p.base}}^{s_{\\text{net}}}$."
+  },
+  "tags": [
+    "product-rule",
+    "quotient-rule",
+    "logarithm-laws",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

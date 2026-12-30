@@ -1,0 +1,445 @@
+{
+  "id": "q-l05-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-combinations",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Sprint final medal podium"
+  },
+  "stem": {
+    "en": "In a school athletics sprint final, distinct runners race for a three-place medal podium: **first (Gold)**, **second (Silver)**, and **third (Bronze)**. No runner can win more than one medal, and the order of medals matters.\n\n- Total finalists in the race: $n = {{p.n}}$ runners\n- Distinct medal places: Gold (first), Silver (second), Bronze (third)\n- No repeats allowed (each medal goes to a different runner)\n\n> **Symbols:** Let $n$ be the number of runners in the final."
+  },
+  "hero": {
+    "en": "medal podium board"
+  },
+  "params": {
+    "n": 8
+  },
+  "simulation": {
+    "src": "simulations/L05/PodiumPostsScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Start with the top two podium places: Gold (first) and Silver (second), chosen from the ${{p.n}}$ runners with no repeats."
+      },
+      "ask": {
+        "en": "How do you count the number of ways to award Gold and Silver, ${}^{n}P_{2}$?"
+      },
+      "options": [
+        {
+          "id": "allowRepeats2",
+          "method": "allowRepeats2",
+          "kind": "trap",
+          "misconception": "comb-podium-allow-repeats-two",
+          "label": {
+            "en": "Multiply the total number of runners by itself for the two medal spots"
+          },
+          "work": [
+            {
+              "en": "Give both Gold and Silver all $n$ choices: $n \\times n = n^2$"
+            },
+            {
+              "en": "Substitute $n = {{p.n}}$: ${{p.n}} \\times {{p.n}} = {{claim.p2}}$"
+            },
+            {
+              "en": "Claimed Gold-and-Silver outcomes $= {{claim.p2}}$ ways"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.p2}}$ ways to award Gold and Silver."
+          },
+          "contradiction": {
+            "en": "${{p.n}} \\times {{p.n}} = {{claim.p2}}$ lets the same runner win both Gold and Silver, which adds ${{truth.extraRepeats2}}$ impossible repeat outcomes. Once Gold is awarded, only ${{truth.silverChoices}}$ runners remain for Silver, so ${}^{{{p.n}}}P_{2} = {{p.n}} \\times {{truth.silverChoices}} = {{truth.p2}}$ ways."
+          }
+        },
+        {
+          "id": "mulTwoSlots",
+          "method": "mulTwoSlots",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the choices for Gold by the remaining choices for Silver"
+          },
+          "work": [
+            {
+              "en": "Gold can go to any of the ${{p.n}}$ runners; Silver then has ${{truth.silverChoices}}$ remaining runners"
+            },
+            {
+              "en": "Each choice for Gold pairs with every remaining choice for Silver"
+            },
+            {
+              "en": "${}^{{{p.n}}}P_{2} = {{p.n}} \\times {{truth.silverChoices}} = {{truth.p2}}$ ways"
+            }
+          ],
+          "result": {
+            "en": "Multiplying ${{p.n}}$ choices for Gold by ${{truth.silverChoices}}$ choices for Silver gives ${{truth.p2}}$ ways."
+          }
+        },
+        {
+          "id": "addTwoSlots",
+          "method": "addTwoSlots",
+          "kind": "trap",
+          "misconception": "comb-add-slots-not-multiply",
+          "label": {
+            "en": "Add the choices for Gold and the remaining choices for Silver"
+          },
+          "work": [
+            {
+              "en": "Add the runner choices for Gold and Silver together"
+            },
+            {
+              "en": "Substitute the two counts: ${{p.n}} + {{truth.silverChoices}} = {{claim.p2}}$"
+            },
+            {
+              "en": "Claimed Gold-and-Silver outcomes $= {{claim.p2}}$ ways"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.p2}}$ ways to award Gold and Silver."
+          },
+          "contradiction": {
+            "en": "Adding ${{p.n}} + {{truth.silverChoices}} = {{claim.p2}}$ counts choosing Gold OR Silver, not filling both places together. Each of the ${{p.n}}$ Gold winners branches into ${{truth.silverChoices}}$ possible Silver winners, so multiply: ${{p.n}} \\times {{truth.silverChoices}} = {{truth.p2}}$ ways."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Now extend the Gold-and-Silver count from part (a) to award the third medal, **Bronze (third)**, from the remaining runners."
+      },
+      "ask": {
+        "en": "How do you count all three-place podiums (Gold, Silver, and Bronze), ${}^{n}P_{3}$?"
+      },
+      "options": [
+        {
+          "id": "allowRepeats3",
+          "method": "allowRepeats3",
+          "kind": "trap",
+          "misconception": "comb-podium-allow-repeats-three",
+          "label": {
+            "en": "Multiply the total number of runners by itself three times for the three medal spots"
+          },
+          "work": [
+            {
+              "en": "Give all three podium places $n$ choices: $n \\times n \\times n = n^3$"
+            },
+            {
+              "en": "Substitute $n = {{p.n}}$: ${{p.n}} \\times {{p.n}} \\times {{p.n}} = {{claim.p3}}$"
+            },
+            {
+              "en": "Claimed three-place podiums $= {{claim.p3}}$ ways"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.p3}}$ ways to fill the three-place podium."
+          },
+          "contradiction": {
+            "en": "${{p.n}}^3 = {{claim.p3}}$ lets one runner win two or even all three medals, adding ${{truth.extraRepeats3}}$ impossible outcomes. With no repeats, Bronze has only ${{truth.bronzeChoices}}$ runners left after Gold and Silver, so ${}^{{{p.n}}}P_{3} = {{truth.p2}} \\times {{truth.bronzeChoices}} = {{truth.p3}}$ ways."
+          }
+        },
+        {
+          "id": "addThirdSlot",
+          "method": "addThirdSlot",
+          "kind": "trap",
+          "misconception": "comb-podium-add-third-slot",
+          "label": {
+            "en": "Add the remaining choices for Bronze to the Gold-and-Silver count from part (a)"
+          },
+          "work": [
+            {
+              "en": "Take the Gold-and-Silver count from part (a): ${{truth.p2}}$ ways"
+            },
+            {
+              "en": "Add the ${{truth.bronzeChoices}}$ remaining runners for Bronze: ${{truth.p2}} + {{truth.bronzeChoices}} = {{claim.p3}}$"
+            },
+            {
+              "en": "Claimed three-place podiums $= {{claim.p3}}$ ways"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.p3}}$ ways to fill the three-place podium."
+          },
+          "contradiction": {
+            "en": "Adding ${{truth.bronzeChoices}}$ only adds ${{truth.bronzeChoices}}$ outcomes once, instead of pairing every one of the ${{truth.p2}}$ Gold-Silver orders with each of the ${{truth.bronzeChoices}}$ remaining runners for Bronze. Multiply to get ${{truth.p2}} \\times {{truth.bronzeChoices}} = {{truth.p3}}$ ways."
+          }
+        },
+        {
+          "id": "mulThirdSlot",
+          "method": "mulThirdSlot",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the Gold-and-Silver count from part (a) by the remaining choices for Bronze"
+          },
+          "work": [
+            {
+              "en": "After Gold and Silver are filled in ${{truth.p2}}$ ways, ${{truth.bronzeChoices}}$ runners remain for Bronze"
+            },
+            {
+              "en": "Every Gold-Silver pair branches into ${{truth.bronzeChoices}}$ Bronze outcomes"
+            },
+            {
+              "en": "${}^{{{p.n}}}P_{3} = {{truth.p2}} \\times {{truth.bronzeChoices}} = {{truth.p3}}$ ways"
+            }
+          ],
+          "result": {
+            "en": "Multiplying ${{truth.p2}}$ Gold-Silver outcomes by ${{truth.bronzeChoices}}$ Bronze choices gives ${{truth.p3}}$ possible podiums."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Now add a restriction: one specific runner, the **defending champion**, must finish **first (Gold)**. Silver and Bronze are filled from the remaining runners with no repeats."
+      },
+      "ask": {
+        "en": "How do you count the three-place podiums where the defending champion wins Gold?"
+      },
+      "options": [
+        {
+          "id": "fixGoldPerm2",
+          "method": "fixGoldPerm2",
+          "kind": "right",
+          "label": {
+            "en": "Fix the defending champion in Gold, then multiply the remaining choices for Silver by the remaining choices for Bronze"
+          },
+          "work": [
+            {
+              "en": "Gold is locked to the defending champion (only one choice)"
+            },
+            {
+              "en": "Fill Silver and Bronze from the remaining ${{truth.silverChoices}}$ runners: ${{truth.silverChoices}}$ choices for Silver, then ${{truth.bronzeChoices}}$ for Bronze"
+            },
+            {
+              "en": "${{truth.silverChoices}} \\times {{truth.bronzeChoices}} = {{truth.fixedGold}}$ ways"
+            }
+          ],
+          "result": {
+            "en": "Locking Gold to the champion leaves ${{truth.silverChoices}} \\times {{truth.bronzeChoices}} = {{truth.fixedGold}}$ valid podiums."
+          }
+        },
+        {
+          "id": "fixGoldRepeat",
+          "method": "fixGoldRepeat",
+          "kind": "trap",
+          "misconception": "comb-podium-fixed-allow-repeats",
+          "label": {
+            "en": "Fix the defending champion in Gold, then multiply the remaining runner count by itself for Silver and Bronze"
+          },
+          "work": [
+            {
+              "en": "Gold is fixed to the champion, leaving ${{truth.silverChoices}}$ other runners"
+            },
+            {
+              "en": "Give both Silver and Bronze all ${{truth.silverChoices}}$ remaining runners: ${{truth.silverChoices}} \\times {{truth.silverChoices}} = {{claim.fixedGold}}$"
+            },
+            {
+              "en": "Claimed podiums with champion in Gold $= {{claim.fixedGold}}$ ways"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.fixedGold}}$ podiums with the champion in Gold."
+          },
+          "contradiction": {
+            "en": "${{truth.silverChoices}} \\times {{truth.silverChoices}} = {{claim.fixedGold}}$ lets the same runner win both Silver and Bronze, adding ${{truth.extraFixed}}$ impossible repeat podiums. Once Silver is chosen, only ${{truth.bronzeChoices}}$ runners remain for Bronze, so there are ${{truth.silverChoices}} \\times {{truth.bronzeChoices}} = {{truth.fixedGold}}$ ways."
+          }
+        },
+        {
+          "id": "subOneFromTotal",
+          "method": "subOneFromTotal",
+          "kind": "trap",
+          "misconception": "comb-podium-subtract-one-fixed",
+          "label": {
+            "en": "Subtract one from the total number of three-place podiums from part (b)"
+          },
+          "work": [
+            {
+              "en": "Start with all three-place podiums from part (b): ${{truth.p3}}$ ways"
+            },
+            {
+              "en": "Subtract one for the fixed runner to get ${{claim.fixedGold}}$"
+            },
+            {
+              "en": "Claimed podiums with champion in Gold $= {{claim.fixedGold}}$ ways"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.fixedGold}}$ podiums with the champion in Gold."
+          },
+          "contradiction": {
+            "en": "Subtracting one from ${{truth.p3}}$ leaves ${{claim.fixedGold}}$ podiums, almost all of which have one of the other ${{truth.silverChoices}}$ runners in Gold. Fixing Gold reduces the ${{p.n}}$ Gold choices to one, leaving only ${{truth.silverChoices}} \\times {{truth.bronzeChoices}} = {{truth.fixedGold}}$ ways."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "n": 10
+    },
+    "stem": {
+      "en": "In the regional championship sprint final, distinct runners race for **first (Gold)**, **second (Silver)**, and **third (Bronze)**. No runner can win more than one medal, and the order of medals matters.\n\n- Total finalists in the race: $n = {{p.n}}$ runners\n- Distinct medal places: Gold (first), Silver (second), Bronze (third)\n- No repeats allowed\n\n> **Symbols:** Let $n$ be the number of runners in the final."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "p2",
+        "unit": "ways",
+        "units": [
+          "ways"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) ways to award Gold and Silver, ${}^{n}P_{2}$"
+        },
+        "hints": [
+          {
+            "en": "Gold has ${{p.n}}$ choices; once Gold is awarded, how many runners remain for Silver?"
+          },
+          {
+            "en": "Multiply ${{p.n}} \\times {{truth.silverChoices}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Gold has ${{p.n}}$ choices and Silver has ${{truth.silverChoices}}$ remaining choices"
+          },
+          {
+            "en": "Multiply across the two spots: ${}^{{{p.n}}}P_{2} = {{p.n}} \\times {{truth.silverChoices}}$"
+          },
+          {
+            "en": "${}^{{{p.n}}}P_{2} = {{truth.p2}}$ ways"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "p3",
+        "unit": "ways",
+        "units": [
+          "ways"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) ways to award all three medals (Gold, Silver, Bronze), ${}^{n}P_{3}$"
+        },
+        "hints": [
+          {
+            "en": "After Gold and Silver are awarded, ${{truth.bronzeChoices}}$ runners remain for Bronze."
+          },
+          {
+            "en": "Multiply your part (a) answer by ${{truth.bronzeChoices}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Each of the ${{truth.p2}}$ Gold-Silver outcomes pairs with ${{truth.bronzeChoices}}$ remaining runners for Bronze"
+          },
+          {
+            "en": "Multiply: ${}^{{{p.n}}}P_{3} = {{truth.p2}} \\times {{truth.bronzeChoices}}$"
+          },
+          {
+            "en": "${}^{{{p.n}}}P_{3} = {{truth.p3}}$ ways"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "fixedGold",
+        "unit": "ways",
+        "units": [
+          "ways"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) three-place podiums with the defending champion in Gold"
+        },
+        "hints": [
+          {
+            "en": "Lock Gold to the champion (one choice), then count the ways to fill Silver and Bronze from the other ${{truth.silverChoices}}$ runners."
+          },
+          {
+            "en": "Multiply ${{truth.silverChoices}} \\times {{truth.bronzeChoices}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Gold is fixed to the champion (one choice)"
+          },
+          {
+            "en": "Silver has ${{truth.silverChoices}}$ choices and Bronze has ${{truth.bronzeChoices}}$ remaining choices"
+          },
+          {
+            "en": "${{truth.silverChoices}} \\times {{truth.bronzeChoices}} = {{truth.fixedGold}}$ ways"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "ways"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "n",
+        "param": "n",
+        "values": [
+          4,
+          6,
+          8,
+          10
+        ],
+        "unit": "runners",
+        "label": {
+          "en": "Runners in the final"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "silverChoices",
+      "bronzeChoices"
+    ],
+    "rows": [
+      "p2",
+      "p3",
+      "fixedGold"
+    ]
+  },
+  "method": {
+    "en": "Multiply shrinking runner counts across the distinct medal places: Gold choices times remaining Silver choices for ${}^{n}P_{2}$, then multiply by the remaining Bronze choices for ${}^{n}P_{3}$. When one runner is fixed in Gold, lock that slot to one choice and multiply the remaining Silver and Bronze choices."
+  },
+  "explanation": {
+    "en": "(a) Award Gold from all ${{p.n}}$ runners and Silver from the remaining runners, multiplying the two counts. (b) Multiply the Gold-and-Silver count by the remaining runners left for Bronze. (c) Fix the champion in Gold and multiply the remaining choices for Silver and Bronze."
+  },
+  "tags": [
+    "combinatorics",
+    "permutations",
+    "restricted-permutation",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [
+      "P-152"
+    ],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

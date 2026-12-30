@@ -1,0 +1,76 @@
+{
+  "id": "q-sets-074",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "topicId": "universal-set-venn",
+  "skills": [
+    "sets.venn-overlap",
+    "sets.find-overlap"
+  ],
+  "stem": {
+    "en": "In a hostel of 18 students, everyone reads either the morning paper, the evening paper, or both. 12 read the morning paper and 9 read the evening paper. Can you find how many read both without a list of names?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "No — you need every student's name to know the overlap"
+      },
+      "isCorrect": false,
+      "misconception": "sets-need-names-no-constraint",
+      "feedback": {
+        "en": "The totals lock down the overlap: 12 + 9 = 21 names for 18 students forces exactly 3 in both."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "Yes — 3 students read both"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "12 + 9 = 21 names for 18 students leaves exactly 21 - 18 = 3 students counted twice."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "Yes — 9 students read both"
+      },
+      "isCorrect": false,
+      "misconception": "sets-nested-smaller-in-bigger",
+      "feedback": {
+        "en": "If all 9 evening readers also read the morning paper, only 12 students would read any paper, leaving 6 out."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Yes — 0 students read both"
+      },
+      "isCorrect": false,
+      "misconception": "sets-disjoint-chats",
+      "feedback": {
+        "en": "With 0 in both, 12 + 9 = 21 students would be needed for an 18-student hostel."
+      }
+    }
+  ],
+  "correctOptionId": "b",
+  "explanation": {
+    "en": "Because every student reads at least one paper, 12 + 9 = 21 names for 18 students forces 21 - 18 = 3 students to read both."
+  },
+  "hints": [
+    {
+      "en": "Compare 12 + 9 with 18."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-14",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "version": "2026-12-14",
+  "note": "Misconception ids tagged in sets Socratic episodes and delayed practice bank items.",
+  "ids": [
+    {
+      "id": "sets-disjoint-chats",
+      "topic": "sets",
+      "en": "Thought two different groups cannot share any member, so their overlap must be 0",
+      "example": "6 in cricket chat and 5 in quiz chat means 0 in both",
+      "card": {
+        "title": "Different groups cannot share members",
+        "killedBy": "With 0 in both, 6 + 5 = 11 students are needed, which cannot fit inside a 10-student class."
+      }
+    },
+    {
+      "id": "sets-nested-smaller-in-bigger",
+      "topic": "sets",
+      "en": "Thought whenever two groups overlap, the entire smaller group must sit inside the larger group",
+      "example": "all 5 quiz students must also be in the cricket chat",
+      "card": {
+        "title": "The smaller group sits completely inside",
+        "killedBy": "Putting all 5 quiz students inside cricket accounts for only 6 students, leaving 4 classmates in neither chat."
+      }
+    },
+    {
+      "id": "sets-need-names-no-constraint",
+      "topic": "sets",
+      "en": "Thought the overlap cannot be determined from the group sizes and total without seeing every individual name",
+      "example": "you need a list of all 10 names to know how many are in both",
+      "card": {
+        "title": "Overlap cannot be found without names",
+        "killedBy": "Each student in both chats lowers the total headcount by 1 (11 - overlap), so 10 students locks the overlap to 1."
+      }
+    },
+    {
+      "id": "sets-subtract-group-sizes",
+      "topic": "sets",
+      "en": "Subtracted one group size from the other (A - B) to find the overlap instead of comparing A + B with the total",
+      "example": "10 in art and 8 in music means 10 - 8 = 2 in both",
+      "card": {
+        "title": "Subtract the two group sizes for the overlap",
+        "killedBy": "A - B only compares how much bigger one group is; the overlap is the extra over the class total, (A + B) - total."
+      }
+    },
+    {
+      "id": "sets-add-sets-for-union",
+      "topic": "sets",
+      "en": "Added n(A) + n(B) directly to find n(A U B), counting members in both sets twice",
+      "example": "48 in Robotics and 38 in Drama means 86 in at least one club",
+      "card": {
+        "title": "Add both set counts for the union",
+        "killedBy": "48 + 38 = 86 exceeds the 80 students surveyed because students in both clubs are counted twice."
+      }
+    },
+    {
+      "id": "sets-confuse-union-with-universal",
+      "topic": "sets",
+      "en": "Used the universal set total n(U) as n(A U B), forgetting to subtract members outside both sets",
+      "example": "80 students surveyed with 10 in neither means n(R U D) = 80",
+      "card": {
+        "title": "Treat the survey total as the union",
+        "killedBy": "Putting the 10 students who joined neither club inside R U D leaves no room for them in the 80-student survey."
+      }
+    },
+    {
+      "id": "sets-subtract-universal-for-overlap",
+      "topic": "sets",
+      "en": "Subtracted n(U) instead of n(A U B) from n(A) + n(B) when finding the overlap with outside members present",
+      "example": "48 + 38 - 80 = 6 in both even when 10 joined neither club",
+      "card": {
+        "title": "Subtract the class total when some are in neither",
+        "killedBy": "With 10 students outside both rings, only 70 fit inside R U D, so the overlap is 86 - 70 = 16, not 86 - 80 = 6."
+      }
+    },
+    {
+      "id": "sets-exact-one-keeps-overlap",
+      "topic": "sets",
+      "en": "Subtracted the overlap only once from n(A) + n(B) when asked for exactly one set, which gives at least one (n(A U B))",
+      "example": "48 + 38 - 16 = 70 for exactly one club",
+      "card": {
+        "title": "Subtract the overlap once for exactly one",
+        "killedBy": "n(A) + n(B) - n(A n B) is n(A U B) and still includes the 16 students in both clubs; remove the overlap from each ring."
+      }
+    },
+    {
+      "id": "sets-exact-one-single-set",
+      "topic": "sets",
+      "en": "Counted only n(A) - n(A n B) for 'exactly one', leaving out the exclusive members of the second set",
+      "example": "48 - 16 = 32 for exactly one club, omitting the 22 in Drama only",
+      "card": {
+        "title": "Count only one ring's exclusive region",
+        "killedBy": "Exactly one club includes both Robotics-only (32) and Drama-only (22), giving 54 students in total."
+      }
+    },
+    {
+      "id": "sets-three-raw-pair-sum",
+      "topic": "sets",
+      "en": "Added the three pair totals directly to find the count in exactly two sets, counting the all-three overlap three times",
+      "example": "20 + 16 + 18 = 54 for exactly two sports when 8 play all three",
+      "card": {
+        "title": "Add the three pair totals for exactly two",
+        "killedBy": "Each pair total includes the 8 students in all three sports, so adding them directly counts those 8 students three times; subtract 8 from each pair first."
+      }
+    },
+    {
+      "id": "sets-three-sub-center-once",
+      "topic": "sets",
+      "en": "Subtracted the all-three count only once from the sum of the three pair totals instead of subtracting it from each pair",
+      "example": "(20 + 16 + 18) - 8 = 46 for exactly two sports",
+      "card": {
+        "title": "Subtract the all-three count only once from the pair sum",
+        "killedBy": "The all-three students sit inside all three pair totals, so removing them once still leaves them counted twice; subtract 3 × 8 to get 30."
+      }
+    },
+    {
+      "id": "sets-three-omit-center",
+      "topic": "sets",
+      "en": "Computed n(A) + n(B) + n(C) - [n(A n B) + n(B n C) + n(C n A)] for the three-set union without adding back n(A n B n C)",
+      "example": "145 - 54 = 91 for at least one sport when 8 play all three",
+      "card": {
+        "title": "Omit adding back the all-three center",
+        "killedBy": "The 8 all-three students are added 3 times in the singles and removed 3 times in the pairs, leaving them counted 0 times unless +8 is added back."
+      }
+    },
+    {
+      "id": "sets-three-subtract-center-again",
+      "topic": "sets",
+      "en": "Subtracted n(A n B n C) instead of adding it back in the three-set union formula",
+      "example": "145 - 54 - 8 = 83 for at least one sport",
+      "card": {
+        "title": "Subtract the all-three center in the union formula",
+        "killedBy": "Subtracting the pair totals already brought the all-three center count down to 0; subtracting it again counts those students -1 times instead of +1."
+      }
+    },
+    {
+      "id": "sets-three-exact-one-keeps-center",
+      "topic": "sets",
+      "en": "Subtracted only the exactly-two count from n(A U B U C) when finding exactly one, leaving the all-three center inside",
+      "example": "99 - 30 = 69 for exactly one sport when 8 play all three",
+      "card": {
+        "title": "Subtract only exactly-two from the union for exactly one",
+        "killedBy": "The union holds exactly-one, exactly-two, and all-three students, so subtracting only 30 still leaves the 8 all-three students inside; remove both to get 61."
+      }
+    },
+    {
+      "id": "sets-three-exact-one-keeps-pairs",
+      "topic": "sets",
+      "en": "Subtracted the three pair totals from the sum of the three set totals when finding exactly one, leaving the pair-only regions counted once",
+      "example": "145 - 54 = 91 for exactly one sport",
+      "card": {
+        "title": "Subtract pair totals from set totals for exactly one",
+        "killedBy": "Each student in exactly two sports is counted twice in the set totals and removed only once by the pair totals, so 145 - 54 = 91 still includes all 30 pair-only students."
+      }
+    }
+  ]
+}

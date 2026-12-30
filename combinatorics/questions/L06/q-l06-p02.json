@@ -1,0 +1,446 @@
+{
+  "id": "q-l06-p02",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "kemh1-ch6",
+  "topicId": "permutations-and-combinations",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Quiz team selection"
+  },
+  "stem": {
+    "en": "A coach is picking an unordered **three-player quiz team** from a shortlist of distinct finalists. No player can be picked twice, and the order of names does not matter — choosing players A, B, and C makes the exact same team as choosing C, A, and B.\n\n- Finalists on the shortlist: $n = {{p.n}}$ players\n- Team size: three players with no special posts\n- No repeats allowed, and team order does not matter\n\n> **Symbols:** Let $n$ be the number of finalists on the shortlist."
+  },
+  "hero": {
+    "en": "team roster board"
+  },
+  "params": {
+    "n": 8
+  },
+  "simulation": {
+    "src": "simulations/L06/TeamRosterScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Before removing duplicate orderings, count the **ordered three-player lists** (first pick, second pick, third pick) chosen from the ${{p.n}}$ finalists with no repeats."
+      },
+      "ask": {
+        "en": "How do you count the number of ordered three-player lists, ${}^{n}P_{3}$?"
+      },
+      "options": [
+        {
+          "id": "mulThreeSlots",
+          "method": "mulThreeSlots",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the shrinking player counts across the three ordered slots: first pick, then second pick, then third pick"
+          },
+          "work": [
+            {
+              "en": "The first slot has ${{p.n}}$ choices, the second has ${{truth.leftAfterFirst}}$, and the third has ${{truth.leftAfterSecond}}$"
+            },
+            {
+              "en": "Multiply across the three ordered slots: ${{p.n}} \\times {{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}}$"
+            },
+            {
+              "en": "${}^{{{p.n}}}P_{3} = {{truth.ordered}}$ ordered lists"
+            }
+          ],
+          "result": {
+            "en": "Multiplying ${{p.n}} \\times {{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}}$ gives ${{truth.ordered}}$ ordered three-player lists."
+          }
+        },
+        {
+          "id": "allowRepeats3",
+          "method": "allowRepeats3",
+          "kind": "trap",
+          "misconception": "comb-team-allow-repeats-three",
+          "label": {
+            "en": "Multiply the total number of finalists by itself three times for the three slots"
+          },
+          "work": [
+            {
+              "en": "Give all three slots all $n$ choices: $n \\times n \\times n = n^3$"
+            },
+            {
+              "en": "Substitute $n = {{p.n}}$: ${{p.n}} \\times {{p.n}} \\times {{p.n}} = {{claim.ordered}}$"
+            },
+            {
+              "en": "Claimed ordered lists $= {{claim.ordered}}$ lists"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.ordered}}$ ordered lists."
+          },
+          "contradiction": {
+            "en": "${{p.n}}^3 = {{claim.ordered}}$ lets the same player fill two or all three spots, adding ${{truth.extraRepeats3}}$ impossible repeat lists. With no repeats, each pick removes one player, so ${}^{{{p.n}}}P_{3} = {{p.n}} \\times {{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}} = {{truth.ordered}}$ lists."
+          }
+        },
+        {
+          "id": "addThreeSlots",
+          "method": "addThreeSlots",
+          "kind": "trap",
+          "misconception": "comb-add-slots-not-multiply",
+          "label": {
+            "en": "Add the shrinking player counts across the three slots"
+          },
+          "work": [
+            {
+              "en": "Add the three slot counts together"
+            },
+            {
+              "en": "Substitute $n = {{p.n}}$: ${{p.n}} + {{truth.leftAfterFirst}} + {{truth.leftAfterSecond}} = {{claim.ordered}}$"
+            },
+            {
+              "en": "Claimed ordered lists $= {{claim.ordered}}$ lists"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.ordered}}$ ordered lists."
+          },
+          "contradiction": {
+            "en": "Adding ${{p.n}} + {{truth.leftAfterFirst}} + {{truth.leftAfterSecond}} = {{claim.ordered}}$ counts picking one slot OR another, not filling all three together. Every choice in the first slot branches into ${{truth.leftAfterFirst}}$ choices for the second slot and ${{truth.leftAfterSecond}}$ for the third slot, so multiply: ${{p.n}} \\times {{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}} = {{truth.ordered}}$ lists."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Now ignore the order of names. The same three chosen players A, B, and C can be listed in six different orders (ABC, ACB, BAC, BCA, CAB, CBA), all representing **one** team."
+      },
+      "ask": {
+        "en": "How do you find the number of unordered three-player teams, ${}^{n}C_{3}$, from the ordered count in part (a)?"
+      },
+      "options": [
+        {
+          "id": "divideByThree",
+          "method": "divideByThree",
+          "kind": "trap",
+          "misconception": "comb-divide-r-not-factorial",
+          "label": {
+            "en": "Divide the ordered three-player count from part (a) by the team size, three"
+          },
+          "work": [
+            {
+              "en": "Take the ordered count from part (a): ${{truth.ordered}}$ lists"
+            },
+            {
+              "en": "Divide by the team size ${{truth.teamSize}}$: ${{truth.ordered}} \\div {{truth.teamSize}} = {{claim.teams}}$"
+            },
+            {
+              "en": "Claimed unordered teams $= {{claim.teams}}$ teams"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.teams}}$ teams."
+          },
+          "contradiction": {
+            "en": "Dividing ${{truth.ordered}}$ by ${{truth.teamSize}}$ gives ${{claim.teams}}$, which still counts every team twice (an extra ${{truth.extraDivThree}}$ duplicate teams) because three players have ${{truth.teamSize}}! = {{truth.shuffles3}}$ orders, not ${{truth.teamSize}}$. Divide by ${{truth.teamSize}}! = {{truth.shuffles3}}$ to get ${}^{{{p.n}}}C_{3} = {{truth.ordered}} \\div {{truth.shuffles3}} = {{truth.teams}}$ teams."
+          }
+        },
+        {
+          "id": "keepOrderedCount",
+          "method": "keepOrderedCount",
+          "kind": "trap",
+          "misconception": "comb-order-matters-confused",
+          "label": {
+            "en": "Use the ordered three-player count from part (a) directly as the number of teams"
+          },
+          "work": [
+            {
+              "en": "Take the ordered three-player count from part (a): ${{truth.ordered}}$"
+            },
+            {
+              "en": "Report that count directly as the number of teams"
+            },
+            {
+              "en": "Claimed unordered teams $= {{claim.teams}}$ teams"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.teams}}$ teams."
+          },
+          "contradiction": {
+            "en": "Keeping ${{claim.teams}}$ treats ABC, ACB, BAC, BCA, CAB, and CBA as six separate teams, adding ${{truth.extraKeepOrdered}}$ duplicate orderings. Since order does not matter, divide by ${{truth.teamSize}}! = {{truth.shuffles3}}$: ${}^{{{p.n}}}C_{3} = {{truth.ordered}} \\div {{truth.shuffles3}} = {{truth.teams}}$ teams."
+          }
+        },
+        {
+          "id": "divideByThreeFact",
+          "method": "divideByThreeFact",
+          "kind": "right",
+          "label": {
+            "en": "Divide the ordered three-player count from part (a) by the factorial of the team size, six, the number of ways to order three chosen players"
+          },
+          "work": [
+            {
+              "en": "Start with the ${{truth.ordered}}$ ordered three-player lists from part (a)"
+            },
+            {
+              "en": "Each unordered team appears ${{truth.teamSize}}! = {{truth.shuffles3}}$ times in those lists"
+            },
+            {
+              "en": "${}^{{{p.n}}}C_{3} = {{truth.ordered}} \\div {{truth.shuffles3}} = {{truth.teams}}$ teams"
+            }
+          ],
+          "result": {
+            "en": "Dividing ${{truth.ordered}}$ ordered lists by ${{truth.teamSize}}! = {{truth.shuffles3}}$ collapses each bundle of six orders into one team, giving ${{truth.teams}}$ teams."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Now add a selection rule: the **team captain** (one specific finalist) must be on the three-player team. The remaining **two unordered spots** are chosen from the remaining finalists."
+      },
+      "ask": {
+        "en": "How do you count the unordered three-player teams that include the team captain?"
+      },
+      "options": [
+        {
+          "id": "orderedTwoLeft",
+          "method": "orderedTwoLeft",
+          "kind": "trap",
+          "misconception": "comb-constrained-pair-ordered",
+          "label": {
+            "en": "Lock the captain into one spot, then multiply the remaining choices for the other two spots"
+          },
+          "work": [
+            {
+              "en": "Lock the captain in one spot, leaving ${{truth.leftAfterFirst}}$ finalists for the remaining two spots"
+            },
+            {
+              "en": "Multiply the two remaining slot counts: ${{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}} = {{claim.withCap}}$"
+            },
+            {
+              "en": "Claimed teams with captain $= {{claim.withCap}}$ teams"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.withCap}}$ teams with the captain."
+          },
+          "contradiction": {
+            "en": "${{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}} = {{claim.withCap}}$ counts choosing teammates B then C as a different team from C then B, adding ${{truth.extraOrderedPair}}$ duplicate pairs. Divide by ${{truth.pairSize}}! = {{truth.shuffles2}}$ to remove the pair order: ${}^{{{truth.leftAfterFirst}}}C_{2} = {{claim.withCap}} \\div {{truth.shuffles2}} = {{truth.withCap}}$ teams."
+          }
+        },
+        {
+          "id": "chooseTwoFromRest",
+          "method": "chooseTwoFromRest",
+          "kind": "right",
+          "label": {
+            "en": "Lock the captain into one spot, then multiply the remaining choices for the other two spots and divide by two factorial"
+          },
+          "work": [
+            {
+              "en": "The captain takes one spot, leaving two unordered spots to fill from the other ${{truth.leftAfterFirst}}$ finalists"
+            },
+            {
+              "en": "Count ordered pairs (${{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}}$) and divide by ${{truth.pairSize}}! = {{truth.shuffles2}}$"
+            },
+            {
+              "en": "${}^{{{truth.leftAfterFirst}}}C_{2} = ({{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}}) \\div {{truth.shuffles2}} = {{truth.withCap}}$ teams"
+            }
+          ],
+          "result": {
+            "en": "Locking the captain and choosing two unordered teammates from the other ${{truth.leftAfterFirst}}$ finalists gives ${{truth.withCap}}$ teams."
+          }
+        },
+        {
+          "id": "subtractOneTeam",
+          "method": "subtractOneTeam",
+          "kind": "trap",
+          "misconception": "comb-constrained-subtract-one",
+          "label": {
+            "en": "Subtract one from the total number of three-player teams from part (b)"
+          },
+          "work": [
+            {
+              "en": "Start with all unordered three-player teams from part (b): ${{truth.teams}}$ teams"
+            },
+            {
+              "en": "Subtract one for the required captain to get ${{claim.withCap}}$"
+            },
+            {
+              "en": "Claimed teams with captain $= {{claim.withCap}}$ teams"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.withCap}}$ teams with the captain."
+          },
+          "contradiction": {
+            "en": "Subtracting one from ${{truth.teams}}$ leaves ${{claim.withCap}}$ teams, which still includes all the teams that leave the captain out completely. Locking the captain reduces the choice to picking two of the remaining ${{truth.leftAfterFirst}}$ players: ${}^{{{truth.leftAfterFirst}}}C_{2} = ({{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}}) \\div {{truth.shuffles2}} = {{truth.withCap}}$ teams."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "n": 10
+    },
+    "stem": {
+      "en": "For the inter-school quiz finals, a coach selects an unordered **three-player team** from a larger shortlist of distinct finalists. No player can be picked twice, and the order of names does not matter.\n\n- Finalists on the shortlist: $n = {{p.n}}$ players\n- Team size: three players with no special posts\n- No repeats allowed, and team order does not matter\n\n> **Symbols:** Let $n$ be the number of finalists on the shortlist."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "ordered",
+        "unit": "lists",
+        "units": [
+          "lists"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) ordered three-player lists, ${}^{n}P_{3}$"
+        },
+        "hints": [
+          {
+            "en": "With no repeats, the three ordered slots have ${{p.n}}$, ${{truth.leftAfterFirst}}$, and ${{truth.leftAfterSecond}}$ choices."
+          },
+          {
+            "en": "Multiply ${{p.n}} \\times {{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Fill the three ordered slots without repeats: ${{p.n}}$, ${{truth.leftAfterFirst}}$, and ${{truth.leftAfterSecond}}$ choices"
+          },
+          {
+            "en": "Multiply: ${}^{{{p.n}}}P_{3} = {{p.n}} \\times {{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}}$"
+          },
+          {
+            "en": "${}^{{{p.n}}}P_{3} = {{truth.ordered}}$ lists"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "teams",
+        "unit": "teams",
+        "units": [
+          "teams"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) unordered three-player teams, ${}^{n}C_{3}$"
+        },
+        "hints": [
+          {
+            "en": "Every unordered team of three players appears ${{truth.teamSize}}! = {{truth.shuffles3}}$ times in the ordered list count."
+          },
+          {
+            "en": "Divide your part (a) answer by ${{truth.shuffles3}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Each unordered three-player team can be ordered in ${{truth.teamSize}}! = {{truth.shuffles3}}$ ways"
+          },
+          {
+            "en": "Divide the ordered count by ${{truth.shuffles3}}$: ${}^{{{p.n}}}C_{3} = {{truth.ordered}} \\div {{truth.shuffles3}}$"
+          },
+          {
+            "en": "${}^{{{p.n}}}C_{3} = {{truth.teams}}$ teams"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "withCap",
+        "unit": "teams",
+        "units": [
+          "teams"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) unordered three-player teams that include the team captain"
+        },
+        "hints": [
+          {
+            "en": "Lock the captain into one spot, leaving two unordered spots to choose from the other ${{truth.leftAfterFirst}}$ players."
+          },
+          {
+            "en": "Compute ${}^{{{truth.leftAfterFirst}}}C_{2} = ({{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}}) \\div {{truth.shuffles2}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Lock the captain in one spot; ${{truth.leftAfterFirst}}$ players remain for two unordered spots"
+          },
+          {
+            "en": "Divide ordered pairs by ${{truth.pairSize}}! = {{truth.shuffles2}}$: $({{truth.leftAfterFirst}} \\times {{truth.leftAfterSecond}}) \\div {{truth.shuffles2}}$"
+          },
+          {
+            "en": "${}^{{{truth.leftAfterFirst}}}C_{2} = {{truth.withCap}}$ teams"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "lists",
+      "teams"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "n",
+        "param": "n",
+        "values": [
+          5,
+          6,
+          8,
+          10
+        ],
+        "unit": "players",
+        "label": {
+          "en": "Finalists on the shortlist"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "leftAfterFirst",
+      "leftAfterSecond"
+    ],
+    "rows": [
+      "ordered",
+      "teams",
+      "withCap"
+    ]
+  },
+  "method": {
+    "en": "Count ordered three-player lists first by multiplying the shrinking choices across the three slots, then divide by three factorial (six) to collapse each team's six orderings into one unordered combination ${}^{n}C_{3}$. When the captain is required, lock that spot and choose two unordered teammates from the remaining finalists by dividing their ordered pairs by two factorial."
+  },
+  "explanation": {
+    "en": "(a) Multiply the three shrinking slot counts to get ordered three-player lists ${}^{n}P_{3}$. (b) Divide by three factorial so each set of three players is counted once as an unordered team ${}^{n}C_{3}$. (c) Lock the captain in one spot and divide the remaining ordered pairs by two factorial for the other two unordered teammates."
+  },
+  "tags": [
+    "combinatorics",
+    "combinations",
+    "restricted-combination",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [
+      "P-152"
+    ],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

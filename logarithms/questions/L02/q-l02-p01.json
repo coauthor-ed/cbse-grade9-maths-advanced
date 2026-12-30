@@ -1,0 +1,475 @@
+{
+  "id": "q-l02-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "logarithms/ch1",
+  "topicId": "richter-log-scale",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Seismograph amplitude on the Richter scale"
+  },
+  "stem": {
+    "en": "A seismic station records two earthquakes on its seismograph using the Richter scale.\n\n- Scale rule: each single step up in magnitude multiplies ground-wave amplitude by ${{p.base}}$\n- Baseline tremor: magnitude $M_1 = {{p.m1}}$ with wave amplitude $A_1 = {{p.a1}}\\text{ mm}$\n- Mainshock: magnitude $M_2 = {{p.m2}}$\n\n> **Symbols:** Let $\\Delta M$ be the number of Richter steps, $k$ be the amplitude multiplier, and $A_2$ be the mainshock wave amplitude in mm."
+  },
+  "hero": {
+    "en": "seismograph deck"
+  },
+  "params": {
+    "m1": 3,
+    "m2": 6,
+    "a1": 2,
+    "base": 10
+  },
+  "simulation": {
+    "src": "simulations/L02/RichterSeismographScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The tremor sits at magnitude ${{p.m1}}$ and the mainshock sits at magnitude ${{p.m2}}$ on the Richter ruler."
+      },
+      "ask": {
+        "en": "How do you find the number of Richter steps between the two earthquakes?"
+      },
+      "options": [
+        {
+          "id": "ratioOfMagnitudes",
+          "method": "ratioOfMagnitudes",
+          "kind": "trap",
+          "misconception": "richter-divide-magnitudes",
+          "label": {
+            "en": "Divide the mainshock magnitude by the tremor magnitude: $M_2 \\div M_1$"
+          },
+          "work": [
+            {
+              "en": "Set up the ratio of magnitudes: $\\Delta M = M_2 \\div M_1$"
+            },
+            {
+              "en": "Substitute the two magnitudes: $\\Delta M = {{p.m2}} \\div {{p.m1}}$"
+            },
+            {
+              "en": "Result: $\\Delta M = {{claim.delta}}$ steps"
+            }
+          ],
+          "result": {
+            "en": "It says the gap is ${{claim.delta}}$ steps."
+          },
+          "contradiction": {
+            "en": "Richter magnitudes are already step positions on a times-${{p.base}}$ ruler. Counting the steps from ${{p.m1}}$ up to ${{p.m2}}$ means subtracting, not dividing: ${{p.m2}} - {{p.m1}} = {{truth.delta}}$ steps, not ${{claim.delta}}$."
+          }
+        },
+        {
+          "id": "sumMagnitudes",
+          "method": "sumMagnitudes",
+          "kind": "trap",
+          "misconception": "richter-add-magnitudes",
+          "label": {
+            "en": "Add the two magnitudes together: $M_1 + M_2$"
+          },
+          "work": [
+            {
+              "en": "Set up the sum of magnitudes: $\\Delta M = M_1 + M_2$"
+            },
+            {
+              "en": "Substitute the two magnitudes: $\\Delta M = {{p.m1}} + {{p.m2}}$"
+            },
+            {
+              "en": "Result: $\\Delta M = {{claim.delta}}$ steps"
+            }
+          ],
+          "result": {
+            "en": "It says the gap is ${{claim.delta}}$ steps."
+          },
+          "contradiction": {
+            "en": "Adding ${{p.m1}}$ and ${{p.m2}}$ puts you far past magnitude ${{p.m2}}$ on the ruler. The number of steps between ${{p.m1}}$ and ${{p.m2}}$ is their difference: ${{p.m2}} - {{p.m1}} = {{truth.delta}}$ steps, not ${{claim.delta}}$."
+          }
+        },
+        {
+          "id": "subMagnitudes",
+          "method": "subMagnitudes",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the tremor magnitude from the mainshock magnitude: $M_2 - M_1$"
+          },
+          "work": [
+            {
+              "en": "Count steps along the Richter ruler: $\\Delta M = M_2 - M_1$"
+            },
+            {
+              "en": "Substitute the two magnitudes: $\\Delta M = {{p.m2}} - {{p.m1}}$"
+            },
+            {
+              "en": "Result: $\\Delta M = {{truth.delta}}$ steps"
+            }
+          ],
+          "result": {
+            "en": "Moving from magnitude ${{p.m1}}$ to ${{p.m2}}$ takes $\\Delta M = {{truth.delta}}$ Richter steps."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "You now know the step gap $\\Delta M$ from magnitude ${{p.m1}}$ to magnitude ${{p.m2}}$, and each single step multiplies the wave amplitude by ${{p.base}}$."
+      },
+      "ask": {
+        "en": "How do you find how many times larger the mainshock wave is?"
+      },
+      "options": [
+        {
+          "id": "linearTenTimesDelta",
+          "method": "linearTenTimesDelta",
+          "kind": "trap",
+          "misconception": "richter-linear-ten-times-steps",
+          "label": {
+            "en": "Multiply ${{p.base}}$ by the number of Richter steps: ${{p.base}} \\times \\Delta M$"
+          },
+          "work": [
+            {
+              "en": "Set up a linear product: $k = {{p.base}} \\times \\Delta M$"
+            },
+            {
+              "en": "Substitute $\\Delta M = {{truth.delta}}$: $k = {{p.base}} \\times {{truth.delta}}$"
+            },
+            {
+              "en": "Result: $k = {{claim.mult}}$ times larger"
+            }
+          ],
+          "result": {
+            "en": "It says the mainshock wave is ${{claim.mult}}$ times larger."
+          },
+          "contradiction": {
+            "en": "Multiplying ${{p.base}} \\times {{truth.delta}} = {{claim.mult}}$ adds ${{p.base}}$ for each step, like a linear scale. On the Richter scale, each step multiplies by ${{p.base}}$, so ${{truth.delta}}$ steps multiply by ${{p.base}}^{ {{truth.delta}} } = {{truth.mult}}$, not ${{claim.mult}}$."
+          }
+        },
+        {
+          "id": "powerOfTen",
+          "method": "powerOfTen",
+          "kind": "right",
+          "label": {
+            "en": "Raise ${{p.base}}$ to the number of Richter steps: ${{p.base}}^{\\Delta M}$"
+          },
+          "work": [
+            {
+              "en": "Each step multiplies by ${{p.base}}$, so $k = {{p.base}}^{\\Delta M}$"
+            },
+            {
+              "en": "Substitute $\\Delta M = {{truth.delta}}$: $k = {{p.base}}^{ {{truth.delta}} }$"
+            },
+            {
+              "en": "Result: $k = {{truth.mult}}$ times larger"
+            }
+          ],
+          "result": {
+            "en": "Multiplying by ${{p.base}}$ across ${{truth.delta}}$ steps gives a multiplier of $k = {{p.base}}^{ {{truth.delta}} } = {{truth.mult}}$."
+          }
+        },
+        {
+          "id": "justDeltaSteps",
+          "method": "justDeltaSteps",
+          "kind": "trap",
+          "misconception": "richter-steps-as-multiplier",
+          "label": {
+            "en": "Use the number of Richter steps directly as the multiplier: $\\Delta M$"
+          },
+          "work": [
+            {
+              "en": "Set the multiplier equal to the step gap: $k = \\Delta M$"
+            },
+            {
+              "en": "Substitute $\\Delta M = {{truth.delta}}$: $k = {{claim.mult}}$"
+            },
+            {
+              "en": "Result: $k = {{claim.mult}}$ times larger"
+            }
+          ],
+          "result": {
+            "en": "It says the mainshock wave is ${{claim.mult}}$ times larger."
+          },
+          "contradiction": {
+            "en": "${{truth.delta}}$ is the count of $\\times {{p.base}}$ hops, not the wave ratio itself. Each hop multiplies the wave by ${{p.base}}$, so ${{truth.delta}}$ hops make the wave ${{p.base}}^{ {{truth.delta}} } = {{truth.mult}}$ times larger, not ${{claim.mult}}$ times."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The baseline tremor has wave amplitude $A_1 = {{p.a1}}\\text{ mm}$, and you now know the amplitude multiplier $k$ for the mainshock."
+      },
+      "ask": {
+        "en": "How do you find the mainshock wave amplitude $A_2$?"
+      },
+      "options": [
+        {
+          "id": "multiplyBaseAmp",
+          "method": "multiplyBaseAmp",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the baseline amplitude by the amplitude multiplier: $A_1 \\times k$"
+          },
+          "work": [
+            {
+              "en": "Scale the tremor amplitude by $k$: $A_2 = A_1 \\times k$"
+            },
+            {
+              "en": "Substitute $A_1 = {{p.a1}}\\text{ mm}$ and $k = {{truth.mult}}$: $A_2 = {{p.a1}} \\times {{truth.mult}}$"
+            },
+            {
+              "en": "Result: $A_2 = {{truth.amp2}}\\text{ mm}$"
+            }
+          ],
+          "result": {
+            "en": "Multiplying ${{p.a1}}\\text{ mm}$ by ${{truth.mult}}$ gives a mainshock wave amplitude of ${{truth.amp2}}\\text{ mm}$."
+          }
+        },
+        {
+          "id": "addFactorToAmp",
+          "method": "addFactorToAmp",
+          "kind": "trap",
+          "misconception": "richter-add-multiplier-to-amp",
+          "label": {
+            "en": "Add the amplitude multiplier to the baseline amplitude: $A_1 + k$"
+          },
+          "work": [
+            {
+              "en": "Add the multiplier onto the baseline amplitude: $A_2 = A_1 + k$"
+            },
+            {
+              "en": "Substitute $A_1 = {{p.a1}}\\text{ mm}$ and $k = {{truth.mult}}$: $A_2 = {{p.a1}} + {{truth.mult}}$"
+            },
+            {
+              "en": "Result: $A_2 = {{claim.amp2}}\\text{ mm}$"
+            }
+          ],
+          "result": {
+            "en": "It says the mainshock wave amplitude is ${{claim.amp2}}\\text{ mm}$."
+          },
+          "contradiction": {
+            "en": "${{truth.mult}}$ is a multiplier (how many times larger), not an extra length in mm to add on. Multiplying gives $A_2 = {{p.a1}} \\times {{truth.mult}} = {{truth.amp2}}\\text{ mm}$, not ${{claim.amp2}}\\text{ mm}$."
+          }
+        },
+        {
+          "id": "linearScaleAmp",
+          "method": "linearScaleAmp",
+          "kind": "trap",
+          "misconception": "richter-linear-amp-scale",
+          "label": {
+            "en": "Multiply the baseline amplitude by ${{p.base}}$ times the number of steps: $A_1 \\times ({{p.base}} \\times \\Delta M)$"
+          },
+          "work": [
+            {
+              "en": "Compute the linear factor: ${{p.base}} \\times {{truth.delta}} = {{truth.linMult}}$"
+            },
+            {
+              "en": "Multiply by $A_1 = {{p.a1}}\\text{ mm}$: $A_2 = {{p.a1}} \\times {{truth.linMult}}$"
+            },
+            {
+              "en": "Result: $A_2 = {{claim.amp2}}\\text{ mm}$"
+            }
+          ],
+          "result": {
+            "en": "It says the mainshock wave amplitude is ${{claim.amp2}}\\text{ mm}$."
+          },
+          "contradiction": {
+            "en": "Using ${{p.base}} \\times {{truth.delta}} = {{truth.linMult}}$ treats the Richter scale as linear. Part (b) showed the true multiplier is ${{p.base}}^{ {{truth.delta}} } = {{truth.mult}}$, so $A_2 = {{p.a1}} \\times {{truth.mult}} = {{truth.amp2}}\\text{ mm}$, not ${{claim.amp2}}\\text{ mm}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "m1": 2,
+      "m2": 6,
+      "a1": 3,
+      "base": 10
+    },
+    "stem": {
+      "en": "A second seismic station records a new pair of earthquakes on the Richter scale.\n\n- Scale rule: each single step up in magnitude multiplies ground-wave amplitude by ${{p.base}}$\n- Baseline tremor: magnitude $M_1 = {{p.m1}}$ with wave amplitude $A_1 = {{p.a1}}\\text{ mm}$\n- Mainshock: magnitude $M_2 = {{p.m2}}$\n\n> **Symbols:** Let $\\Delta M$ be the number of Richter steps, $k$ be the amplitude multiplier, and $A_2$ be the mainshock wave amplitude in mm."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "delta",
+        "unit": "steps",
+        "units": [
+          "steps"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) number of Richter steps between the two earthquakes"
+        },
+        "hints": [
+          {
+            "en": "Richter magnitudes are step positions on a base-${{p.base}}$ log ruler."
+          },
+          {
+            "en": "Subtract the tremor magnitude from the mainshock magnitude: $M_2 - M_1$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Step gap on the Richter ruler: $\\Delta M = M_2 - M_1$"
+          },
+          {
+            "en": "Substitute $M_1 = {{p.m1}}$ and $M_2 = {{p.m2}}$: $\\Delta M = {{p.m2}} - {{p.m1}}$"
+          },
+          {
+            "en": "$\\Delta M = {{truth.delta}}$ steps"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "mult",
+        "unit": "times",
+        "units": [
+          "times"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) amplitude multiplier (how many times larger)"
+        },
+        "hints": [
+          {
+            "en": "Each single step multiplies the wave amplitude by ${{p.base}}$."
+          },
+          {
+            "en": "Raise ${{p.base}}$ to your step count: $k = {{p.base}}^{\\Delta M}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Each step multiplies by ${{p.base}}$, so $k = {{p.base}}^{\\Delta M}$"
+          },
+          {
+            "en": "Substitute $\\Delta M = {{truth.delta}}$: $k = {{p.base}}^{ {{truth.delta}} }$"
+          },
+          {
+            "en": "$k = {{truth.mult}}$ times"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "amp2",
+        "unit": "mm",
+        "units": [
+          "mm"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) mainshock wave amplitude, in mm"
+        },
+        "hints": [
+          {
+            "en": "Multiply the baseline wave amplitude $A_1$ by the multiplier $k$."
+          },
+          {
+            "en": "Compute $A_2 = {{p.a1}} \\times k$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Mainshock amplitude: $A_2 = A_1 \\times k$"
+          },
+          {
+            "en": "Substitute $A_1 = {{p.a1}}\\text{ mm}$ and $k = {{truth.mult}}$: $A_2 = {{p.a1}} \\times {{truth.mult}}$"
+          },
+          {
+            "en": "$A_2 = {{truth.amp2}}\\text{ mm}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "steps",
+      "times",
+      "mm"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "m2",
+        "param": "m2",
+        "values": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "unit": "magnitude",
+        "label": {
+          "en": "Mainshock magnitude"
+        }
+      },
+      {
+        "id": "m1",
+        "param": "m1",
+        "values": [
+          1,
+          2,
+          3
+        ],
+        "unit": "magnitude",
+        "label": {
+          "en": "Tremor magnitude"
+        }
+      },
+      {
+        "id": "a1",
+        "param": "a1",
+        "values": [
+          1,
+          2,
+          5
+        ],
+        "unit": "mm",
+        "label": {
+          "en": "Baseline amplitude"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "linMult"
+    ],
+    "rows": [
+      "delta",
+      "mult",
+      "amp2"
+    ]
+  },
+  "method": {
+    "en": "Subtract the two magnitudes to count the Richter steps ($\\Delta M = M_2 - M_1$). Raise ${{p.base}}$ to that step count to get the amplitude multiplier ($k = {{p.base}}^{\\Delta M}$). Multiply the baseline wave amplitude by $k$ to get the mainshock amplitude ($A_2 = A_1 \\times k$)."
+  },
+  "explanation": {
+    "en": "(a) Subtract the magnitudes: $\\Delta M = {{p.m2}} - {{p.m1}}$. (b) Each step multiplies wave amplitude by ${{p.base}}$, so $k = {{p.base}}^{\\Delta M}$. (c) Multiply the baseline amplitude by $k$: $A_2 = {{p.a1}} \\times k$."
+  },
+  "tags": [
+    "richter-scale",
+    "common-logarithm",
+    "powers-of-10",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

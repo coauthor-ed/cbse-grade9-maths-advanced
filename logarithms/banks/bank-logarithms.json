@@ -16,7 +16,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "afterLesson": "lessons/les-01.json",
-      "practice": "daily"
+      "practice": "daily",
+      "skills": [
+        "logarithms.times-ten-step-location"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-002.json",
@@ -26,7 +29,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "afterLesson": "lessons/les-01.json",
-      "practice": "daily"
+      "practice": "daily",
+      "skills": [
+        "logarithms.times-ten-step-location"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-003.json",
@@ -36,7 +42,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "afterLesson": "lessons/les-01.json",
-      "practice": "daily"
+      "practice": "daily",
+      "skills": [
+        "logarithms.times-ten-step-location"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-004.json",
@@ -76,7 +85,10 @@
       "weight": 1,
       "estimatedTimeSec": 75,
       "afterLesson": "lessons/les-01.json",
-      "practice": "daily"
+      "practice": "daily",
+      "skills": [
+        "logarithms.multiplicative-vs-linear-scale"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-008.json",
@@ -637,6 +649,34 @@
       "estimatedTimeSec": 180,
       "afterLesson": "lessons/les-07.json",
       "practice": "test"
+    },
+    {
+      "ref": "questions/bank/q-bank-064.json",
+      "type": "mcq-single@2",
+      "topicId": "powers-of-ten-and-scale",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily",
+      "skills": [
+        "logarithms.multiplicative-vs-linear-scale",
+        "logarithms.times-ten-step-location"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-065.json",
+      "type": "mcq-single@2",
+      "topicId": "powers-of-ten-and-scale",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "afterLesson": "lessons/les-01.json",
+      "practice": "daily",
+      "skills": [
+        "logarithms.multiplicative-vs-linear-scale",
+        "logarithms.times-ten-step-location"
+      ]
     }
   ],
   "authoring": {

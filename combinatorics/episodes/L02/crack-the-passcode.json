@@ -1,0 +1,728 @@
+{
+  "id": "ep-combinatorics-l02-crack-the-passcode",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Crack the Passcode"
+  },
+  "description": {
+    "en": "Predict how many of 10,000 four-digit passcodes are thrown away when repeats are banned, test the shrinking digit pool on the interactive passcode pad, and apply no-repeat multiplication to a fresh locker code."
+  },
+  "estimatedMinutes": 5,
+  "start": "predict",
+  "skills": [
+    "combinatorics.no-repeat-shrinking-pool",
+    "combinatorics.compare-repeat-vs-norepeat",
+    "combinatorics.count-no-repeat-slots"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "rationale": "Pre-formula discovery at L02 Slide 1 before blk-l02-s02..s04 formalize n^r and 10 x 9 x 8 x 7 = 5,040; tests competing intuitions (repeats feel rare, one tenth lost, three quarters lost, adding instead of multiplying) with dedicated coaching per misconception.",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "storeAs": "pred",
+      "promptRef": "episodes/L02/predict.md",
+      "simulationState": "setup-pad",
+      "options": [
+        {
+          "id": "about-half",
+          "text": {
+            "en": "About half (nearly 5,000 codes)"
+          }
+        },
+        {
+          "id": "hardly-any",
+          "misconception": "comb-repeats-feel-rare",
+          "text": {
+            "en": "Hardly any — repeats are rare"
+          }
+        },
+        {
+          "id": "one-tenth",
+          "misconception": "comb-one-tenth-lost",
+          "text": {
+            "en": "Exactly a tenth (1,000 codes)"
+          }
+        },
+        {
+          "id": "three-quarters",
+          "misconception": "comb-overestimate-ban",
+          "text": {
+            "en": "About three quarters"
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet"
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "default": "reason",
+      "routes": [
+        {
+          "when": {
+            "pred": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "reason": {
+      "kind": "choice",
+      "storeAs": "why",
+      "promptRef": "episodes/L02/reason.md",
+      "simulationState": "setup-pad",
+      "options": [
+        {
+          "id": "r-each-slot-shrinks",
+          "text": {
+            "en": "Each used digit shrinks the next slot (10, 9, 8, 7), cutting the total near half"
+          }
+        },
+        {
+          "id": "r-rare-repeats",
+          "misconception": "comb-repeats-feel-rare",
+          "text": {
+            "en": "Only a few codes like 1111 or 7777 repeat digits"
+          }
+        },
+        {
+          "id": "r-drop-one-of-ten",
+          "misconception": "comb-one-tenth-lost",
+          "text": {
+            "en": "Banning 1 digit out of 10 removes one tenth of the codes"
+          }
+        },
+        {
+          "id": "r-ban-kills-most",
+          "misconception": "comb-overestimate-ban",
+          "text": {
+            "en": "Banning repeats across 4 slots leaves only a small slice of codes"
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am guessing — I do not have a clear reason yet"
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "default": "confidence",
+      "routes": [
+        {
+          "when": {
+            "why": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "confidence": {
+      "kind": "confidence",
+      "storeAs": "conf",
+      "appliesTo": [
+        "pred",
+        "why"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "promptRef": "episodes/L02/confidence.md",
+      "simulationState": "setup-pad",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "default": "narrow-probe",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "why": "r-rare-repeats"
+              },
+              {
+                "conf": {
+                  "in": [
+                    "high",
+                    "medium"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "refute-rare"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "why": "r-drop-one-of-ten"
+              },
+              {
+                "conf": {
+                  "in": [
+                    "high",
+                    "medium"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "refute-tenth"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "why": "r-ban-kills-most"
+              },
+              {
+                "conf": {
+                  "in": [
+                    "high",
+                    "medium"
+                  ]
+                }
+              }
+            ]
+          },
+          "next": "refute-over"
+        },
+        {
+          "when": {
+            "why": {
+              "in": [
+                "r-rare-repeats",
+                "r-drop-one-of-ten",
+                "r-ban-kills-most"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "about-half"
+              },
+              {
+                "why": "r-each-slot-shrinks"
+              }
+            ]
+          },
+          "next": "observe"
+        }
+      ]
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/setup-minimal.md",
+      "simulationState": "setup-pad",
+      "scaffold": "cue",
+      "next": "observe"
+    },
+    "refute-rare": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/refute-rare.md",
+      "simulationState": "setup-pad",
+      "scaffold": "refutation",
+      "next": "observe"
+    },
+    "refute-tenth": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/refute-tenth.md",
+      "simulationState": "setup-pad",
+      "scaffold": "refutation",
+      "next": "observe"
+    },
+    "refute-over": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/refute-over.md",
+      "simulationState": "setup-pad",
+      "scaffold": "refutation",
+      "next": "observe"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/narrow-probe.md",
+      "simulationState": "setup-pad",
+      "scaffold": "cue",
+      "next": "observe"
+    },
+    "observe": {
+      "kind": "observe",
+      "storeAs": "obs",
+      "promptRef": "episodes/L02/observe.md",
+      "simulationState": "observe-pad",
+      "requiredObservation": {
+        "control": "step",
+        "value": "Fill all 4 slots"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "default": "revise-fraction",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "about-half"
+              },
+              {
+                "why": "r-each-slot-shrinks"
+              }
+            ]
+          },
+          "next": "check-slots"
+        }
+      ]
+    },
+    "revise-fraction": {
+      "kind": "choice",
+      "storeAs": "rev",
+      "promptRef": "episodes/L02/revise-fraction.md",
+      "simulationState": "summary-passcode",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "correctOptionId": "rev-half",
+      "confirmFeedback": {
+        "en": "Right: 10 x 9 x 8 x 7 = 5,040 codes survive, so 4,960 (about half of 10,000) are thrown out."
+      },
+      "incorrectFeedback": {
+        "en": "Check the surviving (5,040) and thrown-out (4,960) halves of the bar and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "With 10 x 9 x 8 x 7 = 5,040 allowed codes, 4,960 of 10,000 (about half) are thrown away."
+      },
+      "options": [
+        {
+          "id": "rev-half",
+          "text": {
+            "en": "About half — 4,960 thrown out and 5,040 still allowed"
+          },
+          "feedback": {
+            "en": "Exactly: 4,960 out of 10,000 is 49.6%, right next to half."
+          }
+        },
+        {
+          "id": "rev-rare",
+          "misconception": "comb-repeats-feel-rare",
+          "text": {
+            "en": "Hardly any — only all-same codes like 1111 are lost"
+          },
+          "feedback": {
+            "en": "Any two matching digits (like 1123 or 4047) fail, removing 4,960 codes."
+          }
+        },
+        {
+          "id": "rev-tenth",
+          "misconception": "comb-one-tenth-lost",
+          "text": {
+            "en": "Exactly a tenth — 1,000 codes are thrown out"
+          },
+          "feedback": {
+            "en": "A tenth is only the drop at slot 2; slots 3 and 4 shrink further to 8 and 7."
+          }
+        },
+        {
+          "id": "rev-over",
+          "misconception": "comb-overestimate-ban",
+          "text": {
+            "en": "About three quarters — around 7,500 codes are lost"
+          },
+          "feedback": {
+            "en": "5,040 codes still work (50.4%), which is just over half, not a quarter."
+          }
+        }
+      ],
+      "next": "route-after-revise"
+    },
+    "route-after-revise": {
+      "kind": "route",
+      "default": "coach-rev-rare",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-fraction": "correct"
+          },
+          "next": "check-slots"
+        },
+        {
+          "when": {
+            "rev": "rev-rare"
+          },
+          "next": "coach-rev-rare"
+        },
+        {
+          "when": {
+            "rev": "rev-tenth"
+          },
+          "next": "coach-rev-tenth"
+        },
+        {
+          "when": {
+            "rev": "rev-over"
+          },
+          "next": "coach-rev-over"
+        }
+      ]
+    },
+    "coach-rev-rare": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-rev-rare.md",
+      "simulationState": "coach-rare",
+      "scaffold": "hint",
+      "next": "revise-fraction"
+    },
+    "coach-rev-tenth": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-rev-tenth.md",
+      "simulationState": "coach-tenth",
+      "scaffold": "hint",
+      "next": "revise-fraction"
+    },
+    "coach-rev-over": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-rev-over.md",
+      "simulationState": "coach-over",
+      "scaffold": "hint",
+      "next": "revise-fraction"
+    },
+    "check-slots": {
+      "kind": "multi",
+      "storeAs": "slots",
+      "promptRef": "episodes/L02/check-slots.md",
+      "simulationState": "compare-rules",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "resolvesMisconceptions": [
+        "comb-one-tenth-lost",
+        "comb-overestimate-ban"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on: used digits leave the pool (10, 9, 8, 7), and multiplying across all 4 slots gives 5,040."
+      },
+      "incorrectFeedback": {
+        "en": "Check how each used digit changes the next slot and how the four slot counts combine."
+      },
+      "exhaustedFeedback": {
+        "en": "Each used digit reduces the next slot by 1 (10, 9, 8, 7), and multiplying them gives 5,040."
+      },
+      "options": [
+        {
+          "id": "s-shrink",
+          "component": "shrink",
+          "text": {
+            "en": "Each used digit leaves the keypad, giving 10, 9, 8, and 7 choices"
+          },
+          "feedback": {
+            "en": "True: once a digit is placed, it cannot be reused in later slots."
+          }
+        },
+        {
+          "id": "s-multiply",
+          "component": "multiply",
+          "text": {
+            "en": "Multiply across the 4 slots: 10 x 9 x 8 x 7 = 5,040 codes"
+          },
+          "feedback": {
+            "en": "True: every choice in one slot branches into all remaining choices for the next."
+          }
+        },
+        {
+          "id": "s-add",
+          "component": "addTrap",
+          "misconception": "comb-add-slots-not-multiply",
+          "text": {
+            "en": "Add the remaining choices across the slots: 10 + 9 + 8 + 7 = 34 codes"
+          },
+          "feedback": {
+            "en": "False: 34 is far too small — you multiply slot choices when filling all slots together."
+          }
+        },
+        {
+          "id": "s-only-same",
+          "component": "rareTrap",
+          "misconception": "comb-repeats-feel-rare",
+          "text": {
+            "en": "Only codes with all four digits identical (like 1111) are thrown out"
+          },
+          "feedback": {
+            "en": "False: any code with even two matching digits (like 1123 or 4047) is thrown out."
+          }
+        }
+      ],
+      "correctOptionIds": [
+        "s-shrink",
+        "s-multiply"
+      ],
+      "next": "route-after-slots"
+    },
+    "route-after-slots": {
+      "kind": "route",
+      "default": "coach-slots-missing",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-slots": "correct"
+          },
+          "next": "check-transfer"
+        },
+        {
+          "when": {
+            "@component.slots.addTrap": "extra"
+          },
+          "next": "coach-slots-add"
+        },
+        {
+          "when": {
+            "@component.slots.rareTrap": "extra"
+          },
+          "next": "coach-slots-rare"
+        }
+      ]
+    },
+    "coach-slots-add": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-slots-add.md",
+      "simulationState": "compare-add-trap",
+      "scaffold": "hint",
+      "next": "check-slots"
+    },
+    "coach-slots-rare": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-slots-rare.md",
+      "simulationState": "coach-rare",
+      "scaffold": "hint",
+      "next": "check-slots"
+    },
+    "coach-slots-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-slots-missing.md",
+      "simulationState": "compare-rules",
+      "scaffold": "hint",
+      "next": "check-slots"
+    },
+    "check-transfer": {
+      "kind": "numeric",
+      "storeAs": "xfer",
+      "promptRef": "episodes/L02/check-transfer.md",
+      "simulationState": "transfer-locker",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "answer": 60,
+      "tolerance": 0,
+      "resolvesMisconceptions": [
+        "comb-repeats-feel-rare",
+        "comb-one-tenth-lost",
+        "comb-overestimate-ban",
+        "comb-add-slots-not-multiply"
+      ],
+      "confirmFeedback": {
+        "en": "Right: 5 choices for slot 1, 4 for slot 2, and 3 for slot 3 give 5 x 4 x 3 = 60 valid codes."
+      },
+      "incorrectFeedback": {
+        "en": "Start with 5 digits for slot 1, reduce by 1 for each next slot, and multiply."
+      },
+      "exhaustedFeedback": {
+        "en": "With 5 digits and no repeats across 3 slots, there are 5 x 4 x 3 = 60 codes."
+      },
+      "wrongValues": [
+        {
+          "value": 125,
+          "feedback": {
+            "en": "125 is 5 x 5 x 5, which allows repeated digits. Without repeats, choices drop to 5, 4, and 3."
+          }
+        },
+        {
+          "value": 12,
+          "feedback": {
+            "en": "12 adds 5 + 4 + 3. Filling all 3 slots together multiplies the choices: 5 x 4 x 3."
+          }
+        },
+        {
+          "value": 15,
+          "feedback": {
+            "en": "15 multiplies 5 by 3 slots, skipping slot 2's 4 choices. Multiply 5 x 4 x 3."
+          }
+        }
+      ],
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "default": "coach-xfer-general",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-transfer": "correct"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "xfer": 125
+          },
+          "next": "coach-xfer-repeats"
+        },
+        {
+          "when": {
+            "xfer": 12
+          },
+          "next": "coach-xfer-add"
+        },
+        {
+          "when": {
+            "xfer": 15
+          },
+          "next": "coach-xfer-slotcount"
+        }
+      ]
+    },
+    "coach-xfer-repeats": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-xfer-repeats.md",
+      "simulationState": "transfer-locker",
+      "scaffold": "hint",
+      "next": "check-transfer"
+    },
+    "coach-xfer-add": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-xfer-add.md",
+      "simulationState": "transfer-locker",
+      "scaffold": "hint",
+      "next": "check-transfer"
+    },
+    "coach-xfer-slotcount": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-xfer-slotcount.md",
+      "simulationState": "transfer-locker",
+      "scaffold": "hint",
+      "next": "check-transfer"
+    },
+    "coach-xfer-general": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/coach-xfer-general.md",
+      "simulationState": "transfer-locker",
+      "scaffold": "hint",
+      "next": "check-transfer"
+    },
+    "route-finish": {
+      "kind": "route",
+      "default": "exit-supported",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "about-half"
+              },
+              {
+                "why": "r-each-slot-shrinks"
+              },
+              {
+                "@first.xfer": 60
+              }
+            ]
+          },
+          "next": "exit-complete"
+        }
+      ]
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-passcode",
+      "evidence": [
+        {
+          "from": "check-slots",
+          "skillId": "combinatorics.no-repeat-shrinking-pool"
+        },
+        {
+          "from": "check-slots",
+          "skillId": "combinatorics.compare-repeat-vs-norepeat"
+        },
+        {
+          "from": "check-transfer",
+          "skillId": "combinatorics.count-no-repeat-slots"
+        }
+      ],
+      "summary": {
+        "en": "You predicted that banning repeats cuts 10,000 codes nearly in half (10 x 9 x 8 x 7 = 5,040) and applied the shrinking-pool rule to find 60 locker codes."
+      }
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-passcode",
+      "evidence": [
+        {
+          "from": "revise-fraction",
+          "skillId": "combinatorics.compare-repeat-vs-norepeat"
+        },
+        {
+          "from": "check-slots",
+          "skillId": "combinatorics.no-repeat-shrinking-pool"
+        },
+        {
+          "from": "check-transfer",
+          "skillId": "combinatorics.count-no-repeat-slots"
+        }
+      ],
+      "summary": {
+        "en": "You saw how banning repeats shrinks each slot by 1 (10 x 9 x 8 x 7 = 5,040, removing nearly half of 10,000 codes) and multiplied 5 x 4 x 3 = 60 for the locker."
+      }
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L02/fallback-summary.md",
+      "simulationState": "summary-passcode",
+      "next": "exit-unresolved"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "evidence": [],
+      "simulationState": "summary-passcode",
+      "summary": {
+        "en": "Keep this pattern ready for the next slide: without repeats, each slot has one fewer choice (10 x 9 x 8 x 7 = 5,040)."
+      }
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": [],
+      "simulationState": "summary-passcode",
+      "summary": {
+        "en": "Activity skipped. You can return anytime to test how banning repeats shrinks the passcode choices."
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "q-bank-055",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "function-concept",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "relations-and-functions.many-to-one-and-codomain"
+  ],
+  "stem": {
+    "en": "Five books are placed onto three shelves: three books go on Shelf 1, two books go on Shelf 2, and Shelf 3 stays empty. Is the relation from the set of books to the set of shelves a function?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "No, because multiple books share Shelf 1."
+      },
+      "isCorrect": false,
+      "misconception": "fn-shared-output-breaks",
+      "feedback": {
+        "en": "Different books can share the same shelf; each book still sits on only one shelf."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No, because Shelf 3 has no books on it."
+      },
+      "isCorrect": false,
+      "misconception": "fn-unused-codomain-breaks",
+      "feedback": {
+        "en": "An empty shelf in the codomain is allowed; only unplaced books would break the function rule."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No, because there are more books than shelves."
+      },
+      "isCorrect": false,
+      "misconception": "fn-size-mismatch-breaks",
+      "feedback": {
+        "en": "Having more inputs than outputs never prevents a function when outputs can be shared."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "Yes, because every book is placed on exactly one shelf."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: every book has exactly one shelf, so the relation from books to shelves is a function."
+      }
+    }
+  ],
+  "correctOptionId": "d",
+  "hints": [
+    {
+      "en": "Check each book: does it sit on zero shelves, one shelf, or two shelves?"
+    },
+    {
+      "en": "Shared shelves and empty shelves are both allowed."
+    }
+  ],
+  "explanation": {
+    "en": "Each of the five books sits on exactly one shelf. Sharing shelves, leaving Shelf 3 empty, and having more books than shelves all satisfy the function definition."
+  },
+  "tags": [
+    "functions",
+    "transfer",
+    "many-to-one"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

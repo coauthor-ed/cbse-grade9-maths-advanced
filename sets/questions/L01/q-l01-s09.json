@@ -63,5 +63,9 @@
     "flags": [],
     "reviewedAt": "2026-10-31",
     "reviewedBy": "owner"
-  }
+  },
+  "skills": [
+    "sets.venn-overlap",
+    "sets.only-region"
+  ]
 }

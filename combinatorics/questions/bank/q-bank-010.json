@@ -46,5 +46,9 @@
     "flags": [],
     "reviewedAt": "2026-11-26T12:37:45.659Z",
     "reviewedBy": "owner auto-approve (Q-134)"
-  }
+  },
+  "skills": [
+    "combinatorics.no-repeat-shrinking-pool",
+    "combinatorics.count-no-repeat-slots"
+  ]
 }

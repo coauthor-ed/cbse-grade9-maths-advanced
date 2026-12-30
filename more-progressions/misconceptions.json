@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "note": "Bundle-specific misconceptions for more-progressions.",
+  "ids": [
+    {
+      "id": "gp-sum-off-by-one-exp",
+      "topic": "progressions",
+      "en": "Used r^(n-1) instead of r^n for the shifted tail term in rS_n, stopping at the nth term of S_n",
+      "example": "Wrote 5 x 3^4 = 405 instead of 5 x 3^5 = 1215 for the extra term of 3S_5",
+      "card": {
+        "title": "Off-by-one exponent in GP sum",
+        "killedBy": "Multiplying the last term ar^(n-1) by r raises the exponent by 1 to ar^n, so the tail sticking out of rS_n uses exponent n, not n - 1."
+      }
+    },
+    {
+      "id": "gp-multiply-n-not-power",
+      "topic": "progressions",
+      "en": "Multiplied a by r and by n instead of raising r to the power n in a geometric progression",
+      "example": "Computed 5 x 3 x 5 = 75 instead of 5 x 3^5 = 1215",
+      "card": {
+        "title": "Multiply by n instead of raising to power n",
+        "killedBy": "Each day multiplies the count by r again, so n multiplications give r^n, not r x n."
+      }
+    },
+    {
+      "id": "gp-shift-forget-minus-a",
+      "topic": "progressions",
+      "en": "Kept the shifted tail ar^n without subtracting the unmatched first term a when computing rS_n - S_n",
+      "example": "Wrote 3S_5 - S_5 = 1215 instead of 1215 - 5 = 1210",
+      "card": {
+        "title": "Forget to subtract the first term a",
+        "killedBy": "Shifting rS_n leaves two unmatched ends: +ar^n on the right and -a on the left, so rS_n - S_n = ar^n - a."
+      }
+    },
+    {
+      "id": "gp-shift-add-instead-sub",
+      "topic": "progressions",
+      "en": "Added the unmatched first term a to ar^n instead of subtracting it when computing rS_n - S_n",
+      "example": "Wrote 3S_5 - S_5 = 1215 + 5 = 1220 instead of 1215 - 5 = 1210",
+      "card": {
+        "title": "Add a instead of subtracting in rS_n - S_n",
+        "killedBy": "The bottom row S_n is being subtracted from rS_n, so its unmatched first term a is subtracted: ar^n - a."
+      }
+    },
+    {
+      "id": "gp-sum-forget-div-r-minus-1",
+      "topic": "progressions",
+      "en": "Stopped at the shift-and-subtract difference (r - 1)S_n = ar^n - a without dividing by (r - 1)",
+      "example": "Reported S_5 = 1210 instead of 1210 / (3 - 1) = 605",
+      "card": {
+        "title": "Forget to divide by (r - 1)",
+        "killedBy": "Subtracting S_n from rS_n leaves (r - 1) copies of the sum, so divide by (r - 1) to get a single S_n."
+      }
+    },
+    {
+      "id": "gp-inf-divide-by-r",
+      "topic": "progressions",
+      "en": "Divided the first term of an infinite geometric progression by r instead of (1 - r)",
+      "example": "Computed 24 / 0.6 = 40 instead of 24 / (1 - 0.6) = 60",
+      "card": {
+        "title": "Divide by r instead of (1 - r)",
+        "killedBy": "The sum to infinity is a / (1 - r) because S - rS = (1 - r)S = a, so you divide by (1 - r), not by r."
+      }
+    },
+    {
+      "id": "gp-inf-wrong-first-term",
+      "topic": "progressions",
+      "en": "Used the initial drop height H as the first term of the rebound GP instead of the first rebound height rH",
+      "example": "Computed 40 / (1 - 0.6) = 100 instead of 24 / (1 - 0.6) = 60 for upward rebounds",
+      "card": {
+        "title": "Wrong first term for rebound series",
+        "killedBy": "The initial drop H is not an upward rebound; the upward rebound series starts at the first bounce height h_1 = rH."
+      }
+    },
+    {
+      "id": "gp-bounce-forget-factor-two",
+      "topic": "progressions",
+      "en": "Used the upward rebound sum U as the total rebound distance without doubling for each bounce's downward fall",
+      "example": "Reported 60 m instead of 2 x 60 = 120 m for all rebound travel",
+      "card": {
+        "title": "Forget up-and-down factor of 2",
+        "killedBy": "Every rebound goes up to its peak and falls the same height back down, so total rebound travel is 2U."
+      }
+    },
+    {
+      "id": "gp-bounce-add-first-only",
+      "topic": "progressions",
+      "en": "Added only the first rebound height h_1 to the upward sum U instead of doubling all rebounds",
+      "example": "Computed 60 + 24 = 84 m instead of 2 x 60 = 120 m",
+      "card": {
+        "title": "Count downward fall for first bounce only",
+        "killedBy": "Not just the first bounce, but every single rebound falls back down to the floor, doubling the entire sum U."
+      }
+    },
+    {
+      "id": "gp-bounce-forget-initial-drop",
+      "topic": "progressions",
+      "en": "Reported only the up-and-down rebound distance without adding the initial drop height H",
+      "example": "Reported 120 m instead of 40 + 120 = 160 m for total ball travel",
+      "card": {
+        "title": "Forget the initial drop H",
+        "killedBy": "Before any rebounds happen, the ball falls once from height H, so total travel is H + R."
+      }
+    },
+    {
+      "id": "gp-bounce-double-initial-drop",
+      "topic": "progressions",
+      "en": "Doubled the initial drop height H as if the ball also travelled upward through H before its first drop",
+      "example": "Computed 2(40) + 120 = 200 m instead of 40 + 120 = 160 m",
+      "card": {
+        "title": "Double the initial drop H",
+        "killedBy": "The ball is released from height H and only falls once; only the rebounds after hitting the floor go both up and down."
+      }
+    }
+  ]
+}

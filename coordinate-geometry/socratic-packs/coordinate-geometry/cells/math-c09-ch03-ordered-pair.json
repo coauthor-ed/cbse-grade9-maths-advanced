@@ -1,0 +1,1287 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "math.c09.ch03.ordered-pair.check.v1",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.ordered-pair-noncommutativity.check",
+      "variantId": "v1",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Which ordered pair satisfies 2x + 5y = 20?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-swap",
+                "label": {
+                  "en": "(1, 7.5), because swapping x and y gives the same equation."
+                },
+                "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "(7.5, 1), because x = 7.5 and y = 1 give 2(7.5) + 5(1) = 20."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "(4, 2), because 4 + 2 is close to 20/3."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "(2, 4), because 2 × 5 + 4 × 2 = 20."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "In (x, y), the first number is always x and the second number is always y."
+            },
+            "concreteScaffold": {
+              "en": "Substitute x = 7.5 and y = 1 into 2x + 5y: 2(7.5) + 5(1) = 15 + 5 = 20."
+            },
+            "conciseExplanation": {
+              "en": "An ordered pair (x, y) fixes x first and y second; swapping them changes 2(7.5)+5(1)=20 to 2(1)+5(7.5)=39.5."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In the ordered pair (7.5, 1), which value is assigned to x?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "7.5 (the first coordinate)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "1 (the second coordinate)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "ordered-pair",
+          "showLine": true,
+          "gridMax": 12,
+          "px": 1,
+          "py": 7.5,
+          "eqA": 2,
+          "eqB": 5,
+          "eqC": 20,
+          "eqText": "2x + 5y = 20",
+          "scenarioTitle": "Which Ordered Pair Satisfies 2x + 5y = 20?"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.check.v2",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.ordered-pair-noncommutativity.check",
+      "variantId": "v2",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Which point lies on the line x + 2y = 6?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "(4, 1), since x = 4 and y = 1 give 4 + 2(1) = 6."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-swap",
+                "label": {
+                  "en": "(1, 4), since 1 and 4 are the same pair of numbers."
+                },
+                "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "(2, 3), since 2 + 3 = 5."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "(6, 3), since 6 and 3 are multiples of 3."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check whether the first coordinate is x and the second coordinate is y."
+            },
+            "concreteScaffold": {
+              "en": "Test (4, 1): 4 + 2(1) = 6. Test (1, 4): 1 + 2(4) = 9 ≠ 6."
+            },
+            "conciseExplanation": {
+              "en": "Order matters in (x, y): (4, 1) satisfies x + 2y = 6, whereas (1, 4) gives 9."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does (1, 4) give the same value as (4, 1) in x + 2y?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — swapping x and y changes the value from 6 to 9"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — the order of coordinates does not matter"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "ordered-pair",
+          "showLine": true,
+          "gridMax": 6,
+          "px": 1,
+          "py": 4,
+          "eqA": 1,
+          "eqB": 2,
+          "eqC": 6,
+          "eqText": "x + 2y = 6",
+          "scenarioTitle": "Which Point Lies on x + 2y = 6?"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.check.v3",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.ordered-pair-noncommutativity.check",
+      "variantId": "v3",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Explain why the points (3, -2) and (-2, 3) are NOT the same point on the Cartesian plane."
+          },
+          "interaction": {
+            "kind": "semantic-socratic@1",
+            "itemSpec": {
+              "id": "math.c09.ch03.ordered-pair.v3",
+              "prompt": "Explain why (3, -2) and (-2, 3) are not the same point on the Cartesian plane.",
+              "rubric": [
+                {
+                  "id": "first-is-x-second-is-y",
+                  "accepted": [
+                    "the first coordinate is the x value along the horizontal axis and the second coordinate is the y value along the vertical axis",
+                    "order matters because x comes first and y comes second in an ordered pair"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "first*",
+                        "x*",
+                        "order*",
+                        "abscissa*",
+                        "horizontal*"
+                      ],
+                      "forbidUnlessNegated": [
+                        "order* does not matter",
+                        "same point",
+                        "same location"
+                      ]
+                    }
+                  },
+                  "onGuardFailMisconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant",
+                  "probe": "Which axis does the first number give, and which axis does the second number give?"
+                },
+                {
+                  "id": "different-quadrants-positions",
+                  "accepted": [
+                    "swapping coordinates moves the point to a different location and quadrant",
+                    "3 comma negative 2 is in quadrant four while negative 2 comma 3 is in quadrant two"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "different*",
+                        "quadrant*",
+                        "distinct*",
+                        "not* same"
+                      ],
+                      "forbidUnlessNegated": [
+                        "same quadrant",
+                        "same position"
+                      ]
+                    }
+                  },
+                  "probe": "Do (3, -2) and (-2, 3) land in the same quadrant or different quadrants?"
+                }
+              ],
+              "misconceptionRubric": [
+                {
+                  "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant",
+                  "competesWith": [
+                    "first-is-x-second-is-y"
+                  ],
+                  "anchors": [
+                    "they have the same two numbers so they represent the same point and order does not matter",
+                    "swapping x and y gives the same location on the graph"
+                  ],
+                  "guards": {
+                    "polarity": {
+                      "mustMatchAny": [
+                        "same point",
+                        "same location",
+                        "order* does not matter",
+                        "same two numbers"
+                      ],
+                      "forbidUnlessNegated": [
+                        "different*",
+                        "first*"
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "fallbackChoices": [
+              {
+                "id": "fb-ok",
+                "label": {
+                  "en": "Order matters: (3, -2) has x = 3, y = -2 (Quadrant IV), while (-2, 3) has x = -2, y = 3 (Quadrant II)."
+                },
+                "correct": true
+              },
+              {
+                "id": "fb-mc",
+                "label": {
+                  "en": "They are the same point because they use the same two numbers 3 and -2."
+                },
+                "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+              },
+              {
+                "id": "dont-know",
+                "label": {
+                  "en": "I'm not sure"
+                },
+                "isDontKnow": true
+              }
+            ]
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Compare the x-coordinate and y-coordinate of each pair separately."
+            },
+            "concreteScaffold": {
+              "en": "(3, -2) goes 3 right and 2 down; (-2, 3) goes 2 left and 3 up."
+            },
+            "conciseExplanation": {
+              "en": "Because the first number is x and the second is y, (3, -2) lies in Quadrant IV while (-2, 3) lies in Quadrant II."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When is (a, b) equal to (b, a)?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Only when a = b"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Always, for any two numbers a and b"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "ordered-pair",
+          "showLine": false,
+          "gridMax": 6,
+          "px": 3,
+          "py": -2,
+          "scenarioTitle": "Compare (3, -2) vs (-2, 3) on the Plane"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.check.v4",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.ordered-pair-noncommutativity.check",
+      "variantId": "v4",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Two lines intersect at the point (3, -1). What is the solution of the pair of equations?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "x = 3 and y = -1"
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-swap",
+                "label": {
+                  "en": "x = -1 and y = 3"
+                },
+                "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+              },
+              {
+                "id": "opt-none",
+                "label": {
+                  "en": "There is no solution"
+                }
+              },
+              {
+                "id": "opt-sum",
+                "label": {
+                  "en": "x = 2 and y = 2"
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Read the coordinates in order: (x, y)."
+            },
+            "concreteScaffold": {
+              "en": "The first entry 3 is x; the second entry -1 is y."
+            },
+            "conciseExplanation": {
+              "en": "An intersection at (3, -1) means x = 3 and y = -1 simultaneously satisfy both equations."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In the intersection point (3, -1), what is y?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "y = -1"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "y = 3"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "ordered-pair",
+          "showLine": false,
+          "gridMax": 6,
+          "px": 3,
+          "py": -1,
+          "scenarioTitle": "Intersection Point (3, -1): Read x and y"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.check.cg1",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.ordered-pair-noncommutativity.check",
+      "variantId": "cg1",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A point is 5 units right of O and 2 units up, but someone writes (2, 5). Which point does (2, 5) really name?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "2 units right of O, then 5 units up."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "5 units right of O, then 2 units up (order does not matter)."
+                },
+                "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "3 units right of O, then 6 units up."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "2 units left of O, then 5 units down."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "In (x, y), the first number is always across (x) and the second number is always up (y)."
+            },
+            "concreteScaffold": {
+              "en": "So (2, 5) means 2 across and 5 up, whereas 5 across and 2 up is written (5, 2)."
+            },
+            "conciseExplanation": {
+              "en": "Ordered pairs are non-commutative: (2, 5) and (5, 2) are two distinct points."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In (2, 5), which number gives the distance along the x-axis?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "2 (the first number)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "5 (the second number)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "ordered-pair",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "ordered-pair",
+          "showLine": false,
+          "gridMax": 6,
+          "px": 2,
+          "py": 5,
+          "scenarioTitle": "Ordered Pair (2, 5): Across First, Up Second"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.check.cg2",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.ordered-pair-noncommutativity.check",
+      "variantId": "cg2",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "For the point P(7, 3), what are its abscissa (x-coordinate) and ordinate (y-coordinate)?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Abscissa 7 and ordinate 3."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Abscissa 3 and ordinate 7."
+                },
+                "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "Abscissa 7 and ordinate 0."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "Abscissa 0 and ordinate 3."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Abscissa is the first coordinate (x); ordinate is the second coordinate (y)."
+            },
+            "concreteScaffold": {
+              "en": "In P(7, 3), x = 7 (abscissa) and y = 3 (ordinate)."
+            },
+            "conciseExplanation": {
+              "en": "Always read abscissa first and ordinate second in (x, y)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which coordinate of P(7, 3) is the abscissa?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "7 (the x-coordinate)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "3 (the y-coordinate)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "ordered-pair",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "ordered-pair",
+          "showLine": false,
+          "gridMax": 8,
+          "px": 7,
+          "py": 3,
+          "scenarioTitle": "Abscissa & Ordinate of P(7, 3)"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.check.cg3",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.ordered-pair-noncommutativity.check",
+      "variantId": "cg3",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Compare the points (4, 1) and (1, 4) on the coordinate plane. Which statement is true?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Different points: across (x) and up (y) swap places."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "The same point, because both use 4 and 1 (and 4 + 1 = 1 + 4)."
+                },
+                "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "Different points, both 4 units up."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "Both lie on the x-axis."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Locate (4, 1) (4 right, 1 up) and (1, 4) (1 right, 4 up)."
+            },
+            "concreteScaffold": {
+              "en": "They are distinct locations mirrored across the diagonal line y = x."
+            },
+            "conciseExplanation": {
+              "en": "(a, b) != (b, a) whenever a != b."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Are (4, 1) and (1, 4) the same location?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — swapping x and y moves the point"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — they use the same numbers"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "ordered-pair",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "ordered-pair",
+          "showLine": false,
+          "gridMax": 6,
+          "px": 4,
+          "py": 1,
+          "scenarioTitle": "Compare (4, 1) and (1, 4)"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.check.cg4",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.ordered-pair-noncommutativity.check",
+      "variantId": "cg4",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In which quadrant does the point P(-5, 7) lie?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Quadrant II, because x = -5 < 0 (left) and y = 7 > 0 (up)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Quadrant IV, because (+, -) and (-, +) are the same."
+                },
+                "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "Quadrant I."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "Quadrant III."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check the sign of x (first) for left/right and y (second) for up/down."
+            },
+            "concreteScaffold": {
+              "en": "x = -5 goes left, y = 7 goes up -> Quadrant II (-, +)."
+            },
+            "conciseExplanation": {
+              "en": "Order of signs matters: (-5, 7) is in Quadrant II, while (7, -5) is in Quadrant IV."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which direction does x = -5 move from the origin?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "5 units to the left"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "5 units down"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "ordered-pair",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "ordered-pair",
+          "showLine": false,
+          "gridMax": 8,
+          "px": -5,
+          "py": 7,
+          "scenarioTitle": "Quadrant of P(-5, 7)"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.check.lp1",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.ordered-pair-noncommutativity.check",
+      "variantId": "lp1",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Does the point (7, 15) lie on the line y = 2x + 1?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Yes, because x = 7 and y = 15 give 2(7) + 1 = 15."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "No, because 2(15) + 1 = 31, not 7."
+                },
+                "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "No, because 7 + 1 = 8, not 15."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "Yes, because both numbers are positive."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "In (7, 15), x is the first number (7) and y is the second number (15)."
+            },
+            "concreteScaffold": {
+              "en": "Substitute x = 7 into y = 2x + 1: y = 2(7) + 1 = 15, which matches!"
+            },
+            "conciseExplanation": {
+              "en": "Do not swap x and y when substituting (x, y) into an equation."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In (7, 15), which number replaces x in y = 2x + 1?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "7"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "15"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "ordered-pair",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "ordered-pair",
+          "showLine": true,
+          "gridMax": 16,
+          "px": 7,
+          "py": 15,
+          "eqA": 2,
+          "eqB": -1,
+          "eqC": -1,
+          "eqText": "y = 2x + 1",
+          "scenarioTitle": "Does (7, 15) Lie on y = 2x + 1?"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.fork",
+      "cellKind": "fork",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": "math.mc.c09-coordinate-pair-order-irrelevant",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Quick check: was that a slip when reading (x, y), or can we swap the two numbers in an ordered pair freely?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a quick slip — I know the first number is x and the second is y."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "mc",
+                "label": {
+                  "en": "I thought (a, b) and (b, a) mean the same point because they use the same two numbers."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.refute",
+      "cellKind": "refute",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": "math.mc.c09-coordinate-pair-order-irrelevant",
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply ordered-pair order back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "If we plot (3, -2) and (-2, 3) on the coordinate plane, predict whether they land on the same spot or in different quadrants:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-same",
+                "label": {
+                  "en": "Same spot on the grid"
+                }
+              },
+              {
+                "id": "pred-diff",
+                "label": {
+                  "en": "Two completely different spots in different quadrants"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Use the coordinate plane to plot the ordered pairs and inspect where each lands."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "CartesianPlaneBench",
+            "presetId": "ordered-pair",
+            "requiredObservations": [
+              {
+                "controlId": "locusAction",
+                "value": "plot-locus"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State the rule for ordered pairs (x, y) on the Cartesian plane."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Order matters: x is always first (horizontal) and y is always second (vertical), so (a, b) ≠ (b, a) whenever a ≠ b."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Order does not matter as long as both numbers are correct."
+                },
+                "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant"
+              },
+              {
+                "id": "rev-bad2",
+                "label": {
+                  "en": "The larger number is always written first."
+                }
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Notice that (3, -2) is right and down, while (-2, 3) is left and up."
+            },
+            "concreteScaffold": {
+              "en": "First number = x-axis displacement; second number = y-axis displacement."
+            },
+            "conciseExplanation": {
+              "en": "An ordered pair (x, y) is non-commutative: swapping x and y moves the point unless x = y."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Are (4, 1) and (1, 4) the same point?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No, because x and y are swapped"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes, they are the same point"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "math.c09.ch03.ordered-pair.edge-case",
+      "cellKind": "edge-case",
+      "forSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "forMisconception": null,
+      "skills": [
+        "math.c09.ch03.ordered-pair-noncommutativity"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "edge-case",
+          "prompt": {
+            "en": "When is the ONLY case where swapping coordinates (a, b) -> (b, a) leaves the point unchanged?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "ec-ok",
+                "label": {
+                  "en": "When a = b (points on the line y = x, such as (2, 2) or (0, 0))."
+                },
+                "correct": true
+              },
+              {
+                "id": "ec-bad1",
+                "label": {
+                  "en": "Whenever both a and b are positive."
+                }
+              },
+              {
+                "id": "ec-bad2",
+                "label": {
+                  "en": "Whenever one of a or b is zero."
+                }
+              }
+            ],
+            "correctOptionId": "ec-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Set (a, b) = (b, a) coordinate by coordinate."
+            },
+            "concreteScaffold": {
+              "en": "Matching first coordinates gives a = b."
+            },
+            "conciseExplanation": {
+              "en": "Swapping (a, b) gives the same point if and only if a = b (along the line y = x)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which point stays unchanged when you swap its coordinates?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "(3, 3)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "(3, 0)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

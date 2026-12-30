@@ -48,5 +48,8 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T10:07:18.423Z"
-  }
+  },
+  "skills": [
+    "combinatorics.compare-repeat-vs-norepeat"
+  ]
 }

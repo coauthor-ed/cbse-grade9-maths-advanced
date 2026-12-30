@@ -1,0 +1,612 @@
+{
+  "type": "socratic-skill-dag@1",
+  "skills": [
+    {
+      "id": "math.c09.ch03.ordered-pair-noncommutativity",
+      "title": {
+        "en": "Ordered-Pair Non-Commutativity: Why (a, b) \u2260 (b, a) When a \u2260 b"
+      },
+      "ncertChapter": "c09-mathematics-chapter-03",
+      "courseCrossLinks": [
+        "iter-2-courses/coordinate-geometry"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "compare"
+      },
+      "requires": [
+        {
+          "skillId": "math.c09.ch03.abscissa-ordinate-terminology",
+          "kind": "notation"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that coordinate pairs are ordered (horizontal first, vertical second), so (a, b) = (b, a) holds if and only if a = b; otherwise they mirror across the line y = x"
+        },
+        "validWhen": {
+          "en": "plotting or comparing ordered pairs with distinct entries such as (2, \u22123) vs (\u22123, 2)"
+        },
+        "dependsOnSkills": [
+          "math.c09.ch03.abscissa-ordinate-terminology"
+        ],
+        "dependsOnSummary": {
+          "en": "distinct roles of abscissa along OX and ordinate along OY"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "title": {
+        "en": "Points on Coordinate Axes (x, 0) and (0, y) Excluded from All Quadrants"
+      },
+      "ncertChapter": "c09-mathematics-chapter-03",
+      "courseCrossLinks": [
+        "iter-2-courses/coordinate-geometry"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "compare"
+      },
+      "requires": [
+        {
+          "skillId": "math.c09.ch03.abscissa-ordinate-terminology",
+          "kind": "notation"
+        },
+        {
+          "skillId": "math.c09.ch03.quadrant-sign-classification",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that every point on the x-axis has form (x, 0), every point on the y-axis has form (0, y), and axis points belong to the boundary axes rather than to any of the four open quadrants"
+        },
+        "validWhen": {
+          "en": "classifying points where x = 0 or y = 0 and writing coordinates of points lying directly on an axis"
+        },
+        "dependsOnSkills": [
+          "math.c09.ch03.abscissa-ordinate-terminology",
+          "math.c09.ch03.quadrant-sign-classification"
+        ],
+        "dependsOnSummary": {
+          "en": "zero perpendicular distance from an axis when a point lies on that axis"
+        }
+      }
+    },
+    {
+      "id": "math.c09.lineq.two-var-linear-locus",
+      "title": {
+        "en": "Two-Variable Linear Equation Slope-Intercept Locus"
+      },
+      "ncertChapter": "c09-mathematics-chapter-04",
+      "courseCrossLinks": [
+        "iter-2-courses/linear-equations"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "compare"
+      },
+      "requires": [
+        {
+          "skillId": "math.c09.coord.cartesian-signed-axes",
+          "kind": "conceptual"
+        },
+        {
+          "skillId": "math.c09.ch04.ordered-pair-solution-verification",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that a single linear equation ax + by + c = 0 (with a, b not both zero) admits infinitely many ordered-pair solutions (x, y) whose plotted points form a unique straight line in the Cartesian plane"
+        },
+        "validWhen": {
+          "en": "characterising the full solution set of ax + by + c = 0 algebraically and geometrically"
+        },
+        "dependsOnSkills": [
+          "math.c09.coord.cartesian-signed-axes",
+          "math.c09.ch04.ordered-pair-solution-verification"
+        ],
+        "dependsOnSummary": {
+          "en": "choosing any real x freely (when b \u2260 0) determines a unique y = (\u2212c \u2212 ax)/b along a constant-rate straight locus"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch04.one-var-point-vs-two-var-parallel-line",
+      "title": {
+        "en": "1D Point vs 2D Axis-Parallel Line Representation of x = k and y = k"
+      },
+      "ncertChapter": "c09-mathematics-chapter-04",
+      "courseCrossLinks": [
+        "iter-2-courses/linear-equations"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "mechanism",
+      "instructionalTreatment": "refutation",
+      "refutationCriteria": {
+        "prevalentMisconception": true,
+        "predictiveRule": true,
+        "discriminatingSandbox": true,
+        "boundedPrereqLoad": true,
+        "timeJustified": true
+      },
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "compare"
+      },
+      "requires": [
+        {
+          "skillId": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+          "kind": "conceptual"
+        },
+        {
+          "skillId": "math.c09.lineq.two-var-linear-locus",
+          "kind": "conceptual"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that x = k is a single point on the 1D number line, whereas in two variables (1\u00b7x + 0\u00b7y = k) y is unconstrained, forming a vertical line parallel to the y-axis (and y = k forms a horizontal line parallel to the x-axis)"
+        },
+        "validWhen": {
+          "en": "representing equations like 2x + 9 = 0 in one variable vs two variables and identifying lines parallel to the axes"
+        },
+        "dependsOnSkills": [
+          "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+          "math.c09.lineq.two-var-linear-locus"
+        ],
+        "dependsOnSummary": {
+          "en": "zero coefficient 0\u00b7y leaving y free to range over all real numbers while x stays fixed at k"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch03.abscissa-ordinate-terminology",
+      "title": {
+        "en": "Abscissa (x-Coordinate) and Ordinate (y-Coordinate) Perpendicular Distances"
+      },
+      "ncertChapter": "c09-mathematics-chapter-03",
+      "courseCrossLinks": [
+        "iter-2-courses/coordinate-geometry"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "math.c09.coord.cartesian-signed-axes",
+          "kind": "notation"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that in P(x, y), the abscissa x is the signed perpendicular distance from the y-axis and the ordinate y is the signed perpendicular distance from the x-axis"
+        },
+        "validWhen": {
+          "en": "reading abscissa, ordinate, or unsigned perpendicular distance |y| from the x-axis and |x| from the y-axis"
+        },
+        "dependsOnSkills": [
+          "math.c09.coord.cartesian-signed-axes"
+        ],
+        "dependsOnSummary": {
+          "en": "orthogonal rectangle formed by dropping perpendiculars from P to both coordinate axes"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch03.quadrant-sign-classification",
+      "title": {
+        "en": "Quadrant I\u2013IV Sign Conventions (+, +), (\u2212, +), (\u2212, \u2212), (+, \u2212)"
+      },
+      "ncertChapter": "c09-mathematics-chapter-03",
+      "courseCrossLinks": [
+        "iter-2-courses/coordinate-geometry"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "math.c09.coord.cartesian-signed-axes",
+          "kind": "notation"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that anticlockwise quadrants carry coordinate sign signatures Q-I (+, +), Q-II (\u2212, +), Q-III (\u2212, \u2212), and Q-IV (+, \u2212) for points strictly off both axes"
+        },
+        "validWhen": {
+          "en": "identifying the quadrant of a point with non-zero coordinates directly from the signs of x and y"
+        },
+        "dependsOnSkills": [
+          "math.c09.coord.cartesian-signed-axes"
+        ],
+        "dependsOnSummary": {
+          "en": "signed ray directions along X\u2032OX and Y\u2032OY"
+        }
+      }
+    },
+    {
+      "id": "math.c09.coord.cartesian-signed-axes",
+      "title": {
+        "en": "Signed Cartesian Coordinates and Quadrant Projections"
+      },
+      "ncertChapter": "c09-mathematics-chapter-03",
+      "courseCrossLinks": [
+        "iter-2-courses/coordinate-geometry"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that orthogonal number lines X\u2032OX and Y\u2032OY meeting at origin O(0, 0) assign positive rays OX, OY and negative rays OX\u2032, OY\u2032, dividing the plane anticlockwise into Quadrants I\u2013IV"
+        },
+        "validWhen": {
+          "en": "setting up a Cartesian coordinate frame and reading signed projections onto the horizontal and vertical axes"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "directed real number lines joined perpendicularly at their common zero origin"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch04.ordered-pair-solution-verification",
+      "title": {
+        "en": "Verifying Ordered-Pair Solutions (\u03b1, \u03b2) of ax + by + c = 0"
+      },
+      "ncertChapter": "c09-mathematics-chapter-04",
+      "courseCrossLinks": [
+        "iter-2-courses/linear-equations"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "procedure",
+      "instructionalTreatment": "worked-fluency",
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "math.c09.ch03.ordered-pair-noncommutativity",
+          "kind": "notation"
+        },
+        {
+          "skillId": "math.c09.ch04.standard-form-ax-by-c-coefficients",
+          "kind": "math"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that an ordered pair (\u03b1, \u03b2) is a solution of ax + by + c = 0 if and only if substituting x = \u03b1 and y = \u03b2 makes LHS = RHS = 0"
+        },
+        "validWhen": {
+          "en": "checking whether candidate ordered pairs satisfy a given two-variable linear equation"
+        },
+        "dependsOnSkills": [
+          "math.c09.ch03.ordered-pair-noncommutativity",
+          "math.c09.ch04.standard-form-ax-by-c-coefficients"
+        ],
+        "dependsOnSummary": {
+          "en": "respecting coordinate order x = \u03b1, y = \u03b2 during algebraic substitution"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch04.standard-form-ax-by-c-coefficients",
+      "title": {
+        "en": "Rewriting Two-Variable Linear Equations in Standard Form ax + by + c = 0"
+      },
+      "ncertChapter": "c09-mathematics-chapter-04",
+      "courseCrossLinks": [
+        "iter-2-courses/linear-equations"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [
+        {
+          "skillId": "math.c09.ch02.degree-coefficient-term-classification",
+          "kind": "notation"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that any linear equation in two variables writes as ax + by + c = 0 with a, b not both zero, assigning coefficient 0 explicitly when x, y, or the constant term is absent"
+        },
+        "validWhen": {
+          "en": "normalizing equations such as 2x = 5 or y \u2212 2 = 0 into ax + by + c = 0 and reading (a, b, c)"
+        },
+        "dependsOnSkills": [
+          "math.c09.ch02.degree-coefficient-term-classification"
+        ],
+        "dependsOnSummary": {
+          "en": "transposing terms across equality while preserving sign and degree 1"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch02.degree-coefficient-term-classification",
+      "title": {
+        "en": "Polynomial Degree, Leading/Constant Coefficients & Monomial\u2013Cubic Classification"
+      },
+      "ncertChapter": "c09-mathematics-chapter-02",
+      "courseCrossLinks": [
+        "iter-2-courses/algebraic-expressions",
+        "iter-2-courses/linear-polynomials"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "math.c09.ch02.polynomial-whole-exponent-recognition",
+          "kind": "notation"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that degree is the highest power of x with non-zero coefficient (0 for non-zero constants, undefined for the zero polynomial 0), classifying degree 1, 2, 3 as linear, quadratic, cubic"
+        },
+        "validWhen": {
+          "en": "extracting coefficients of specific powers of x and classifying polynomials by term count and degree"
+        },
+        "dependsOnSkills": [
+          "math.c09.ch02.polynomial-whole-exponent-recognition"
+        ],
+        "dependsOnSummary": {
+          "en": "standard descending-power representation a_n x^n + \u2026 + a_1 x + a_0"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch02.polynomial-whole-exponent-recognition",
+      "title": {
+        "en": "Identifying Polynomials in One Variable via Non-Negative Integer Exponents"
+      },
+      "ncertChapter": "c09-mathematics-chapter-02",
+      "courseCrossLinks": [
+        "iter-2-courses/algebraic-expressions",
+        "iter-2-courses/linear-polynomials"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [
+        {
+          "skillId": "math.c09.real.rational-exponent-laws",
+          "kind": "notation"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that an algebraic expression in x is a polynomial only when every variable exponent is a whole number {0, 1, 2, \u2026}, excluding negative or fractional powers such as x^(\u22121) or \u221ax"
+        },
+        "validWhen": {
+          "en": "testing whether single-variable algebraic expressions qualify as polynomials over R"
+        },
+        "dependsOnSkills": [
+          "math.c09.real.rational-exponent-laws"
+        ],
+        "dependsOnSummary": {
+          "en": "rational exponent notation for reciprocals 1/x = x^(\u22121) and radicals \u221ax = x^(1/2)"
+        }
+      }
+    },
+    {
+      "id": "math.c09.real.rational-exponent-laws",
+      "title": {
+        "en": "Laws of Rational Exponents and Scientific Powers"
+      },
+      "ncertChapter": "c09-mathematics-chapter-01",
+      "courseCrossLinks": [
+        "grade9/mathematics/world-of-numbers"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "procedure",
+      "instructionalTreatment": "worked-fluency",
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "explore"
+      },
+      "requires": [
+        {
+          "skillId": "math.c09.ch01.nth-root-radical-exponent-notation",
+          "kind": "notation"
+        },
+        {
+          "skillId": "math.c09.ch01.surd-radical-identities-simplification",
+          "kind": "math"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that for positive bases a, b > 0 and rational exponents p, q, a^p \u00b7 a^q = a^(p+q), (a^p)^q = a^(pq), a^p / a^q = a^(p\u2212q), and a^p \u00b7 b^p = (ab)^p"
+        },
+        "validWhen": {
+          "en": "simplifying products, quotients, and nested powers with fractional or negative rational exponents on positive bases"
+        },
+        "dependsOnSkills": [
+          "math.c09.ch01.nth-root-radical-exponent-notation",
+          "math.c09.ch01.surd-radical-identities-simplification"
+        ],
+        "dependsOnSummary": {
+          "en": "principal nth-root uniqueness and consistent extension of integer exponent laws to Q"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch01.nth-root-radical-exponent-notation",
+      "title": {
+        "en": "Principal nth-Root Notation and Fractional Exponent Equivalence a^(m/n)"
+      },
+      "ncertChapter": "c09-mathematics-chapter-01",
+      "courseCrossLinks": [
+        "grade9/mathematics/world-of-numbers"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [
+        {
+          "skillId": "math.c09.ch01.real-number-hierarchy-classification",
+          "kind": "notation"
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that for real base a > 0 and integers m, n (n \u2265 2), a^(m/n) denotes the unique positive nth root of a^m, equivalently (a^(1/n))^m"
+        },
+        "validWhen": {
+          "en": "translating between radical symbols \u207f\u221a(a^m) and rational exponent notation a^(m/n) for a > 0"
+        },
+        "dependsOnSkills": [
+          "math.c09.ch01.real-number-hierarchy-classification"
+        ],
+        "dependsOnSummary": {
+          "en": "existence of a unique positive real nth root for positive real numbers"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch01.surd-radical-identities-simplification",
+      "title": {
+        "en": "Positive-Real Radical Product, Quotient and Conjugate Identities"
+      },
+      "ncertChapter": "c09-mathematics-chapter-01",
+      "courseCrossLinks": [
+        "grade9/mathematics/world-of-numbers"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "procedure",
+      "instructionalTreatment": "worked-fluency",
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that for positive reals a, b > 0, \u221a(ab) = \u221aa \u00b7 \u221ab, \u221a(a/b) = \u221aa / \u221ab, and (\u221aa + \u221ab)(\u221aa \u2212 \u221ab) = a \u2212 b"
+        },
+        "validWhen": {
+          "en": "expanding, factoring, or combining expressions containing square-root surds of positive real numbers"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "distributive multiplication of real numbers and non-negative principal square roots"
+        }
+      }
+    },
+    {
+      "id": "math.c09.ch01.real-number-hierarchy-classification",
+      "title": {
+        "en": "Natural, Integer, Rational and Irrational Real Number Hierarchy"
+      },
+      "ncertChapter": "c09-mathematics-chapter-01",
+      "courseCrossLinks": [
+        "grade9/mathematics/world-of-numbers"
+      ],
+      "fidelityTier": 1,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "workbench": {
+        "id": "CartesianPlaneBench",
+        "preset": "explore"
+      },
+      "requires": [],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "the rule that the real line R partitions into rationals Q (ratios p/q of integers with q \u2260 0) and irrationals R \u2212 Q, nesting N \u2282 W \u2282 Z \u2282 Q \u2282 R"
+        },
+        "validWhen": {
+          "en": "classifying numbers as natural, whole, integer, rational, or irrational on the continuous real number line"
+        },
+        "dependsOnSkills": [],
+        "dependsOnSummary": {
+          "en": "integer division Closure failure and dense placement of fractions along a directed axis"
+        }
+      }
+    },
+    {
+      "id": "math.c11.coord.section-and-slope-forms",
+      "title": {
+        "en": "Section Formula and General Slope Forms (Class 11 Bridge)"
+      },
+      "fidelityTier": 2,
+      "knowledgeType": "convention",
+      "instructionalTreatment": "exposition-retrieval",
+      "requires": [
+        {
+          "skillId": "math.c09.lineq.two-var-linear-locus",
+          "kind": "notation",
+          "cost": 0.5
+        }
+      ],
+      "temporaryWorkingModel": {
+        "rule": {
+          "en": "Section Formula and General Slope Forms (Class 11 Bridge) extends this Class 9 skill in Class 11."
+        },
+        "validWhen": {
+          "en": "transitioning from Class 9 to Class 11 NCERT mathematics"
+        },
+        "dependsOnSkills": [
+          "math.c09.lineq.two-var-linear-locus"
+        ],
+        "dependsOnSummary": {
+          "en": "Class 9 foundational skill"
+        }
+      }
+    }
+  ]
+}

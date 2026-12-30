@@ -1,0 +1,156 @@
+{
+  "version": "2026-12-15",
+  "note": "Misconception ids tagged in relations-and-functions Socratic episodes and delayed practice bank items.",
+  "ids": [
+    {
+      "id": "fn-shared-output-breaks",
+      "topic": "relations-and-functions",
+      "en": "Thought a relation cannot be a function when two different elements of A share the same image in B",
+      "example": "A = {-2, -1, 1, 2} to B = {1, 4, 9} with -2 -> 4 and 2 -> 4 -> said not a function because two arrows land on 4",
+      "card": {
+        "title": "Two inputs cannot share one output",
+        "killedBy": "Each element of A still sends out just 1 arrow. Only one element of A sending 2 arrows breaks the function rule."
+      }
+    },
+    {
+      "id": "fn-unused-codomain-breaks",
+      "topic": "relations-and-functions",
+      "en": "Thought every element of codomain B must receive at least one arrow for a relation to be a function",
+      "example": "9 in B has no arrow landing on it -> said not a function",
+      "card": {
+        "title": "Every element of B must get an arrow",
+        "killedBy": "The function rule checks arrows leaving A, not arrows arriving in B. Elements of B may stay unused."
+      }
+    },
+    {
+      "id": "fn-size-mismatch-breaks",
+      "topic": "relations-and-functions",
+      "en": "Thought set A cannot have more elements than set B in a function",
+      "example": "|A| = 4 and |B| = 3 -> said not a function because A is larger than B",
+      "card": {
+        "title": "Set A cannot be bigger than set B",
+        "killedBy": "Outputs in B can be shared, so 4 elements of A can each send 1 arrow into a 3-element set B."
+      }
+    },
+    {
+      "id": "shift-horizontal-sign-flip",
+      "topic": "relations-and-functions",
+      "en": "Moved the graph of y = f(x - h) left by h units because of the minus sign inside the bracket",
+      "example": "y = (x - 3)^2 -> placed lowest point at x = -3 instead of x = 3",
+      "card": {
+        "title": "Minus inside moves the graph left",
+        "killedBy": "(x - h)^2 is 0 at x = h, so subtracting h inside the bracket moves the graph h units right."
+      }
+    },
+    {
+      "id": "shift-ignores-horizontal",
+      "topic": "relations-and-functions",
+      "en": "Left the lowest point on the y-axis at x = 0 despite a horizontal shift inside the bracket",
+      "example": "y = (x - 3)^2 + 2 -> kept lowest point at x = 0",
+      "card": {
+        "title": "Inside shift leaves lowest point at x = 0",
+        "killedBy": "At x = 0, (0 - h)^2 = h^2 > 0; the lowest value 0 occurs at x = h."
+      }
+    },
+    {
+      "id": "shift-vertical-sign-flip",
+      "topic": "relations-and-functions",
+      "en": "Over-generalized the opposite-sign rule to the outside vertical shift +k and moved the graph down",
+      "example": "y = (x - 3)^2 + 2 -> put lowest height at y = -2 instead of y = 2",
+      "card": {
+        "title": "Outside +k moves the graph down",
+        "killedBy": "Only inside changes shift opposite to their sign; adding k outside raises every output by k."
+      }
+    },
+    {
+      "id": "shift-adds-both-to-height",
+      "topic": "relations-and-functions",
+      "en": "Added both the horizontal shift h and vertical shift k to find the lowest height of the graph",
+      "example": "y = (x - 3)^2 + 2 -> claimed lowest height is 3 + 2 = 5 instead of 2",
+      "card": {
+        "title": "Both shifts add to the lowest height",
+        "killedBy": "Horizontal shift h moves the graph sideways without changing its range; only the outside +k changes the lowest height."
+      }
+    },
+    {
+      "id": "shift-eval-drops-vertical",
+      "topic": "relations-and-functions",
+      "en": "Evaluated (x0 - h)^2 without adding the outside vertical shift +k",
+      "example": "At x = 5 for y = (x - 3)^2 + 2 -> computed (5 - 3)^2 = 4 instead of 4 + 2 = 6",
+      "card": {
+        "title": "Forgot the vertical lift when evaluating",
+        "killedBy": "(x0 - h)^2 is only the rise above the lowest point; add +k to get the height above the x-axis."
+      }
+    },
+    {
+      "id": "shift-eval-drops-horizontal",
+      "topic": "relations-and-functions",
+      "en": "Evaluated x0^2 + k directly, ignoring the horizontal shift inside (x - h)^2",
+      "example": "At x = 5 for y = (x - 3)^2 + 2 -> computed 5^2 + 2 = 27 instead of (5 - 3)^2 + 2 = 6",
+      "card": {
+        "title": "Squared x0 without subtracting the horizontal shift",
+        "killedBy": "Subtract the vertex x-coordinate h from x0 before squaring, then add k."
+      }
+    },
+    {
+      "id": "fn-eval-add-before-multiply",
+      "topic": "relations-and-functions",
+      "en": "Added the constant term b to the input x before multiplying by the coefficient a when evaluating f(x) = ax + b",
+      "example": "f(x) = 3x + 4 at x = 2 -> computed 3(2 + 4) = 18 instead of 3(2) + 4 = 10",
+      "card": {
+        "title": "Added the offset before multiplying",
+        "killedBy": "In f(x) = ax + b, multiplication by a happens before adding b."
+      }
+    },
+    {
+      "id": "fn-eval-adds-coeff-to-input",
+      "topic": "relations-and-functions",
+      "en": "Read ax in f(x) = ax + b as a + x instead of a times x",
+      "example": "f(x) = 3x + 4 at x = 2 -> computed 3 + 2 + 4 = 9 instead of 3(2) + 4 = 10",
+      "card": {
+        "title": "Added coefficient a to input x",
+        "killedBy": "ax means a multiplied by x, not a plus x."
+      }
+    },
+    {
+      "id": "fn-preimage-plugs-output-as-input",
+      "topic": "relations-and-functions",
+      "en": "Substituted the target output y_t into f(x) as an input instead of solving f(x) = y_t for the pre-image",
+      "example": "f(x) = 3x + 4 with f(x) = 19 -> computed 3(19) + 4 = 61 instead of (19 - 4)/3 = 5",
+      "card": {
+        "title": "Fed the output into f as an input",
+        "killedBy": "A pre-image is the input x that produces the target output; set f(x) = y_t and solve backwards."
+      }
+    },
+    {
+      "id": "fn-preimage-forgets-divide",
+      "topic": "relations-and-functions",
+      "en": "Subtracted the constant term b from y_t when finding a pre-image of f(x) = ax + b, stopping before dividing by a",
+      "example": "3x + 4 = 19 -> stopped at 19 - 4 = 15 instead of dividing by 3 to get x = 5",
+      "card": {
+        "title": "Stopped after subtracting the offset",
+        "killedBy": "Subtracting b gives ax_t; you must also divide by a to find x_t."
+      }
+    },
+    {
+      "id": "fn-assumes-additive-linearity",
+      "topic": "relations-and-functions",
+      "en": "Assumed f(x0 + x_t) equals f(x0) + f(x_t) for an affine function f(x) = ax + b, double-counting the constant offset b",
+      "example": "f(x) = 3x + 4 with f(2) = 10 and f(5) = 19 -> claimed f(7) = 10 + 19 = 29 instead of 3(7) + 4 = 25",
+      "card": {
+        "title": "Added the two outputs for a combined input",
+        "killedBy": "Adding f(x0) + f(x_t) adds the constant offset b twice; evaluate f on x0 + x_t directly."
+      }
+    },
+    {
+      "id": "fn-eval-drops-constant-term",
+      "topic": "relations-and-functions",
+      "en": "Multiplied the combined input (x0 + x_t) by a without adding the constant term b",
+      "example": "f(x) = 3x + 4 at x = 7 -> computed 3(7) = 21 instead of 3(7) + 4 = 25",
+      "card": {
+        "title": "Forgot to add the constant offset",
+        "killedBy": "Every input passing through f(x) = ax + b must be multiplied by a and then have b added."
+      }
+    }
+  ]
+}

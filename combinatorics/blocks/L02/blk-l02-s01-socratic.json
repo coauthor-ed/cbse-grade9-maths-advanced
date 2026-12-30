@@ -1,0 +1,17 @@
+{
+  "id": "blk-l02-s01-socratic",
+  "type": "socratic-episode@1",
+  "episodeRef": "episodes/L02/crack-the-passcode.json",
+  "simulation": {
+    "src": "simulations/L02/PasscodePadScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-075",
+  "type": "mcq-single@2",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fundamental-principle-of-counting",
+  "difficulty": "medium",
+  "bloomLevel": "analyze",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "combinatorics.compare-repeat-vs-norepeat",
+    "combinatorics.count-no-repeat-slots"
+  ],
+  "tags": [
+    "without-repetition",
+    "slots"
+  ],
+  "stem": {
+    "en": "A 3-letter badge uses letters from A, B, C, D, E, F, G, H (8 letters) with no repeats. Which expression gives the total number of badges?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$8 \\times 7 \\times 6$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Yes. Each used letter leaves the pool, and the 3 slots multiply to $8 \\times 7 \\times 6 = 336$."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$8 + 7 + 6$"
+      },
+      "isCorrect": false,
+      "misconception": "comb-add-slots-not-multiply",
+      "feedback": {
+        "en": "Adding gives only 21 badges. Because all 3 slots are filled together, multiply $8 \\times 7 \\times 6$."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$8 \\times 8 \\times 8$"
+      },
+      "isCorrect": false,
+      "misconception": "comb-repeats-feel-rare",
+      "feedback": {
+        "en": "That allows repeated letters like AAA or BBC. Without repeats, choices drop by 1 each slot."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "$8 \\times 7 \\times 7$"
+      },
+      "isCorrect": false,
+      "misconception": "comb-one-tenth-lost",
+      "feedback": {
+        "en": "Slot 3 cannot reuse either of the first two letters, so it drops to 6 choices, not 7."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [
+    {
+      "en": "After placing 2 different letters, how many of the 8 letters remain for slot 3?"
+    },
+    {
+      "en": "Multiply the choices across all 3 slots."
+    }
+  ],
+  "explanation": {
+    "en": "With 8 letters and no repeats, the three slots have 8, 7 and 6 choices, so there are $8 \\times 7 \\times 6 = 336$ badges."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

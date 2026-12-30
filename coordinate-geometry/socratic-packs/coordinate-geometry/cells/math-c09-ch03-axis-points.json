@@ -1,0 +1,1158 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "math.c09.ch03.axis-points.check.v1",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.axis-points-vs-quadrant-exclusion.check",
+      "variantId": "v1",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Rice costs Rs 40/kg (x) and dal costs Rs 100/kg (y), so 40x + 100y = 400. If Kiran buys NO dal (y = 0), which point on the x-axis represents this purchase?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "(10, 0), on the x-axis where y = 0."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "(0, 10), because x = 10 goes on the x-axis."
+                },
+                "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "(4, 0), because 400/100 = 4."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "(10, 10), in Quadrant I."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Set y = 0 in 40x + 100y = 400 and solve for x, then write (x, y)."
+            },
+            "concreteScaffold": {
+              "en": "40x + 0 = 400 gives x = 10, with y = 0 -> (10, 0)."
+            },
+            "conciseExplanation": {
+              "en": "Every point on the x-axis has form (x, 0); here 10 kg of rice and 0 kg of dal is (10, 0)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the y-coordinate of ANY point lying on the x-axis?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "y = 0"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "x = 0"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-points",
+          "showLine": true,
+          "gridMax": 12,
+          "px": 10,
+          "py": 0,
+          "eqA": 40,
+          "eqB": 100,
+          "eqC": 400,
+          "eqText": "40x + 100y = 400",
+          "scenarioTitle": "Rice & Dal (40x + 100y = 400): Point on x-axis"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.axis-points.check.v2",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.axis-points-vs-quadrant-exclusion.check",
+      "variantId": "v2",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "What are the x-intercept and y-intercept of 5x + 2y = 10?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "(0, 2) on the x-axis and (5, 0) on the y-axis"
+                },
+                "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "(2, 0) on the x-axis and (0, 5) on the y-axis"
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "(5, 0) and (0, 2)"
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "(2, 5) only"
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "For the x-intercept, set y = 0; for the y-intercept, set x = 0."
+            },
+            "concreteScaffold": {
+              "en": "y = 0 -> 5x = 10 -> x = 2 gives (2, 0). x = 0 -> 2y = 10 -> y = 5 gives (0, 5)."
+            },
+            "conciseExplanation": {
+              "en": "An x-intercept has y = 0 -> (2, 0), and a y-intercept has x = 0 -> (0, 5)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "To find where a line crosses the y-axis, which variable do you set to 0?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Set x = 0"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Set y = 0"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-points",
+          "showLine": true,
+          "gridMax": 6,
+          "px": 2,
+          "py": 0,
+          "eqA": 5,
+          "eqB": 2,
+          "eqC": 10,
+          "eqText": "5x + 2y = 10",
+          "scenarioTitle": "Intercepts of 5x + 2y = 10"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.axis-points.check.v3",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.axis-points-vs-quadrant-exclusion.check",
+      "variantId": "v3",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Where does the line 3x - 2y = 12 meet the y-axis?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "(0, -6), lying on the negative y-axis (not in any quadrant)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "(-6, 0), because the y-intercept value is -6."
+                },
+                "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "(0, 6), on the positive y-axis."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "(4, 0), on the x-axis."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Every point on the y-axis has x = 0."
+            },
+            "concreteScaffold": {
+              "en": "Substitute x = 0: -2y = 12 -> y = -6, so the point is (0, -6)."
+            },
+            "conciseExplanation": {
+              "en": "Setting x = 0 gives y = -6, so the y-intercept is (0, -6), which sits on the y-axis itself."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which coordinate is 0 at the y-intercept?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The x-coordinate is 0 -> (0, y)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The y-coordinate is 0 -> (x, 0)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-points",
+          "showLine": true,
+          "gridMax": 8,
+          "px": 0,
+          "py": -6,
+          "eqA": 3,
+          "eqB": -2,
+          "eqC": 12,
+          "eqText": "3x - 2y = 12",
+          "scenarioTitle": "Where 3x - 2y = 12 Meets the y-axis"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.axis-points.check.v4",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.axis-points-vs-quadrant-exclusion.check",
+      "variantId": "v4",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Where does the point (4, 0) lie on the Cartesian plane?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "In Quadrant I, because 4 is positive."
+                },
+                "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "On the positive x-axis, not in any quadrant."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "On the positive y-axis."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "In Quadrant IV."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Quadrants are open regions bounded by the axes; points with a 0 coordinate sit on an axis."
+            },
+            "concreteScaffold": {
+              "en": "Here x = 4 and y = 0, so there is zero vertical displacement from the x-axis."
+            },
+            "conciseExplanation": {
+              "en": "Points of the form (x, 0) lie on the x-axis and do not belong to any quadrant."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does (0, 5) belong to Quadrant I or to the y-axis?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The y-axis (not any quadrant)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Quadrant I"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "explore",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-points",
+          "showLine": false,
+          "gridMax": 6,
+          "px": 4,
+          "py": 0,
+          "scenarioTitle": "Where Does (4, 0) Lie on the Plane?"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.axis-points.check.cg1",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.axis-points-vs-quadrant-exclusion.check",
+      "variantId": "cg1",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "A point lies on the x-axis, 4 units to the right of the origin O. What are its coordinates?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "(4, 0), because x = 4 and every point on the x-axis has y = 0."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "(0, 4), because 4 is on the x-axis."
+                },
+                "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "(4, 4)."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "(0, 0)."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "How far up or down is a point that sits right on the x-axis?"
+            },
+            "concreteScaffold": {
+              "en": "0 units up or down (y = 0), and 4 units right (x = 4) -> (4, 0)."
+            },
+            "conciseExplanation": {
+              "en": "Every point on the x-axis has form (x, 0), not (0, x)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "What is the y-coordinate of any point on the x-axis?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "0"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "4"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "axis-points",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-points",
+          "showLine": false,
+          "gridMax": 6,
+          "px": 4,
+          "py": 0,
+          "scenarioTitle": "Point on the x-Axis"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.axis-points.check.cg2",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.axis-points-vs-quadrant-exclusion.check",
+      "variantId": "cg2",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Where does the point (0, -3) lie on the Cartesian plane?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "On the y-axis, in no quadrant."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "In Quadrant III or Quadrant IV."
+                },
+                "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "On the x-axis, in no quadrant."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "In Quadrant I."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Check which coordinate is zero: here x = 0 and y = -3."
+            },
+            "concreteScaffold": {
+              "en": "Points with x = 0 sit on the y-axis, and axis points do not belong to any quadrant."
+            },
+            "conciseExplanation": {
+              "en": "(0, -3) is on the negative y-axis, excluded from all four quadrants."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does a point on the y-axis belong to any quadrant?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "No — it lies on the boundary axis only"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Yes — it belongs to Quadrant IV"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "axis-points",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-points",
+          "showLine": false,
+          "gridMax": 6,
+          "px": 0,
+          "py": -3,
+          "scenarioTitle": "Where Does (0, -3) Lie?"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.axis-points.check.cg3",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.axis-points-vs-quadrant-exclusion.check",
+      "variantId": "cg3",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Where does the line 3x + 4y - 12 = 0 cut the x-axis?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "At (4, 0), found by setting y = 0 to get 3x = 12."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "At (0, 4), because x = 4 goes second."
+                },
+                "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "At (3, 0)."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "At (0, 3)."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "On the x-axis, y = 0. Substitute y = 0 into 3x + 4y = 12."
+            },
+            "concreteScaffold": {
+              "en": "3x + 0 = 12 gives x = 4, so the x-intercept is (4, 0)."
+            },
+            "conciseExplanation": {
+              "en": "Set y = 0 for the x-intercept (4, 0) and x = 0 for the y-intercept (0, 3)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which coordinate is 0 where a line cuts the x-axis?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "y = 0"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "x = 0"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "axis-points",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-points",
+          "showLine": true,
+          "gridMax": 6,
+          "px": 4,
+          "py": 0,
+          "eqA": 3,
+          "eqB": 4,
+          "eqC": 12,
+          "eqText": "3x + 4y = 12",
+          "scenarioTitle": "x-Intercept of 3x + 4y - 12 = 0"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.axis-points.check.cg4",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.axis-points-vs-quadrant-exclusion.check",
+      "variantId": "cg4",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Where does the line y = 3x - 4 cut the y-axis?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "At (0, -4), found by setting x = 0."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "At (-4, 0) on the x-axis."
+                },
+                "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "At (0, 4)."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "At (0, 3)."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "On the y-axis, x = 0. Substitute x = 0 into y = 3x - 4."
+            },
+            "concreteScaffold": {
+              "en": "y = 3(0) - 4 = -4, so the point on the y-axis is (0, -4)."
+            },
+            "conciseExplanation": {
+              "en": "A y-intercept always has x = 0, giving (0, -4)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When x = 0 in y = 3x - 4, what is y?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "-4, giving (0, -4)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "3, giving (0, 3)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "axis-points",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-points",
+          "showLine": true,
+          "gridMax": 6,
+          "px": 0,
+          "py": -4,
+          "eqA": 3,
+          "eqB": -1,
+          "eqC": 4,
+          "eqText": "y = 3x - 4",
+          "scenarioTitle": "y-Intercept of y = 3x - 4"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.axis-points.check.lp1",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch03.axis-points-vs-quadrant-exclusion.check",
+      "variantId": "lp1",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "The lines y = x + 3, y = 2x + 3, and y = 3x + 3 are drawn. Which point on the y-axis do they all share?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "(0, 3) on the y-axis, with different slopes."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "(3, 0), because b = 3."
+                },
+                "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "(0, 0), the origin."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "They are parallel and never meet."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Substitute x = 0 into all three equations y = x + 3, y = 2x + 3, and y = 3x + 3."
+            },
+            "concreteScaffold": {
+              "en": "All three give y = 3 when x = 0, so they all pass through (0, 3) on the y-axis."
+            },
+            "conciseExplanation": {
+              "en": "The constant b = 3 fixes the y-intercept at (0, 3), while different coefficients of x give different slopes."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "When x = 0, what is y for y = 2x + 3?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "3, giving (0, 3)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "0, giving (3, 0)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "axis-points",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-points",
+          "showLine": true,
+          "gridMax": 6,
+          "px": 0,
+          "py": 3,
+          "eqA": 2,
+          "eqB": -1,
+          "eqC": -3,
+          "eqText": "y = 2x + 3",
+          "scenarioTitle": "Family of Lines y = mx + 3"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch03.axis-points.fork",
+      "cellKind": "fork",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Let us pinpoint the mix-up: are you unsure which coordinate is 0 on an axis, or unsure how (x, y) order works in general?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a slip — I know x-axis points are (a, 0) and y-axis points are (0, b)."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "local-mc",
+                "label": {
+                  "en": "I mixed up whether an x-axis point is (a, 0) or (0, a) (or which quadrant it is in)."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+                }
+              },
+              {
+                "id": "esc-order",
+                "label": {
+                  "en": "I am unsure why the order of numbers in (x, y) matters at all."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant",
+                  "targetSkillId": "math.c09.ch03.ordered-pair-noncommutativity",
+                  "edgeKind": "notation",
+                  "cost": 0.5,
+                  "callerContext": {
+                    "systemName": "Axis intercept coordinates (4, 0) vs (0, 4)",
+                    "contextNote": "distinguishing x-axis intercepts (a, 0) from y-axis intercepts (0, b)"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "math.c09.ch03.axis-points.refute",
+      "cellKind": "refute",
+      "forSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "forMisconception": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant",
+      "skills": [
+        "math.c09.ch03.axis-points-vs-quadrant-exclusion"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply that axis-point rule back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "Predict where (4, 0) lands on the coordinate plane: on the horizontal x-axis or on the vertical y-axis?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-x",
+                "label": {
+                  "en": "On the horizontal x-axis (4 right, 0 up)"
+                }
+              },
+              {
+                "id": "pred-y",
+                "label": {
+                  "en": "On the vertical y-axis"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Plot the axis intercepts on the coordinate plane and check which coordinate is zero on each axis."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "CartesianPlaneBench",
+            "presetId": "axis-points",
+            "requiredObservations": [
+              {
+                "controlId": "locusAction",
+                "value": "plot-locus"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "Choose the accurate rule for points on the coordinate axes."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "Points on the x-axis have y = 0 -> (a, 0); points on the y-axis have x = 0 -> (0, b); neither lies inside a quadrant."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "Points on the x-axis have x = 0 -> (0, a) and lie in Quadrant I."
+                },
+                "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Staying on the x-axis means moving 0 units vertically (y = 0)."
+            },
+            "concreteScaffold": {
+              "en": "(4, 0) has x = 4 and y = 0; (0, 4) has x = 0 and y = 4."
+            },
+            "conciseExplanation": {
+              "en": "On the x-axis, y = 0 so points are (a, 0); on the y-axis, x = 0 so points are (0, b)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which point lies on the y-axis?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "(0, 4)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "(4, 0)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

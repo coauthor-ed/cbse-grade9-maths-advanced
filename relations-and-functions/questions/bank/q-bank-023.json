@@ -46,5 +46,8 @@
     "flags": [],
     "reviewedAt": "2026-11-26T12:40:55.970Z",
     "reviewedBy": "owner auto-approve (Q-134)"
-  }
+  },
+  "skills": [
+    "relations-and-functions.many-to-one-and-codomain"
+  ]
 }

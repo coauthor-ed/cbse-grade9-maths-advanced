@@ -1,0 +1,542 @@
+{
+  "id": "q-l05-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "kemh1-ch1",
+  "topicId": "venn-diagrams",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "School sports trial survey"
+  },
+  "stem": {
+    "en": "A school surveys its senior students on which of three sports they play: Cricket ($C$), Football ($F$), and Badminton ($B$).\n\n- Total students surveyed: $n(U) = {{p.U}}$\n- Sport totals: $n(C) = {{p.a}}$, $n(F) = {{p.b}}$, $n(B) = {{p.c}}$\n- Pair totals (each includes all three): $n(C \\cap F) = {{p.ab}}$, $n(F \\cap B) = {{p.bc}}$, $n(C \\cap B) = {{p.ca}}$\n- All three sports: $n(C \\cap F \\cap B) = {{p.t}}$\n\n> **Symbols:** Let $C$, $F$, and $B$ be the sets of students who play Cricket, Football, and Badminton."
+  },
+  "hero": {
+    "en": "sports survey pinboard"
+  },
+  "params": {
+    "U": 120,
+    "a": 55,
+    "b": 48,
+    "c": 42,
+    "ab": 20,
+    "bc": 16,
+    "ca": 18,
+    "t": 8
+  },
+  "simulation": {
+    "src": "simulations/L05/SportsSurveyScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Each pair total on the card — ${{p.ab}}$ for $C \\cap F$, ${{p.bc}}$ for $F \\cap B$, and ${{p.ca}}$ for $C \\cap B$ — includes the ${{p.t}}$ students who play all three sports. First find how many students play **exactly two** sports."
+      },
+      "ask": {
+        "en": "How do you find how many students play exactly two sports?"
+      },
+      "options": [
+        {
+          "id": "sumPairTotals",
+          "method": "sumPairTotals",
+          "kind": "trap",
+          "misconception": "sets-three-raw-pair-sum",
+          "label": {
+            "en": "Add the three pair totals together directly"
+          },
+          "work": [
+            {
+              "en": "Add the three pair totals: $n(C \\cap F) + n(F \\cap B) + n(C \\cap B)$"
+            },
+            {
+              "en": "Substitute the pair totals: ${{p.ab}} + {{p.bc}} + {{p.ca}} = {{claim.exactTwo}}$"
+            },
+            {
+              "en": "Each of the ${{p.t}}$ all-three students sits inside all three pair totals, so they are counted three times"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.exactTwo}}$ students play exactly two sports."
+          },
+          "contradiction": {
+            "en": "Every pair total includes the ${{p.t}}$ students who play all three sports, so adding ${{p.ab}} + {{p.bc}} + {{p.ca}} = {{claim.exactTwo}}$ counts those ${{p.t}}$ students three times inside the claim. Remove ${{p.t}}$ from each of the three pair totals first: $({{p.ab}} - {{p.t}}) + ({{p.bc}} - {{p.t}}) + ({{p.ca}} - {{p.t}})$, giving ${{truth.onlyCF}} + {{truth.onlyFB}} + {{truth.onlyCB}} = {{truth.exactTwo}}$."
+          }
+        },
+        {
+          "id": "subCenterOnce",
+          "method": "subCenterOnce",
+          "kind": "trap",
+          "misconception": "sets-three-sub-center-once",
+          "label": {
+            "en": "Add the three pair totals and subtract the all-three count"
+          },
+          "work": [
+            {
+              "en": "Sum of pair totals: ${{p.ab}} + {{p.bc}} + {{p.ca}} = {{truth.sumPairs}}$"
+            },
+            {
+              "en": "Subtract the all-three count once: ${{truth.sumPairs}} - {{p.t}} = {{claim.exactTwo}}$"
+            },
+            {
+              "en": "The ${{p.t}}$ all-three students were in all three pair totals, so subtracting them once still leaves them counted twice"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.exactTwo}}$ students play exactly two sports."
+          },
+          "contradiction": {
+            "en": "The ${{p.t}}$ students who play all three sports appear inside all three pair totals, so taking ${{p.t}}$ off once still leaves them counted twice in ${{claim.exactTwo}}$. Subtract ${{p.t}}$ from every pair total (three times in all): ${{truth.sumPairs}} - 3 \\times {{p.t}} = {{truth.exactTwo}}$."
+          }
+        },
+        {
+          "id": "subCenterEachPair",
+          "method": "subCenterEachPair",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the all-three count from each pair total, then add the three pair-only counts"
+          },
+          "work": [
+            {
+              "when": "validPairs",
+              "en": "Cricket and Football only: ${{p.ab}} - {{p.t}} = {{truth.onlyCF}}$"
+            },
+            {
+              "when": "validPairs",
+              "en": "Football and Badminton only: ${{p.bc}} - {{p.t}} = {{truth.onlyFB}}$"
+            },
+            {
+              "when": "validPairs",
+              "en": "Cricket and Badminton only: ${{p.ca}} - {{p.t}} = {{truth.onlyCB}}$"
+            },
+            {
+              "when": "validPairs",
+              "en": "Exactly two sports $= {{truth.onlyCF}} + {{truth.onlyFB}} + {{truth.onlyCB}} = {{truth.exactTwo}}$"
+            },
+            {
+              "when": "!validPairs",
+              "en": "Compare the all-three count with the smallest pair total: ${{p.t}} > {{truth.minPair}}$ by ${{truth.pairShortBy}}$"
+            },
+            {
+              "when": "!validPairs",
+              "en": "The all-three count cannot exceed any pair total, so no valid pair-only counts exist"
+            }
+          ],
+          "result": {
+            "en": "Removing the ${{p.t}}$ all-three students from each pair gives ${{truth.onlyCF}}$, ${{truth.onlyFB}}$, and ${{truth.onlyCB}}$, for ${{truth.exactTwo}}$ students playing exactly two sports."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Next find $n(C \\cup F \\cup B)$, the total number of students who play **at least one** of the three sports."
+      },
+      "ask": {
+        "en": "How do you find $n(C \\cup F \\cup B)$, the number of students in at least one sport?"
+      },
+      "options": [
+        {
+          "id": "dropCenter",
+          "method": "dropCenter",
+          "kind": "trap",
+          "misconception": "sets-three-omit-center",
+          "label": {
+            "en": "Add the three sport totals and subtract the three pair totals"
+          },
+          "work": [
+            {
+              "en": "Sum of sport totals: ${{p.a}} + {{p.b}} + {{p.c}} = {{truth.sumSingles}}$"
+            },
+            {
+              "en": "Subtract the sum of pair totals: ${{truth.sumSingles}} - {{truth.sumPairs}} = {{claim.inUnion}}$"
+            },
+            {
+              "en": "The ${{p.t}}$ all-three students were added three times and subtracted three times, leaving them counted zero times"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.inUnion}}$ students play at least one sport."
+          },
+          "contradiction": {
+            "en": "In $n(C) + n(F) + n(B)$, the ${{p.t}}$ all-three students are counted three times, and subtracting the three pair totals removes them three times, leaving them counted zero times. Add $n(C \\cap F \\cap B) = {{p.t}}$ back so they are counted once: ${{truth.sumSingles}} - {{truth.sumPairs}} + {{p.t}} = {{truth.inUnion}}$."
+          }
+        },
+        {
+          "id": "inclExcl",
+          "method": "inclExcl",
+          "kind": "right",
+          "label": {
+            "en": "Add the three sport totals, subtract the three pair totals, and add the all-three count"
+          },
+          "work": [
+            {
+              "en": "Three-set union formula: $n(C \\cup F \\cup B)$ equals $n(C) + n(F) + n(B)$ minus $n(C \\cap F)$, $n(F \\cap B)$, and $n(C \\cap B)$ plus $n(C \\cap F \\cap B)$"
+            },
+            {
+              "en": "Sum of sport totals $= {{p.a}} + {{p.b}} + {{p.c}} = {{truth.sumSingles}}$; sum of pair totals $= {{p.ab}} + {{p.bc}} + {{p.ca}} = {{truth.sumPairs}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "Compute the union: $n(C \\cup F \\cup B)$ gives ${{truth.sumSingles}} - {{truth.sumPairs}} + {{p.t}} = {{truth.inUnion}}$"
+            },
+            {
+              "when": "!validPairs",
+              "en": "Since ${{p.t}} > {{truth.minPair}}$, the all-three count exceeds a pair total, so no valid survey fits"
+            },
+            {
+              "when": "!validUnion",
+              "en": "The formula gives ${{truth.rawInUnion}}$ inside the rings, which exceeds $n(U) = {{p.U}}$ by ${{truth.overU}}$"
+            },
+            {
+              "when": "!validUnion",
+              "en": "More students are needed inside the rings than were surveyed, so no valid union exists"
+            }
+          ],
+          "result": {
+            "en": "Adding the center back gives $n(C \\cup F \\cup B)$ gives ${{truth.sumSingles}} - {{truth.sumPairs}} + {{p.t}} = {{truth.inUnion}}$ students in at least one sport (leaving ${{truth.none}}$ in none)."
+          }
+        },
+        {
+          "id": "subAllThree",
+          "method": "subAllThree",
+          "kind": "trap",
+          "misconception": "sets-three-subtract-center-again",
+          "label": {
+            "en": "Add the three sport totals, subtract the three pair totals, and subtract the all-three count"
+          },
+          "work": [
+            {
+              "en": "Start with singles minus pairs: ${{truth.sumSingles}} - {{truth.sumPairs}}$"
+            },
+            {
+              "en": "Subtract the all-three count as well: ${{truth.sumSingles}} - {{truth.sumPairs}} - {{p.t}} = {{claim.inUnion}}$"
+            },
+            {
+              "en": "The ${{p.t}}$ all-three students were already removed three times by the pair totals; subtracting them again leaves them counted negatively"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.inUnion}}$ students play at least one sport."
+          },
+          "contradiction": {
+            "en": "Subtracting the three pair totals already removed the ${{p.t}}$ all-three students three times (bringing their count down to zero). Subtracting ${{p.t}}$ again takes them out a fourth time instead of putting them back. Add ${{p.t}}$ back instead: ${{truth.sumSingles}} - {{truth.sumPairs}} + {{p.t}} = {{truth.inUnion}}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Now combine parts (a) and (b) to find how many students play **exactly one** sport (Cricket only, Football only, or Badminton only)."
+      },
+      "ask": {
+        "en": "How do you find how many students play exactly one sport?"
+      },
+      "options": [
+        {
+          "id": "subTwoAndAll",
+          "method": "subTwoAndAll",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the exactly-two total and the all-three count from $n(C \\cup F \\cup B)$"
+          },
+          "work": [
+            {
+              "when": "validSurvey",
+              "en": "Inside $C \\cup F \\cup B$, every student plays exactly one, exactly two, or all three sports"
+            },
+            {
+              "when": "validSurvey",
+              "en": "Remove the ${{truth.exactTwo}}$ in exactly two and the ${{p.t}}$ in all three: ${{truth.inUnion}} - {{truth.exactTwo}} - {{p.t}} = {{truth.exactOne}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "Region check: ${{truth.onlyC}}$ (Cricket only) $+ {{truth.onlyF}}$ (Football only) $+ {{truth.onlyB}}$ (Badminton only) $= {{truth.exactOne}}$"
+            },
+            {
+              "when": "!validSurvey",
+              "en": "Part (b) showed no valid three-ring layout fits these survey counts"
+            },
+            {
+              "when": "!validSurvey",
+              "en": "Without a valid layout, the exact-one count cannot be found"
+            }
+          ],
+          "result": {
+            "en": "Taking out the ${{truth.exactTwo}}$ students in exactly two sports and the ${{p.t}}$ in all three leaves ${{truth.exactOne}}$ students playing exactly one sport."
+          }
+        },
+        {
+          "id": "subExactTwoOnly",
+          "method": "subExactTwoOnly",
+          "kind": "trap",
+          "misconception": "sets-three-exact-one-keeps-center",
+          "label": {
+            "en": "Subtract the exactly-two total from $n(C \\cup F \\cup B)$"
+          },
+          "work": [
+            {
+              "when": "validSurvey",
+              "en": "Take $n(C \\cup F \\cup B) = {{truth.inUnion}}$ and subtract the exactly-two total ${{truth.exactTwo}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "Compute ${{truth.inUnion}} - {{truth.exactTwo}} = {{claim.exactOne}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "This still includes the ${{p.t}}$ students who play all three sports"
+            },
+            {
+              "when": "!validSurvey",
+              "en": "No valid three-ring layout exists in this world, so the exact-one count cannot be computed"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.exactOne}}$ students."
+          },
+          "contradiction": {
+            "en": "$n(C \\cup F \\cup B)$ contains three kinds of students: exactly one, exactly two, and all three. Subtracting only the ${{truth.exactTwo}}$ in exactly two still leaves the ${{p.t}}$ all-three students inside ${{claim.exactOne}}$. Remove them too: ${{truth.inUnion}} - {{truth.exactTwo}} - {{p.t}} = {{truth.exactOne}}$."
+          }
+        },
+        {
+          "id": "subRawPairsFromSingles",
+          "method": "subRawPairsFromSingles",
+          "kind": "trap",
+          "misconception": "sets-three-exact-one-keeps-pairs",
+          "label": {
+            "en": "Subtract the three pair totals from the sum of the three sport totals"
+          },
+          "work": [
+            {
+              "when": "validSurvey",
+              "en": "Sum of sport totals minus sum of pair totals: ${{truth.sumSingles}} - {{truth.sumPairs}} = {{claim.exactOne}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "Each student in exactly two sports was counted twice in the sport totals and removed only once by the pair totals"
+            },
+            {
+              "when": "validSurvey",
+              "en": "So ${{claim.exactOne}}$ equals ${{truth.exactOne}} + {{truth.exactTwo}}$ (it still includes all ${{truth.exactTwo}}$ students in exactly two sports)"
+            },
+            {
+              "when": "!validSurvey",
+              "en": "No valid three-ring layout exists in this world, so the exact-one count cannot be computed"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.exactOne}}$ students."
+          },
+          "contradiction": {
+            "en": "Each student in exactly two sports is counted twice in ${{truth.sumSingles}}$ and subtracted only once in ${{truth.sumPairs}}$, so ${{truth.sumSingles}} - {{truth.sumPairs}} = {{claim.exactOne}}$ still includes all ${{truth.exactTwo}}$ pair-only students. Really, subtracting both ${{truth.exactTwo}}$ and ${{p.t}}$ from ${{truth.inUnion}}$ gives ${{truth.exactOne}}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "U": 150,
+      "a": 68,
+      "b": 60,
+      "c": 52,
+      "ab": 24,
+      "bc": 20,
+      "ca": 22,
+      "t": 10
+    },
+    "stem": {
+      "en": "The next term, the school surveys a larger batch of students on Cricket ($C$), Football ($F$), and Badminton ($B$).\n\n- Total students surveyed: $n(U) = {{p.U}}$\n- Sport totals: $n(C) = {{p.a}}$, $n(F) = {{p.b}}$, $n(B) = {{p.c}}$\n- Pair totals (each includes all three): $n(C \\cap F) = {{p.ab}}$, $n(F \\cap B) = {{p.bc}}$, $n(C \\cap B) = {{p.ca}}$\n- All three sports: $n(C \\cap F \\cap B) = {{p.t}}$\n\n> **Symbols:** Let $C$, $F$, and $B$ be the sets of students who play Cricket, Football, and Badminton."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "exactTwo",
+        "unit": "students",
+        "units": [
+          "students"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) students who play exactly two sports"
+        },
+        "hints": [
+          {
+            "en": "Each pair total includes the ${{p.t}}$ students who play all three sports."
+          },
+          {
+            "en": "Subtract ${{p.t}}$ from each of ${{p.ab}}$, ${{p.bc}}$, and ${{p.ca}}$, then add the three results."
+          }
+        ],
+        "work": [
+          {
+            "en": "Remove the ${{p.t}}$ all-three students from each pair total"
+          },
+          {
+            "en": "Pair-only counts: ${{p.ab}} - {{p.t}} = {{truth.onlyCF}}$, ${{p.bc}} - {{p.t}} = {{truth.onlyFB}}$, ${{p.ca}} - {{p.t}} = {{truth.onlyCB}}$"
+          },
+          {
+            "en": "Add the three pair-only regions: ${{truth.onlyCF}} + {{truth.onlyFB}} + {{truth.onlyCB}} = {{truth.exactTwo}}$ students"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "inUnion",
+        "unit": "students",
+        "units": [
+          "students"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) students who play at least one sport, $n(C \\cup F \\cup B)$"
+        },
+        "hints": [
+          {
+            "en": "Use $n(C \\cup F \\cup B)$ equals $n(C) + n(F) + n(B)$ minus $n(C \\cap F)$, $n(F \\cap B)$, and $n(C \\cap B)$ plus $n(C \\cap F \\cap B)$."
+          },
+          {
+            "en": "Remember to add back the ${{p.t}}$ students in all three sports after subtracting the three pair totals."
+          }
+        ],
+        "work": [
+          {
+            "en": "Apply the three-set union formula: $n(C) + n(F) + n(B)$ minus $n(C \\cap F)$, $n(F \\cap B)$, and $n(C \\cap B)$ plus $n(C \\cap F \\cap B)$"
+          },
+          {
+            "en": "Sport totals $= {{p.a}} + {{p.b}} + {{p.c}} = {{truth.sumSingles}}$; pair totals $= {{p.ab}} + {{p.bc}} + {{p.ca}} = {{truth.sumPairs}}$"
+          },
+          {
+            "en": "$n(C \\cup F \\cup B)$ gives ${{truth.sumSingles}} - {{truth.sumPairs}} + {{p.t}} = {{truth.inUnion}}$ students"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "exactOne",
+        "unit": "students",
+        "units": [
+          "students"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) students who play exactly one sport"
+        },
+        "hints": [
+          {
+            "en": "Inside $n(C \\cup F \\cup B)$, students play either exactly one, exactly two, or all three sports."
+          },
+          {
+            "en": "Subtract both the exactly-two total from part (a) and the ${{p.t}}$ all-three students from part (b)."
+          }
+        ],
+        "work": [
+          {
+            "en": "Inside $C \\cup F \\cup B$, every student plays exactly one, exactly two, or all three sports"
+          },
+          {
+            "en": "Remove the exactly-two and all-three students from the union: ${{truth.inUnion}} - {{truth.exactTwo}} - {{p.t}}$"
+          },
+          {
+            "en": "Exactly one sport $= {{truth.exactOne}}$ students (check: ${{truth.onlyC}} + {{truth.onlyF}} + {{truth.onlyB}} = {{truth.exactOne}}$)"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "students"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "t",
+        "param": "t",
+        "values": [
+          4,
+          8,
+          12,
+          16
+        ],
+        "unit": "students",
+        "label": {
+          "en": "Students playing all three sports"
+        }
+      },
+      {
+        "id": "a",
+        "param": "a",
+        "values": [
+          40,
+          55,
+          70,
+          76
+        ],
+        "unit": "students",
+        "label": {
+          "en": "Cricket players"
+        }
+      },
+      {
+        "id": "U",
+        "param": "U",
+        "values": [
+          99,
+          120,
+          140,
+          160
+        ],
+        "unit": "students",
+        "label": {
+          "en": "Total students surveyed"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "onlyC",
+      "onlyF",
+      "onlyB"
+    ],
+    "rows": [
+      "exactTwo",
+      "inUnion",
+      "exactOne"
+    ]
+  },
+  "method": {
+    "en": "Subtract the all-three count $n(C \\cap F \\cap B)$ from each of the three pair totals and add them for exactly two sports. Find $n(C \\cup F \\cup B)$ by adding the three sport totals, subtracting the three pair totals, and adding back $n(C \\cap F \\cap B)$. Finally, subtract the exactly-two total and the all-three count from $n(C \\cup F \\cup B)$ to get exactly one sport."
+  },
+  "explanation": {
+    "en": "(a) Subtract ${{p.t}}$ from each pair total (${{p.ab}}$, ${{p.bc}}$, ${{p.ca}}$) and sum the three pair-only regions. (b) Apply three-set inclusion-exclusion: $({{p.a}} + {{p.b}} + {{p.c}})$ minus $({{p.ab}} + {{p.bc}} + {{p.ca}})$ plus ${{p.t}}$. (c) Subtract both the exactly-two total and ${{p.t}}$ from $n(C \\cup F \\cup B)$."
+  },
+  "tags": [
+    "sets",
+    "three-sets",
+    "venn-diagrams",
+    "inclusion-exclusion",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [
+      "P-152"
+    ],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

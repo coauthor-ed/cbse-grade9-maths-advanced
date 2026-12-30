@@ -1,0 +1,58 @@
+{
+  "id": "q-sets-075",
+  "type": "numeric-value@1",
+  "difficulty": "medium",
+  "topicId": "universal-set-venn",
+  "skills": [
+    "sets.only-region",
+    "sets.find-overlap"
+  ],
+  "stem": {
+    "en": "A club of 25 students all joined at least one workshop: 17 joined robotics and 14 joined photography. How many students joined robotics ONLY?"
+  },
+  "expectedValue": 11,
+  "tolerance": 0,
+  "unit": "students",
+  "wrongValues": [
+    {
+      "value": 6,
+      "feedback": {
+        "en": "6 is the overlap (17 + 14 - 25 = 6 in both). Subtract 6 from 17 to get robotics only."
+      }
+    },
+    {
+      "value": 17,
+      "misconception": "sets-disjoint-chats",
+      "feedback": {
+        "en": "17 is the whole robotics ring, including the 6 students who also joined photography."
+      }
+    },
+    {
+      "value": 3,
+      "misconception": "sets-subtract-group-sizes",
+      "feedback": {
+        "en": "17 - 14 = 3 compares the two workshop sizes. First find both = 17 + 14 - 25 = 6, then robotics only = 17 - 6 = 11."
+      }
+    }
+  ],
+  "explanation": {
+    "en": "First find the overlap: 17 + 14 - 25 = 6 students are in both workshops. Then robotics only is 17 - 6 = 11 students."
+  },
+  "hints": [
+    {
+      "en": "First find how many students are in both workshops using 17 + 14 - 25."
+    },
+    {
+      "en": "Subtract the overlap from the 17 students in robotics."
+    }
+  ],
+  "estimatedTimeSec": 75,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-14",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

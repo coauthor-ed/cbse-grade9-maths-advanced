@@ -1,0 +1,717 @@
+{
+  "id": "ep-l03-what-makes-a-function",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "What Makes a Function?"
+  },
+  "description": {
+    "en": "Discover why two elements of A may share an image and elements of B may go unused, while every element of A must send exactly one arrow."
+  },
+  "estimatedMinutes": 5,
+  "start": "predict",
+  "skills": [
+    "relations-and-functions.function-arrow-rule",
+    "relations-and-functions.many-to-one-and-codomain"
+  ],
+  "limits": {
+    "maxTurns": 36,
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "rationale": "Includes dedicated visual comparison labs for each competing misconception (shared output, unused codomain, set-size mismatch, plus fork and missing-input failures) across revision, mechanism, and transfer checks.",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "storeAs": "pred",
+      "promptRef": "episodes/L03/predict.md",
+      "simulationState": "setup-map",
+      "options": [
+        {
+          "id": "yes-func",
+          "text": {
+            "en": "Yes — it is a function"
+          }
+        },
+        {
+          "id": "no-shared",
+          "misconception": "fn-shared-output-breaks",
+          "text": {
+            "en": "No — two arrows land on the same element in B"
+          }
+        },
+        {
+          "id": "no-unused",
+          "misconception": "fn-unused-codomain-breaks",
+          "text": {
+            "en": "No — 9 in B gets no arrow"
+          }
+        },
+        {
+          "id": "no-size",
+          "misconception": "fn-size-mismatch-breaks",
+          "text": {
+            "en": "No — A has more elements than B"
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet"
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "default": "reason",
+      "routes": [
+        {
+          "when": {
+            "pred": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "reason": {
+      "kind": "choice",
+      "storeAs": "why",
+      "promptRef": "episodes/L03/reason.md",
+      "simulationState": "setup-map",
+      "options": [
+        {
+          "id": "each-a-one",
+          "text": {
+            "en": "Every element of A sends out exactly one arrow"
+          }
+        },
+        {
+          "id": "no-sharing",
+          "misconception": "fn-shared-output-breaks",
+          "text": {
+            "en": "Two elements of A cannot share the same image in B"
+          }
+        },
+        {
+          "id": "all-b-used",
+          "misconception": "fn-unused-codomain-breaks",
+          "text": {
+            "en": "Every element of B must receive an arrow"
+          }
+        },
+        {
+          "id": "a-not-bigger",
+          "misconception": "fn-size-mismatch-breaks",
+          "text": {
+            "en": "Set A cannot have more elements than set B"
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am not sure why yet"
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "default": "confidence",
+      "routes": [
+        {
+          "when": {
+            "why": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "confidence": {
+      "kind": "confidence",
+      "storeAs": "conf",
+      "appliesTo": [
+        "pred",
+        "why"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "promptRef": "episodes/L03/confidence.md",
+      "simulationState": "setup-map",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "default": "observe",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "why": "no-sharing"
+              },
+              {
+                "conf": "high"
+              }
+            ]
+          },
+          "next": "refute-shared"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "why": "all-b-used"
+              },
+              {
+                "conf": "high"
+              }
+            ]
+          },
+          "next": "refute-unused"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "why": "a-not-bigger"
+              },
+              {
+                "conf": "high"
+              }
+            ]
+          },
+          "next": "refute-size"
+        },
+        {
+          "when": {
+            "why": {
+              "in": [
+                "no-sharing",
+                "all-b-used",
+                "a-not-bigger"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        },
+        {
+          "when": {
+            "pred": {
+              "in": [
+                "no-shared",
+                "no-unused",
+                "no-size"
+              ]
+            }
+          },
+          "next": "narrow-probe"
+        }
+      ]
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/setup-minimal.md",
+      "simulationState": "setup-map",
+      "next": "observe"
+    },
+    "refute-shared": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-shared.md",
+      "simulationState": "setup-map",
+      "next": "observe"
+    },
+    "refute-unused": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-unused.md",
+      "simulationState": "setup-map",
+      "next": "observe"
+    },
+    "refute-size": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/refute-size.md",
+      "simulationState": "setup-map",
+      "next": "observe"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/narrow-probe.md",
+      "simulationState": "setup-map",
+      "next": "observe"
+    },
+    "observe": {
+      "kind": "observe",
+      "storeAs": "obs",
+      "promptRef": "episodes/L03/observe.md",
+      "simulationState": "observe-map",
+      "requiredObservation": {
+        "control": "check",
+        "value": "Check A"
+      },
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "default": "check-revise",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "yes-func"
+              },
+              {
+                "why": "each-a-one"
+              }
+            ]
+          },
+          "next": "check-mechanism"
+        }
+      ]
+    },
+    "check-revise": {
+      "kind": "choice",
+      "storeAs": "rev",
+      "promptRef": "episodes/L03/check-revise.md",
+      "simulationState": "observe-map",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "correctOptionId": "yes-one-each",
+      "resolvesMisconceptions": [
+        "fn-shared-output-breaks",
+        "fn-unused-codomain-breaks",
+        "fn-size-mismatch-breaks"
+      ],
+      "confirmFeedback": {
+        "en": "Right: every element of A sends out exactly one arrow, so this relation is a function."
+      },
+      "incorrectFeedback": {
+        "en": "Look at the arrow count beside each element of A and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "It is a function because each of -2, -1, 1, and 2 in A sends out exactly one arrow."
+      },
+      "options": [
+        {
+          "id": "yes-one-each",
+          "text": {
+            "en": "Yes — every element of A sends out exactly one arrow"
+          },
+          "feedback": {
+            "en": "Yes: -2, -1, 1, and 2 each have one image, so it is a function."
+          }
+        },
+        {
+          "id": "no-shared",
+          "text": {
+            "en": "No — two arrows land on 4 and two land on 1"
+          },
+          "feedback": {
+            "en": "Two elements of A are allowed to share an image in B; only one element of A sending two arrows breaks it."
+          }
+        },
+        {
+          "id": "no-unused",
+          "text": {
+            "en": "No — 9 in B receives no arrow"
+          },
+          "feedback": {
+            "en": "Elements of B may be left unused; the function rule checks arrows leaving A."
+          }
+        },
+        {
+          "id": "no-size",
+          "text": {
+            "en": "No — A has 4 elements while B has only 3"
+          },
+          "feedback": {
+            "en": "Set sizes do not decide it: 4 elements of A can each send 1 arrow into a 3-element set B."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "default": "coach-rev-size",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-revise": "correct"
+          },
+          "next": "check-mechanism"
+        },
+        {
+          "when": {
+            "rev": "no-shared"
+          },
+          "next": "coach-rev-shared"
+        },
+        {
+          "when": {
+            "rev": "no-unused"
+          },
+          "next": "coach-rev-unused"
+        }
+      ]
+    },
+    "coach-rev-shared": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-rev-shared.md",
+      "simulationState": "coach-shared-output",
+      "next": "check-revise"
+    },
+    "coach-rev-unused": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-rev-unused.md",
+      "simulationState": "coach-unused-b",
+      "next": "check-revise"
+    },
+    "coach-rev-size": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-rev-size.md",
+      "simulationState": "coach-sizes",
+      "next": "check-revise"
+    },
+    "check-mechanism": {
+      "kind": "multi",
+      "storeAs": "mech",
+      "promptRef": "episodes/L03/check-mechanism.md",
+      "simulationState": "summary-map",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "correctOptionIds": [
+        "every-a",
+        "at-most-one"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on: every element of A must have an image, and never more than one."
+      },
+      "incorrectFeedback": {
+        "en": "Recheck which two rules apply to the arrows leaving set A."
+      },
+      "exhaustedFeedback": {
+        "en": "A function needs every element of A to have an image, and no element of A to have more than one."
+      },
+      "options": [
+        {
+          "id": "every-a",
+          "component": "every-a",
+          "text": {
+            "en": "Every element of A sends out at least one arrow."
+          },
+          "feedback": {
+            "en": "Yes — no element of A may be left without an image."
+          }
+        },
+        {
+          "id": "at-most-one",
+          "component": "at-most-one",
+          "text": {
+            "en": "No element of A sends out more than one arrow."
+          },
+          "feedback": {
+            "en": "Yes — an element of A cannot split into two images."
+          }
+        },
+        {
+          "id": "trap-shared",
+          "component": "trap-shared",
+          "misconception": "fn-shared-output-breaks",
+          "text": {
+            "en": "No two elements of A may share the same image in B."
+          },
+          "feedback": {
+            "en": "No: -2 and 2 both map to 4 in the squaring function."
+          }
+        },
+        {
+          "id": "trap-unused",
+          "component": "trap-unused",
+          "misconception": "fn-unused-codomain-breaks",
+          "text": {
+            "en": "Every element of B must receive at least one arrow."
+          },
+          "feedback": {
+            "en": "No: 9 in B gets no arrow and the relation is still a function."
+          }
+        },
+        {
+          "id": "trap-size",
+          "component": "trap-size",
+          "misconception": "fn-size-mismatch-breaks",
+          "text": {
+            "en": "Set A cannot have more elements than set B."
+          },
+          "feedback": {
+            "en": "No: A has 4 elements and B has 3, yet each element of A sends 1 arrow."
+          }
+        }
+      ],
+      "next": "route-mechanism"
+    },
+    "route-mechanism": {
+      "kind": "route",
+      "default": "coach-mech-fork",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-mechanism": "correct"
+          },
+          "next": "check-transfer"
+        },
+        {
+          "when": {
+            "@component.mech.trap-shared": "extra"
+          },
+          "next": "coach-mech-shared"
+        },
+        {
+          "when": {
+            "@component.mech.trap-unused": "extra"
+          },
+          "next": "coach-mech-unused"
+        },
+        {
+          "when": {
+            "@component.mech.trap-size": "extra"
+          },
+          "next": "coach-mech-size"
+        },
+        {
+          "when": {
+            "@component.mech.every-a": "missing"
+          },
+          "next": "coach-mech-missing"
+        }
+      ]
+    },
+    "coach-mech-shared": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-mech-shared.md",
+      "simulationState": "coach-shared-output",
+      "next": "check-mechanism"
+    },
+    "coach-mech-unused": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-mech-unused.md",
+      "simulationState": "coach-unused-b",
+      "next": "check-mechanism"
+    },
+    "coach-mech-size": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-mech-size.md",
+      "simulationState": "coach-sizes",
+      "next": "check-mechanism"
+    },
+    "coach-mech-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-mech-missing.md",
+      "simulationState": "coach-missing-fail",
+      "next": "check-mechanism"
+    },
+    "coach-mech-fork": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-mech-fork.md",
+      "simulationState": "coach-fork-fail",
+      "next": "check-mechanism"
+    },
+    "check-transfer": {
+      "kind": "choice",
+      "storeAs": "xfer",
+      "promptRef": "episodes/L03/check-transfer.md",
+      "simulationState": "transfer-clubs",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "correctOptionId": "yes-club-func",
+      "resolvesMisconceptions": [
+        "fn-shared-output-breaks",
+        "fn-unused-codomain-breaks",
+        "fn-size-mismatch-breaks"
+      ],
+      "confirmFeedback": {
+        "en": "Exactly: every student has exactly one club, so the assignment is a function."
+      },
+      "incorrectFeedback": {
+        "en": "Count the arrows leaving each student in the left oval and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "Each of the four students sends out exactly one arrow, so it is a function."
+      },
+      "options": [
+        {
+          "id": "yes-club-func",
+          "text": {
+            "en": "Yes — every student is assigned to exactly one club"
+          },
+          "feedback": {
+            "en": "Right: Anu, Dev, Ira, and Raj each have one club, so it is a function."
+          }
+        },
+        {
+          "id": "no-club-shared",
+          "text": {
+            "en": "No — Anu and Ira both chose Art"
+          },
+          "feedback": {
+            "en": "Two students may join the same club; each student still has only one club."
+          }
+        },
+        {
+          "id": "no-club-empty",
+          "text": {
+            "en": "No — Music has no student"
+          },
+          "feedback": {
+            "en": "An empty club in the second set does not break the function rule."
+          }
+        },
+        {
+          "id": "no-club-size",
+          "text": {
+            "en": "No — there are 4 students but only 3 clubs"
+          },
+          "feedback": {
+            "en": "Having more students than clubs is fine because students can share clubs."
+          }
+        }
+      ],
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "default": "coach-xfer-size",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-transfer": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "xfer": "no-club-shared"
+          },
+          "next": "coach-xfer-shared"
+        },
+        {
+          "when": {
+            "xfer": "no-club-empty"
+          },
+          "next": "coach-xfer-unused"
+        }
+      ]
+    },
+    "coach-xfer-shared": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-xfer-shared.md",
+      "simulationState": "coach-shared-output",
+      "next": "check-transfer"
+    },
+    "coach-xfer-unused": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-xfer-unused.md",
+      "simulationState": "coach-unused-b",
+      "next": "check-transfer"
+    },
+    "coach-xfer-size": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/coach-xfer-size.md",
+      "simulationState": "coach-sizes",
+      "next": "check-transfer"
+    },
+    "route-exit": {
+      "kind": "route",
+      "default": "exit-supported",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "@outcome.check-transfer": "correct"
+              },
+              {
+                "@scaffoldCount": 0
+              }
+            ]
+          },
+          "next": "exit-complete"
+        }
+      ]
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L03/fallback-summary.md",
+      "simulationState": "summary-map",
+      "next": "exit-unresolved"
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-map",
+      "evidence": [
+        {
+          "from": "check-mechanism",
+          "skillId": "relations-and-functions.function-arrow-rule"
+        },
+        {
+          "from": "check-transfer",
+          "skillId": "relations-and-functions.many-to-one-and-codomain"
+        }
+      ],
+      "summary": {
+        "en": "You spotted the function rule on the first pass: every element of A sends exactly one arrow, even when outputs in B are shared or left unused."
+      }
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-map",
+      "evidence": [
+        {
+          "from": "check-mechanism",
+          "skillId": "relations-and-functions.function-arrow-rule"
+        },
+        {
+          "from": "check-transfer",
+          "skillId": "relations-and-functions.many-to-one-and-codomain"
+        }
+      ],
+      "summary": {
+        "en": "Well done: every element of A must send exactly one arrow, while shared images and unused elements in B are completely allowed."
+      }
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary-map",
+      "evidence": [],
+      "summary": {
+        "en": "Remember the test on set A: every element of A sends out exactly one arrow — never none, never two."
+      }
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "simulationState": "summary-map",
+      "evidence": [],
+      "summary": {
+        "en": "You skipped this activity. Next you will see the two formal conditions for a function."
+      }
+    }
+  }
+}

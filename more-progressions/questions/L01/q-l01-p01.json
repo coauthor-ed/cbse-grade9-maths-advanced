@@ -1,0 +1,475 @@
+{
+  "id": "q-l01-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "kemh1-ch8",
+  "topicId": "sum-of-gp",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Tree-planting relay"
+  },
+  "stem": {
+    "en": "A school eco-club runs a tree-planting drive whose daily counts form a **geometric progression (GP)**.\n\n- On the first day, the club plants $a = {{p.a}}$ saplings.\n- Each day after that, it plants $r = {{p.r}}$ times as many saplings as the day before.\n- The drive runs for $n = {{p.n}}$ days, against a campus goal of ${{p.target}}$ saplings.\n\n> **Definitions:**\n> - $S_n$: total saplings planted across all $n$ days.\n> - $E$: extra tail term at the right end of $rS_n$.\n> - $D$: remaining difference $rS_n - S_n$."
+  },
+  "hero": {
+    "en": "Shift-and-subtract GP twin-row board"
+  },
+  "params": {
+    "a": 5,
+    "r": 3,
+    "n": 5,
+    "target": 500
+  },
+  "simulation": {
+    "src": "simulations/L01/SaplingRelaySumScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Write the ${{p.n}}$-day sum $S_{ {{p.n}} }$ starting from $a = {{p.a}}$, then multiply every term by $r = {{p.r}}$ and shift the new row one slot to the right to form ${{p.r}}S_{ {{p.n}} }$."
+      },
+      "ask": {
+        "en": "How do you find the extra tail term $E$ sticking out at the right end of ${{p.r}}S_{ {{p.n}} }$?"
+      },
+      "options": [
+        {
+          "id": "useNMinusOne",
+          "method": "useNMinusOne",
+          "kind": "trap",
+          "misconception": "gp-sum-off-by-one-exp",
+          "label": {
+            "en": "Multiply the first day's count $a$ by ${{p.r}}$ raised to one less than the number of days"
+          },
+          "work": [
+            {
+              "en": "Compute ${{p.r}}^{ {{truth.nMinusOne}} } = {{truth.rPowNMinusOne}}$"
+            },
+            {
+              "en": "Multiply by the first day's count: ${{p.a}} \\times {{truth.rPowNMinusOne}} = {{claim.tail}}$ saplings"
+            },
+            {
+              "en": "Claimed extra tail term: ${{claim.tail}}$ saplings"
+            }
+          ],
+          "result": {
+            "en": "It claims the extra tail term of ${{p.r}}S_{ {{p.n}} }$ is ${{claim.tail}}$ saplings."
+          },
+          "contradiction": {
+            "en": "${{p.a}} \\times {{p.r}}^{ {{truth.nMinusOne}} } = {{claim.tail}}$ is Day ${{p.n}}$'s count inside $S_{ {{p.n}} }$, not the shifted tail of ${{p.r}}S_{ {{p.n}} }$. Multiplying that last term by ${{p.r}}$ raises the exponent by one to ${{p.r}}^{ {{p.n}} }$, giving $E = {{truth.tail}}$ saplings instead of ${{claim.tail}}$."
+          }
+        },
+        {
+          "id": "linearGrowthTerm",
+          "method": "linearGrowthTerm",
+          "kind": "trap",
+          "misconception": "gp-multiply-n-not-power",
+          "label": {
+            "en": "Multiply the first day's count $a$ by the common ratio ${{p.r}}$ and by the number of days ${{p.n}}$"
+          },
+          "work": [
+            {
+              "en": "Take $a = {{p.a}}$, $r = {{p.r}}$, and $n = {{p.n}}$"
+            },
+            {
+              "en": "Multiply linearly: ${{p.a}} \\times {{p.r}} \\times {{p.n}} = {{claim.tail}}$ saplings"
+            },
+            {
+              "en": "Claimed extra tail term: ${{claim.tail}}$ saplings"
+            }
+          ],
+          "result": {
+            "en": "It claims the extra tail term of ${{p.r}}S_{ {{p.n}} }$ is ${{claim.tail}}$ saplings."
+          },
+          "contradiction": {
+            "en": "In a GP each day multiplies the count by ${{p.r}}$ again, so ${{p.n}}$ multiplications produce ${{p.r}}^{ {{p.n}} } = {{truth.rPowN}}$, not ${{p.r}} \\times {{p.n}}$. Multiplying ${{p.a}} \\times {{p.r}} \\times {{p.n}}$ gives only ${{claim.tail}}$ saplings instead of $E = {{truth.tail}}$ saplings."
+          }
+        },
+        {
+          "id": "shiftedTail",
+          "method": "shiftedTail",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the first day's count $a$ by ${{p.r}}$ raised to the full number of days ${{p.n}}$"
+          },
+          "work": [
+            {
+              "en": "Compute the power ${{p.r}}^{ {{p.n}} } = {{truth.rPowN}}$"
+            },
+            {
+              "en": "Multiply by the first day's count: $E = {{p.a}} \\times {{truth.rPowN}} = {{truth.tail}}$ saplings"
+            },
+            {
+              "en": "Extra tail term of ${{p.r}}S_{ {{p.n}} }$: $E = {{truth.tail}}$ saplings"
+            }
+          ],
+          "result": {
+            "en": "The extra tail term sticking out of ${{p.r}}S_{ {{p.n}} }$ is $E = {{truth.tail}}$ saplings."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Line up ${{p.r}}S_{ {{p.n}} }$ directly above $S_{ {{p.n}} }$ and subtract the bottom row from the top row. Every middle term appears in both rows and cancels out, leaving only the two unmatched ends."
+      },
+      "ask": {
+        "en": "After all the matching middle terms cancel, how do you find the remaining difference $D = {{p.r}}S_{ {{p.n}} } - S_{ {{p.n}} }$?"
+      },
+      "options": [
+        {
+          "id": "subtractFirstTerm",
+          "method": "subtractFirstTerm",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the first day's unmatched count $a$ from the extra tail term $E$"
+          },
+          "work": [
+            {
+              "en": "All matching middle terms cancel between ${{p.r}}S_{ {{p.n}} }$ and $S_{ {{p.n}} }$"
+            },
+            {
+              "en": "Subtract the unmatched first-day count $a = {{p.a}}$ from $E = {{truth.tail}}$"
+            },
+            {
+              "en": "Remaining difference: $D = {{truth.tail}} - {{p.a}} = {{truth.diff}}$ saplings"
+            }
+          ],
+          "result": {
+            "en": "The shift-and-subtract difference is $D = {{truth.diff}}$ saplings."
+          }
+        },
+        {
+          "id": "keepTailOnly",
+          "method": "keepTailOnly",
+          "kind": "trap",
+          "misconception": "gp-shift-forget-minus-a",
+          "label": {
+            "en": "Keep the extra tail term $E$ alone after the middle terms cancel"
+          },
+          "work": [
+            {
+              "en": "Take the extra tail term found above: $E = {{truth.tail}}$ saplings"
+            },
+            {
+              "en": "Drop the first day's unmatched count $a = {{p.a}}$ from the bottom row"
+            },
+            {
+              "en": "Claimed difference: $D = {{claim.diff}}$ saplings"
+            }
+          ],
+          "result": {
+            "en": "It claims the remaining difference is ${{claim.diff}}$ saplings."
+          },
+          "contradiction": {
+            "en": "Shifting ${{p.r}}S_{ {{p.n}} }$ leaves two unmatched ends: $+E = {{truth.tail}}$ on the right of the top row and $a = {{p.a}}$ on the left of the subtracted bottom row. Ignoring $a$ gives ${{claim.diff}}$ instead of $D = {{truth.tail}} - {{p.a}} = {{truth.diff}}$ saplings."
+          }
+        },
+        {
+          "id": "addFirstTerm",
+          "method": "addFirstTerm",
+          "kind": "trap",
+          "misconception": "gp-shift-add-instead-sub",
+          "label": {
+            "en": "Add the first day's unmatched count $a$ to the extra tail term $E$"
+          },
+          "work": [
+            {
+              "en": "Take the extra tail term $E = {{truth.tail}}$ and the first day's count $a = {{p.a}}$"
+            },
+            {
+              "en": "Add them together: ${{truth.tail}} + {{p.a}} = {{claim.diff}}$ saplings"
+            },
+            {
+              "en": "Claimed difference: $D = {{claim.diff}}$ saplings"
+            }
+          ],
+          "result": {
+            "en": "It claims the remaining difference is ${{claim.diff}}$ saplings."
+          },
+          "contradiction": {
+            "en": "The bottom row $S_{ {{p.n}} }$ is subtracted from ${{p.r}}S_{ {{p.n}} }$, so its unmatched first term $a = {{p.a}}$ is subtracted, not added. Adding gives ${{claim.diff}}$ saplings instead of $D = {{truth.tail}} - {{p.a}} = {{truth.diff}}$ saplings."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Subtracting the original row $S_{ {{p.n}} }$ from the scaled row ${{p.r}}S_{ {{p.n}} }$ left a difference of $D$ saplings. The club needs the single total $S_{ {{p.n}} }$ across all ${{p.n}}$ days to compare with its campus goal of ${{p.target}}$ saplings."
+      },
+      "ask": {
+        "en": "How do you find the total number of saplings $S_{ {{p.n}} }$ planted across all ${{p.n}}$ days?"
+      },
+      "options": [
+        {
+          "id": "forgetDivideRMinusOne",
+          "method": "forgetDivideRMinusOne",
+          "kind": "trap",
+          "misconception": "gp-sum-forget-div-r-minus-1",
+          "label": {
+            "en": "Take the shift-and-subtract difference $D$ directly as the total $S_{ {{p.n}} }$"
+          },
+          "work": [
+            {
+              "en": "Use the difference found above: $D = {{truth.diff}}$ saplings"
+            },
+            {
+              "en": "Report $D$ directly without dividing out the extra copies of $S_{ {{p.n}} }$"
+            },
+            {
+              "en": "Claimed total saplings: ${{claim.total}}$ saplings"
+            }
+          ],
+          "result": {
+            "en": "It claims the total planted is ${{claim.total}}$ saplings."
+          },
+          "contradiction": {
+            "en": "Subtracting $S_{ {{p.n}} }$ from ${{p.r}}S_{ {{p.n}} }$ leaves $({{p.r}} - {{truth.one}})S_{ {{p.n}} } = {{truth.rMinusOne}}S_{ {{p.n}} }$, which is ${{truth.rMinusOne}}$ copies of the total. Reporting ${{claim.total}}$ counts all ${{truth.rMinusOne}}$ copies instead of dividing by ${{truth.rMinusOne}}$ to get $S_{ {{p.n}} } = {{truth.total}}$ saplings."
+          }
+        },
+        {
+          "id": "divideByRMinusOne",
+          "method": "divideByRMinusOne",
+          "kind": "right",
+          "label": {
+            "en": "Divide the shift-and-subtract difference $D$ by one less than the common ratio"
+          },
+          "work": [
+            {
+              "en": "Count the copies of $S_{ {{p.n}} }$ in $D$: ${{p.r}} - {{truth.one}} = {{truth.rMinusOne}}$ copies"
+            },
+            {
+              "en": "Divide $D$ by ${{truth.rMinusOne}}$: ${{truth.diff}} \\div {{truth.rMinusOne}} = {{truth.total}}$ saplings"
+            },
+            {
+              "en": "Total planted across ${{p.n}}$ days: $S_{ {{p.n}} } = {{truth.total}}$ saplings"
+            }
+          ],
+          "result": {
+            "en": "The total planted across all ${{p.n}}$ days is $S_{ {{p.n}} } = {{truth.total}}$ saplings."
+          }
+        },
+        {
+          "id": "apSumFormula",
+          "method": "apSumFormula",
+          "kind": "trap",
+          "misconception": "ap-sum-formula",
+          "label": {
+            "en": "Multiply half the number of days by the sum of the first day and Day ${{p.n}}$"
+          },
+          "work": [
+            {
+              "en": "Take the first day ($a = {{p.a}}$) and Day ${{p.n}}$ ($t_{ {{p.n}} } = {{truth.lastTerm}}$)"
+            },
+            {
+              "en": "Apply the AP pairing formula: $\\dfrac{ {{p.n}} }{ {{truth.two}} }({{p.a}} + {{truth.lastTerm}}) = {{claim.total}}$ saplings"
+            },
+            {
+              "en": "Claimed total saplings: ${{claim.total}}$ saplings"
+            }
+          ],
+          "result": {
+            "en": "It claims the total planted is ${{claim.total}}$ saplings."
+          },
+          "contradiction": {
+            "en": "The pairing formula $\\dfrac{n}{ {{truth.two}} }(a + t_n)$ works only when each day adds a constant step (an AP). Here each day multiplies by ${{p.r}}$, so early days stay much smaller than the midpoint average; the AP formula overestimates the total as ${{claim.total}}$ saplings instead of $S_{ {{p.n}} } = {{truth.total}}$ saplings."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "a": 3,
+      "r": 4,
+      "n": 4,
+      "target": 300
+    },
+    "stem": {
+      "en": "A neighbouring school runs a tree-planting drive whose daily counts form a **geometric progression (GP)**.\n\n- On the first day, the school plants $a = {{p.a}}$ saplings.\n- Each day after that, it plants $r = {{p.r}}$ times as many saplings as the day before.\n- The drive runs for $n = {{p.n}}$ days, against a goal of ${{p.target}}$ saplings.\n\n> **Definitions:** $E = ar^n$, $D = E - a$, and $S_n = \\dfrac{D}{r - {{truth.one}}}$."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "tail",
+        "unit": "saplings",
+        "units": [
+          "saplings"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) extra tail term E of rS_n, in saplings"
+        },
+        "hints": [
+          {
+            "en": "Raise the common ratio $r = {{p.r}}$ to the full number of days $n = {{p.n}}$: ${{p.r}}^{ {{p.n}} } = {{truth.rPowN}}$."
+          },
+          {
+            "en": "Multiply the first day's count $a = {{p.a}}$ by ${{truth.rPowN}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Identify the parameters: $a = {{p.a}}$, $r = {{p.r}}$, $n = {{p.n}}$"
+          },
+          {
+            "en": "Compute the ratio power: ${{p.r}}^{ {{p.n}} } = {{truth.rPowN}}$"
+          },
+          {
+            "en": "Extra tail term: $E = {{p.a}} \\times {{truth.rPowN}} = {{truth.tail}}$ saplings"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "diff",
+        "unit": "saplings",
+        "units": [
+          "saplings"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) shift-and-subtract difference D = rS_n - S_n, in saplings"
+        },
+        "hints": [
+          {
+            "en": "After all middle terms cancel, only $+E$ from the top row and $-a$ from the bottom row remain."
+          },
+          {
+            "en": "Subtract the first day's count ($a = {{p.a}}$) from $E = {{truth.tail}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Take the extra tail term: $E = {{truth.tail}}$ saplings"
+          },
+          {
+            "en": "Subtract the unmatched first-day count $a = {{p.a}}$"
+          },
+          {
+            "en": "Remaining difference: $D = {{truth.tail}} - {{p.a}} = {{truth.diff}}$ saplings"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "total",
+        "unit": "saplings",
+        "units": [
+          "saplings"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) total saplings S_n planted across all {{p.n}} days, in saplings"
+        },
+        "hints": [
+          {
+            "en": "The difference $D = {{truth.diff}}$ equals $r - {{truth.one}} = {{truth.rMinusOne}}$ copies of $S_{ {{p.n}} }$."
+          },
+          {
+            "en": "Divide $D = {{truth.diff}}$ by ${{truth.rMinusOne}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Count the copies of $S_{ {{p.n}} }$: $r - {{truth.one}} = {{p.r}} - {{truth.one}} = {{truth.rMinusOne}}$"
+          },
+          {
+            "en": "Divide the difference by ${{truth.rMinusOne}}$: ${{truth.diff}} \\div {{truth.rMinusOne}} = {{truth.total}}$"
+          },
+          {
+            "en": "Total saplings planted across ${{p.n}}$ days: $S_{ {{p.n}} } = {{truth.total}}$ saplings"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "saplings"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "n",
+        "param": "n",
+        "values": [
+          4,
+          5,
+          6
+        ],
+        "unit": "days",
+        "label": {
+          "en": "Number of days n"
+        }
+      },
+      {
+        "id": "r",
+        "param": "r",
+        "values": [
+          3,
+          4,
+          5
+        ],
+        "unit": "none",
+        "label": {
+          "en": "Daily multiplier r"
+        }
+      },
+      {
+        "id": "a",
+        "param": "a",
+        "values": [
+          5,
+          10,
+          20
+        ],
+        "unit": "saplings",
+        "label": {
+          "en": "First-day count a"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "rPowN",
+      "lastTerm",
+      "rMinusOne"
+    ],
+    "rows": [
+      "tail",
+      "diff",
+      "total"
+    ]
+  },
+  "method": {
+    "en": "Find the extra shifted tail E by multiplying the first day's count a by r raised to the full number of days n. Find the shift-and-subtract difference D by subtracting the unmatched first term a from E. Find the total saplings S_n by dividing D by one less than the common ratio."
+  },
+  "explanation": {
+    "en": "(a) Shifting $S_n$ by multiplying by $r$ turns the final day's term into the extra tail term $E = ar^n$. (b) Subtracting $S_n$ from $rS_n$ cancels all middle terms and leaves $D = ar^n - a$. (c) Dividing $D$ by one less than the common ratio gives the total $S_n$."
+  },
+  "tags": [
+    "geometric-progression",
+    "shift-and-subtract",
+    "sum-of-gp",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

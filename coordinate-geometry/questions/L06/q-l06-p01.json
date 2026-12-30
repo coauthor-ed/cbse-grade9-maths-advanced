@@ -1,0 +1,477 @@
+{
+  "id": "q-l06-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "kemh1-ch9",
+  "topicId": "line-equation",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Corner garden wall"
+  },
+  "stem": {
+    "en": "A straight diagonal wall runs across the corner of a rectangular garden bounded by two perpendicular outer walls along the $x$-axis and $y$-axis (coordinates in metres).\n\n- Diagonal wall equation: ${{p.A}}x + {{p.B}}y = {{p.C}}$\n\n> **Symbols:** The wall is given in general form $Ax + By = C$ with $A = {{p.A}}$, $B = {{p.B}}$, and $C = {{p.C}}$. Let $x_0$ be the **$x$-intercept** (in m), $y_0$ be the **$y$-intercept** (in m), and $\\text{Area}$ be the area of the right-angled triangular corner plot enclosed by the diagonal wall and both axes (in m²)."
+  },
+  "hero": {
+    "en": "garden corner coordinate plot"
+  },
+  "params": {
+    "A": 4,
+    "B": 6,
+    "C": 24
+  },
+  "simulation": {
+    "src": "simulations/L06/CornerWallScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The diagonal wall follows ${{p.A}}x + {{p.B}}y = {{p.C}}$ and meets the horizontal boundary wall along the $x$-axis, where every point has $y$ equal to zero."
+      },
+      "ask": {
+        "en": "How do you find the $x$-intercept $x_0$ where the diagonal wall meets the $x$-axis?"
+      },
+      "options": [
+        {
+          "id": "swapCoeffForX",
+          "method": "swapCoeffForX",
+          "kind": "trap",
+          "misconception": "general-form-swap-coeff-x",
+          "label": {
+            "en": "Divide the constant term $C = {{p.C}}$ by the $y$-coefficient $B = {{p.B}}$"
+          },
+          "work": [
+            {
+              "en": "Take constant $C = {{p.C}}$ and $y$-coefficient $B = {{p.B}}$"
+            },
+            {
+              "en": "Divide $C$ by $B$: $x_0 = {{p.C}} \\div {{p.B}} = {{claim.xInt}}\\text{ m}$"
+            },
+            {
+              "en": "Check at $x = {{claim.xInt}}$ on the $x$-axis: ${{p.A}}({{claim.xInt}}) = {{claim.lhsCheck}}$ (does not equal ${{p.C}}$)"
+            }
+          ],
+          "result": {
+            "en": "It claims the wall cuts the $x$-axis at $x_0 = {{claim.xInt}}\\text{ m}$, giving ${{p.A}}x + {{p.B}}y = {{claim.lhsCheck}}$."
+          },
+          "contradiction": {
+            "en": "Setting $y$ to zero in ${{p.A}}x + {{p.B}}y = {{p.C}}$ leaves ${{p.A}}x = {{p.C}}$, not ${{p.B}}x = {{p.C}}$. At $x = {{claim.xInt}}$ on the $x$-axis, the left side equals ${{claim.lhsCheck}}$ instead of ${{p.C}}$. Dividing by the $x$-coefficient ${{p.A}}$ gives $x_0 = {{truth.xInt}}\\text{ m}$, not ${{claim.xInt}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "setYZeroDivA",
+          "method": "setYZeroDivA",
+          "kind": "right",
+          "label": {
+            "en": "Set $y$ to zero in ${{p.A}}x + {{p.B}}y = {{p.C}}$ and divide ${{p.C}}$ by the $x$-coefficient $A = {{p.A}}$"
+          },
+          "work": [
+            {
+              "en": "On the $x$-axis, $y$ is zero, so the $By$ term drops out leaving ${{p.A}}x = {{p.C}}$"
+            },
+            {
+              "en": "Divide both sides by ${{p.A}}$: $x_0 = {{p.C}} \\div {{p.A}} = {{truth.xInt}}\\text{ m}$"
+            },
+            {
+              "en": "Check on the $x$-axis: ${{p.A}}({{truth.xInt}}) = {{p.C}}$, so the wall meets the $x$-axis at $x_0 = {{truth.xInt}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "The diagonal wall meets the $x$-axis at $x_0 = {{truth.xInt}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "useConstantAsIntercept",
+          "method": "useConstantAsIntercept",
+          "kind": "trap",
+          "misconception": "general-form-constant-as-intercept",
+          "label": {
+            "en": "Read the right-hand constant $C = {{p.C}}$ directly as the $x$-intercept"
+          },
+          "work": [
+            {
+              "en": "Read the constant term $C = {{p.C}}$ from ${{p.A}}x + {{p.B}}y = {{p.C}}$"
+            },
+            {
+              "en": "Set $x_0 = C = {{claim.xInt}}\\text{ m}$"
+            },
+            {
+              "en": "Check at $x = {{claim.xInt}}$ on the $x$-axis: ${{p.A}}({{claim.xInt}}) = {{claim.lhsCheck}}$ (does not equal ${{p.C}}$)"
+            }
+          ],
+          "result": {
+            "en": "It claims the wall cuts the $x$-axis at $x_0 = {{claim.xInt}}\\text{ m}$, giving ${{p.A}}x + {{p.B}}y = {{claim.lhsCheck}}$."
+          },
+          "contradiction": {
+            "en": "Setting $y$ to zero gives ${{p.A}}x = {{p.C}}$, not $x = {{p.C}}$. At $x = {{claim.xInt}}$ on the $x$-axis, the left side is ${{claim.lhsCheck}}$ instead of ${{p.C}}$. Dividing both sides by ${{p.A}}$ gives $x_0 = {{truth.xInt}}\\text{ m}$, not ${{claim.xInt}}\\text{ m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The same diagonal wall ${{p.A}}x + {{p.B}}y = {{p.C}}$ meets the vertical boundary wall along the $y$-axis, where every point has $x$ equal to zero."
+      },
+      "ask": {
+        "en": "How do you find the $y$-intercept $y_0$ where the diagonal wall meets the $y$-axis?"
+      },
+      "options": [
+        {
+          "id": "swapCoeffForY",
+          "method": "swapCoeffForY",
+          "kind": "trap",
+          "misconception": "general-form-swap-coeff-y",
+          "label": {
+            "en": "Divide the constant term $C = {{p.C}}$ by the $x$-coefficient $A = {{p.A}}$"
+          },
+          "work": [
+            {
+              "en": "Take constant $C = {{p.C}}$ and $x$-coefficient $A = {{p.A}}$"
+            },
+            {
+              "en": "Divide $C$ by $A$: $y_0 = {{p.C}} \\div {{p.A}} = {{claim.yInt}}\\text{ m}$"
+            },
+            {
+              "en": "Check at $y = {{claim.yInt}}$ on the $y$-axis: ${{p.B}}({{claim.yInt}}) = {{claim.lhsCheck}}$ (does not equal ${{p.C}}$)"
+            }
+          ],
+          "result": {
+            "en": "It claims the wall cuts the $y$-axis at $y_0 = {{claim.yInt}}\\text{ m}$, giving ${{p.A}}x + {{p.B}}y = {{claim.lhsCheck}}$."
+          },
+          "contradiction": {
+            "en": "Setting $x$ to zero in ${{p.A}}x + {{p.B}}y = {{p.C}}$ leaves ${{p.B}}y = {{p.C}}$, not ${{p.A}}y = {{p.C}}$. At $y = {{claim.yInt}}$ on the $y$-axis, the left side equals ${{claim.lhsCheck}}$ instead of ${{p.C}}$. Dividing by the $y$-coefficient ${{p.B}}$ gives $y_0 = {{truth.yInt}}\\text{ m}$, not ${{claim.yInt}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "subCoeffFromC",
+          "method": "subCoeffFromC",
+          "kind": "trap",
+          "misconception": "general-form-sub-coeff",
+          "label": {
+            "en": "Subtract the $y$-coefficient $B = {{p.B}}$ from the constant term $C = {{p.C}}$"
+          },
+          "work": [
+            {
+              "en": "Take constant $C = {{p.C}}$ and $y$-coefficient $B = {{p.B}}$"
+            },
+            {
+              "en": "Subtract $B$ from $C$: $y_0 = {{p.C}} - {{p.B}} = {{claim.yInt}}\\text{ m}$"
+            },
+            {
+              "en": "Check at $y = {{claim.yInt}}$ on the $y$-axis: ${{p.B}}({{claim.yInt}}) = {{claim.lhsCheck}}$ (does not equal ${{p.C}}$)"
+            }
+          ],
+          "result": {
+            "en": "It claims the wall cuts the $y$-axis at $y_0 = {{claim.yInt}}\\text{ m}$, giving ${{p.A}}x + {{p.B}}y = {{claim.lhsCheck}}$."
+          },
+          "contradiction": {
+            "en": "In ${{p.B}}y = {{p.C}}$, $y$ is multiplied by ${{p.B}}$, not added to ${{p.B}}$. At $y = {{claim.yInt}}$ on the $y$-axis, ${{p.B}}({{claim.yInt}}) = {{claim.lhsCheck}}$ instead of ${{p.C}}$. Dividing ${{p.C}}$ by ${{p.B}}$ gives $y_0 = {{truth.yInt}}\\text{ m}$, not ${{claim.yInt}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "setXZeroDivB",
+          "method": "setXZeroDivB",
+          "kind": "right",
+          "label": {
+            "en": "Set $x$ to zero in ${{p.A}}x + {{p.B}}y = {{p.C}}$ and divide ${{p.C}}$ by the $y$-coefficient $B = {{p.B}}$"
+          },
+          "work": [
+            {
+              "en": "On the $y$-axis, $x$ is zero, so the $Ax$ term drops out leaving ${{p.B}}y = {{p.C}}$"
+            },
+            {
+              "en": "Divide both sides by ${{p.B}}$: $y_0 = {{p.C}} \\div {{p.B}} = {{truth.yInt}}\\text{ m}$"
+            },
+            {
+              "en": "Check on the $y$-axis: ${{p.B}}({{truth.yInt}}) = {{p.C}}$, so the wall meets the $y$-axis at $y_0 = {{truth.yInt}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "The diagonal wall meets the $y$-axis at $y_0 = {{truth.yInt}}\\text{ m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The diagonal wall ${{p.A}}x + {{p.B}}y = {{p.C}}$ and the two perpendicular garden walls along the axes enclose a right-angled triangular corner plot whose base is the $x$-intercept $x_0$ and whose height is the $y$-intercept $y_0$."
+      },
+      "ask": {
+        "en": "How do you find the area of the triangular corner plot bounded by the wall and both axes?"
+      },
+      "options": [
+        {
+          "id": "halfInterceptProduct",
+          "method": "halfInterceptProduct",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the $x$-intercept and $y$-intercept together and take half the product"
+          },
+          "work": [
+            {
+              "en": "The two perpendicular axis walls have base $x_0 = {{truth.xInt}}\\text{ m}$ and height $y_0 = {{truth.yInt}}\\text{ m}$"
+            },
+            {
+              "en": "Enclosing rectangle area: $x_0 \\times y_0 = {{truth.xInt}} \\times {{truth.yInt}} = {{truth.rectArea}}\\text{ m}^2$"
+            },
+            {
+              "en": "The diagonal wall splits the rectangle in half: $\\text{Area} = \\frac{1}{2} \\times {{truth.rectArea}} = {{truth.area}}\\text{ m}^2$"
+            }
+          ],
+          "result": {
+            "en": "The triangular corner plot has area ${{truth.area}}\\text{ m}^2$."
+          }
+        },
+        {
+          "id": "dropHalfTriangle",
+          "method": "dropHalfTriangle",
+          "kind": "trap",
+          "misconception": "axis-triangle-drop-half",
+          "label": {
+            "en": "Multiply the $x$-intercept and $y$-intercept together"
+          },
+          "work": [
+            {
+              "en": "Take base $x_0 = {{truth.xInt}}\\text{ m}$ and height $y_0 = {{truth.yInt}}\\text{ m}$"
+            },
+            {
+              "en": "Multiply the two intercepts: $x_0 \\times y_0 = {{truth.xInt}} \\times {{truth.yInt}} = {{claim.area}}\\text{ m}^2$"
+            },
+            {
+              "en": "This covers the entire enclosing rectangle, including the extra triangular half outside the diagonal wall"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.area}}\\text{ m}^2$."
+          },
+          "contradiction": {
+            "en": "$x_0 \\times y_0 = {{claim.area}}\\text{ m}^2$ is the area of the full ${{truth.xInt}}\\text{ m} \\times {{truth.yInt}}\\text{ m}$ rectangle, including the extra triangular half outside the diagonal wall. Taking half gives $\\text{Area} = {{truth.area}}\\text{ m}^2$, not ${{claim.area}}\\text{ m}^2$."
+          }
+        },
+        {
+          "id": "addIntercepts",
+          "method": "addIntercepts",
+          "kind": "trap",
+          "misconception": "axis-triangle-add-intercepts",
+          "label": {
+            "en": "Add the $x$-intercept and $y$-intercept together"
+          },
+          "work": [
+            {
+              "en": "Take base $x_0 = {{truth.xInt}}\\text{ m}$ and height $y_0 = {{truth.yInt}}\\text{ m}$"
+            },
+            {
+              "en": "Add the two intercepts: $x_0 + y_0 = {{truth.xInt}} + {{truth.yInt}} = {{claim.area}}\\text{ m}$"
+            },
+            {
+              "en": "Adding two lengths measures the combined wall edges along the axes, not the enclosed triangular area"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.area}}$."
+          },
+          "contradiction": {
+            "en": "Adding $x_0 + y_0 = {{claim.area}}\\text{ m}$ gives the combined length of the two outer walls along the axes, not the enclosed triangular area. Using half the product of base and height gives ${{truth.area}}\\text{ m}^2$, not ${{claim.area}}\\text{ m}^2$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "A": 3,
+      "B": 2,
+      "C": 18
+    },
+    "stem": {
+      "en": "In another corner of the park, a straight diagonal stone edging runs across two perpendicular boundary walls along the $x$-axis and $y$-axis (coordinates in metres).\n\n- Diagonal edging equation: ${{p.A}}x + {{p.B}}y = {{p.C}}$\n\n> **Symbols:** The edging is given in general form $Ax + By = C$ with $A = {{p.A}}$, $B = {{p.B}}$, and $C = {{p.C}}$. Find the **$x$-intercept** $x_0$ (in m), the **$y$-intercept** $y_0$ (in m), and the **area** of the right-angled triangular corner plot enclosed by the edging and both axes (in m²)."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "xInt",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) x-intercept of the diagonal line, in m"
+        },
+        "hints": [
+          {
+            "en": "On the $x$-axis, $y$ is zero. Substitute $y$ equal to zero into ${{p.A}}x + {{p.B}}y = {{p.C}}$."
+          },
+          {
+            "en": "Solve ${{p.A}}x = {{p.C}}$ by dividing ${{p.C}}$ by ${{p.A}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "On the $x$-axis, $y$ is zero, so ${{p.A}}x + {{p.B}}y = {{p.C}}$ reduces to ${{p.A}}x = {{p.C}}$"
+          },
+          {
+            "en": "Divide both sides by ${{p.A}}$: $x_0 = {{p.C}} \\div {{p.A}}$"
+          },
+          {
+            "en": "$x_0 = {{truth.xInt}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "yInt",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) y-intercept of the diagonal line, in m"
+        },
+        "hints": [
+          {
+            "en": "On the $y$-axis, $x$ is zero. Substitute $x$ equal to zero into ${{p.A}}x + {{p.B}}y = {{p.C}}$."
+          },
+          {
+            "en": "Solve ${{p.B}}y = {{p.C}}$ by dividing ${{p.C}}$ by ${{p.B}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "On the $y$-axis, $x$ is zero, so ${{p.A}}x + {{p.B}}y = {{p.C}}$ reduces to ${{p.B}}y = {{p.C}}$"
+          },
+          {
+            "en": "Divide both sides by ${{p.B}}$: $y_0 = {{p.C}} \\div {{p.B}}$"
+          },
+          {
+            "en": "$y_0 = {{truth.yInt}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "area",
+        "unit": "m²",
+        "units": [
+          "m²"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) area of the triangular corner plot bounded by the line and both axes, in m²"
+        },
+        "hints": [
+          {
+            "en": "The two axes meet at a right angle, so the triangle has base $x_0 = {{truth.xInt}}\\text{ m}$ and height $y_0 = {{truth.yInt}}\\text{ m}$."
+          },
+          {
+            "en": "Use $\\text{Area} = \\frac{1}{2} \\times x_0 \\times y_0$."
+          }
+        ],
+        "work": [
+          {
+            "en": "The right-angled triangle has base $x_0 = {{truth.xInt}}\\text{ m}$ and height $y_0 = {{truth.yInt}}\\text{ m}$"
+          },
+          {
+            "en": "Multiply base and height: $x_0 \\times y_0 = {{truth.xInt}} \\times {{truth.yInt}} = {{truth.rectArea}}\\text{ m}^2$"
+          },
+          {
+            "en": "Take half for the triangle: $\\text{Area} = \\frac{1}{2} \\times {{truth.rectArea}} = {{truth.area}}\\text{ m}^2$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m",
+      "m²"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "A",
+        "param": "A",
+        "values": [
+          2,
+          3,
+          4,
+          8
+        ],
+        "unit": "",
+        "label": {
+          "en": "x-coefficient A"
+        }
+      },
+      {
+        "id": "B",
+        "param": "B",
+        "values": [
+          2,
+          3,
+          6,
+          12
+        ],
+        "unit": "",
+        "label": {
+          "en": "y-coefficient B"
+        }
+      },
+      {
+        "id": "C",
+        "param": "C",
+        "values": [
+          12,
+          24,
+          36,
+          48
+        ],
+        "unit": "",
+        "label": {
+          "en": "Constant C"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "rectArea",
+      "wallSum"
+    ],
+    "rows": [
+      "xInt",
+      "yInt",
+      "area"
+    ]
+  },
+  "method": {
+    "en": "To find the x-intercept of Ax + By = C, set y to zero and divide C by A. To find the y-intercept, set x to zero and divide C by B. Because the axes meet at a right angle, the enclosed triangular plot has area equal to half the product of the two intercepts."
+  },
+  "explanation": {
+    "en": "(a) Put $y$ equal to zero in ${{p.A}}x + {{p.B}}y = {{p.C}}$ to get $x_0 = {{p.C}} \\div {{p.A}}$. (b) Put $x$ equal to zero to get $y_0 = {{p.C}} \\div {{p.B}}$. (c) Compute the right-angled triangle area $\\text{Area} = \\frac{1}{2} \\times x_0 \\times y_0$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "general-form",
+    "intercepts",
+    "axis-triangle",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

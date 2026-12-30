@@ -1,0 +1,463 @@
+{
+  "id": "q-l03-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "function-concept",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Signal calibration function machine"
+  },
+  "stem": {
+    "en": "A laboratory calibration machine maps each input voltage $x$ to a unique output voltage $f(x)$ using a linear function rule.\n\n- Function rule: $f(x) = {{p.a}}x + {{p.b}}$\n- Test input: $x_0 = {{p.x0}}\\text{ mV}$\n- Target output: $y_t = {{p.yT}}\\text{ mV}$\n\n> **Definitions:**\n> - $y_0 = f(x_0)$: image of $x_0$ (in $\\text{mV}$)\n> - $x_t$: pre-image with $f(x_t) = y_t$ (in $\\text{mV}$)\n> - $y_{\\text{sum}} = f(x_0 + x_t)$: image of combined input (in $\\text{mV}$)"
+  },
+  "hero": {
+    "en": "two-stage signal calibration function machine"
+  },
+  "params": {
+    "a": 3,
+    "b": 4,
+    "x0": 2,
+    "yT": 19
+  },
+  "simulation": {
+    "src": "simulations/L03/FunctionMachineScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "A technician feeds the test input $x_0 = {{p.x0}}\\text{ mV}$ into the calibration machine $f(x) = {{p.a}}x + {{p.b}}$ to record its output image $y_0 = f(x_0)$."
+      },
+      "ask": {
+        "en": "How do you compute the image $y_0 = f({{p.x0}})$?"
+      },
+      "options": [
+        {
+          "id": "addBeforeMultiply",
+          "method": "addBeforeMultiply",
+          "kind": "trap",
+          "misconception": "fn-eval-add-before-multiply",
+          "label": {
+            "en": "Add ${{p.b}}$ to $x_0$ first, then multiply the sum by ${{p.a}}$"
+          },
+          "work": [
+            {
+              "en": "Add the offset ${{p.b}}$ to $x_0 = {{p.x0}}$: ${{p.x0}} + {{p.b}}$"
+            },
+            {
+              "en": "Multiply that sum by ${{p.a}}$: ${{p.a}}({{p.x0}} + {{p.b}}) = {{claim.y0}}\\text{ mV}$"
+            },
+            {
+              "en": "Claimed image: $y_0 = {{claim.y0}}\\text{ mV}$"
+            }
+          ],
+          "result": {
+            "en": "It gives $y_0 = {{claim.y0}}\\text{ mV}$."
+          },
+          "contradiction": {
+            "en": "Adding ${{p.b}}$ before multiplying evaluates ${{p.a}}(x + {{p.b}}) = {{p.a}}x + {{p.a}} \\times {{p.b}}$, not ${{p.a}}x + {{p.b}}$. In $f(x) = {{p.a}}x + {{p.b}}$, the input is multiplied by ${{p.a}}$ first and ${{p.b}}$ is added afterwards. Really $y_0 = {{truth.y0}}\\text{ mV}$, not ${{claim.y0}}\\text{ mV}$."
+          }
+        },
+        {
+          "id": "addCoeffAndInput",
+          "method": "addCoeffAndInput",
+          "kind": "trap",
+          "misconception": "fn-eval-adds-coeff-to-input",
+          "label": {
+            "en": "Add ${{p.a}}$, $x_0$, and ${{p.b}}$ together"
+          },
+          "work": [
+            {
+              "en": "Combine the coefficient ${{p.a}}$ and input $x_0 = {{p.x0}}$ by addition"
+            },
+            {
+              "en": "Add the offset ${{p.b}}$: ${{p.a}} + {{p.x0}} + {{p.b}} = {{claim.y0}}\\text{ mV}$"
+            },
+            {
+              "en": "Claimed image: $y_0 = {{claim.y0}}\\text{ mV}$"
+            }
+          ],
+          "result": {
+            "en": "It gives $y_0 = {{claim.y0}}\\text{ mV}$."
+          },
+          "contradiction": {
+            "en": "The term ${{p.a}}x$ means ${{p.a}}$ multiplied by $x$, not ${{p.a}}$ plus $x$. At $x_0 = {{p.x0}}$, ${{p.a}} \\times {{p.x0}} = {{truth.scaledX0}}$, then adding ${{p.b}}$ gives ${{truth.y0}}\\text{ mV}$. Really $y_0 = {{truth.y0}}\\text{ mV}$, not ${{claim.y0}}\\text{ mV}$."
+          }
+        },
+        {
+          "id": "evalForward",
+          "method": "evalForward",
+          "kind": "right",
+          "label": {
+            "en": "Multiply $x_0$ by ${{p.a}}$ first, then add ${{p.b}}$"
+          },
+          "work": [
+            {
+              "en": "Multiply $x_0 = {{p.x0}}$ by ${{p.a}}$: ${{p.a}} \\times {{p.x0}} = {{truth.scaledX0}}\\text{ mV}$"
+            },
+            {
+              "en": "Add the offset ${{p.b}}$: ${{truth.scaledX0}} + {{p.b}} = {{truth.y0}}\\text{ mV}$"
+            },
+            {
+              "en": "Image of ${{p.x0}}$: $y_0 = {{truth.y0}}\\text{ mV}$"
+            }
+          ],
+          "result": {
+            "en": "Multiplying by ${{p.a}}$ and adding ${{p.b}}$ gives $y_0 = {{truth.y0}}\\text{ mV}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Next, the output dial reads a target image of $y_t = {{p.yT}}\\text{ mV}$. The technician needs the pre-image $x_t$—the input that satisfies $f(x_t) = {{p.yT}}$."
+      },
+      "ask": {
+        "en": "How do you find the pre-image $x_t$ whose image is ${{p.yT}}\\text{ mV}$?"
+      },
+      "options": [
+        {
+          "id": "solvePreimage",
+          "method": "solvePreimage",
+          "kind": "right",
+          "label": {
+            "en": "Subtract ${{p.b}}$ from $y_t$, then divide the result by ${{p.a}}$"
+          },
+          "work": [
+            {
+              "en": "Set the rule equal to the target image: ${{p.a}}x_t + {{p.b}} = {{p.yT}}$"
+            },
+            {
+              "en": "Undo the offset: ${{p.yT}} - {{p.b}} = {{truth.diffYT}}\\text{ mV}$"
+            },
+            {
+              "en": "Divide by ${{p.a}}$: $x_t = {{truth.diffYT}} \\div {{p.a}} = {{truth.xt}}\\text{ mV}$"
+            }
+          ],
+          "result": {
+            "en": "Reversing both stages gives the pre-image $x_t = {{truth.xt}}\\text{ mV}$."
+          }
+        },
+        {
+          "id": "plugTargetAsInput",
+          "method": "plugTargetAsInput",
+          "kind": "trap",
+          "misconception": "fn-preimage-plugs-output-as-input",
+          "label": {
+            "en": "Apply the rule ${{p.a}}x + {{p.b}}$ directly to $y_t$"
+          },
+          "work": [
+            {
+              "en": "Feed $y_t = {{p.yT}}$ into the rule in place of $x$"
+            },
+            {
+              "en": "Compute ${{p.a}}({{p.yT}}) + {{p.b}} = {{claim.xt}}\\text{ mV}$"
+            },
+            {
+              "en": "Claimed pre-image: $x_t = {{claim.xt}}\\text{ mV}$"
+            }
+          ],
+          "result": {
+            "en": "It gives $x_t = {{claim.xt}}\\text{ mV}$."
+          },
+          "contradiction": {
+            "en": "${{p.yT}}\\text{ mV}$ is the output image $f(x_t)$, not the input $x$. Computing $f({{p.yT}})$ goes forward instead of finding the input that maps to ${{p.yT}}$. Check: $f({{truth.xt}}) = {{p.a}}({{truth.xt}}) + {{p.b}} = {{p.yT}}$. Really $x_t = {{truth.xt}}\\text{ mV}$, not ${{claim.xt}}\\text{ mV}$."
+          }
+        },
+        {
+          "id": "subtractBOnly",
+          "method": "subtractBOnly",
+          "kind": "trap",
+          "misconception": "fn-preimage-forgets-divide",
+          "label": {
+            "en": "Subtract ${{p.b}}$ from $y_t$ to undo the offset"
+          },
+          "work": [
+            {
+              "en": "Start from the target image $y_t = {{p.yT}}\\text{ mV}$"
+            },
+            {
+              "en": "Subtract the offset ${{p.b}}$: ${{p.yT}} - {{p.b}} = {{claim.xt}}\\text{ mV}$"
+            },
+            {
+              "en": "Claimed pre-image: $x_t = {{claim.xt}}\\text{ mV}$"
+            }
+          ],
+          "result": {
+            "en": "It gives $x_t = {{claim.xt}}\\text{ mV}$."
+          },
+          "contradiction": {
+            "en": "Subtracting ${{p.b}}$ gives ${{p.a}}x_t = {{claim.xt}}$, which is still multiplied by ${{p.a}}$. You must also divide by ${{p.a}}$ to isolate $x_t$. Really $x_t = {{truth.diffYT}} \\div {{p.a}} = {{truth.xt}}\\text{ mV}$, not ${{claim.xt}}\\text{ mV}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Finally, the technician combines the two inputs into a single input $x_0 + x_t$ and feeds it into the same machine $f(x) = {{p.a}}x + {{p.b}}$."
+      },
+      "ask": {
+        "en": "How do you find the image $y_{\\text{sum}} = f(x_0 + x_t)$ of the combined input?"
+      },
+      "options": [
+        {
+          "id": "addImagesDirectly",
+          "method": "addImagesDirectly",
+          "kind": "trap",
+          "misconception": "fn-assumes-additive-linearity",
+          "label": {
+            "en": "Add the two outputs $y_0 + y_t$ directly"
+          },
+          "work": [
+            {
+              "en": "Take the image $y_0 = {{truth.y0}}\\text{ mV}$ and target image $y_t = {{p.yT}}\\text{ mV}$"
+            },
+            {
+              "en": "Add the two outputs: ${{truth.y0}} + {{p.yT}} = {{claim.ySum}}\\text{ mV}$"
+            },
+            {
+              "en": "Claimed combined image: $y_{\\text{sum}} = {{claim.ySum}}\\text{ mV}$"
+            }
+          ],
+          "result": {
+            "en": "It gives $y_{\\text{sum}} = {{claim.ySum}}\\text{ mV}$."
+          },
+          "contradiction": {
+            "en": "Adding $f(x_0) + f(x_t)$ counts the constant offset $+{{p.b}}$ twice, giving ${{p.a}}(x_0 + x_t) + 2({{p.b}})$. Running the combined input ${{truth.xSum}}$ through the machine adds ${{p.b}}$ only once. Really $y_{\\text{sum}} = {{truth.ySum}}\\text{ mV}$, not ${{claim.ySum}}\\text{ mV}$."
+          }
+        },
+        {
+          "id": "evalCombinedInput",
+          "method": "evalCombinedInput",
+          "kind": "right",
+          "label": {
+            "en": "Add the inputs $x_0 + x_t$, multiply by ${{p.a}}$, then add ${{p.b}}$"
+          },
+          "work": [
+            {
+              "en": "Combined input: $x_0 + x_t = {{p.x0}} + {{truth.xt}} = {{truth.xSum}}\\text{ mV}$"
+            },
+            {
+              "en": "Multiply by ${{p.a}}$: ${{p.a}} \\times {{truth.xSum}} = {{truth.scaledSum}}\\text{ mV}$"
+            },
+            {
+              "en": "Add the offset ${{p.b}}$ once: ${{truth.scaledSum}} + {{p.b}} = {{truth.ySum}}\\text{ mV}$"
+            }
+          ],
+          "result": {
+            "en": "Feeding the combined input through both stages gives $y_{\\text{sum}} = {{truth.ySum}}\\text{ mV}$."
+          }
+        },
+        {
+          "id": "scaleCombinedOnly",
+          "method": "scaleCombinedOnly",
+          "kind": "trap",
+          "misconception": "fn-eval-drops-constant-term",
+          "label": {
+            "en": "Multiply the combined input $(x_0 + x_t)$ by ${{p.a}}$"
+          },
+          "work": [
+            {
+              "en": "Combined input: $x_0 + x_t = {{p.x0}} + {{truth.xt}} = {{truth.xSum}}\\text{ mV}$"
+            },
+            {
+              "en": "Multiply by ${{p.a}}$ alone: ${{p.a}} \\times {{truth.xSum}} = {{claim.ySum}}\\text{ mV}$"
+            },
+            {
+              "en": "Claimed combined image: $y_{\\text{sum}} = {{claim.ySum}}\\text{ mV}$"
+            }
+          ],
+          "result": {
+            "en": "It gives $y_{\\text{sum}} = {{claim.ySum}}\\text{ mV}$."
+          },
+          "contradiction": {
+            "en": "Multiplying ${{truth.xSum}}$ by ${{p.a}}$ only completes the first stage and leaves out the $+{{p.b}}$ offset of $f(x) = {{p.a}}x + {{p.b}}$. Really $y_{\\text{sum}} = {{truth.scaledSum}} + {{p.b}} = {{truth.ySum}}\\text{ mV}$, not ${{claim.ySum}}\\text{ mV}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "a": 4,
+      "b": 3,
+      "x0": 2,
+      "yT": 27
+    },
+    "stem": {
+      "en": "A second calibration machine maps each input voltage $x$ to a unique output voltage $f(x)$ using a new linear function rule.\n\n- Function rule: $f(x) = {{p.a}}x + {{p.b}}$\n- Test input: $x_0 = {{p.x0}}\\text{ mV}$\n- Target output: $y_t = {{p.yT}}\\text{ mV}$\n\n> **Definitions:**\n> - $y_0 = f(x_0)$: image of $x_0$ (in $\\text{mV}$)\n> - $x_t$: pre-image with $f(x_t) = y_t$ (in $\\text{mV}$)\n> - $y_{\\text{sum}} = f(x_0 + x_t)$: image of combined input (in $\\text{mV}$)"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "y0",
+        "unit": "mV",
+        "units": [
+          "mV"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) image of the test input, in mV"
+        },
+        "hints": [
+          {
+            "en": "Substitute $x = {{p.x0}}$ into $f(x) = {{p.a}}x + {{p.b}}$."
+          },
+          {
+            "en": "Multiply ${{p.x0}}$ by ${{p.a}}$ first, then add ${{p.b}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Multiply $x_0 = {{p.x0}}$ by ${{p.a}}$: ${{p.a}} \\times {{p.x0}} = {{truth.scaledX0}}\\text{ mV}$"
+          },
+          {
+            "en": "Add the offset ${{p.b}}$: ${{truth.scaledX0}} + {{p.b}} = {{truth.y0}}\\text{ mV}$"
+          },
+          {
+            "en": "Image of test input: $y_0 = {{truth.y0}}\\text{ mV}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "xt",
+        "unit": "mV",
+        "units": [
+          "mV"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) pre-image of the target output, in mV"
+        },
+        "hints": [
+          {
+            "en": "Set ${{p.a}}x_t + {{p.b}} = {{p.yT}}$ and work backwards to solve for $x_t$."
+          },
+          {
+            "en": "First subtract ${{p.b}}$ from ${{p.yT}}$, then divide by ${{p.a}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Set ${{p.a}}x_t + {{p.b}} = {{p.yT}}$"
+          },
+          {
+            "en": "Subtract ${{p.b}}$: ${{p.yT}} - {{p.b}} = {{truth.diffYT}}\\text{ mV}$"
+          },
+          {
+            "en": "Divide by ${{p.a}}$: $x_t = {{truth.diffYT}} \\div {{p.a}} = {{truth.xt}}\\text{ mV}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "ySum",
+        "unit": "mV",
+        "units": [
+          "mV"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) image of the combined input, in mV"
+        },
+        "hints": [
+          {
+            "en": "First add the two inputs $x_0 + x_t = {{p.x0}} + {{truth.xt}}$."
+          },
+          {
+            "en": "Feed that sum into $f(x) = {{p.a}}x + {{p.b}}$ so the offset $+{{p.b}}$ is added once."
+          }
+        ],
+        "work": [
+          {
+            "en": "Combined input: $x_0 + x_t = {{p.x0}} + {{truth.xt}} = {{truth.xSum}}\\text{ mV}$"
+          },
+          {
+            "en": "Apply the rule: ${{p.a}}({{truth.xSum}}) + {{p.b}} = {{truth.scaledSum}} + {{p.b}}$"
+          },
+          {
+            "en": "Combined image: $y_{\\text{sum}} = {{truth.ySum}}\\text{ mV}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "mV"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "b",
+        "param": "b",
+        "values": [
+          1,
+          4,
+          7
+        ],
+        "unit": "mV",
+        "label": {
+          "en": "Offset b"
+        }
+      },
+      {
+        "id": "yT",
+        "param": "yT",
+        "values": [
+          13,
+          19,
+          25
+        ],
+        "unit": "mV",
+        "label": {
+          "en": "Target output"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "offsetB",
+      "targetOut"
+    ],
+    "rows": [
+      "y0",
+      "xt",
+      "ySum"
+    ]
+  },
+  "method": {
+    "en": "To find an image $f(x_0)$ of $f(x) = ax + b$, multiply the input by $a$ first and then add $b$. To find a pre-image $x_t$ for a target image $y_t$, set $ax_t + b = y_t$ and reverse the stages: subtract $b$, then divide by $a$. To find $f(x_0 + x_t)$, add the inputs first and apply the rule once rather than adding the two outputs."
+  },
+  "explanation": {
+    "en": "(a) Evaluating $f(x_0) = ax_0 + b$ scales $x_0$ by $a$ before adding $b$. (b) Solving $ax_t + b = y_t$ gives $x_t = (y_t - b)/a$. (c) Feeding $x_0 + x_t$ into $f$ gives $a(x_0 + x_t) + b$, which adds $b$ once instead of twice."
+  },
+  "tags": [
+    "relations-and-functions",
+    "functions",
+    "image",
+    "pre-image",
+    "function-evaluation",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

@@ -73,5 +73,8 @@
     "flags": [],
     "reviewedAt": "2026-11-26T12:37:45.659Z",
     "reviewedBy": "owner auto-approve (Q-134)"
-  }
+  },
+  "skills": [
+    "combinatorics.compare-repeat-vs-norepeat"
+  ]
 }

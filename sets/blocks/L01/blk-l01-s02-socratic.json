@@ -1,0 +1,17 @@
+{
+  "id": "blk-l01-s02-socratic",
+  "type": "socratic-episode@1",
+  "episodeRef": "episodes/L01/chat-group-overlap.json",
+  "simulation": {
+    "src": "simulations/L01/ChatGroupVennScene.js",
+    "position": "right"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-14",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

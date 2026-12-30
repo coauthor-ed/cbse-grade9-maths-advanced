@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "logarithms.times-ten-step-location",
+      "title": {
+        "en": "Locate powers of 10 on the times-10 ruler"
+      },
+      "description": {
+        "en": "Find which step a power of 10 sits on when step 0 is 1 and each step to the right multiplies by 10."
+      },
+      "chapterId": "logarithms/ch1",
+      "topicId": "powers-of-ten-and-scale"
+    },
+    {
+      "id": "logarithms.multiplicative-vs-linear-scale",
+      "title": {
+        "en": "Distinguish times-10 steps from equal-addition steps"
+      },
+      "description": {
+        "en": "Explain why multiplying by 10 at every step places 1,000 halfway between 1 and 10,00,000 rather than crowding it next to 1."
+      },
+      "chapterId": "logarithms/ch1",
+      "topicId": "powers-of-ten-and-scale"
+    }
+  ]
+}

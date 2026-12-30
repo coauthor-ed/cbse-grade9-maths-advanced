@@ -1,0 +1,58 @@
+{
+  "type": "socratic-misconception-net@1",
+  "misconceptions": [
+    {
+      "id": "math.mc.c09-coordinate-pair-order-irrelevant",
+      "disruptsSkill": "math.c09.ch03.ordered-pair-noncommutativity",
+      "claim": {
+        "en": "The points (3, \u22122) and (\u22122, 3) represent the same location or lie in the same quadrant because they contain the same two numbers."
+      },
+      "rootedIn": {
+        "prerequisiteSkillId": "math.c09.ch03.abscissa-ordinate-terminology",
+        "edgeKind": "notation",
+        "callerContext": {
+          "systemName": "Swapping abscissa and ordinate in Cartesian plotting",
+          "contextNote": "Treats ordered pair (x, y) like an unordered two-element set {x, y}"
+        }
+      }
+    },
+    {
+      "id": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant",
+      "disruptsSkill": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+      "claim": {
+        "en": "A point on the x-axis at distance 4 has coordinates (0, 4) and lies in Quadrant I."
+      },
+      "rootedIn": {
+        "misconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant",
+        "edgeKind": "notation",
+        "callerContext": {
+          "systemName": "Axis intercept coordinates (4, 0) vs (0, 4)",
+          "contextNote": "Confuses 'lying on the y-axis (x = 0)' with 'y-coordinate is non-zero' and assigns boundary points to quadrants"
+        }
+      }
+    },
+    {
+      "id": "math.mc.c09-two-var-has-unique-solution",
+      "disruptsSkill": "math.c09.lineq.two-var-linear-locus",
+      "claim": {
+        "en": "A single linear equation ax + by + c = 0 has only one solution pair (x, y)."
+      },
+      "rootedIn": null
+    },
+    {
+      "id": "math.mc.c09-x-equals-k-parallel-to-x-axis",
+      "disruptsSkill": "math.c09.ch04.one-var-point-vs-two-var-parallel-line",
+      "claim": {
+        "en": "In the Cartesian plane, x = 3 is a horizontal line parallel to the x-axis (or just the single point (3, 0))."
+      },
+      "rootedIn": {
+        "misconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant",
+        "edgeKind": "notation",
+        "callerContext": {
+          "systemName": "Equation x + 0y = 3 in 2D Cartesian coordinates",
+          "contextNote": "Associates the letter 'x' in x = 3 with being parallel to the x-axis instead of fixed distance from the y-axis"
+        }
+      }
+    }
+  ]
+}

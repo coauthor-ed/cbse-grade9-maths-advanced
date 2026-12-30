@@ -70,5 +70,8 @@
     "status": "human-approved",
     "reviewedAt": "2026-11-19",
     "reviewedBy": "owner"
-  }
+  },
+  "skills": [
+    "logarithms.multiplicative-vs-linear-scale"
+  ]
 }

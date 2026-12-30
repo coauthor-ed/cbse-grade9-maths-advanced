@@ -70,5 +70,9 @@
     "reviewedAt": "2026-10-21T18:16:56.424Z",
     "reviewedBy": "review-bar"
   },
-  "practice": "daily"
+  "practice": "daily",
+  "skills": [
+    "relations-and-functions.function-arrow-rule",
+    "relations-and-functions.many-to-one-and-codomain"
+  ]
 }

@@ -1,0 +1,76 @@
+{
+  "id": "q-sets-073",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "topicId": "universal-set-venn",
+  "skills": [
+    "sets.venn-overlap",
+    "sets.find-overlap"
+  ],
+  "stem": {
+    "en": "A group of 20 students all play at least one of two sports. 13 play football and 11 play basketball. How many play both?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "0"
+      },
+      "isCorrect": false,
+      "misconception": "sets-disjoint-chats",
+      "feedback": {
+        "en": "With 0 in both, 13 + 11 = 24 separate students would be needed — more than the 20 in the group."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "2"
+      },
+      "isCorrect": false,
+      "misconception": "sets-subtract-group-sizes",
+      "feedback": {
+        "en": "13 - 11 = 2 only compares the two sports. Compare 13 + 11 = 24 with the 20 students."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "4"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "13 + 11 = 24 names for 20 students, so 24 - 20 = 4 students play both."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "11"
+      },
+      "isCorrect": false,
+      "misconception": "sets-nested-smaller-in-bigger",
+      "feedback": {
+        "en": "Putting all 11 basketball players inside football leaves 7 students in neither sport."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "explanation": {
+    "en": "Adding the two sports gives 13 + 11 = 24 names for 20 students. The 4 extra names are the 4 students counted in both sports."
+  },
+  "hints": [
+    {
+      "en": "Add 13 + 11 and see how many extra names appear above 20."
+    }
+  ],
+  "estimatedTimeSec": 60,
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-14",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

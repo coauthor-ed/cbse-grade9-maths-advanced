@@ -1,0 +1,708 @@
+{
+  "type": "socratic-cell-pack@1",
+  "cells": [
+    {
+      "id": "math.c09.ch04.parallel-line.check.v1",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch04.one-var-point-vs-two-var-parallel-line",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch04.one-var-point-vs-two-var-parallel-line.check",
+      "variantId": "v1",
+      "skills": [
+        "math.c09.ch04.one-var-point-vs-two-var-parallel-line"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Which equation represents a horizontal line (slope 0, parallel to the x-axis) in the Cartesian plane?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "x = 4, because the variable x means parallel to the x-axis."
+                },
+                "misconceptionId": "math.mc.c09-x-equals-k-parallel-to-x-axis"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "y = -2, because y stays fixed at -2 for every x, forming a line parallel to the x-axis."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "y = x, because both variables are equal."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "y = -2x, because the constant term is 0."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "List three points that satisfy y = -2: (0, -2), (3, -2), (-5, -2). Which direction do they line up?"
+            },
+            "concreteScaffold": {
+              "en": "Keeping y constant keeps height constant, so the line is horizontal (parallel to the x-axis); keeping x constant gives a vertical line (parallel to the y-axis)."
+            },
+            "conciseExplanation": {
+              "en": "y = k is horizontal (parallel to the x-axis, slope 0), whereas x = k is vertical (parallel to the y-axis)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which line is vertical (parallel to the y-axis)?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "x = 4"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "y = -2"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "compare",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "grid-ready",
+          "scenarioMode": "axis-line",
+          "lineKind": "horizontal",
+          "kLine": -2,
+          "gridMax": 6,
+          "scenarioTitle": "Horizontal vs Vertical Lines (y = -2 vs x = 4)"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch04.parallel-line.check.v2",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch04.one-var-point-vs-two-var-parallel-line",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch04.one-var-point-vs-two-var-parallel-line.check",
+      "variantId": "v2",
+      "skills": [
+        "math.c09.ch04.one-var-point-vs-two-var-parallel-line"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "Consider the equation 0x + 3y = 3 (i.e. y = 1) in the 2D Cartesian plane. What is its graph?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "A horizontal line parallel to the x-axis passing through (0, 1), (2, 1), (-3, 1), ..."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "A vertical line parallel to the y-axis, or just the single point (0, 1)."
+                },
+                "misconceptionId": "math.mc.c09-x-equals-k-parallel-to-x-axis"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "No graph exists because the x-coefficient is zero."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "A line through the origin with slope 1."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "In 0x + 3y = 3, x can take any real value while y must equal 1."
+            },
+            "concreteScaffold": {
+              "en": "Test x = -2, 0, 5: you get (-2, 1), (0, 1), (5, 1) — all at height 1."
+            },
+            "conciseExplanation": {
+              "en": "In 2D, 0x + 3y = 3 gives y = 1 for all x, which is a horizontal line parallel to the x-axis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Does (5, 1) satisfy 0x + 3y = 3?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Yes: 0(5) + 3(1) = 3"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "No, only (0, 1) works"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "compare",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-line",
+          "lineKind": "horizontal",
+          "kLine": 1,
+          "gridMax": 6,
+          "scenarioTitle": "Graph of 0x + 3y = 3 (y = 1) in 2D"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch04.parallel-line.check.v3",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch04.one-var-point-vs-two-var-parallel-line",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch04.one-var-point-vs-two-var-parallel-line.check",
+      "variantId": "v3",
+      "skills": [
+        "math.c09.ch04.one-var-point-vs-two-var-parallel-line"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In the 2D Cartesian plane, what is the geometric representation of x = 3 (written as 1·x + 0·y = 3)?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "A horizontal line parallel to the x-axis at distance 3."
+                },
+                "misconceptionId": "math.mc.c09-x-equals-k-parallel-to-x-axis"
+              },
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "A vertical line parallel to the y-axis at x = 3, passing through (3, -2), (3, 0), (3, 4)."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "A single point (3, 0) only."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "A diagonal line with slope 3."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Plot (3, 0), (3, 2), and (3, -3) and connect them."
+            },
+            "concreteScaffold": {
+              "en": "All points with x = 3 sit 3 units to the right of the y-axis, stacked vertically."
+            },
+            "conciseExplanation": {
+              "en": "x = 3 fixes horizontal position at 3 while y varies freely, producing a vertical line parallel to the y-axis."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which axis is the line x = 3 parallel to?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The y-axis (vertical)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The x-axis (horizontal)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "compare",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-line",
+          "lineKind": "vertical",
+          "kLine": 3,
+          "gridMax": 6,
+          "scenarioTitle": "Graph of 1·x + 0·y = 3 (x = 3) in 2D"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch04.parallel-line.check.v4",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch04.one-var-point-vs-two-var-parallel-line",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch04.one-var-point-vs-two-var-parallel-line.check",
+      "variantId": "v4",
+      "skills": [
+        "math.c09.ch04.one-var-point-vs-two-var-parallel-line"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "How does the geometric meaning of x = 3 change when we move from a 1D number line to a 2D Cartesian plane?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "On a 1D number line it is a single point at 3; in the 2D plane it is the entire vertical line (3, y) parallel to the y-axis."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "In 2D it is still just one point (3, 0), or a horizontal line parallel to the x-axis."
+                },
+                "misconceptionId": "math.mc.c09-x-equals-k-parallel-to-x-axis"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "On a 1D number line it is a line, and in 2D it becomes a point."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "It has no meaning in 2D because y is missing."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "In 2D, a missing variable y has coefficient 0 (1·x + 0·y = 3), so y is completely free."
+            },
+            "concreteScaffold": {
+              "en": "On a 1D line only x exists -> one point. In 2D, y can be any real number -> vertical line through x = 3."
+            },
+            "conciseExplanation": {
+              "en": "x = 3 is a single point in 1D, and a vertical line parallel to the y-axis in 2D because y can take any real value."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "In 2D, why does x = 3 have infinitely many points?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "Because y can be any real number while x stays 3"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "Because x can take any value"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "compare",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-line",
+          "lineKind": "vertical",
+          "kLine": 3,
+          "gridMax": 6,
+          "scenarioTitle": "x = 3: Point on 1D Line vs Line in 2D Plane"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch04.parallel-line.check.cg1",
+      "cellKind": "check",
+      "forSkill": "math.c09.ch04.one-var-point-vs-two-var-parallel-line",
+      "forMisconception": null,
+      "variantGroup": "math.c09.ch04.one-var-point-vs-two-var-parallel-line.check",
+      "variantId": "cg1",
+      "skills": [
+        "math.c09.ch04.one-var-point-vs-two-var-parallel-line"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "check",
+          "prompt": {
+            "en": "In the Cartesian plane, what is the orientation and slope of the line x = 3?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "opt-ok",
+                "label": {
+                  "en": "Vertical (parallel to the y-axis), so its slope is undefined because run = 0."
+                },
+                "correct": true
+              },
+              {
+                "id": "opt-mc",
+                "label": {
+                  "en": "Horizontal (parallel to the x-axis), so its slope is 0."
+                },
+                "misconceptionId": "math.mc.c09-x-equals-k-parallel-to-x-axis"
+              },
+              {
+                "id": "opt-bad1",
+                "label": {
+                  "en": "Slope 3, because the equation says x = 3."
+                }
+              },
+              {
+                "id": "opt-bad2",
+                "label": {
+                  "en": "Slope 1/3."
+                }
+              }
+            ],
+            "correctOptionId": "opt-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Plot two points on x = 3, such as (3, 0) and (3, 4). Which way does the line run?"
+            },
+            "concreteScaffold": {
+              "en": "From (3, 0) to (3, 4), run = 3 - 3 = 0, so the line is vertical (parallel to the y-axis) and rise/run is undefined."
+            },
+            "conciseExplanation": {
+              "en": "x = 3 fixes x at 3 while y varies freely, forming a vertical line with undefined slope."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which axis is the line x = 3 parallel to?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "The y-axis (it is vertical)"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "The x-axis (it is horizontal)"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ],
+      "workbench": {
+        "workbenchId": "CartesianPlaneBench",
+        "presetId": "parallel-line",
+        "readOnly": true,
+        "params": {
+          "hideObsText": true,
+          "hideSpoilers": true,
+          "hideActions": true,
+          "locusAction": "plot-locus",
+          "scenarioMode": "axis-line",
+          "lineKind": "vertical",
+          "kLine": 3,
+          "gridMax": 6,
+          "px": 3,
+          "py": 0,
+          "scenarioTitle": "Vertical Line x = 3: Parallel to y-axis"
+        },
+        "revealAction": "plot-locus"
+      }
+    },
+    {
+      "id": "math.c09.ch04.parallel-line.fork",
+      "cellKind": "fork",
+      "forSkill": "math.c09.ch04.one-var-point-vs-two-var-parallel-line",
+      "forMisconception": "math.mc.c09-x-equals-k-parallel-to-x-axis",
+      "skills": [
+        "math.c09.ch04.one-var-point-vs-two-var-parallel-line"
+      ],
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "fork",
+          "prompt": {
+            "en": "Before we fix x = k vs y = k: is the confusion about which axis x = 3 is parallel to, or about how axis points like (3, 0) vs (0, 3) are written?"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "slip",
+                "label": {
+                  "en": "Just a quick slip — I know x = k is vertical (parallel to y-axis) and y = k is horizontal."
+                },
+                "route": {
+                  "action": "VERIFY_LOCAL"
+                }
+              },
+              {
+                "id": "local-mc",
+                "label": {
+                  "en": "I thought x = 3 is parallel to the x-axis (or just one point)."
+                },
+                "route": {
+                  "action": "RUN_REFUTE",
+                  "targetMisconceptionId": "math.mc.c09-x-equals-k-parallel-to-x-axis"
+                }
+              },
+              {
+                "id": "esc-axis",
+                "label": {
+                  "en": "I keep mixing up which points lie on the x-axis vs the y-axis."
+                },
+                "route": {
+                  "action": "ESCALATE_ROOT",
+                  "targetMisconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant",
+                  "targetSkillId": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+                  "edgeKind": "notation",
+                  "cost": 0.5,
+                  "preferFork": true,
+                  "callerContext": {
+                    "systemName": "Equation x + 0y = 3 in 2D Cartesian coordinates",
+                    "contextNote": "locating (3, 0) on the x-axis and seeing why x = 3 runs vertically through it"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "math.c09.ch04.parallel-line.refute",
+      "cellKind": "refute",
+      "forSkill": "math.c09.ch04.one-var-point-vs-two-var-parallel-line",
+      "forMisconception": "math.mc.c09-x-equals-k-parallel-to-x-axis",
+      "skills": [
+        "math.c09.ch04.one-var-point-vs-two-var-parallel-line"
+      ],
+      "unwindBridgeTemplate": {
+        "en": "Now apply the x = k / y = k rule back to {{systemName}} ({{contextNote}})."
+      },
+      "steps": [
+        {
+          "id": "s1-commit",
+          "phase": "consequence-commit",
+          "commitOnly": true,
+          "prompt": {
+            "en": "When you plot (3, -2), (3, 0), and (3, 4) for x = 3 on the coordinate plane, predict the line orientation:"
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "pred-horiz",
+                "label": {
+                  "en": "Horizontal (parallel to the x-axis)"
+                }
+              },
+              {
+                "id": "pred-vert",
+                "label": {
+                  "en": "Vertical (parallel to the y-axis)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "s2-observe",
+          "phase": "sandbox-observe",
+          "prompt": {
+            "en": "Plot the locus of x + 0y = 3 on the coordinate plane and check which axis it runs parallel to."
+          },
+          "interaction": {
+            "kind": "observe",
+            "workbenchId": "CartesianPlaneBench",
+            "presetId": "parallel-line",
+            "requiredObservations": [
+              {
+                "controlId": "locusAction",
+                "value": "plot-locus"
+              }
+            ]
+          }
+        },
+        {
+          "id": "s3-revise",
+          "phase": "rule-revise",
+          "prompt": {
+            "en": "State the correct rule for x = k and y = k in the 2D Cartesian plane."
+          },
+          "interaction": {
+            "kind": "choice",
+            "options": [
+              {
+                "id": "rev-ok",
+                "label": {
+                  "en": "x = k fixes horizontal position, so it is a vertical line parallel to the y-axis; y = k fixes height, so it is a horizontal line parallel to the x-axis."
+                },
+                "correct": true
+              },
+              {
+                "id": "rev-bad",
+                "label": {
+                  "en": "x = k is parallel to the x-axis and y = k is parallel to the y-axis."
+                },
+                "misconceptionId": "math.mc.c09-x-equals-k-parallel-to-x-axis"
+              }
+            ],
+            "correctOptionId": "rev-ok"
+          },
+          "hints": {
+            "focusCue": {
+              "en": "Every point on x = 3 has x = 3, so it stays 3 units right of the y-axis."
+            },
+            "concreteScaffold": {
+              "en": "Points (3, -2), (3, 0), (3, 4) stack vertically."
+            },
+            "conciseExplanation": {
+              "en": "x = k is parallel to the y-axis (vertical); y = k is parallel to the x-axis (horizontal)."
+            },
+            "approachableCheck": {
+              "prompt": {
+                "en": "Which equation gives a horizontal line 2 units below the x-axis?"
+              },
+              "interaction": {
+                "kind": "choice",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": {
+                      "en": "y = -2"
+                    },
+                    "correct": true
+                  },
+                  {
+                    "id": "b",
+                    "label": {
+                      "en": "x = -2"
+                    },
+                    "correct": false
+                  }
+                ],
+                "correctOptionId": "a"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

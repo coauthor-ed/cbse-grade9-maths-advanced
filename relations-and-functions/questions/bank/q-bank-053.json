@@ -1,0 +1,87 @@
+{
+  "id": "q-bank-053",
+  "type": "mcq-single@2",
+  "difficulty": "easy",
+  "bloomLevel": "understand",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "function-concept",
+  "practice": "daily",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "relations-and-functions.function-arrow-rule",
+    "relations-and-functions.many-to-one-and-codomain"
+  ],
+  "stem": {
+    "en": "From $A = \\{-3, -1, 1, 3\\}$ to $B = \\{1, 9, 16\\}$, the relation $R$ sends $-3$ and $3$ to $9$, and $-1$ and $1$ to $1$. No arrow lands on $16$. Is $R$ a function from $A$ to $B$?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "Yes, because every element of $A$ sends out exactly one arrow."
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: every element of A has a single image in B, even though outputs are shared and 16 is unused."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "No, because $-3$ and $3$ both map to $9$."
+      },
+      "isCorrect": false,
+      "misconception": "fn-shared-output-breaks",
+      "feedback": {
+        "en": "Two different elements of A may share the same image in B; each still has only one image."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "No, because $16$ in $B$ receives no arrow."
+      },
+      "isCorrect": false,
+      "misconception": "fn-unused-codomain-breaks",
+      "feedback": {
+        "en": "Elements of codomain B may stay unused. The function rule checks arrows leaving A."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "No, because $A$ has $4$ elements while $B$ has only $3$."
+      },
+      "isCorrect": false,
+      "misconception": "fn-size-mismatch-breaks",
+      "feedback": {
+        "en": "Set A can have more elements than B when outputs in B are shared."
+      }
+    }
+  ],
+  "correctOptionId": "a",
+  "hints": [
+    {
+      "en": "Count how many arrows leave each element of A."
+    },
+    {
+      "en": "Sharing an image in B or leaving an element of B unused is allowed."
+    }
+  ],
+  "explanation": {
+    "en": "Each of $-3, -1, 1, 3$ in $A$ has exactly one image in $B$, so $R$ is a function. Sharing images ($9$ and $1$) and leaving $16 \\in B$ unused are both allowed."
+  },
+  "tags": [
+    "functions",
+    "many-to-one",
+    "codomain"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

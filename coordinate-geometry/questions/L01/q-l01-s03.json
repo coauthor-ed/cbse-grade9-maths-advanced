@@ -70,5 +70,20 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-18T11:45:34.812Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/coordinate-geometry/pack.json",
+    "targetSkillId": "math.c09.ch03.ordered-pair-noncommutativity",
+    "optionMisconceptions": {
+      "b": "math.mc.c09-coordinate-pair-order-irrelevant",
+      "c": "math.mc.c09-coordinate-pair-order-irrelevant",
+      "d": "math.mc.c09-coordinate-pair-order-irrelevant"
+    },
+    "defaultMisconceptionId": "math.mc.c09-coordinate-pair-order-irrelevant",
+    "returnCheckCellId": "math.c09.ch03.ordered-pair.check.cg2",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "CartesianPlaneBench": "simulations/workbenches/CartesianPlaneBench.js"
+    }
   }
 }

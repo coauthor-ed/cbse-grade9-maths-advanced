@@ -70,5 +70,20 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-18T11:45:34.812Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/coordinate-geometry/pack.json",
+    "targetSkillId": "math.c09.ch04.one-var-point-vs-two-var-parallel-line",
+    "optionMisconceptions": {
+      "a": "math.mc.c09-x-equals-k-parallel-to-x-axis",
+      "b": "math.mc.c09-x-equals-k-parallel-to-x-axis",
+      "c": "math.mc.c09-x-equals-k-parallel-to-x-axis"
+    },
+    "defaultMisconceptionId": "math.mc.c09-x-equals-k-parallel-to-x-axis",
+    "returnCheckCellId": "math.c09.ch04.parallel-line.check.cg1",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "CartesianPlaneBench": "simulations/workbenches/CartesianPlaneBench.js"
+    }
   }
 }

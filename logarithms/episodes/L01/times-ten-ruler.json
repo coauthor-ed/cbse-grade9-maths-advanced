@@ -1,0 +1,720 @@
+{
+  "id": "ep-l01-times-ten-ruler",
+  "type": "socratic-episode-graph@1",
+  "title": {
+    "en": "Where does 1,000 sit on the times-10 ruler?"
+  },
+  "description": {
+    "en": "Discover why multiplying by 10 at every step places 1,000 halfway between 1 and 10,00,000 rather than crowding it next to 1."
+  },
+  "estimatedMinutes": 5,
+  "start": "predict",
+  "skills": [
+    "logarithms.times-ten-step-location",
+    "logarithms.multiplicative-vs-linear-scale"
+  ],
+  "limits": {
+    "maxTurns": 36,
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "rationale": "Includes dedicated visual coaching labs for each competing misconception (linear crowding, half-value midpoint, additive step, digit counting) across revision, mechanism, and transfer checks.",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "storeAs": "pred",
+      "promptRef": "episodes/L01/predict.md",
+      "simulationState": "setup-ruler",
+      "options": [
+        {
+          "id": "step-3",
+          "text": {
+            "en": "On step 3 (right in the middle)"
+          }
+        },
+        {
+          "id": "near-1",
+          "misconception": "log-linear-spacing",
+          "text": {
+            "en": "Just to the right of 1"
+          }
+        },
+        {
+          "id": "step-1",
+          "misconception": "log-step-is-amount",
+          "text": {
+            "en": "On step 1"
+          }
+        },
+        {
+          "id": "step-5",
+          "misconception": "log-midpoint-is-half",
+          "text": {
+            "en": "On step 5 (near the right end)"
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet"
+          }
+        }
+      ],
+      "next": "route-after-predict"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "default": "reason",
+      "routes": [
+        {
+          "when": {
+            "pred": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "reason": {
+      "kind": "choice",
+      "storeAs": "why",
+      "promptRef": "episodes/L01/reason.md",
+      "simulationState": "setup-ruler",
+      "options": [
+        {
+          "id": "three-tens",
+          "text": {
+            "en": "Multiplying 1 by 10 three times gives 10, 100, and 1,000 — so step 3."
+          }
+        },
+        {
+          "id": "linear-crowding",
+          "misconception": "log-linear-spacing",
+          "text": {
+            "en": "1,000 is tiny next to 10,00,000, so it must crowd right next to 1."
+          }
+        },
+        {
+          "id": "first-big-step",
+          "misconception": "log-step-is-amount",
+          "text": {
+            "en": "One step jumps straight to 1,000, or each step adds a fixed amount."
+          }
+        },
+        {
+          "id": "midpoint-half",
+          "misconception": "log-midpoint-is-half",
+          "text": {
+            "en": "Step 3 is halfway, so it should hold half of 10,00,000 (5,00,000), not 1,000."
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am guessing and have not worked out the steps yet."
+          }
+        }
+      ],
+      "next": "route-after-reason"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "default": "confidence",
+      "routes": [
+        {
+          "when": {
+            "why": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "confidence": {
+      "kind": "confidence",
+      "storeAs": "conf",
+      "appliesTo": [
+        "pred",
+        "why"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "promptRef": "episodes/L01/confidence.md",
+      "simulationState": "setup-ruler",
+      "next": "route-entry"
+    },
+    "route-entry": {
+      "kind": "route",
+      "default": "narrow-probe",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "step-3"
+              },
+              {
+                "why": "three-tens"
+              }
+            ]
+          },
+          "next": "observe"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "why": "linear-crowding"
+              },
+              {
+                "conf": "high"
+              }
+            ]
+          },
+          "next": "refute-linear"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "why": "first-big-step"
+              },
+              {
+                "conf": "high"
+              }
+            ]
+          },
+          "next": "refute-step-amount"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "why": "midpoint-half"
+              },
+              {
+                "conf": "high"
+              }
+            ]
+          },
+          "next": "refute-midpoint"
+        }
+      ]
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/setup-minimal.md",
+      "simulationState": "setup-ruler",
+      "next": "observe"
+    },
+    "refute-linear": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/refute-linear.md",
+      "simulationState": "setup-ruler",
+      "next": "observe"
+    },
+    "refute-step-amount": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/refute-step-amount.md",
+      "simulationState": "setup-ruler",
+      "next": "observe"
+    },
+    "refute-midpoint": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/refute-midpoint.md",
+      "simulationState": "setup-ruler",
+      "next": "observe"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/narrow-probe.md",
+      "simulationState": "setup-ruler",
+      "next": "observe"
+    },
+    "observe": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/observe.md",
+      "simulationState": "observe-ruler",
+      "requiredObservations": [
+        {
+          "control": "step",
+          "value": "Step 3"
+        },
+        {
+          "control": "step",
+          "value": "All steps"
+        }
+      ],
+      "next": "route-after-observe"
+    },
+    "route-after-observe": {
+      "kind": "route",
+      "default": "check-revise",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "step-3"
+              },
+              {
+                "why": "three-tens"
+              }
+            ]
+          },
+          "next": "check-mechanism"
+        }
+      ]
+    },
+    "check-revise": {
+      "kind": "choice",
+      "storeAs": "rev",
+      "promptRef": "episodes/L01/check-revise.md",
+      "simulationState": "observe-ruler",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "correctOptionId": "step-3",
+      "resolvesMisconceptions": [
+        "log-linear-spacing",
+        "log-step-is-amount",
+        "log-midpoint-is-half"
+      ],
+      "confirmFeedback": {
+        "en": "Exactly: three times-10 hops (1 -> 10 -> 100 -> 1,000) place 1,000 right in the middle at step 3."
+      },
+      "incorrectFeedback": {
+        "en": "Check the times-10 hops on the ruler and pick the step where 1,000 landed."
+      },
+      "exhaustedFeedback": {
+        "en": "1,000 sits on step 3 because multiplying 1 by 10 three times reaches 1,000."
+      },
+      "options": [
+        {
+          "id": "step-3",
+          "text": {
+            "en": "On step 3 (halfway between 1 and 10,00,000)"
+          },
+          "feedback": {
+            "en": "Right: 10 is on step 1, 100 on step 2, and 1,000 lands on step 3."
+          }
+        },
+        {
+          "id": "near-1",
+          "text": {
+            "en": "Just to the right of 1"
+          },
+          "feedback": {
+            "en": "That is where 1,000 sits on a normal equal-addition ruler, not when every step multiplies by 10."
+          }
+        },
+        {
+          "id": "step-1",
+          "text": {
+            "en": "On step 1"
+          },
+          "feedback": {
+            "en": "One step multiplies 1 by 10, so step 1 holds 10, not 1,000."
+          }
+        },
+        {
+          "id": "step-5",
+          "text": {
+            "en": "On step 5"
+          },
+          "feedback": {
+            "en": "Five steps of times 10 reach 1,00,000, which is 100 times bigger than 1,000."
+          }
+        }
+      ],
+      "next": "route-revise"
+    },
+    "route-revise": {
+      "kind": "route",
+      "default": "coach-rev-linear",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-revise": "correct"
+          },
+          "next": "check-mechanism"
+        },
+        {
+          "when": {
+            "rev": "near-1"
+          },
+          "next": "coach-rev-linear"
+        },
+        {
+          "when": {
+            "rev": "step-1"
+          },
+          "next": "coach-rev-step"
+        },
+        {
+          "when": {
+            "rev": "step-5"
+          },
+          "next": "coach-rev-midpoint"
+        }
+      ]
+    },
+    "coach-rev-linear": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-rev-linear.md",
+      "simulationState": "coach-linear",
+      "next": "check-revise"
+    },
+    "coach-rev-step": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-rev-step.md",
+      "simulationState": "coach-one-step",
+      "next": "check-revise"
+    },
+    "coach-rev-midpoint": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-rev-midpoint.md",
+      "simulationState": "coach-midpoint",
+      "next": "check-revise"
+    },
+    "check-mechanism": {
+      "kind": "multi",
+      "storeAs": "mech",
+      "promptRef": "episodes/L01/check-mechanism.md",
+      "simulationState": "summary-ruler",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "correctOptionIds": [
+        "equal-ratio",
+        "mid-is-1000"
+      ],
+      "confirmFeedback": {
+        "en": "Spot on: every step multiplies by 10, so step 3 (the exact middle) holds 1,000."
+      },
+      "incorrectFeedback": {
+        "en": "Recheck which statements match the times-10 ruler shown."
+      },
+      "exhaustedFeedback": {
+        "en": "Each step multiplies by 10, and step 3 (halfway to step 6) holds 1,000."
+      },
+      "options": [
+        {
+          "id": "equal-ratio",
+          "component": "equal-ratio",
+          "text": {
+            "en": "Every step to the right multiplies the number by 10."
+          },
+          "feedback": {
+            "en": "Yes — that is the defining rule of the times-10 ruler."
+          }
+        },
+        {
+          "id": "mid-is-1000",
+          "component": "mid-is-1000",
+          "text": {
+            "en": "Step 3 (the exact middle between step 0 and step 6) holds 1,000."
+          },
+          "feedback": {
+            "en": "Yes — 3 hops of times 10 from 1 land on 1,000."
+          }
+        },
+        {
+          "id": "linear-trap",
+          "component": "linear-trap",
+          "misconception": "log-linear-spacing",
+          "text": {
+            "en": "Numbers like 10 and 100 crowd tightly next to 1 before step 1."
+          },
+          "feedback": {
+            "en": "No: 10 sits on step 1 and 100 sits on step 2, equally spaced from 1."
+          }
+        },
+        {
+          "id": "half-mid-trap",
+          "component": "half-mid-trap",
+          "misconception": "log-midpoint-is-half",
+          "text": {
+            "en": "Step 3 holds 5,00,000 because it is halfway to 10,00,000."
+          },
+          "feedback": {
+            "en": "5,00,000 is halfway on an equal-addition ruler; on a times-10 ruler step 3 holds 1,000."
+          }
+        },
+        {
+          "id": "add-step-trap",
+          "component": "add-step-trap",
+          "misconception": "log-step-is-amount",
+          "text": {
+            "en": "Moving one step right adds the same fixed amount every time."
+          },
+          "feedback": {
+            "en": "The amounts added jump from +9 to +90 to +900; each step multiplies by 10 instead."
+          }
+        }
+      ],
+      "next": "route-mechanism"
+    },
+    "route-mechanism": {
+      "kind": "route",
+      "default": "coach-mech-missing",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-mechanism": "correct"
+          },
+          "next": "check-transfer"
+        },
+        {
+          "when": {
+            "@component.mech.linear-trap": "extra"
+          },
+          "next": "coach-mech-linear"
+        },
+        {
+          "when": {
+            "@component.mech.half-mid-trap": "extra"
+          },
+          "next": "coach-mech-midpoint"
+        },
+        {
+          "when": {
+            "@component.mech.add-step-trap": "extra"
+          },
+          "next": "coach-mech-step"
+        }
+      ]
+    },
+    "coach-mech-linear": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-mech-linear.md",
+      "simulationState": "coach-linear",
+      "next": "check-mechanism"
+    },
+    "coach-mech-midpoint": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-mech-midpoint.md",
+      "simulationState": "coach-midpoint",
+      "next": "check-mechanism"
+    },
+    "coach-mech-step": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-mech-step.md",
+      "simulationState": "coach-one-step",
+      "next": "check-mechanism"
+    },
+    "coach-mech-missing": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-mech-missing.md",
+      "simulationState": "summary-ruler",
+      "next": "check-mechanism"
+    },
+    "check-transfer": {
+      "kind": "numeric",
+      "storeAs": "xfer",
+      "promptRef": "episodes/L01/check-transfer.md",
+      "simulationState": "transfer-setup",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "answer": 5,
+      "tolerance": 0,
+      "units": [
+        "step",
+        "steps"
+      ],
+      "resolvesMisconceptions": [
+        "log-linear-spacing",
+        "log-step-is-amount",
+        "log-midpoint-is-half"
+      ],
+      "confirmFeedback": {
+        "en": "Right: five times-10 hops from 1 (10, 100, 1,000, 10,000, 1,00,000) land on step 5."
+      },
+      "incorrectFeedback": {
+        "en": "Start at 1 on step 0 and count each times-10 hop until you reach 1,00,000."
+      },
+      "exhaustedFeedback": {
+        "en": "1,00,000 has five zeros, so five times-10 hops from 1 land on step 5."
+      },
+      "wrongValues": [
+        {
+          "value": 6,
+          "feedback": {
+            "en": "1,00,000 has 6 digits, but step 0 already starts at 1. Count the 5 times-10 hops (5 zeros), not total digits."
+          }
+        },
+        {
+          "value": 1,
+          "feedback": {
+            "en": "Step 1 only multiplies 1 by 10 to give 10. Keep hopping by times 10 to reach 1,00,000."
+          }
+        },
+        {
+          "value": 3,
+          "feedback": {
+            "en": "Step 3 reaches 1,000 (three hops). You need two more times-10 hops to reach 1,00,000."
+          }
+        }
+      ],
+      "next": "route-transfer"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "default": "coach-xfer-general",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-transfer": "correct"
+          },
+          "next": "route-exit"
+        },
+        {
+          "when": {
+            "xfer": 6
+          },
+          "next": "coach-xfer-digits"
+        },
+        {
+          "when": {
+            "xfer": 1
+          },
+          "next": "coach-xfer-step"
+        },
+        {
+          "when": {
+            "xfer": 3
+          },
+          "next": "coach-xfer-linear"
+        }
+      ]
+    },
+    "coach-xfer-digits": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-xfer-digits.md",
+      "simulationState": "coach-count-steps",
+      "next": "check-transfer"
+    },
+    "coach-xfer-step": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-xfer-step.md",
+      "simulationState": "coach-one-step",
+      "next": "check-transfer"
+    },
+    "coach-xfer-linear": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-xfer-linear.md",
+      "simulationState": "coach-count-steps",
+      "next": "check-transfer"
+    },
+    "coach-xfer-general": {
+      "kind": "explain",
+      "scaffold": "coaching",
+      "promptRef": "episodes/L01/coach-xfer-general.md",
+      "simulationState": "coach-count-steps",
+      "next": "check-transfer"
+    },
+    "route-exit": {
+      "kind": "route",
+      "default": "exit-supported",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "@outcome.check-transfer": "correct"
+              },
+              {
+                "@scaffoldCount": 0
+              }
+            ]
+          },
+          "next": "exit-complete"
+        }
+      ]
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "simulationState": "summary-ruler",
+      "evidence": [
+        {
+          "from": "check-mechanism",
+          "skillId": "logarithms.multiplicative-vs-linear-scale"
+        },
+        {
+          "from": "check-transfer",
+          "skillId": "logarithms.times-ten-step-location"
+        }
+      ],
+      "summary": {
+        "en": "You nailed the times-10 ruler on the first pass: each step multiplies by 10, placing 1,000 at step 3 and 1,00,000 at step 5."
+      }
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "simulationState": "summary-ruler",
+      "evidence": [
+        {
+          "from": "check-mechanism",
+          "skillId": "logarithms.multiplicative-vs-linear-scale"
+        },
+        {
+          "from": "check-transfer",
+          "skillId": "logarithms.times-ten-step-location"
+        }
+      ],
+      "summary": {
+        "en": "Well done: each step on the times-10 ruler multiplies by 10, so 1,000 sits halfway at step 3 and 1,00,000 sits at step 5."
+      }
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/fallback-summary.md",
+      "simulationState": "summary-ruler",
+      "next": "exit-unresolved"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "simulationState": "summary-ruler",
+      "evidence": [],
+      "summary": {
+        "en": "Keep this pattern ready for the next slide: start at 1 on step 0 and multiply by 10 at every step — step 3 is 1,000 and step 5 is 1,00,000."
+      }
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "simulationState": "summary-ruler",
+      "evidence": [],
+      "summary": {
+        "en": "You skipped this activity. You can return anytime to step through the times-10 ruler."
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "combinatorics.no-repeat-shrinking-pool",
+      "title": {
+        "en": "Track how banning repeats shrinks choices by 1 at each slot"
+      },
+      "description": {
+        "en": "Recognize that removing each used digit from the keypad reduces the available choices across consecutive slots (10, 9, 8, 7)."
+      },
+      "chapterId": "kemh1-ch6",
+      "topicId": "fundamental-principle-of-counting"
+    },
+    {
+      "id": "combinatorics.compare-repeat-vs-norepeat",
+      "title": {
+        "en": "Compare total codes with repetition versus without repetition"
+      },
+      "description": {
+        "en": "Contrast 10^4 = 10,000 codes with repeats against 10 x 9 x 8 x 7 = 5,040 codes without repeats, recognizing that nearly half are eliminated."
+      },
+      "chapterId": "kemh1-ch6",
+      "topicId": "fundamental-principle-of-counting"
+    },
+    {
+      "id": "combinatorics.count-no-repeat-slots",
+      "title": {
+        "en": "Multiply shrinking slot counts to find no-repeat arrangements"
+      },
+      "description": {
+        "en": "Apply the multiplication principle to shrinking slot choices (not addition or constant powers) in fresh no-repeat counting problems."
+      },
+      "chapterId": "kemh1-ch6",
+      "topicId": "fundamental-principle-of-counting"
+    }
+  ]
+}

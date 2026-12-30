@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "id": "relations-and-functions.function-arrow-rule",
+      "title": {
+        "en": "Test whether a relation is a function from its arrows or pairs"
+      },
+      "description": {
+        "en": "Check that every element of set A has at least one image and no element of set A has more than one image."
+      },
+      "chapterId": "relations-and-functions/ch1",
+      "topicId": "function-concept"
+    },
+    {
+      "id": "relations-and-functions.many-to-one-and-codomain",
+      "title": {
+        "en": "Distinguish shared outputs and unused codomain elements from function failures"
+      },
+      "description": {
+        "en": "Explain why two elements of A may share one image in B, why elements of B may go unused, and why set sizes do not decide whether a relation is a function."
+      },
+      "chapterId": "relations-and-functions/ch1",
+      "topicId": "function-concept"
+    }
+  ]
+}

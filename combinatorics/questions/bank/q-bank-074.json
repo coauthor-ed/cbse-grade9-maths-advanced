@@ -1,0 +1,64 @@
+{
+  "id": "q-bank-074",
+  "type": "numeric-value@1",
+  "chapterId": "kemh1-ch6",
+  "topicId": "fundamental-principle-of-counting",
+  "difficulty": "easy",
+  "bloomLevel": "apply",
+  "estimatedTimeSec": 60,
+  "skills": [
+    "combinatorics.no-repeat-shrinking-pool",
+    "combinatorics.count-no-repeat-slots"
+  ],
+  "tags": [
+    "without-repetition",
+    "slots"
+  ],
+  "stem": {
+    "en": "A bike lock uses a 3-digit code made from the digits 1 to 6, with no repeated digits. How many different codes are possible?"
+  },
+  "expectedValue": 120,
+  "tolerance": 0,
+  "wrongValues": [
+    {
+      "value": 216,
+      "misconception": "comb-repeats-feel-rare",
+      "feedback": {
+        "en": "That is $6 \\times 6 \\times 6$, which allows repeated digits. Without repeats, choices shrink to $6, 5, 4$."
+      }
+    },
+    {
+      "value": 15,
+      "misconception": "comb-add-slots-not-multiply",
+      "feedback": {
+        "en": "That adds $6 + 5 + 4$. Because all three slots are filled together, multiply $6 \\times 5 \\times 4$."
+      }
+    },
+    {
+      "value": 18,
+      "misconception": "comb-one-tenth-lost",
+      "feedback": {
+        "en": "Multiplying 6 digits by 3 slots misses how choices branch across each slot. Multiply $6 \\times 5 \\times 4$."
+      }
+    }
+  ],
+  "hints": [
+    {
+      "en": "How many digits are free for slot 1, slot 2, and slot 3?"
+    },
+    {
+      "en": "Multiply the shrinking choices: $6 \\times 5 \\times 4$."
+    }
+  ],
+  "explanation": {
+    "en": "Slot 1 has 6 choices, slot 2 has 5, and slot 3 has 4. Multiplying gives $6 \\times 5 \\times 4 = 120$ codes."
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

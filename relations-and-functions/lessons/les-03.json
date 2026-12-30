@@ -15,7 +15,7 @@
       "blockRef": "blocks/L03/blk-l03-s01.json"
     },
     {
-      "blockRef": "blocks/L03/blk-l03-s02.json"
+      "blockRef": "blocks/L03/blk-l03-s02-socratic.json"
     },
     {
       "blockRef": "blocks/L03/blk-l03-s03.json"
@@ -57,6 +57,9 @@
       "blockRef": "blocks/L03/blk-l03-s09b.json"
     },
     {
+      "blockRef": "questions/L03/q-l03-p01.json"
+    },
+    {
       "blockRef": "blocks/L03/blk-l03-s09.json"
     },
     {
@@ -66,7 +69,9 @@
   "authoring": {
     "status": "human-approved",
     "flags": [],
-    "reviewedAt": "2026-10-21T18:16:56.424Z",
-    "reviewedBy": "review-bar"
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
   }
 }

@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "note": "Misconception ids tagged in coordinate-geometry decision-problem items.",
+  "ids": [
+    {
+      "id": "perp-positive-reciprocal",
+      "topic": "coordinate-geometry",
+      "en": "Took the positive reciprocal (1 / m1) instead of the negative reciprocal (-1 / m1) for a perpendicular line, giving m1 * m2 = +1 instead of -1",
+      "example": "Main canal slope m1 = 0.5 -> wrote perpendicular slope m2 = 1 / 0.5 = 2 instead of -1 / 0.5 = -2",
+      "card": {
+        "title": "Taking the reciprocal without flipping the sign",
+        "killedBy": "For two non-vertical perpendicular lines, m1 * m2 = -1, not +1. With m1 = 0.5, 0.5 * 2 = +1, so the sign must also flip: m2 = -2."
+      }
+    },
+    {
+      "id": "perp-same-slope",
+      "topic": "coordinate-geometry",
+      "en": "Used the same slope m2 = m1 (the parallel-lines rule) instead of the negative reciprocal m2 = -1 / m1 for a perpendicular line",
+      "example": "Main canal slope m1 = 0.5 -> wrote perpendicular slope m2 = 0.5 instead of -2",
+      "card": {
+        "title": "Using equal slopes for perpendicular lines",
+        "killedBy": "Equal slopes (m1 = m2) make two lines parallel so they never meet at a right angle. Perpendicular lines require m1 * m2 = -1, giving m2 = -2."
+      }
+    },
+    {
+      "id": "intercept-read-point-y",
+      "topic": "coordinate-geometry",
+      "en": "Took the y-coordinate of a given point (x3, y3) directly as the y-intercept instead of solving y3 = m2 * x3 + c2 for c2 at x = 0",
+      "example": "Perpendicular line with slope -2 through P(3, 8) -> wrote c2 = 8 instead of c2 = 8 - (-2)(3) = 14",
+      "card": {
+        "title": "Reading a point's y-coordinate as the y-intercept",
+        "killedBy": "The y-intercept is the height where x = 0, not where x = 3. A line y = -2x + 8 passes through (3, 2), missing P(3, 8). Subtracting (-2)(3) gives c2 = 14."
+      }
+    },
+    {
+      "id": "perp-eval-main-line",
+      "topic": "coordinate-geometry",
+      "en": "Evaluated the original main line's equation y = m1 * x + c1 instead of the perpendicular line's equation y = m2 * x + c2 at the target station",
+      "example": "Evaluated canal y = 0.5x + 2 at x = 5 -> 4.5 m instead of perpendicular spur y = -2x + 14 -> 4 m",
+      "card": {
+        "title": "Evaluating the original line instead of the perpendicular line",
+        "killedBy": "y = 0.5x + 2 gives the height of the main canal at x = 5 (4.5 m), not the perpendicular spur road through P, which is at y = -2(5) + 14 = 4 m."
+      }
+    },
+    {
+      "id": "linear-drop-intercept",
+      "topic": "coordinate-geometry",
+      "en": "Computed y = m2 * x without adding the y-intercept c2 when evaluating a linear equation y = m2 * x + c2",
+      "example": "Spur road y = -2x + 14 at x = 5 -> computed -2(5) = -10 instead of -2(5) + 14 = 4",
+      "card": {
+        "title": "Dropping the y-intercept when evaluating y = mx + c",
+        "killedBy": "The rule y = -2x passes through the origin (0, 0). Because this spur road cuts the y-axis at (0, 14), its height at x = 5 is -2(5) + 14 = 4."
+      }
+    },
+    {
+      "id": "general-form-swap-coeff-x",
+      "topic": "coordinate-geometry",
+      "en": "Divided the constant C by the y-coefficient B instead of the x-coefficient A when finding the x-intercept of Ax + By = C",
+      "example": "4x + 6y = 24 -> divided 24 by 6 to get x-intercept 4 instead of 24 / 4 = 6",
+      "card": {
+        "title": "Dividing by B instead of A for the x-intercept",
+        "killedBy": "Setting y = 0 in Ax + By = C removes the By term and leaves Ax = C, so the x-intercept is C / A, not C / B."
+      }
+    },
+    {
+      "id": "general-form-constant-as-intercept",
+      "topic": "coordinate-geometry",
+      "en": "Read the right-hand constant C directly as the x-intercept of Ax + By = C without dividing by the coefficient A",
+      "example": "4x + 6y = 24 -> wrote x-intercept = 24 instead of 24 / 4 = 6",
+      "card": {
+        "title": "Reading the constant C as the x-intercept",
+        "killedBy": "When y = 0, Ax + By = C becomes Ax = C, not x = C. Dividing both sides by A gives x = C / A."
+      }
+    },
+    {
+      "id": "general-form-swap-coeff-y",
+      "topic": "coordinate-geometry",
+      "en": "Divided the constant C by the x-coefficient A instead of the y-coefficient B when finding the y-intercept of Ax + By = C",
+      "example": "4x + 6y = 24 -> divided 24 by 4 to get y-intercept 6 instead of 24 / 6 = 4",
+      "card": {
+        "title": "Dividing by A instead of B for the y-intercept",
+        "killedBy": "Setting x = 0 in Ax + By = C removes the Ax term and leaves By = C, so the y-intercept is C / B, not C / A."
+      }
+    },
+    {
+      "id": "general-form-sub-coeff",
+      "topic": "coordinate-geometry",
+      "en": "Subtracted the coefficient B from the constant C instead of dividing C by B to solve By = C for the y-intercept",
+      "example": "6y = 24 -> wrote y = 24 - 6 = 18 instead of 24 / 6 = 4",
+      "card": {
+        "title": "Subtracting B instead of dividing by B in By = C",
+        "killedBy": "In By = C, y is multiplied by B, not added to B. Undoing multiplication requires dividing by B: y = C / B."
+      }
+    },
+    {
+      "id": "axis-triangle-drop-half",
+      "topic": "coordinate-geometry",
+      "en": "Multiplied the x-intercept and y-intercept (x0 * y0) without taking half, giving the area of the enclosing rectangle instead of the right-angled triangle",
+      "example": "Intercepts 6 m and 4 m -> wrote area = 6 * 4 = 24 m² instead of 0.5 * 6 * 4 = 12 m²",
+      "card": {
+        "title": "Using base times height instead of half base times height",
+        "killedBy": "The diagonal wall cuts the axis rectangle in half, so the triangular corner plot has area (1/2) * x0 * y0, not x0 * y0."
+      }
+    },
+    {
+      "id": "axis-triangle-add-intercepts",
+      "topic": "coordinate-geometry",
+      "en": "Added the x-intercept and y-intercept (x0 + y0) instead of computing (1/2) * x0 * y0 for the area of the axis-bounded triangle",
+      "example": "Intercepts 6 m and 4 m -> wrote area = 6 + 4 = 10 m² instead of 0.5 * 6 * 4 = 12 m²",
+      "card": {
+        "title": "Adding the two intercepts instead of finding triangle area",
+        "killedBy": "Adding x0 + y0 gives the combined length of the two axis walls in metres, not the enclosed triangular area (1/2) * x0 * y0 in square metres."
+      }
+    }
+  ]
+}

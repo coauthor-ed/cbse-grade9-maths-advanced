@@ -38,7 +38,7 @@
   },
   "license": "CC-BY-4.0",
   "version": "1.0.0",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-30",
   "features": {
     "story": false,
     "games": true,
@@ -89,6 +89,6 @@
       "kemh1-ch9"
     ]
   },
-  "sizeMB": 1,
+  "sizeMB": 1.3,
   "estHours": 3
 }

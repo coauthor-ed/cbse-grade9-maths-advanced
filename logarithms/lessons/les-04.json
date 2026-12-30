@@ -87,6 +87,9 @@
       "blockRef": "blocks/L04/blk-l04-s06a.json"
     },
     {
+      "blockRef": "questions/L04/q-l04-p01.json"
+    },
+    {
       "blockRef": "blocks/L04/blk-l04-s06b.json"
     },
     {

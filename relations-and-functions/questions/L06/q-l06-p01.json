@@ -1,0 +1,461 @@
+{
+  "id": "q-l06-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "graph-transformations",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Shifted parabolic solar trough"
+  },
+  "stem": {
+    "en": "An engineer mounts a parabolic solar trough above a flat rooftop grid. The base reflector template follows $y = x^2$ with its lowest point at the origin. The installed trough is shifted without changing its shape to follow $y = (x - h)^2 + k$, with a vertical support post standing at $x = x_0$.\n\n- Shifted profile: $y = (x - {{p.h}})^2 + {{p.k}}$\n- Support post position: $x_0 = {{p.x0}}\\text{ m}$\n\n> **Definitions:**\n> - $x$: horizontal position (in $\\text{m}$)\n> - $y$: height above roof (in $\\text{m}$)\n> - $(v_x, v_y)$: lowest point of the shifted curve\n> - $y_0$: curve height at $x = x_0$ (in $\\text{m}$)"
+  },
+  "hero": {
+    "en": "shifted parabolic solar trough on a coordinate grid"
+  },
+  "params": {
+    "h": 3,
+    "k": 2,
+    "x0": 5
+  },
+  "simulation": {
+    "src": "simulations/L06/ShiftedParabolaScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The installed trough follows $y = (x - {{p.h}})^2 + {{p.k}}$, moved from the base parabola $y = x^2$ whose lowest point sits at the origin."
+      },
+      "ask": {
+        "en": "How do you find the horizontal coordinate $v_x$ of the lowest point?"
+      },
+      "options": [
+        {
+          "id": "shiftLeftNegH",
+          "method": "shiftLeftNegH",
+          "kind": "trap",
+          "misconception": "shift-horizontal-sign-flip",
+          "label": {
+            "en": "Move ${{p.h}}$ units left from the origin along the $x$-axis"
+          },
+          "work": [
+            {
+              "en": "Start from the base lowest point at the origin"
+            },
+            {
+              "en": "Move ${{p.h}}$ units left: $v_x = {{claim.vx}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed horizontal coordinate: $v_x = {{claim.vx}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It places the lowest point at $v_x = {{claim.vx}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Check $x = {{claim.vx}}$ inside $(x - {{p.h}})^2$: $({{claim.vx}} - {{p.h}})^2$ is not zero, so that is not the lowest point. A minus sign inside the bracket moves the graph right, opposite to its sign. Really $v_x = {{truth.vx}}\\text{ m}$, not ${{claim.vx}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "shiftRightH",
+          "method": "shiftRightH",
+          "kind": "right",
+          "label": {
+            "en": "Move ${{p.h}}$ units right from the origin along the $x$-axis"
+          },
+          "work": [
+            {
+              "en": "The squared term $(x - {{p.h}})^2$ reaches its minimum value of zero when $x - {{p.h}}$ vanishes"
+            },
+            {
+              "en": "That happens at $x = {{truth.vx}}$, so every point of $y = x^2$ moves ${{p.h}}$ units right"
+            },
+            {
+              "en": "Horizontal coordinate of lowest point: $v_x = {{truth.vx}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "Moving ${{p.h}}$ units right places the lowest point at $v_x = {{truth.vx}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "keepOriginX",
+          "method": "keepOriginX",
+          "kind": "trap",
+          "misconception": "shift-ignores-horizontal",
+          "label": {
+            "en": "Keep the lowest point on the $y$-axis without shifting sideways"
+          },
+          "work": [
+            {
+              "en": "Start from the base lowest point on the $y$-axis"
+            },
+            {
+              "en": "Leave the horizontal coordinate unchanged at ${{claim.vx}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed horizontal coordinate: $v_x = {{claim.vx}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It leaves the lowest point at $v_x = {{claim.vx}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "At $x = {{claim.vx}}$, $({{claim.vx}} - {{p.h}})^2$ is positive rather than zero, so the curve is still falling as $x$ increases toward ${{truth.vx}}$. Subtracting ${{p.h}}$ inside the bracket shifts the whole graph ${{p.h}}$ units right. Really $v_x = {{truth.vx}}\\text{ m}$, not ${{claim.vx}}\\text{ m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "With the horizontal position of the lowest point located, the engineer marks the lowest height $v_y$ of $y = (x - {{p.h}})^2 + {{p.k}}$ above the roof (the bottom of its range)."
+      },
+      "ask": {
+        "en": "How do you find the lowest height $v_y$ of the shifted curve?"
+      },
+      "options": [
+        {
+          "id": "shiftDownNegK",
+          "method": "shiftDownNegK",
+          "kind": "trap",
+          "misconception": "shift-vertical-sign-flip",
+          "label": {
+            "en": "Move ${{p.k}}$ units down from the $x$-axis along the $y$-axis"
+          },
+          "work": [
+            {
+              "en": "Start from the base lowest height on the $x$-axis"
+            },
+            {
+              "en": "Move ${{p.k}}$ units down: $v_y = {{claim.vy}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed lowest height: $v_y = {{claim.vy}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It gives $v_y = {{claim.vy}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Only a number inside the bracket shifts opposite to its sign. Adding ${{p.k}}$ outside the square increases every output by ${{p.k}}$, moving the graph up, not down. Really $v_y = {{truth.vy}}\\text{ m}$, not ${{claim.vy}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "combineHK",
+          "method": "combineHK",
+          "kind": "trap",
+          "misconception": "shift-adds-both-to-height",
+          "label": {
+            "en": "Add ${{p.h}}$ and ${{p.k}}$ together"
+          },
+          "work": [
+            {
+              "en": "Read the inside shift ${{p.h}}$ and the outside shift ${{p.k}}$"
+            },
+            {
+              "en": "Add the two shift numbers: ${{p.h}} + {{p.k}} = {{claim.vy}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed lowest height: $v_y = {{claim.vy}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It gives $v_y = {{claim.vy}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "The number ${{p.h}}$ inside the bracket moves the graph sideways and does not change the range. At $x = {{truth.vx}}$, $(x - {{p.h}})^2$ is zero, leaving only the outside $+ {{p.k}}$. Really $v_y = {{truth.vy}}\\text{ m}$, not ${{claim.vy}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "shiftUpK",
+          "method": "shiftUpK",
+          "kind": "right",
+          "label": {
+            "en": "Move ${{p.k}}$ units up from the $x$-axis along the $y$-axis"
+          },
+          "work": [
+            {
+              "en": "At $x = {{truth.vx}}$, the squared term $(x - {{p.h}})^2$ equals zero"
+            },
+            {
+              "en": "Adding ${{p.k}}$ outside the square moves every point ${{p.k}}$ units up, lifting the lowest height to ${{truth.vy}}\\text{ m}$"
+            },
+            {
+              "en": "Lowest height: $v_y = {{truth.vy}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "Moving ${{p.k}}$ units up gives the lowest height $v_y = {{truth.vy}}\\text{ m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "A vertical support post stands at $x_0 = {{p.x0}}\\text{ m}$, where the shifted trough $y = (x - {{p.h}})^2 + {{p.k}}$ rests on top of the post."
+      },
+      "ask": {
+        "en": "How do you find the height $y_0$ of the curve at $x_0 = {{p.x0}}\\text{ m}$?"
+      },
+      "options": [
+        {
+          "id": "evalShiftedRule",
+          "method": "evalShiftedRule",
+          "kind": "right",
+          "label": {
+            "en": "Square the horizontal offset $(x_0 - v_x)$ and add $v_y$"
+          },
+          "work": [
+            {
+              "en": "Horizontal offset from the lowest point: ${{p.x0}} - {{truth.vx}} = {{truth.dx}}\\text{ m}$"
+            },
+            {
+              "en": "Square the offset: $({{truth.dx}})^2 = {{truth.dxSq}}\\text{ m}$"
+            },
+            {
+              "en": "Add the vertical lift $v_y = {{truth.vy}}$: ${{truth.dxSq}} + {{truth.vy}} = {{truth.yAtX0}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "Squaring the offset and adding $v_y$ gives $y_0 = {{truth.yAtX0}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "dropVerticalShift",
+          "method": "dropVerticalShift",
+          "kind": "trap",
+          "misconception": "shift-eval-drops-vertical",
+          "label": {
+            "en": "Square the horizontal offset $(x_0 - v_x)$ alone"
+          },
+          "work": [
+            {
+              "en": "Horizontal offset from the lowest point: ${{p.x0}} - {{truth.vx}} = {{truth.dx}}\\text{ m}$"
+            },
+            {
+              "en": "Square the offset alone: $({{truth.dx}})^2 = {{claim.yAtX0}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed height: $y_0 = {{claim.yAtX0}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It gives $y_0 = {{claim.yAtX0}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "${{claim.yAtX0}}\\text{ m}$ is only the rise above the lowest point of the curve, leaving out the vertical shift $+ {{truth.vy}}\\text{ m}$ that lifted the whole trough off the roof. Really $y_0 = {{truth.dxSq}} + {{truth.vy}} = {{truth.yAtX0}}\\text{ m}$, not ${{claim.yAtX0}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "dropHorizontalShift",
+          "method": "dropHorizontalShift",
+          "kind": "trap",
+          "misconception": "shift-eval-drops-horizontal",
+          "label": {
+            "en": "Square $x_0$ directly and add $v_y$"
+          },
+          "work": [
+            {
+              "en": "Take the post coordinate $x_0 = {{p.x0}}\\text{ m}$ without subtracting $v_x$"
+            },
+            {
+              "en": "Square $x_0$ directly and add $v_y = {{truth.vy}}$: $({{p.x0}})^2 + {{truth.vy}} = {{claim.yAtX0}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed height: $y_0 = {{claim.yAtX0}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It gives $y_0 = {{claim.yAtX0}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Squaring ${{p.x0}}$ directly evaluates $y = x^2 + {{truth.vy}}$, ignoring the horizontal shift of ${{truth.vx}}\\text{ m}$ right. You must subtract $v_x$ before squaring. Really $y_0 = ({{p.x0}} - {{truth.vx}})^2 + {{truth.vy}} = {{truth.yAtX0}}\\text{ m}$, not ${{claim.yAtX0}}\\text{ m}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "h": 4,
+      "k": 3,
+      "x0": 6
+    },
+    "stem": {
+      "en": "A second parabolic solar trough is shifted from the base template $y = x^2$ without changing its shape to follow $y = (x - h)^2 + k$, with a vertical support post standing at $x = x_0$.\n\n- Shifted profile: $y = (x - {{p.h}})^2 + {{p.k}}$\n- Support post position: $x_0 = {{p.x0}}\\text{ m}$\n\n> **Definitions:**\n> - $x$: horizontal position (in $\\text{m}$)\n> - $y$: height above roof (in $\\text{m}$)\n> - $(v_x, v_y)$: lowest point of the shifted curve\n> - $y_0$: curve height at $x = x_0$ (in $\\text{m}$)"
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "vx",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) horizontal coordinate of the lowest point, in m"
+        },
+        "hints": [
+          {
+            "en": "Find the value of $x$ that makes $(x - {{p.h}})^2$ equal to zero."
+          },
+          {
+            "en": "Subtracting ${{p.h}}$ inside the bracket moves the graph ${{p.h}}$ units right."
+          }
+        ],
+        "work": [
+          {
+            "en": "Set the inside expression $x - {{p.h}}$ to zero"
+          },
+          {
+            "en": "The graph moves ${{p.h}}$ units right from the origin"
+          },
+          {
+            "en": "Horizontal coordinate: $v_x = {{truth.vx}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "vy",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) lowest height of the shifted curve, in m"
+        },
+        "hints": [
+          {
+            "en": "At the lowest point, $(x - {{p.h}})^2$ equals zero."
+          },
+          {
+            "en": "Adding ${{p.k}}$ outside the square moves every point ${{p.k}}$ units up."
+          }
+        ],
+        "work": [
+          {
+            "en": "At $x = {{truth.vx}}$, the squared term $(x - {{p.h}})^2$ is zero"
+          },
+          {
+            "en": "The outside $+ {{p.k}}$ moves the lowest height up by ${{p.k}}\\text{ m}$"
+          },
+          {
+            "en": "Lowest height: $v_y = {{truth.vy}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "yAtX0",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) curve height at the support post, in m"
+        },
+        "hints": [
+          {
+            "en": "First find the horizontal offset $x_0 - v_x = {{p.x0}} - {{truth.vx}}$."
+          },
+          {
+            "en": "Square that offset and add the lowest height $v_y = {{truth.vy}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Horizontal offset: ${{p.x0}} - {{truth.vx}} = {{truth.dx}}\\text{ m}$"
+          },
+          {
+            "en": "Square the offset and add $v_y$: $({{truth.dx}})^2 + {{truth.vy}} = {{truth.dxSq}} + {{truth.vy}}$"
+          },
+          {
+            "en": "Curve height at support post: $y_0 = {{truth.yAtX0}}\\text{ m}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "h",
+        "param": "h",
+        "values": [
+          1,
+          3,
+          4
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Horizontal shift h"
+        }
+      },
+      {
+        "id": "k",
+        "param": "k",
+        "values": [
+          2,
+          4,
+          6
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Vertical shift k"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "hShift",
+      "kShift"
+    ],
+    "rows": [
+      "vx",
+      "vy",
+      "yAtX0"
+    ]
+  },
+  "method": {
+    "en": "First read the inside shift of $y = (x - h)^2 + k$ opposite to its sign: subtracting $h$ inside moves the lowest point $h$ units right to $v_x = h$. Next read the outside shift $+ k$ directly: it lifts every point $k$ units up to lowest height $v_y = k$. Finally evaluate the height at $x = x_0$ by squaring the horizontal offset $(x_0 - v_x)$ and adding $v_y$."
+  },
+  "explanation": {
+    "en": "(a) $(x - h)^2$ reaches zero when $x = h$, so the parabola moves $h$ units right and $v_x = h$. (b) Adding $k$ outside the square lifts every output by $k$, so the lowest height (bottom of the range) is $v_y = k$. (c) Substituting $x = x_0$ gives $y_0 = (x_0 - h)^2 + k$."
+  },
+  "tags": [
+    "relations-and-functions",
+    "transformations",
+    "horizontal-shift",
+    "vertical-shift",
+    "quadratic-function",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

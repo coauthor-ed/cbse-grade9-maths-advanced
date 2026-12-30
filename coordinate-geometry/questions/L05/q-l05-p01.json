@@ -1,0 +1,505 @@
+{
+  "id": "q-l05-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "kemh1-ch9",
+  "topicId": "perpendicular-lines-condition",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Perpendicular spur road"
+  },
+  "stem": {
+    "en": "On a site coordinate grid (in metres), an existing straight irrigation canal passes through two survey stakes, and a new straight access road must run **perpendicular** (at a right angle) to the canal through a gate.\n\n- Main canal stakes: $A({{p.x1}}, {{p.y1}})$ and $B({{p.x2}}, {{p.y2}})$\n- Gate junction: $P({{p.x3}}, {{p.y3}})$\n- Target survey station: $x = {{p.x4}}$\n\n> **Symbols:** Write the main canal as $y = m_1 x + c_1$ and the perpendicular spur road as $y = m_2 x + c_2$, where $m_1$ and $m_2$ are their **slopes** (in m/m) and $c_2$ is the **$y$-intercept** of the spur road (in m)."
+  },
+  "hero": {
+    "en": "coordinate survey map"
+  },
+  "params": {
+    "x1": 0,
+    "y1": 2,
+    "x2": 4,
+    "y2": 4,
+    "x3": 3,
+    "y3": 8,
+    "x4": 5
+  },
+  "simulation": {
+    "src": "simulations/L05/PerpendicularSpurScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "The main canal passes through $A({{p.x1}}, {{p.y1}})$ and $B({{p.x2}}, {{p.y2}})$. The new spur road must meet the main canal at a right angle."
+      },
+      "ask": {
+        "en": "How do you find the slope $m_2$ of the perpendicular spur road?"
+      },
+      "options": [
+        {
+          "id": "posReciprocal",
+          "method": "posReciprocal",
+          "kind": "trap",
+          "misconception": "perp-positive-reciprocal",
+          "label": {
+            "en": "Find the canal slope $m_1 = ({{p.y2}} - {{p.y1}}) \\div ({{p.x2}} - {{p.x1}})$ and take its positive reciprocal $1 \\div m_1$"
+          },
+          "work": [
+            {
+              "en": "Canal slope: $m_1 = ({{p.y2}} - {{p.y1}}) \\div ({{p.x2}} - {{p.x1}}) = {{truth.dy}} \\div {{truth.dx}} = {{truth.m1}}\\text{ m/m}$"
+            },
+            {
+              "en": "Take the positive reciprocal of ${{truth.m1}}$: $m_2 = {{claim.m2}}\\text{ m/m}$"
+            },
+            {
+              "en": "Product of slopes: $m_1 \\cdot m_2 = ({{truth.m1}})({{claim.m2}}) = {{claim.prod}}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the spur road has slope $m_2 = {{claim.m2}}\\text{ m/m}$, giving $m_1 \\cdot m_2 = {{claim.prod}}$."
+          },
+          "contradiction": {
+            "en": "Two non-vertical lines meet at a right angle when the product of their slopes is negative one, not positive one. Flipping ${{truth.m1}}$ and reversing its sign gives $m_2 = {{truth.m2}}\\text{ m/m}$, not ${{claim.m2}}\\text{ m/m}$."
+          }
+        },
+        {
+          "id": "sameSlope",
+          "method": "sameSlope",
+          "kind": "trap",
+          "misconception": "perp-same-slope",
+          "label": {
+            "en": "Find the canal slope $m_1 = ({{p.y2}} - {{p.y1}}) \\div ({{p.x2}} - {{p.x1}})$ and use that same slope $m_2 = m_1$"
+          },
+          "work": [
+            {
+              "en": "Canal slope: $m_1 = ({{p.y2}} - {{p.y1}}) \\div ({{p.x2}} - {{p.x1}}) = {{truth.dy}} \\div {{truth.dx}} = {{truth.m1}}\\text{ m/m}$"
+            },
+            {
+              "en": "Set $m_2 = m_1 = {{claim.m2}}\\text{ m/m}$"
+            },
+            {
+              "en": "Product of slopes: $m_1 \\cdot m_2 = ({{truth.m1}})({{claim.m2}}) = {{claim.prod}}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the spur road has slope $m_2 = {{claim.m2}}\\text{ m/m}$, parallel to the canal."
+          },
+          "contradiction": {
+            "en": "Equal slopes ($m_1 = m_2$) make two lines parallel so they never meet at a right angle. Perpendicular lines have slopes whose product is negative one, giving $m_2 = {{truth.m2}}\\text{ m/m}$, not ${{claim.m2}}\\text{ m/m}$."
+          }
+        },
+        {
+          "id": "negReciprocal",
+          "method": "negReciprocal",
+          "kind": "right",
+          "label": {
+            "en": "Find the canal slope $m_1 = ({{p.y2}} - {{p.y1}}) \\div ({{p.x2}} - {{p.x1}})$ and take its negative reciprocal $-1 \\div m_1$"
+          },
+          "work": [
+            {
+              "en": "Find the canal slope: $m_1 = ({{p.y2}} - {{p.y1}}) \\div ({{p.x2}} - {{p.x1}}) = {{truth.dy}} \\div {{truth.dx}} = {{truth.m1}}\\text{ m/m}$"
+            },
+            {
+              "en": "Take the negative reciprocal of $m_1 = {{truth.m1}}$ so $m_1 \\cdot m_2 = {{truth.prod}}$: $m_2 = {{truth.m2}}\\text{ m/m}$"
+            },
+            {
+              "when": "posM1",
+              "en": "Check product: $({{truth.m1}})({{truth.m2}}) = {{truth.prod}}$ (the canal rises, so the perpendicular spur road falls)"
+            },
+            {
+              "when": "negM1",
+              "en": "Check product: $({{truth.m1}})({{truth.m2}}) = {{truth.prod}}$ (the canal falls, so the perpendicular spur road rises)"
+            }
+          ],
+          "result": {
+            "en": "The perpendicular spur road has slope $m_2 = {{truth.m2}}\\text{ m/m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "The perpendicular spur road follows $y = m_2 x + c_2$ with the perpendicular slope $m_2$ and must pass through gate junction $P({{p.x3}}, {{p.y3}})$."
+      },
+      "ask": {
+        "en": "How do you find the $y$-intercept $c_2$ of the perpendicular spur road through $P({{p.x3}}, {{p.y3}})$?"
+      },
+      "options": [
+        {
+          "id": "subSlopeTimesX",
+          "method": "subSlopeTimesX",
+          "kind": "right",
+          "label": {
+            "en": "Substitute $P({{p.x3}}, {{p.y3}})$ into $y = m_2 x + c_2$ and subtract $m_2 \\times {{p.x3}}$ from ${{p.y3}}$"
+          },
+          "work": [
+            {
+              "en": "Substitute $({{p.x3}}, {{p.y3}})$ and $m_2 = {{truth.m2}}$ into $y = m_2 x + c_2$: ${{p.y3}} = ({{truth.m2}})({{p.x3}}) + c_2$"
+            },
+            {
+              "when": "posM2x3",
+              "en": "Subtract ${{truth.m2x3}}$ from ${{p.y3}}$: $c_2 = {{p.y3}} - {{truth.m2x3}} = {{truth.c2}}\\text{ m}$"
+            },
+            {
+              "when": "negM2x3",
+              "en": "Subtract $-{{truth.absM2x3}}$ from ${{p.y3}}$: $c_2 = {{p.y3}} - (-{{truth.absM2x3}}) = {{p.y3}} + {{truth.absM2x3}} = {{truth.c2}}\\text{ m}$"
+            },
+            {
+              "when": "posC2",
+              "en": "Spur road rule: $y = {{truth.m2}}x + {{truth.c2}}$ (cuts the $y$-axis ${{truth.c2}}\\text{ m}$ above the origin)"
+            },
+            {
+              "when": "negC2",
+              "en": "Spur road rule: $y = {{truth.m2}}x - {{truth.absC2}}$ (cuts the $y$-axis ${{truth.absC2}}\\text{ m}$ below the origin)"
+            }
+          ],
+          "result": {
+            "en": "The perpendicular spur road crosses the $y$-axis at height ${{truth.c2}}\\text{ m}$, so $c_2 = {{truth.c2}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "addSlopeTimesX",
+          "method": "addSlopeTimesX",
+          "kind": "trap",
+          "misconception": "sign-on-transpose",
+          "label": {
+            "en": "Multiply the perpendicular slope $m_2$ by $x_3 = {{p.x3}}$ and add that product to $y_3 = {{p.y3}}$"
+          },
+          "work": [
+            {
+              "en": "Compute $m_2 \\times x_3 = ({{truth.m2}})({{p.x3}}) = {{truth.m2x3}}$"
+            },
+            {
+              "en": "Add to $y_3$: $c_2 = {{p.y3}} + ({{truth.m2x3}}) = {{claim.c2}}\\text{ m}$"
+            },
+            {
+              "en": "Check at $x = {{p.x3}}$: $y = {{truth.m2x3}} + ({{claim.c2}}) = {{claim.yAtP}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims $c_2 = {{claim.c2}}\\text{ m}$, which puts the line at height ${{claim.yAtP}}\\text{ m}$ at $x = {{p.x3}}$."
+          },
+          "contradiction": {
+            "en": "With $c_2 = {{claim.c2}}$, the line passes through $({{p.x3}}, {{claim.yAtP}})$, missing gate $P({{p.x3}}, {{p.y3}})$. Solving ${{p.y3}} = ({{truth.m2}})({{p.x3}}) + c_2$ requires subtracting ${{truth.m2x3}}$ from ${{p.y3}}$, giving $c_2 = {{truth.c2}}\\text{ m}$, not ${{claim.c2}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "usePointY",
+          "method": "usePointY",
+          "kind": "trap",
+          "misconception": "intercept-read-point-y",
+          "label": {
+            "en": "Use the $y$-coordinate of gate $P$, $y_3 = {{p.y3}}$, directly as the $y$-intercept $c_2$"
+          },
+          "work": [
+            {
+              "en": "Read the vertical coordinate of gate $P$: $y_3 = {{p.y3}}\\text{ m}$"
+            },
+            {
+              "en": "Set $c_2 = y_3 = {{claim.c2}}\\text{ m}$"
+            },
+            {
+              "en": "Check at $x = {{p.x3}}$: $y = ({{truth.m2}})({{p.x3}}) + ({{claim.c2}}) = {{claim.yAtP}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims $c_2 = {{claim.c2}}\\text{ m}$, which puts the line at height ${{claim.yAtP}}\\text{ m}$ at $x = {{p.x3}}$."
+          },
+          "contradiction": {
+            "en": "The $y$-intercept is the height where the line crosses the $y$-axis (where $x$ is zero), not at $x = {{p.x3}}$. With $c_2 = {{claim.c2}}$, the line reaches ${{claim.yAtP}}\\text{ m}$ at $x = {{p.x3}}$ instead of ${{p.y3}}\\text{ m}$. Subtracting $m_2 x_3 = {{truth.m2x3}}$ gives $c_2 = {{truth.c2}}\\text{ m}$, not ${{claim.c2}}\\text{ m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "The perpendicular spur road follows $y = m_2 x + c_2$ with the slope $m_2$ and $y$-intercept $c_2$ found above. Surveyors need its $y$-coordinate $y_4$ at target station $x = {{p.x4}}$."
+      },
+      "ask": {
+        "en": "How do you find the $y$-coordinate $y_4$ of the perpendicular spur road at $x = {{p.x4}}$?"
+      },
+      "options": [
+        {
+          "id": "useCanalRule",
+          "method": "useCanalRule",
+          "kind": "trap",
+          "misconception": "perp-eval-main-line",
+          "label": {
+            "en": "Multiply the main canal slope $m_1$ by $x_4 = {{p.x4}}$ and add the main canal's $y$-intercept $c_1$"
+          },
+          "work": [
+            {
+              "en": "Use the main canal rule $y = {{truth.m1}}x + {{truth.c1}}$"
+            },
+            {
+              "en": "Evaluate at $x = {{p.x4}}$: $y = ({{truth.m1}})({{p.x4}}) + {{truth.c1}}$"
+            },
+            {
+              "en": "Claimed height $= {{claim.y4}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It gives height $y = {{claim.y4}}\\text{ m}$ at station $x = {{p.x4}}$."
+          },
+          "contradiction": {
+            "en": "$y = {{truth.m1}}x + {{truth.c1}}$ is the existing main canal $AB$, not the perpendicular spur road through gate $P$. Evaluating the spur road $y = {{truth.m2}}x + ({{truth.c2}})$ at $x = {{p.x4}}$ gives $y_4 = {{truth.y4}}\\text{ m}$, not ${{claim.y4}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "evalSpurLine",
+          "method": "evalSpurLine",
+          "kind": "right",
+          "label": {
+            "en": "Multiply the perpendicular slope $m_2$ by $x_4 = {{p.x4}}$ and add the spur road's $y$-intercept $c_2$"
+          },
+          "work": [
+            {
+              "en": "Use the spur road equation $y = m_2 x + c_2$ at $x = {{p.x4}}$"
+            },
+            {
+              "en": "Multiply perpendicular slope by station coordinate: $m_2 \\times x_4 = ({{truth.m2}})({{p.x4}}) = {{truth.m2x4}}$"
+            },
+            {
+              "when": "posC2",
+              "en": "Add the spur $y$-intercept $c_2 = {{truth.c2}}$: $y_4 = {{truth.m2x4}} + {{truth.c2}} = {{truth.y4}}\\text{ m}$"
+            },
+            {
+              "when": "negC2",
+              "en": "Add the spur $y$-intercept $c_2 = {{truth.c2}}$: $y_4 = {{truth.m2x4}} - {{truth.absC2}} = {{truth.y4}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "At target station $x = {{p.x4}}$, the perpendicular spur road is at $y_4 = {{truth.y4}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "dropIntercept",
+          "method": "dropIntercept",
+          "kind": "trap",
+          "misconception": "linear-drop-intercept",
+          "label": {
+            "en": "Multiply the perpendicular slope $m_2$ by the station coordinate $x_4 = {{p.x4}}$"
+          },
+          "work": [
+            {
+              "en": "Write $y = m_2 \\times x_4$"
+            },
+            {
+              "en": "Substitute values: $({{truth.m2}})({{p.x4}})$"
+            },
+            {
+              "en": "Claimed height $= {{claim.y4}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It gives height $y = {{claim.y4}}\\text{ m}$ at station $x = {{p.x4}}$."
+          },
+          "contradiction": {
+            "en": "The rule $y = {{truth.m2}}x$ passes through the origin, whereas this spur road cuts the $y$-axis at height ${{truth.c2}}\\text{ m}$. Including $c_2 = {{truth.c2}}$ gives $y_4 = {{truth.m2x4}} + ({{truth.c2}}) = {{truth.y4}}\\text{ m}$, not ${{claim.y4}}\\text{ m}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "x1": 0,
+      "y1": 7,
+      "x2": 4,
+      "y2": 6,
+      "x3": 3,
+      "y3": 10,
+      "x4": 2
+    },
+    "stem": {
+      "en": "On a separate survey grid (in metres), an existing straight drainage channel passes through two marker stakes, and a new straight footbridge must run **perpendicular** (at a right angle) to the channel through an entry pier.\n\n- Drainage channel stakes: $A({{p.x1}}, {{p.y1}})$ and $B({{p.x2}}, {{p.y2}})$\n- Entry pier: $P({{p.x3}}, {{p.y3}})$\n- Target survey station: $x = {{p.x4}}$\n\n> **Symbols:** Write the channel as $y = m_1 x + c_1$ and the perpendicular footbridge as $y = m_2 x + c_2$, where $m_1$ and $m_2$ are their slopes (in m/m) and $c_2$ is the $y$-intercept of the footbridge (in m)."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "m2",
+        "unit": "m/m",
+        "units": [
+          "m/m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) slope of the perpendicular line, in m/m"
+        },
+        "hints": [
+          {
+            "en": "First find the main line slope $m_1 = ({{p.y2}} - {{p.y1}}) \\div ({{p.x2}} - {{p.x1}})$."
+          },
+          {
+            "en": "For a perpendicular line, the slopes multiply to negative one, so flip $m_1$ and reverse its sign."
+          }
+        ],
+        "work": [
+          {
+            "en": "Find vertical and horizontal changes: $y_2 - y_1 = {{p.y2}} - {{p.y1}} = {{truth.dy}}$ and $x_2 - x_1 = {{p.x2}} - {{p.x1}} = {{truth.dx}}$"
+          },
+          {
+            "en": "Main line slope: $m_1 = {{truth.dy}} \\div {{truth.dx}} = {{truth.m1}}\\text{ m/m}$"
+          },
+          {
+            "en": "Perpendicular slope (negative reciprocal of ${{truth.m1}}$): $m_2 = {{truth.m2}}\\text{ m/m}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "c2",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) y-intercept of the perpendicular line through P, in m"
+        },
+        "hints": [
+          {
+            "en": "The perpendicular line has slope $m_2 = {{truth.m2}}$, so $y = {{truth.m2}}x + c_2$."
+          },
+          {
+            "en": "Substitute $P({{p.x3}}, {{p.y3}})$ and solve $c_2 = {{p.y3}} - ({{truth.m2}})({{p.x3}})$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Use the perpendicular line rule $y = m_2 x + c_2$ with slope $m_2 = {{truth.m2}}$"
+          },
+          {
+            "en": "Substitute $P({{p.x3}}, {{p.y3}})$: ${{p.y3}} = ({{truth.m2}})({{p.x3}}) + c_2$"
+          },
+          {
+            "en": "Solve for $c_2$: $c_2 = {{p.y3}} - ({{truth.m2x3}}) = {{truth.c2}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "y4",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) y-coordinate of the perpendicular line at x = {{p.x4}}, in m"
+        },
+        "hints": [
+          {
+            "en": "Use the perpendicular line equation $y = {{truth.m2}}x + c_2$ with $c_2 = {{truth.c2}}$."
+          },
+          {
+            "en": "Substitute $x = {{p.x4}}$: $y_4 = ({{truth.m2}})({{p.x4}}) + ({{truth.c2}})$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Use the perpendicular line equation $y = {{truth.m2}}x + ({{truth.c2}})$"
+          },
+          {
+            "en": "Substitute $x = {{p.x4}}$: $y_4 = ({{truth.m2}})({{p.x4}}) + ({{truth.c2}})$"
+          },
+          {
+            "en": "$y_4 = {{truth.m2x4}} + ({{truth.c2}}) = {{truth.y4}}\\text{ m}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m/m",
+      "m"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "y2",
+        "param": "y2",
+        "values": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Stake B height"
+        }
+      },
+      {
+        "id": "y3",
+        "param": "y3",
+        "values": [
+          -8,
+          2,
+          8,
+          12
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Gate P height"
+        }
+      },
+      {
+        "id": "x4",
+        "param": "x4",
+        "values": [
+          2,
+          5,
+          7,
+          9
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Target station"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "m1",
+      "c1",
+      "m2x4"
+    ],
+    "rows": [
+      "m2",
+      "c2",
+      "y4"
+    ]
+  },
+  "method": {
+    "en": "Find the main line slope by dividing vertical change by horizontal change between the two stakes, then take its negative reciprocal so the two slopes multiply to negative one. Substitute the junction coordinates into the perpendicular line rule and subtract the slope-times-x product from the junction height to find the y-intercept. Finally, multiply the perpendicular slope by the target station coordinate and add the y-intercept."
+  },
+  "explanation": {
+    "en": "(a) Compute the main line slope $m_1 = ({{p.y2}} - {{p.y1}}) \\div ({{p.x2}} - {{p.x1}})$, then take its negative reciprocal $m_2 = -1 \\div m_1$. (b) Substitute $P({{p.x3}}, {{p.y3}})$ into $y = m_2 x + c_2$ and solve $c_2 = {{p.y3}} - m_2 \\times {{p.x3}}$. (c) Evaluate the perpendicular line at $x = {{p.x4}}$: $y_4 = m_2 \\times {{p.x4}} + c_2$."
+  },
+  "tags": [
+    "coordinate-geometry",
+    "slope",
+    "perpendicular-lines",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

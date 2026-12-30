@@ -11,6 +11,9 @@
   ],
   "blocks": [
     {
+      "blockRef": "blocks/L02/blk-l02-s01-socratic.json"
+    },
+    {
       "blockRef": "blocks/L02/blk-l02-s02.json"
     },
     {
@@ -59,8 +62,10 @@
   "flow": {},
   "authoring": {
     "status": "human-approved",
-    "reviewedBy": null,
+    "reviewedBy": "owner",
     "flags": [],
-    "reviewedAt": "2026-11-23T10:07:18.423Z"
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout"
   }
 }

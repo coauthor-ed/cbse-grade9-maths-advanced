@@ -65,5 +65,6 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-18T11:45:34.812Z"
-  }
+  },
+  "socraticRepairMode": "socratic"
 }

@@ -1,0 +1,520 @@
+{
+  "id": "q-l04-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "kemh1-ch1",
+  "topicId": "two-set-counting",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "School club sign-up survey"
+  },
+  "stem": {
+    "en": "A school surveys its senior students about joining two after-school clubs: Robotics ($R$) and Drama ($D$).\n\n- Total students surveyed: $n(U) = {{p.U}}$\n- Signed up for Robotics: $n(R) = {{p.a}}$\n- Signed up for Drama: $n(D) = {{p.b}}$\n- Signed up for neither club: ${{p.z}}$ students\n\n> **Symbols:** Let $R$ be the set of students in Robotics and $D$ be the set of students in Drama."
+  },
+  "hero": {
+    "en": "club sign-up pinboard"
+  },
+  "params": {
+    "U": 80,
+    "a": 48,
+    "b": 38,
+    "z": 10
+  },
+  "simulation": {
+    "src": "simulations/L04/ClubSurveyScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "Out of ${{p.U}}$ students surveyed, ${{p.z}}$ signed up for neither club. First find $n(R \\cup D)$, the number of students who joined at least one club."
+      },
+      "ask": {
+        "en": "How do you find how many students joined at least one club?"
+      },
+      "options": [
+        {
+          "id": "addBothSets",
+          "method": "addBothSets",
+          "kind": "trap",
+          "misconception": "sets-add-sets-for-union",
+          "label": {
+            "en": "Add the Robotics sign-ups and the Drama sign-ups together"
+          },
+          "work": [
+            {
+              "en": "Use the sum of the two club counts: $n(R) + n(D)$"
+            },
+            {
+              "en": "Substitute the sign-ups: ${{p.a}} + {{p.b}} = {{claim.inUnion}}$"
+            },
+            {
+              "en": "Claimed count in at least one club $= {{claim.inUnion}}$ students (out of ${{p.U}}$ surveyed)"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.inUnion}}$ students joined at least one club."
+          },
+          "contradiction": {
+            "en": "Adding $n(R) + n(D) = {{claim.inUnion}}$ only works when the two clubs have no overlap at all; whenever students join both clubs, they are counted twice. To find $n(R \\cup D)$ directly from the survey, remove the ${{p.z}}$ students in neither club from the ${{p.U}}$ surveyed: $n(R \\cup D) = {{p.U}} - {{p.z}} = {{truth.inUnion}}$."
+          }
+        },
+        {
+          "id": "subNeither",
+          "method": "subNeither",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the students in neither club from the total surveyed"
+          },
+          "work": [
+            {
+              "en": "Everyone surveyed is either in at least one club or in neither: $n(R \\cup D) = n(U) - n((R \\cup D)')$"
+            },
+            {
+              "en": "Substitute the survey totals: $n(R \\cup D) = {{p.U}} - {{p.z}}$"
+            },
+            {
+              "en": "$n(R \\cup D) = {{truth.inUnion}}$ students"
+            }
+          ],
+          "result": {
+            "en": "Taking off the ${{p.z}}$ students in neither club leaves $n(R \\cup D) = {{truth.inUnion}}$ students inside the two rings."
+          }
+        },
+        {
+          "id": "useTotalU",
+          "method": "useTotalU",
+          "kind": "trap",
+          "misconception": "sets-confuse-union-with-universal",
+          "label": {
+            "en": "Take the total number of students surveyed as $n(R \\cup D)$"
+          },
+          "work": [
+            {
+              "en": "Set the union equal to the universal set: $n(R \\cup D) = n(U)$"
+            },
+            {
+              "en": "Substitute the survey total: $n(R \\cup D) = {{claim.inUnion}}$"
+            },
+            {
+              "en": "Including the ${{p.z}}$ students in neither club would then require ${{p.U}} + {{p.z}}$ places"
+            }
+          ],
+          "result": {
+            "en": "It says all ${{claim.inUnion}}$ surveyed students are inside the two clubs."
+          },
+          "contradiction": {
+            "en": "That puts the ${{p.z}}$ students who joined neither club inside $R \\cup D$, which leaves no room for them in a survey of ${{p.U}}$ students. Only the students who joined at least one club belong in $R \\cup D$, so $n(R \\cup D) = {{p.U}} - {{p.z}} = {{truth.inUnion}}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Now use $n(R \\cup D)$ from part (a), together with $n(R) = {{p.a}}$ in Robotics and $n(D) = {{p.b}}$ in Drama."
+      },
+      "ask": {
+        "en": "How do you find $n(R \\cap D)$, the number of students in both clubs?"
+      },
+      "options": [
+        {
+          "id": "subGroupSizes",
+          "method": "subGroupSizes",
+          "kind": "trap",
+          "misconception": "sets-subtract-group-sizes",
+          "label": {
+            "en": "Subtract the Drama sign-ups from the Robotics sign-ups"
+          },
+          "work": [
+            {
+              "en": "Take the difference of the two club counts: $n(R) - n(D)$"
+            },
+            {
+              "en": "Substitute the counts: ${{p.a}} - {{p.b}} = {{claim.both}}$"
+            },
+            {
+              "en": "Check the union with overlap ${{claim.both}}$: $({{p.a}} - {{claim.both}}) + {{claim.both}} + ({{p.b}} - {{claim.both}})$, giving ${{claim.checkUnion}}$"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.both}}$ students are in both clubs, which puts ${{claim.checkUnion}}$ students in the two rings."
+          },
+          "contradiction": {
+            "en": "$n(R) - n(D) = {{claim.both}}$ only tells how many more students joined Robotics than Drama. With ${{claim.both}}$ in both, the two rings would hold ${{claim.checkUnion}}$ students instead of ${{truth.inUnion}}$. Using $n(R \\cap D)$ equals $n(R) + n(D) - n(R \\cup D)$ gives ${{truth.sumAB}} - {{truth.inUnion}} = {{truth.both}}$."
+          }
+        },
+        {
+          "id": "subFromTotalU",
+          "method": "subFromTotalU",
+          "kind": "trap",
+          "misconception": "sets-subtract-universal-for-overlap",
+          "label": {
+            "en": "Add the two club counts and subtract the total surveyed $n(U)$"
+          },
+          "work": [
+            {
+              "en": "Sum of club sign-ups: ${{p.a}} + {{p.b}} = {{truth.sumAB}}$"
+            },
+            {
+              "en": "Subtract the survey total $n(U)$: ${{truth.sumAB}} - {{p.U}} = {{claim.both}}$"
+            },
+            {
+              "en": "Check the union with overlap ${{claim.both}}$: ${{truth.sumAB}} - {{claim.both}} = {{claim.checkUnion}}$"
+            }
+          ],
+          "result": {
+            "en": "It says ${{claim.both}}$ students are in both clubs, which fills ${{claim.checkUnion}}$ places inside the two rings."
+          },
+          "contradiction": {
+            "en": "Subtracting $n(U) = {{p.U}}$ works only when nobody is outside both rings. Here ${{p.z}}$ students joined neither club, so the two rings can hold only $n(R \\cup D) = {{truth.inUnion}}$ students, not ${{p.U}}$. Really $n(R \\cap D) = {{truth.sumAB}} - {{truth.inUnion}} = {{truth.both}}$."
+          }
+        },
+        {
+          "id": "unionOvershoot",
+          "method": "unionOvershoot",
+          "kind": "right",
+          "label": {
+            "en": "Add the two club counts and subtract $n(R \\cup D)$"
+          },
+          "work": [
+            {
+              "en": "Two-set overlap formula: $n(R \\cap D)$ equals $n(R) + n(D) - n(R \\cup D)$"
+            },
+            {
+              "en": "Sum of club sign-ups: $n(R) + n(D) = {{p.a}} + {{p.b}} = {{truth.sumAB}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "Subtract $n(R \\cup D)$: $n(R \\cap D) = {{truth.sumAB}} - {{truth.inUnion}} = {{truth.both}}$"
+            },
+            {
+              "when": "!validHigh",
+              "en": "Compare the larger club with $n(R \\cup D)$: ${{truth.maxClub}} > {{truth.inUnion}}$ by ${{truth.shortBy}}$"
+            },
+            {
+              "when": "!validHigh",
+              "en": "Even one club alone does not fit inside ${{truth.inUnion}}$ places, so no valid overlap exists"
+            },
+            {
+              "when": "!validLow",
+              "en": "Compare the sum of sign-ups with $n(R \\cup D)$: ${{truth.sumAB}} < {{truth.inUnion}}$ by ${{truth.gapBy}}$"
+            },
+            {
+              "when": "!validLow",
+              "en": "Even with zero overlap, the two clubs cannot cover ${{truth.inUnion}}$ students, so no valid overlap exists"
+            }
+          ],
+          "result": {
+            "en": "The extra sign-ups above $n(R \\cup D)$ are the students counted twice: $n(R \\cap D) = {{truth.sumAB}} - {{truth.inUnion}} = {{truth.both}}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "Now find how many students joined **exactly one** club."
+      },
+      "ask": {
+        "en": "How do you find how many students joined exactly one club?"
+      },
+      "options": [
+        {
+          "id": "subOverlapBoth",
+          "method": "subOverlapBoth",
+          "kind": "right",
+          "label": {
+            "en": "Subtract the overlap from each club count to get Robotics only and Drama only, then add"
+          },
+          "work": [
+            {
+              "when": "validSurvey",
+              "en": "Robotics only: ${{p.a}} - {{truth.both}} = {{truth.onlyR}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "Drama only: ${{p.b}} - {{truth.both}} = {{truth.onlyD}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "Exactly one club $= {{truth.onlyR}} + {{truth.onlyD}} = {{truth.exactOne}}$"
+            },
+            {
+              "when": "!validSurvey",
+              "en": "Part (b) showed no valid overlap fits these survey numbers"
+            },
+            {
+              "when": "!validSurvey",
+              "en": "Without a valid overlap, the exact-one count cannot be found"
+            }
+          ],
+          "result": {
+            "en": "Taking the overlap out of each ring gives ${{truth.onlyR}}$ in Robotics only and ${{truth.onlyD}}$ in Drama only, for ${{truth.exactOne}}$ students in exactly one club."
+          }
+        },
+        {
+          "id": "subOverlapOnce",
+          "method": "subOverlapOnce",
+          "kind": "trap",
+          "misconception": "sets-exact-one-keeps-overlap",
+          "label": {
+            "en": "Add the two club counts and subtract the overlap"
+          },
+          "work": [
+            {
+              "when": "validSurvey",
+              "en": "Add the two club counts: ${{p.a}} + {{p.b}} = {{truth.sumAB}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "Subtract the overlap once: ${{truth.sumAB}} - {{truth.both}} = {{claim.exactOne}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "This equals $n(R \\cup D) = {{claim.exactOne}}$, which still includes the ${{truth.both}}$ students in both clubs"
+            },
+            {
+              "when": "!validSurvey",
+              "en": "No valid overlap exists in this world, so the exact-one count cannot be computed"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.exactOne}}$ students."
+          },
+          "contradiction": {
+            "en": "Subtracting the overlap once from $n(R) + n(D)$ gives $n(R \\cup D) = {{claim.exactOne}}$, which still includes the ${{truth.both}}$ students who joined both clubs. To count only those in exactly one club, remove the overlap from both rings: $({{p.a}} - {{truth.both}}) + ({{p.b}} - {{truth.both}})$, giving ${{truth.onlyR}} + {{truth.onlyD}} = {{truth.exactOne}}$."
+          }
+        },
+        {
+          "id": "onlyRobotics",
+          "method": "onlyRobotics",
+          "kind": "trap",
+          "misconception": "sets-exact-one-single-set",
+          "label": {
+            "en": "Subtract the overlap from the Robotics count to get the single-club total"
+          },
+          "work": [
+            {
+              "when": "validSurvey",
+              "en": "Take the Robotics-only formula: $n(R) - n(R \\cap D)$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "Substitute the counts: ${{p.a}} - {{truth.both}} = {{claim.exactOne}}$"
+            },
+            {
+              "when": "validSurvey",
+              "en": "This leaves out the ${{truth.onlyD}}$ students in Drama only"
+            },
+            {
+              "when": "!validSurvey",
+              "en": "No valid overlap exists in this world, so the exact-one count cannot be computed"
+            }
+          ],
+          "result": {
+            "en": "It gives ${{claim.exactOne}}$ students."
+          },
+          "contradiction": {
+            "en": "${{p.a}} - {{truth.both}} = {{claim.exactOne}}$ counts only the students in Robotics alone and leaves out the ${{truth.onlyD}}$ students who joined Drama alone. Adding both exclusive regions gives ${{truth.onlyR}} + {{truth.onlyD}} = {{truth.exactOne}}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "U": 110,
+      "a": 64,
+      "b": 52,
+      "z": 16
+    },
+    "stem": {
+      "en": "The next term, the school surveys a larger batch of students about Robotics ($R$) and Drama ($D$).\n\n- Total students surveyed: $n(U) = {{p.U}}$\n- Signed up for Robotics: $n(R) = {{p.a}}$\n- Signed up for Drama: $n(D) = {{p.b}}$\n- Signed up for neither club: ${{p.z}}$ students\n\n> **Symbols:** Let $R$ be the set of students in Robotics and $D$ be the set of students in Drama."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "inUnion",
+        "unit": "students",
+        "units": [
+          "students"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) students who joined at least one club, $n(R \\cup D)$"
+        },
+        "hints": [
+          {
+            "en": "Students in at least one club are everyone surveyed except the ${{p.z}}$ in neither club."
+          },
+          {
+            "en": "Compute $n(R \\cup D) = {{p.U}} - {{p.z}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Remove those in neither club: $n(R \\cup D) = n(U) - n((R \\cup D)')$"
+          },
+          {
+            "en": "Substitute the survey totals: $n(R \\cup D) = {{p.U}} - {{p.z}}$"
+          },
+          {
+            "en": "$n(R \\cup D) = {{truth.inUnion}}$ students"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "both",
+        "unit": "students",
+        "units": [
+          "students"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) students who joined both clubs, $n(R \\cap D)$"
+        },
+        "hints": [
+          {
+            "en": "Add $n(R) + n(D)$ and compare it with $n(R \\cup D)$, not $n(U)$."
+          },
+          {
+            "en": "Compute $n(R \\cap D)$ equals $({{p.a}} + {{p.b}}) - n(R \\cup D)$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Overlap formula: $n(R \\cap D)$ equals $n(R) + n(D) - n(R \\cup D)$"
+          },
+          {
+            "en": "Sum of club sign-ups: ${{p.a}} + {{p.b}} = {{truth.sumAB}}$"
+          },
+          {
+            "en": "$n(R \\cap D) = {{truth.sumAB}} - {{truth.inUnion}} = {{truth.both}}$ students"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "exactOne",
+        "unit": "students",
+        "units": [
+          "students"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) students who joined exactly one club"
+        },
+        "hints": [
+          {
+            "en": "Find Robotics only ($n(R) - n(R \\cap D)$) and Drama only ($n(D) - n(R \\cap D)$)."
+          },
+          {
+            "en": "Add both single-club counts together."
+          }
+        ],
+        "work": [
+          {
+            "en": "Robotics only: ${{p.a}} - {{truth.both}} = {{truth.onlyR}}$"
+          },
+          {
+            "en": "Drama only: ${{p.b}} - {{truth.both}} = {{truth.onlyD}}$"
+          },
+          {
+            "en": "Exactly one club $= {{truth.onlyR}} + {{truth.onlyD}} = {{truth.exactOne}}$ students"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "students"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "z",
+        "param": "z",
+        "values": [
+          4,
+          10,
+          20,
+          32
+        ],
+        "unit": "students",
+        "label": {
+          "en": "Students in neither club"
+        }
+      },
+      {
+        "id": "b",
+        "param": "b",
+        "values": [
+          22,
+          30,
+          38,
+          46
+        ],
+        "unit": "students",
+        "label": {
+          "en": "Drama club sign-ups"
+        }
+      },
+      {
+        "id": "U",
+        "param": "U",
+        "values": [
+          64,
+          80,
+          96
+        ],
+        "unit": "students",
+        "label": {
+          "en": "Total students surveyed"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "onlyR",
+      "onlyD"
+    ],
+    "rows": [
+      "inUnion",
+      "both",
+      "exactOne"
+    ]
+  },
+  "method": {
+    "en": "Subtract the students in neither club from $n(U)$ to get $n(R \\cup D)$. Add $n(R) + n(D)$ and subtract $n(R \\cup D)$ to find the overlap $n(R \\cap D)$. Remove the overlap from each club count to get Robotics only and Drama only, then add them for exactly one club."
+  },
+  "explanation": {
+    "en": "(a) Subtract the ${{p.z}}$ students in neither club from ${{p.U}}$ to find $n(R \\cup D)$. (b) Add ${{p.a}} + {{p.b}}$ and subtract $n(R \\cup D)$ to find the overlap $n(R \\cap D)$. (c) Subtract the overlap from ${{p.a}}$ and from ${{p.b}}$, then add the two single-club counts."
+  },
+  "tags": [
+    "sets",
+    "counting",
+    "two-set-formula",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [
+      "P-152"
+    ],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}

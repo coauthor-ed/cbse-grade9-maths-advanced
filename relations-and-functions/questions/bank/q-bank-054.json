@@ -1,0 +1,85 @@
+{
+  "id": "q-bank-054",
+  "type": "mcq-single@2",
+  "difficulty": "medium",
+  "bloomLevel": "apply",
+  "chapterId": "relations-and-functions/ch1",
+  "topicId": "function-concept",
+  "practice": "daily",
+  "estimatedTimeSec": 75,
+  "skills": [
+    "relations-and-functions.function-arrow-rule",
+    "relations-and-functions.many-to-one-and-codomain"
+  ],
+  "stem": {
+    "en": "Let $P = \\{\\text{p}, \\text{q}, \\text{r}, \\text{s}\\}$ and $Q = \\{10, 20, 30\\}$. Which relation from $P$ to $Q$ is a function?"
+  },
+  "options": [
+    {
+      "id": "a",
+      "text": {
+        "en": "$\\{(\\text{p}, 10), (\\text{p}, 20), (\\text{q}, 30), (\\text{r}, 10), (\\text{s}, 20)\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Element p appears twice as a first element, so it has two images (10 and 20)."
+      }
+    },
+    {
+      "id": "b",
+      "text": {
+        "en": "$\\{(\\text{p}, 10), (\\text{q}, 20), (\\text{r}, 30)\\}$"
+      },
+      "isCorrect": false,
+      "feedback": {
+        "en": "Element s in P has no image because it does not appear as a first element."
+      }
+    },
+    {
+      "id": "c",
+      "text": {
+        "en": "$\\{(\\text{p}, 10), (\\text{q}, 10), (\\text{r}, 20), (\\text{s}, 20)\\}$"
+      },
+      "isCorrect": true,
+      "feedback": {
+        "en": "Right: every element of P appears exactly once as a first element. Sharing 10 and 20 and leaving 30 unused are allowed."
+      }
+    },
+    {
+      "id": "d",
+      "text": {
+        "en": "None of them, because $P$ has more elements than $Q$."
+      },
+      "isCorrect": false,
+      "misconception": "fn-size-mismatch-breaks",
+      "feedback": {
+        "en": "A larger domain P can still form a function into a smaller codomain Q by sharing outputs."
+      }
+    }
+  ],
+  "correctOptionId": "c",
+  "hints": [
+    {
+      "en": "Check the first elements of each relation: p, q, r, s must each appear once."
+    },
+    {
+      "en": "Repeated second elements or unused elements of Q do not prevent a function."
+    }
+  ],
+  "explanation": {
+    "en": "Only $\\{(\\text{p}, 10), (\\text{q}, 10), (\\text{r}, 20), (\\text{s}, 20)\\}$ uses each element of $P$ exactly once as a first element. Sharing outputs ($10$ and $20$) and leaving $30$ unused in $Q$ are allowed."
+  },
+  "tags": [
+    "functions",
+    "roster-form",
+    "many-to-one"
+  ],
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-15",
+    "generatedBy": "socratic-episode-rollout",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  }
+}

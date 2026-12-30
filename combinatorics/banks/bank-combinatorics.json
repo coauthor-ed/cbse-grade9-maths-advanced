@@ -96,7 +96,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-02.json"
+      "afterLesson": "lessons/les-02.json",
+      "skills": [
+        "combinatorics.compare-repeat-vs-norepeat"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-010.json",
@@ -106,7 +109,11 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-02.json"
+      "afterLesson": "lessons/les-02.json",
+      "skills": [
+        "combinatorics.no-repeat-shrinking-pool",
+        "combinatorics.count-no-repeat-slots"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-011.json",
@@ -126,7 +133,10 @@
       "weight": 1,
       "estimatedTimeSec": 60,
       "practice": "daily",
-      "afterLesson": "lessons/les-02.json"
+      "afterLesson": "lessons/les-02.json",
+      "skills": [
+        "combinatorics.compare-repeat-vs-norepeat"
+      ]
     },
     {
       "ref": "questions/bank/q-bank-013.json",
@@ -727,6 +737,48 @@
       "estimatedTimeSec": 40,
       "practice": "daily",
       "afterLesson": "lessons/les-03.json"
+    },
+    {
+      "ref": "questions/bank/q-bank-073.json",
+      "type": "mcq-single@2",
+      "topicId": "fundamental-principle-of-counting",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json",
+      "skills": [
+        "combinatorics.compare-repeat-vs-norepeat",
+        "combinatorics.no-repeat-shrinking-pool"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-074.json",
+      "type": "numeric-value@1",
+      "topicId": "fundamental-principle-of-counting",
+      "difficulty": "easy",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json",
+      "skills": [
+        "combinatorics.no-repeat-shrinking-pool",
+        "combinatorics.count-no-repeat-slots"
+      ]
+    },
+    {
+      "ref": "questions/bank/q-bank-075.json",
+      "type": "mcq-single@2",
+      "topicId": "fundamental-principle-of-counting",
+      "difficulty": "medium",
+      "weight": 1,
+      "estimatedTimeSec": 60,
+      "practice": "daily",
+      "afterLesson": "lessons/les-02.json",
+      "skills": [
+        "combinatorics.compare-repeat-vs-norepeat",
+        "combinatorics.count-no-repeat-slots"
+      ]
     }
   ],
   "authoring": {

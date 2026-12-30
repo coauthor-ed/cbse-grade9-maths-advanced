@@ -71,5 +71,20 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-18T11:45:34.812Z"
+  },
+  "socraticRemediation": {
+    "packRef": "socratic-packs/coordinate-geometry/pack.json",
+    "targetSkillId": "math.c09.ch03.axis-points-vs-quadrant-exclusion",
+    "optionMisconceptions": {
+      "b": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant",
+      "c": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant",
+      "d": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant"
+    },
+    "defaultMisconceptionId": "math.mc.c09-x-axis-point-written-zero-x-or-in-quadrant",
+    "returnCheckCellId": "math.c09.ch03.axis-points.check.cg3",
+    "learnerFidelityTier": 1,
+    "workbenches": {
+      "CartesianPlaneBench": "simulations/workbenches/CartesianPlaneBench.js"
+    }
   }
 }

@@ -1,0 +1,732 @@
+{
+  "id": "ep-sets-l01-overlap",
+  "title": {
+    "en": "How Many Are in Both Chats?"
+  },
+  "start": "predict",
+  "skills": [
+    "sets.venn-overlap",
+    "sets.find-overlap",
+    "sets.only-region"
+  ],
+  "limits": {
+    "maxAttemptsPerProbe": 6,
+    "maxCoachingLoops": 16,
+    "onLimit": "fallback-summary",
+    "onSkip": "exit-skipped"
+  },
+  "authoring": {
+    "status": "human-approved",
+    "flags": [],
+    "generatedAt": "2026-12-14",
+    "generatedBy": "socratic-episode-rollout",
+    "rationale": "Pre-formula discovery of overlapping sets, universal set U, and Venn diagram regions using 10 classmates (6 cricket, 5 quiz) with dedicated interactive coaching labs for each competing mental model and a fresh transfer check (14 students, 10 art, 8 music).",
+    "reviewedAt": "2026-12-17T08:56:45.000Z",
+    "reviewedBy": "owner"
+  },
+  "nodes": {
+    "predict": {
+      "kind": "choice",
+      "storeAs": "pred",
+      "promptRef": "episodes/L01/predict.md",
+      "options": [
+        {
+          "id": "zero",
+          "misconception": "sets-disjoint-chats",
+          "text": {
+            "en": "0 — two different chats cannot share a student"
+          }
+        },
+        {
+          "id": "five",
+          "misconception": "sets-nested-smaller-in-bigger",
+          "text": {
+            "en": "5 — the smaller chat must sit inside the bigger one"
+          }
+        },
+        {
+          "id": "one",
+          "text": {
+            "en": "1 — exactly one student is counted in both chats"
+          }
+        },
+        {
+          "id": "unknowable",
+          "misconception": "sets-need-names-no-constraint",
+          "text": {
+            "en": "It cannot be found without a list of every name"
+          }
+        },
+        {
+          "id": "not-sure",
+          "text": {
+            "en": "I am not sure yet"
+          }
+        }
+      ],
+      "next": "route-after-predict",
+      "simulationState": "setup-class"
+    },
+    "route-after-predict": {
+      "kind": "route",
+      "default": "reason",
+      "routes": [
+        {
+          "when": {
+            "pred": "not-sure"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "reason": {
+      "kind": "choice",
+      "storeAs": "why",
+      "promptRef": "episodes/L01/reason.md",
+      "options": [
+        {
+          "id": "r-extra",
+          "text": {
+            "en": "6 + 5 = 11 names for 10 students, so 1 extra name is counted twice"
+          }
+        },
+        {
+          "id": "r-diff",
+          "misconception": "sets-subtract-group-sizes",
+          "text": {
+            "en": "Subtracting the two chat sizes gives 6 - 5 = 1"
+          }
+        },
+        {
+          "id": "r-disjoint",
+          "misconception": "sets-disjoint-chats",
+          "text": {
+            "en": "Two different groups stay separate and cannot share a student"
+          }
+        },
+        {
+          "id": "r-nested",
+          "misconception": "sets-nested-smaller-in-bigger",
+          "text": {
+            "en": "When two groups overlap, all 5 from the smaller group sit inside the bigger one"
+          }
+        },
+        {
+          "id": "r-names",
+          "misconception": "sets-need-names-no-constraint",
+          "text": {
+            "en": "Group totals alone never lock down how many people are in both"
+          }
+        },
+        {
+          "id": "dont-know",
+          "text": {
+            "en": "I am just guessing"
+          }
+        }
+      ],
+      "next": "route-after-reason",
+      "simulationState": "setup-class"
+    },
+    "route-after-reason": {
+      "kind": "route",
+      "default": "confidence",
+      "routes": [
+        {
+          "when": {
+            "why": "dont-know"
+          },
+          "next": "setup-minimal"
+        }
+      ]
+    },
+    "confidence": {
+      "kind": "confidence",
+      "storeAs": "conf",
+      "promptRef": "episodes/L01/confidence.md",
+      "appliesTo": [
+        "pred",
+        "why"
+      ],
+      "scale": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "next": "route-entry",
+      "simulationState": "setup-class"
+    },
+    "route-entry": {
+      "kind": "route",
+      "default": "narrow-probe",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "one"
+              },
+              {
+                "why": "r-extra"
+              }
+            ]
+          },
+          "next": "observe"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "r-disjoint"
+              }
+            ]
+          },
+          "next": "refute-disjoint"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "r-nested"
+              }
+            ]
+          },
+          "next": "refute-nested"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "r-names"
+              }
+            ]
+          },
+          "next": "refute-names"
+        },
+        {
+          "when": {
+            "all": [
+              {
+                "conf": "high"
+              },
+              {
+                "why": "r-diff"
+              }
+            ]
+          },
+          "next": "refute-diff"
+        }
+      ]
+    },
+    "setup-minimal": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/setup-minimal.md",
+      "next": "observe",
+      "simulationState": "setup-class",
+      "scaffold": "hint"
+    },
+    "refute-disjoint": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/refute-disjoint.md",
+      "next": "observe",
+      "simulationState": "setup-class",
+      "scaffold": "refutation"
+    },
+    "refute-nested": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/refute-nested.md",
+      "next": "observe",
+      "simulationState": "setup-class",
+      "scaffold": "refutation"
+    },
+    "refute-names": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/refute-names.md",
+      "next": "observe",
+      "simulationState": "setup-class",
+      "scaffold": "refutation"
+    },
+    "refute-diff": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/refute-diff.md",
+      "next": "observe",
+      "simulationState": "setup-class",
+      "scaffold": "refutation"
+    },
+    "narrow-probe": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/narrow-probe.md",
+      "next": "observe",
+      "simulationState": "setup-class",
+      "scaffold": "hint"
+    },
+    "observe": {
+      "kind": "observe",
+      "promptRef": "episodes/L01/observe.md",
+      "requiredObservation": {
+        "control": "overlap",
+        "value": "1 in both"
+      },
+      "next": "route-post-observe",
+      "simulationState": "test-overlap"
+    },
+    "route-post-observe": {
+      "kind": "route",
+      "default": "revise-overlap",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "one"
+              },
+              {
+                "why": "r-extra"
+              }
+            ]
+          },
+          "next": "check-regions"
+        }
+      ]
+    },
+    "revise-overlap": {
+      "kind": "choice",
+      "storeAs": "rev",
+      "promptRef": "episodes/L01/revise-overlap.md",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "correctOptionId": "extra-counted-twice",
+      "confirmFeedback": {
+        "en": "Exactly: 6 + 5 = 11 names for 10 students, so the 1 extra name is the 1 student counted in both rings."
+      },
+      "incorrectFeedback": {
+        "en": "Compare the ring counts with the 10-student class and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "6 + 5 = 11 names for 10 students, so exactly 1 student must be counted in both rings."
+      },
+      "options": [
+        {
+          "id": "extra-counted-twice",
+          "feedback": {
+            "en": "Spot on — that 1 student is counted once in each ring."
+          },
+          "text": {
+            "en": "6 + 5 = 11 names for 10 students; the 1 extra name is the 1 student in both rings"
+          }
+        },
+        {
+          "id": "still-disjoint",
+          "misconception": "sets-disjoint-chats",
+          "feedback": {
+            "en": "With 0 in both, the two rings need 6 + 5 = 11 students — one more than the class."
+          },
+          "text": {
+            "en": "Two different chats still cannot share a student"
+          }
+        },
+        {
+          "id": "still-nested",
+          "misconception": "sets-nested-smaller-in-bigger",
+          "feedback": {
+            "en": "Putting all 5 quiz students inside cricket leaves only 6 students in the rings and 4 outside."
+          },
+          "text": {
+            "en": "All 5 quiz students must sit inside the cricket ring"
+          }
+        },
+        {
+          "id": "still-unknowable",
+          "misconception": "sets-need-names-no-constraint",
+          "feedback": {
+            "en": "Every overlap gives a different total (11 minus the overlap), so 10 students pins it to 1."
+          },
+          "text": {
+            "en": "Any overlap could work unless we see all 10 names"
+          }
+        }
+      ],
+      "next": "route-revise",
+      "simulationState": "summary-venn"
+    },
+    "route-revise": {
+      "kind": "route",
+      "default": "coach-need-names",
+      "routes": [
+        {
+          "when": {
+            "@outcome.revise-overlap": "correct"
+          },
+          "next": "check-regions"
+        },
+        {
+          "when": {
+            "rev": "still-disjoint"
+          },
+          "next": "coach-disjoint"
+        },
+        {
+          "when": {
+            "rev": "still-nested"
+          },
+          "next": "coach-nested"
+        },
+        {
+          "when": {
+            "rev": "still-unknowable"
+          },
+          "next": "coach-need-names"
+        }
+      ]
+    },
+    "coach-disjoint": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-disjoint.md",
+      "next": "revise-overlap",
+      "simulationState": "coach-disjoint",
+      "scaffold": "hint"
+    },
+    "coach-nested": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-nested.md",
+      "next": "revise-overlap",
+      "simulationState": "coach-nested",
+      "scaffold": "hint"
+    },
+    "coach-need-names": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-need-names.md",
+      "next": "revise-overlap",
+      "simulationState": "coach-need-names",
+      "scaffold": "hint"
+    },
+    "check-regions": {
+      "kind": "multi",
+      "storeAs": "regs",
+      "promptRef": "episodes/L01/check-regions.md",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "confirmFeedback": {
+        "en": "Clean reading: 5 only cricket, 1 in both, 4 only quiz, and all 10 inside box U."
+      },
+      "incorrectFeedback": {
+        "en": "Check each region count on the Venn diagram and try again."
+      },
+      "exhaustedFeedback": {
+        "en": "The three true statements are: 5 only cricket, 4 only quiz, and all 10 students in box U."
+      },
+      "options": [
+        {
+          "id": "only-cricket-5",
+          "component": "only-cricket",
+          "text": {
+            "en": "Exactly 5 students are in the cricket chat only"
+          }
+        },
+        {
+          "id": "only-quiz-4",
+          "component": "only-quiz",
+          "text": {
+            "en": "Exactly 4 students are in the quiz chat only"
+          }
+        },
+        {
+          "id": "universal-10",
+          "component": "universal",
+          "text": {
+            "en": "Box U holds all 10 students, each in exactly one region"
+          }
+        },
+        {
+          "id": "trap-six-only",
+          "component": "whole-vs-only",
+          "feedback": {
+            "en": "6 is the whole cricket ring (5 only cricket + 1 in both), not cricket only."
+          },
+          "text": {
+            "en": "6 students are in the cricket chat only"
+          }
+        },
+        {
+          "id": "trap-five-both",
+          "component": "nested-trap",
+          "feedback": {
+            "en": "Only 1 student is in both chats; 5 is the whole quiz ring (1 in both + 4 only quiz)."
+          },
+          "text": {
+            "en": "5 students are in both chats"
+          }
+        }
+      ],
+      "next": "route-regions",
+      "simulationState": "summary-venn",
+      "correctOptionIds": [
+        "only-cricket-5",
+        "only-quiz-4",
+        "universal-10"
+      ]
+    },
+    "route-regions": {
+      "kind": "route",
+      "default": "coach-regions-missing",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-regions": "correct"
+          },
+          "next": "check-transfer"
+        },
+        {
+          "when": {
+            "@component.regs.whole-vs-only": "extra"
+          },
+          "next": "coach-whole-vs-only"
+        },
+        {
+          "when": {
+            "@component.regs.nested-trap": "extra"
+          },
+          "next": "coach-nested-regions"
+        }
+      ]
+    },
+    "coach-whole-vs-only": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-whole-vs-only.md",
+      "next": "check-regions",
+      "simulationState": "summary-venn",
+      "scaffold": "hint"
+    },
+    "coach-nested-regions": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-nested-regions.md",
+      "next": "check-regions",
+      "simulationState": "summary-venn",
+      "scaffold": "hint"
+    },
+    "coach-regions-missing": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-regions-missing.md",
+      "next": "check-regions",
+      "simulationState": "summary-venn",
+      "scaffold": "hint"
+    },
+    "check-transfer": {
+      "kind": "numeric",
+      "storeAs": "xfer",
+      "promptRef": "episodes/L01/check-transfer.md",
+      "retryMode": "route",
+      "maxAttempts": 6,
+      "answer": 4,
+      "tolerance": 0,
+      "units": [
+        "students"
+      ],
+      "resolvesMisconceptions": [
+        "sets-disjoint-chats",
+        "sets-nested-smaller-in-bigger",
+        "sets-need-names-no-constraint",
+        "sets-subtract-group-sizes"
+      ],
+      "confirmFeedback": {
+        "en": "Right: 10 + 8 = 18 club names for 14 students, so 18 - 14 = 4 students are in both clubs."
+      },
+      "incorrectFeedback": {
+        "en": "Add the two club sizes (10 + 8) and see how many extra names appear above 14."
+      },
+      "exhaustedFeedback": {
+        "en": "10 + 8 = 18 names for 14 students, so 18 - 14 = 4 students are in both clubs."
+      },
+      "wrongValues": [
+        {
+          "value": 2,
+          "feedback": {
+            "en": "10 - 8 = 2 only compares the two club sizes. Add 10 + 8 = 18 names and subtract the 14 students."
+          }
+        },
+        {
+          "value": 0,
+          "feedback": {
+            "en": "With 0 in both, 10 + 8 would need 18 separate students — 4 more than the 14-student class."
+          }
+        },
+        {
+          "value": 8,
+          "feedback": {
+            "en": "Putting all 8 music students inside art accounts for only 10 students, leaving 4 classmates out."
+          }
+        },
+        {
+          "value": 18,
+          "feedback": {
+            "en": "18 is 10 + 8 (total names), which counts students in both clubs twice. Subtract 14."
+          }
+        }
+      ],
+      "next": "route-transfer",
+      "simulationState": "transfer-clubs"
+    },
+    "route-transfer": {
+      "kind": "route",
+      "default": "coach-xfer-general",
+      "routes": [
+        {
+          "when": {
+            "@outcome.check-transfer": "correct"
+          },
+          "next": "route-finish"
+        },
+        {
+          "when": {
+            "xfer": 2
+          },
+          "next": "coach-subtract"
+        },
+        {
+          "when": {
+            "xfer": 0
+          },
+          "next": "coach-xfer-disjoint"
+        },
+        {
+          "when": {
+            "xfer": 8
+          },
+          "next": "coach-xfer-nested"
+        }
+      ]
+    },
+    "coach-subtract": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-subtract.md",
+      "next": "check-transfer",
+      "simulationState": "coach-subtract",
+      "scaffold": "hint"
+    },
+    "coach-xfer-disjoint": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-xfer-disjoint.md",
+      "next": "check-transfer",
+      "simulationState": "transfer-clubs",
+      "scaffold": "hint"
+    },
+    "coach-xfer-nested": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-xfer-nested.md",
+      "next": "check-transfer",
+      "simulationState": "transfer-clubs",
+      "scaffold": "hint"
+    },
+    "coach-xfer-general": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/coach-xfer-general.md",
+      "next": "check-transfer",
+      "simulationState": "transfer-clubs",
+      "scaffold": "hint"
+    },
+    "route-finish": {
+      "kind": "route",
+      "default": "exit-supported",
+      "routes": [
+        {
+          "when": {
+            "all": [
+              {
+                "pred": "one"
+              },
+              {
+                "why": "r-extra"
+              },
+              {
+                "@first.xfer": 4
+              }
+            ]
+          },
+          "next": "exit-complete"
+        }
+      ]
+    },
+    "exit-complete": {
+      "kind": "exit",
+      "outcome": "complete",
+      "evidence": [
+        {
+          "from": "check-regions",
+          "skillId": "sets.only-region"
+        },
+        {
+          "from": "check-transfer",
+          "skillId": "sets.find-overlap"
+        },
+        {
+          "from": "check-transfer",
+          "skillId": "sets.venn-overlap"
+        }
+      ],
+      "simulationState": "summary-venn",
+      "summary": {
+        "en": "You spotted the double-counting right away and proved it on the Venn diagram: when every student is in at least one group, the extra names above the total equal the overlap."
+      }
+    },
+    "exit-supported": {
+      "kind": "exit",
+      "outcome": "supported",
+      "evidence": [
+        {
+          "from": "revise-overlap",
+          "skillId": "sets.venn-overlap"
+        },
+        {
+          "from": "check-regions",
+          "skillId": "sets.only-region"
+        },
+        {
+          "from": "check-transfer",
+          "skillId": "sets.find-overlap"
+        }
+      ],
+      "simulationState": "summary-venn",
+      "summary": {
+        "en": "You sorted out the overlap on the Venn diagram: the box **U** holds every student once, and the extra count above the total is the exact number of students in both rings."
+      }
+    },
+    "fallback-summary": {
+      "kind": "explain",
+      "promptRef": "episodes/L01/fallback-summary.md",
+      "next": "exit-unresolved",
+      "simulationState": "summary-venn"
+    },
+    "exit-unresolved": {
+      "kind": "exit",
+      "outcome": "unresolved",
+      "evidence": [],
+      "simulationState": "summary-venn",
+      "summary": {
+        "en": "Keep this picture ready for the next slide: add the two rings, and any extra above the class total is the overlap."
+      }
+    },
+    "exit-skipped": {
+      "kind": "exit",
+      "outcome": "skipped",
+      "evidence": [],
+      "simulationState": "summary-venn",
+      "summary": {
+        "en": "Activity skipped. You can come back anytime to explore the Venn diagram overlap."
+      }
+    }
+  },
+  "type": "socratic-episode-graph@1",
+  "description": {
+    "en": "Predict and test how many students belong in both chats of a 10-student class on a live Venn diagram, distinguish whole rings from only-regions, and transfer the rule to a fresh club puzzle."
+  },
+  "estimatedMinutes": 5
+}

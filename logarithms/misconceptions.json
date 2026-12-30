@@ -1,0 +1,166 @@
+{
+  "version": "2026-12-15",
+  "note": "Misconception ids tagged in logarithms Socratic episodes and delayed practice bank items.",
+  "ids": [
+    {
+      "id": "log-linear-spacing",
+      "topic": "logarithms",
+      "en": "Placed 1,000 right next to 1 on the times-10 ruler, treating it like an equal-addition ruler where 1,000 is tiny compared to 10,00,000",
+      "example": "Times-10 ruler from 1 to 10,00,000 -> placed 1,000 just past 1 instead of step 3",
+      "card": {
+        "title": "Crowded next to 1 like a normal ruler",
+        "killedBy": "Stepping x10 across the ruler lands 10 at step 1, 100 at step 2, and 1,000 right in the middle at step 3."
+      }
+    },
+    {
+      "id": "log-midpoint-is-half",
+      "topic": "logarithms",
+      "en": "Expected the middle mark (step 3) of the times-10 ruler from 1 to 10,00,000 to hold half the top value (5,00,000) instead of 1,000",
+      "example": "Middle of 1 to 10,00,000 on times-10 ruler -> 5,00,000 instead of 1,000",
+      "card": {
+        "title": "Middle step must be half the top number",
+        "killedBy": "Halfway in x10 steps means three multiplications by 10 (1,000), not half of 10,00,000."
+      }
+    },
+    {
+      "id": "log-step-is-amount",
+      "topic": "logarithms",
+      "en": "Treated each step on the times-10 ruler as adding a fixed amount or jumping straight to 1,000 on step 1 instead of multiplying by 10",
+      "example": "Step 1 on times-10 ruler -> 1,000 instead of 1 x 10 = 10",
+      "card": {
+        "title": "One step jumps straight to 1,000",
+        "killedBy": "Each step multiplies by 10: step 1 is 10, step 2 is 100, and step 3 is 1,000."
+      }
+    },
+    {
+      "id": "log-count-digits-not-steps",
+      "topic": "logarithms",
+      "en": "Counted the total digits of a power of 10 (including the leading 1) instead of the number of times-10 steps from 1",
+      "example": "1,00,000 -> step 6 (6 digits) instead of step 5 (5 multiplications by 10)",
+      "card": {
+        "title": "Counted all digits instead of x10 hops",
+        "killedBy": "1 starts at step 0, so each x10 hop appends one zero: 1,00,000 has 5 zeros and sits at step 5."
+      }
+    },
+    {
+      "id": "richter-divide-magnitudes",
+      "topic": "logarithms",
+      "en": "Divided the larger Richter magnitude by the smaller magnitude instead of subtracting to count the steps between them",
+      "example": "Magnitude 3 to 6 -> 6 / 3 = 2 steps instead of 6 - 3 = 3 steps",
+      "card": {
+        "title": "Divided magnitudes instead of subtracting",
+        "killedBy": "Richter magnitudes are step numbers on a log ruler, so the gap between M1 and M2 is M2 - M1, not M2 / M1."
+      }
+    },
+    {
+      "id": "richter-add-magnitudes",
+      "topic": "logarithms",
+      "en": "Added the two Richter magnitudes together instead of finding the difference between them",
+      "example": "Magnitude 3 to 6 -> 3 + 6 = 9 steps instead of 6 - 3 = 3 steps",
+      "card": {
+        "title": "Added the two magnitudes",
+        "killedBy": "To count steps from M1 up to M2 on the Richter ruler, subtract M2 - M1 rather than adding M1 + M2."
+      }
+    },
+    {
+      "id": "richter-linear-ten-times-steps",
+      "topic": "logarithms",
+      "en": "Multiplied 10 by the number of Richter steps (10 x dM) instead of raising 10 to the power of the steps (10^dM)",
+      "example": "3 Richter steps -> 10 x 3 = 30 times larger instead of 10^3 = 1000 times larger",
+      "card": {
+        "title": "Used 10 times steps instead of 10 to the power of steps",
+        "killedBy": "Each +1 Richter step multiplies amplitude by 10, so 3 steps give 10 x 10 x 10 = 10^3 = 1000, not 10 x 3 = 30."
+      }
+    },
+    {
+      "id": "richter-steps-as-multiplier",
+      "topic": "logarithms",
+      "en": "Treated the number of Richter steps itself as the wave amplitude multiplier",
+      "example": "3 Richter steps -> 3 times larger instead of 10^3 = 1000 times larger",
+      "card": {
+        "title": "Treated step count as the multiplier",
+        "killedBy": "The step gap counts how many times you multiply by 10, so 3 steps mean 10^3 = 1000 times larger, not 3 times."
+      }
+    },
+    {
+      "id": "richter-add-multiplier-to-amp",
+      "topic": "logarithms",
+      "en": "Added the amplitude multiplier to the baseline wave amplitude instead of multiplying",
+      "example": "A1 = 2 mm, multiplier = 1000 -> 2 + 1000 = 1002 mm instead of 2 x 1000 = 2000 mm",
+      "card": {
+        "title": "Added the multiplier to the base amplitude",
+        "killedBy": "A multiplier tells how many times larger the wave is, so A2 = A1 x k, not A1 + k."
+      }
+    },
+    {
+      "id": "richter-linear-amp-scale",
+      "topic": "logarithms",
+      "en": "Scaled the baseline amplitude by 10 times the Richter step gap (A1 x 10 x dM) instead of by 10^dM",
+      "example": "A1 = 2 mm, 3 steps -> 2 x 30 = 60 mm instead of 2 x 1000 = 2000 mm",
+      "card": {
+        "title": "Scaled amplitude linearly by 10 x steps",
+        "killedBy": "Each Richter step multiplies the wave by 10, so A2 = A1 x 10^dM, not A1 x (10 x dM)."
+      }
+    },
+    {
+      "id": "log-product-multiply-logs",
+      "topic": "logarithms",
+      "en": "Multiplied the two logarithms together instead of adding them when finding log(A x B)",
+      "example": "log2(A) = 4, log2(B) = 5 -> 4 x 5 = 20 instead of 4 + 5 = 9",
+      "card": {
+        "title": "Multiplied logs instead of adding them",
+        "killedBy": "Multiplying powers adds their exponents: log_b(AB) = log_b A + log_b B, not log_b A x log_b B."
+      }
+    },
+    {
+      "id": "log-product-subtract-logs",
+      "topic": "logarithms",
+      "en": "Subtracted the two logarithms instead of adding them when combining two multiplying stages",
+      "example": "log2(A) = 4, log2(B) = 5 -> 5 - 4 = 1 instead of 4 + 5 = 9",
+      "card": {
+        "title": "Subtracted logs for a product",
+        "killedBy": "Subtracting logs corresponds to dividing (B / A); multiplying two factors adds their steps on the ruler."
+      }
+    },
+    {
+      "id": "log-quotient-divide-logs",
+      "topic": "logarithms",
+      "en": "Divided the logarithms instead of subtracting them when finding log(M / N)",
+      "example": "log2(AB) = 9, log2(C) = 3 -> 9 / 3 = 3 instead of 9 - 3 = 6",
+      "card": {
+        "title": "Divided logs instead of subtracting them",
+        "killedBy": "Dividing powers subtracts their exponents: log_b(M / N) = log_b M - log_b N, not log_b M / log_b N."
+      }
+    },
+    {
+      "id": "log-quotient-add-logs",
+      "topic": "logarithms",
+      "en": "Added the divisor's logarithm instead of subtracting it when a stage divides power",
+      "example": "log2(AB) = 9, dividing by C with log2(C) = 3 -> 9 + 3 = 12 instead of 9 - 3 = 6",
+      "card": {
+        "title": "Added logs when dividing",
+        "killedBy": "Dividing by C steps backwards on the log ruler, so you subtract log_b C rather than adding it."
+      }
+    },
+    {
+      "id": "log-factor-linear-double",
+      "topic": "logarithms",
+      "en": "Multiplied the base by the net log steps (2 x s_net) instead of raising the base to that power (2^s_net)",
+      "example": "6 steps on base-2 ruler -> 2 x 6 = 12 times instead of 2^6 = 64 times",
+      "card": {
+        "title": "Used 2 times steps instead of 2 to the power of steps",
+        "killedBy": "Each +1 step on the base-2 ruler doubles power, so 6 steps give 2^6 = 64 times, not 2 x 6 = 12."
+      }
+    },
+    {
+      "id": "log-factor-steps-as-gain",
+      "topic": "logarithms",
+      "en": "Treated the net log step count itself as the overall power factor instead of converting back via 2^s_net",
+      "example": "s_net = 6 steps -> power factor 6 instead of 2^6 = 64",
+      "card": {
+        "title": "Stopped at the log step instead of converting to a power",
+        "killedBy": "The log step counts how many times power doubles, so convert back with G = 2^s_net = 64, not 6."
+      }
+    }
+  ]
+}

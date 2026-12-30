@@ -48,5 +48,9 @@
     "status": "human-approved",
     "flags": [],
     "reviewedAt": "2026-11-23T10:07:18.423Z"
-  }
+  },
+  "skills": [
+    "combinatorics.no-repeat-shrinking-pool",
+    "combinatorics.count-no-repeat-slots"
+  ]
 }

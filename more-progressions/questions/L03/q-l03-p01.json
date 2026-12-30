@@ -1,0 +1,459 @@
+{
+  "id": "q-l03-p01",
+  "type": "decision-problem@1",
+  "subject": "mathematics",
+  "grade": 9,
+  "chapterId": "kemh1-ch8",
+  "topicId": "geometric-progression",
+  "bloomLevel": "analyze",
+  "title": {
+    "en": "Rubber ball drop test"
+  },
+  "stem": {
+    "en": "A sports lab tests a high-bounce rubber ball by dropping it vertically onto a court floor.\n\n- The ball is released from an initial height of $H = {{p.H}}\\text{ m}$.\n- After every bounce, it rises to a fraction $r = {{p.r}}$ of its previous height.\n- The lab compares the ball's total travel against a test benchmark of ${{p.target}}\\text{ m}$.\n\n> **Definitions:**\n> - $U$: sum of all upward rebound heights.\n> - $R$: total rebound travel (up and down).\n> - $T$: total distance from release to rest."
+  },
+  "hero": {
+    "en": "Infinite rebound trajectory and distance meter"
+  },
+  "params": {
+    "H": 40,
+    "r": 0.6,
+    "target": 150
+  },
+  "simulation": {
+    "src": "simulations/L03/ReboundPathSumScene.js",
+    "role": "setup"
+  },
+  "steps": [
+    {
+      "id": "s1",
+      "part": "a",
+      "story": {
+        "en": "After the initial drop from $H = {{p.H}}\\text{ m}$, each rebound reaches a fraction $r = {{p.r}}$ of the height before it, forming an endless geometric progression of upward peaks."
+      },
+      "ask": {
+        "en": "How do you find $U$, the sum of all upward rebound heights?"
+      },
+      "options": [
+        {
+          "id": "divideByR",
+          "method": "divideByR",
+          "kind": "trap",
+          "misconception": "gp-inf-divide-by-r",
+          "label": {
+            "en": "Divide the first rebound height $rH$ by the rebound ratio $r$"
+          },
+          "work": [
+            {
+              "en": "First rebound height: $h_1 = {{p.r}} \\times {{p.H}} = {{truth.h1}}\\text{ m}$"
+            },
+            {
+              "en": "Divide by $r = {{p.r}}$: ${{truth.h1}} \\div {{p.r}} = {{claim.upward}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed upward rebound sum: ${{claim.upward}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the sum of all upward rebound heights is ${{claim.upward}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Dividing $h_1 = {{truth.h1}}\\text{ m}$ by $r = {{p.r}}$ just recovers the drop height ${{claim.upward}}\\text{ m}$, not the infinite sum. An infinite GP sums to the first term divided by $({{truth.one}} - r) = {{truth.oneMinusR}}$, giving $U = {{truth.upward}}\\text{ m}$ instead of ${{claim.upward}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "upwardReboundSum",
+          "method": "upwardReboundSum",
+          "kind": "right",
+          "label": {
+            "en": "Divide the first rebound height $rH$ by one minus the rebound ratio $r$"
+          },
+          "work": [
+            {
+              "en": "First rebound height: $h_1 = {{p.r}} \\times {{p.H}} = {{truth.h1}}\\text{ m}$"
+            },
+            {
+              "en": "Denominator: ${{truth.one}} - {{p.r}} = {{truth.oneMinusR}}$"
+            },
+            {
+              "en": "Upward rebound sum: $U = {{truth.h1}} \\div {{truth.oneMinusR}} = {{truth.upward}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "The sum of all upward rebound heights is $U = {{truth.upward}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "startFromDropH",
+          "method": "startFromDropH",
+          "kind": "trap",
+          "misconception": "gp-inf-wrong-first-term",
+          "label": {
+            "en": "Divide the initial drop height $H$ by one minus the rebound ratio $r$"
+          },
+          "work": [
+            {
+              "en": "Use the drop height $H = {{p.H}}\\text{ m}$ as the first term"
+            },
+            {
+              "en": "Divide by ${{truth.one}} - {{p.r}} = {{truth.oneMinusR}}$: ${{p.H}} \\div {{truth.oneMinusR}} = {{claim.upward}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed upward rebound sum: ${{claim.upward}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the sum of all upward rebound heights is ${{claim.upward}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "The initial drop $H = {{p.H}}\\text{ m}$ is downward, not an upward rebound. Including it as the first term adds an extra ${{p.H}}\\text{ m}$ to the upward series, giving ${{claim.upward}}\\text{ m}$ instead of $U = {{truth.h1}} \\div {{truth.oneMinusR}} = {{truth.upward}}\\text{ m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "part": "b",
+      "story": {
+        "en": "Each bounce after the first impact carries the ball up to its peak height and then falls straight back down to the floor before the next bounce begins."
+      },
+      "ask": {
+        "en": "Using the upward rebound sum $U$, how do you find $R$, the total distance travelled during all rebounds?"
+      },
+      "options": [
+        {
+          "id": "singleWayRebounds",
+          "method": "singleWayRebounds",
+          "kind": "trap",
+          "misconception": "gp-bounce-forget-factor-two",
+          "label": {
+            "en": "Take the upward rebound sum $U$ directly as the total rebound distance"
+          },
+          "work": [
+            {
+              "en": "Take the upward rebound sum: $U = {{truth.upward}}\\text{ m}$"
+            },
+            {
+              "en": "Count only the upward half of each bounce and skip the downward falls"
+            },
+            {
+              "en": "Claimed rebound distance: $R = {{claim.rebound}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the total rebound distance is ${{claim.rebound}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "$U = {{truth.upward}}\\text{ m}$ counts only the upward climb of each bounce. Every bounce also falls the same distance back to the floor, so skipping the falls leaves out half the rebound path and gives ${{claim.rebound}}\\text{ m}$ instead of $R = {{truth.rebound}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "addFirstReboundOnly",
+          "method": "addFirstReboundOnly",
+          "kind": "trap",
+          "misconception": "gp-bounce-add-first-only",
+          "label": {
+            "en": "Add only the first rebound height $h_1$ to the upward rebound sum $U$"
+          },
+          "work": [
+            {
+              "en": "Take $U = {{truth.upward}}\\text{ m}$ and the first rebound $h_1 = {{truth.h1}}\\text{ m}$"
+            },
+            {
+              "en": "Add only the first bounce's return fall: ${{truth.upward}} + {{truth.h1}} = {{claim.rebound}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed rebound distance: $R = {{claim.rebound}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the total rebound distance is ${{claim.rebound}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "Every rebound falls back to the floor, not just the first bounce. Adding only $h_1 = {{truth.h1}}\\text{ m}$ misses the downward falls of all later bounces, giving ${{claim.rebound}}\\text{ m}$ instead of $R = {{truth.two}} \\times {{truth.upward}} = {{truth.rebound}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "doubleReboundDistance",
+          "method": "doubleReboundDistance",
+          "kind": "right",
+          "label": {
+            "en": "Double the upward rebound sum $U$ to count the rise and fall of every bounce"
+          },
+          "work": [
+            {
+              "en": "Upward sum across all bounces: $U = {{truth.upward}}\\text{ m}$"
+            },
+            {
+              "en": "Downward fall across all bounces equals $U = {{truth.upward}}\\text{ m}$"
+            },
+            {
+              "en": "Total rebound distance: $R = {{truth.two}} \\times {{truth.upward}} = {{truth.rebound}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "The total up-and-down rebound distance is $R = {{truth.rebound}}\\text{ m}$."
+          }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "part": "c",
+      "story": {
+        "en": "You now know the complete up-and-down distance $R$ covered across all rebounds after the first impact. The lab needs the ball's total travel $T$ from the moment of release to compare against the ${{p.target}}\\text{ m}$ benchmark."
+      },
+      "ask": {
+        "en": "How do you find the total distance $T$ the ball travels from release until it comes to rest?"
+      },
+      "options": [
+        {
+          "id": "addInitialDrop",
+          "method": "addInitialDrop",
+          "kind": "right",
+          "label": {
+            "en": "Add the initial drop height $H$ to the total rebound distance $R$"
+          },
+          "work": [
+            {
+              "en": "Initial one-way drop: $H = {{p.H}}\\text{ m}$"
+            },
+            {
+              "en": "Add all up-and-down rebounds: ${{p.H}} + {{truth.rebound}} = {{truth.total}}\\text{ m}$"
+            },
+            {
+              "en": "Total distance travelled: $T = {{truth.total}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "The ball travels a total distance of $T = {{truth.total}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "forgetInitialDrop",
+          "method": "forgetInitialDrop",
+          "kind": "trap",
+          "misconception": "gp-bounce-forget-initial-drop",
+          "label": {
+            "en": "Report the total rebound distance $R$ alone as the total distance $T$"
+          },
+          "work": [
+            {
+              "en": "Take the up-and-down rebound total: $R = {{truth.rebound}}\\text{ m}$"
+            },
+            {
+              "en": "Omit the initial fall of $H = {{p.H}}\\text{ m}$ before the first impact"
+            },
+            {
+              "en": "Claimed total distance: $T = {{claim.total}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the ball travels a total of ${{claim.total}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "$R = {{truth.rebound}}\\text{ m}$ only starts counting after the ball first hits the floor. Leaving out the initial drop of $H = {{p.H}}\\text{ m}$ undercounts the total travel as ${{claim.total}}\\text{ m}$ instead of $T = {{p.H}} + {{truth.rebound}} = {{truth.total}}\\text{ m}$."
+          }
+        },
+        {
+          "id": "doubleInitialDrop",
+          "method": "doubleInitialDrop",
+          "kind": "trap",
+          "misconception": "gp-bounce-double-initial-drop",
+          "label": {
+            "en": "Add double the initial drop height $H$ to the total rebound distance $R$"
+          },
+          "work": [
+            {
+              "en": "Double the initial drop: ${{truth.two}} \\times {{p.H}} = {{truth.twoH}}\\text{ m}$"
+            },
+            {
+              "en": "Add to the rebound distance: ${{truth.twoH}} + {{truth.rebound}} = {{claim.total}}\\text{ m}$"
+            },
+            {
+              "en": "Claimed total distance: $T = {{claim.total}}\\text{ m}$"
+            }
+          ],
+          "result": {
+            "en": "It claims the ball travels a total of ${{claim.total}}\\text{ m}$."
+          },
+          "contradiction": {
+            "en": "The ball is released from height $H = {{p.H}}\\text{ m}$ and falls once—it never rises up through $H$ before the first drop. Doubling $H$ invents an extra ${{p.H}}\\text{ m}$ of travel, giving ${{claim.total}}\\text{ m}$ instead of $T = {{truth.total}}\\text{ m}$."
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "ecf": true,
+    "params": {
+      "H": 24,
+      "r": 0.75,
+      "target": 150
+    },
+    "stem": {
+      "en": "A second rubber ball is tested in the same drop rig.\n\n- It is released from an initial height of $H = {{p.H}}\\text{ m}$.\n- After every bounce, it rises to a fraction $r = {{p.r}}$ of its previous height.\n- The test benchmark is ${{p.target}}\\text{ m}$.\n\n> **Definitions:** $U = \\dfrac{rH}{{{truth.one}} - r}$, $R = {{truth.two}}U$, and $T = H + R$."
+    },
+    "parts": [
+      {
+        "id": "a",
+        "step": "s1",
+        "of": "upward",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(a) sum of all upward rebound heights U, in m"
+        },
+        "hints": [
+          {
+            "en": "Find the first rebound height $h_1 = rH = {{p.r}} \\times {{p.H}} = {{truth.h1}}\\text{ m}$."
+          },
+          {
+            "en": "Divide $h_1 = {{truth.h1}}$ by ${{truth.one}} - r = {{truth.oneMinusR}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "First rebound height: $h_1 = {{p.r}} \\times {{p.H}} = {{truth.h1}}\\text{ m}$"
+          },
+          {
+            "en": "Denominator: ${{truth.one}} - {{p.r}} = {{truth.oneMinusR}}$"
+          },
+          {
+            "en": "Upward rebound sum: $U = {{truth.h1}} \\div {{truth.oneMinusR}} = {{truth.upward}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "step": "s2",
+        "of": "rebound",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(b) total up-and-down rebound distance R, in m"
+        },
+        "hints": [
+          {
+            "en": "Each rebound goes up to its peak and falls the same height back down."
+          },
+          {
+            "en": "Multiply the upward rebound sum $U = {{truth.upward}}\\text{ m}$ by ${{truth.two}}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Take the upward rebound sum: $U = {{truth.upward}}\\text{ m}$"
+          },
+          {
+            "en": "Downward fall across all bounces equals the same sum: ${{truth.upward}}\\text{ m}$"
+          },
+          {
+            "en": "Total up-and-down rebound distance: $R = {{truth.two}} \\times {{truth.upward}} = {{truth.rebound}}\\text{ m}$"
+          }
+        ]
+      },
+      {
+        "id": "c",
+        "step": "s3",
+        "of": "total",
+        "unit": "m",
+        "units": [
+          "m"
+        ],
+        "tol": 0.01,
+        "label": {
+          "en": "(c) total distance T travelled from release to rest, in m"
+        },
+        "hints": [
+          {
+            "en": "The ball falls once from height $H = {{p.H}}\\text{ m}$ before the rebounds begin."
+          },
+          {
+            "en": "Add $H = {{p.H}}\\text{ m}$ to the rebound distance $R = {{truth.rebound}}\\text{ m}$."
+          }
+        ],
+        "work": [
+          {
+            "en": "Initial one-way drop height: $H = {{p.H}}\\text{ m}$"
+          },
+          {
+            "en": "Up-and-down rebound distance: $R = {{truth.rebound}}\\text{ m}$"
+          },
+          {
+            "en": "Total distance travelled: $T = {{p.H}} + {{truth.rebound}} = {{truth.total}}\\text{ m}$"
+          }
+        ]
+      }
+    ],
+    "units": [
+      "m"
+    ]
+  },
+  "whatIf": {
+    "levers": [
+      {
+        "id": "r",
+        "param": "r",
+        "values": [
+          0.6,
+          0.75,
+          0.8
+        ],
+        "unit": "none",
+        "label": {
+          "en": "Rebound ratio r"
+        }
+      },
+      {
+        "id": "H",
+        "param": "H",
+        "values": [
+          20,
+          40,
+          60
+        ],
+        "unit": "m",
+        "label": {
+          "en": "Initial drop height H"
+        }
+      }
+    ],
+    "otherOption": true,
+    "rowsPass1": [
+      "h1",
+      "oneMinusR"
+    ],
+    "rows": [
+      "upward",
+      "rebound",
+      "total"
+    ]
+  },
+  "method": {
+    "en": "Find the sum of all upward rebound heights U by dividing the first rebound height rH by one minus r. Double U to get the total up-and-down rebound distance R. Add the initial one-way drop height H to R to get the total distance T."
+  },
+  "explanation": {
+    "en": "(a) The upward rebound peaks start at $rH$ and shrink by ratio $r$, so dividing $rH$ by one minus $r$ gives their infinite sum $U$. (b) Every rebound travels up and then back down the same height, so doubling $U$ gives $R$. (c) Adding the initial one-way drop $H$ to $R$ gives the total distance $T$."
+  },
+  "tags": [
+    "geometric-progression",
+    "sum-to-infinity",
+    "bouncing-ball",
+    "exam-problem",
+    "decision-problem"
+  ],
+  "authoring": {
+    "status": "ai-draft",
+    "flags": [],
+    "model": "gemini-3-pro",
+    "reviewedBy": null,
+    "reviewedAt": null
+  }
+}
